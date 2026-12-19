@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-147",
+  "title": "Félre ne érts, …",
+  "audio_filename": "2024-10-30_félre-ne-érts_DIA-147.mp3",
+  "source_page_url": "https://app.notion.com/p/F-lre-ne-rts-1218e65dfc58807590d4e988ca6d61b4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó reggelt, Csipkerózsika!",
+    "Jó reggelt!",
+    "Úgy hallottam, későn érkeztél haza tegnap.",
+    "Igen… Asszem 2-kor. Vagy nem is tudom.",
+    "Ezek szerint jól sikerült a randi?",
+    "Igen, elég jó volt. A Duna-parton sétáltunk…",
+    "Igen? Éjjel 2-ig csak a Duna-parton sétáltatok?",
+    "Képzeld, igen.",
+    "Aha…",
+    "Mikor lesz már kész a fürdőszobád? Félre ne érts, nagyon örülök, hogy itt vagy nálam, de…",
+    "De most már jobban örülnél, ha a kedvenc testvéred inkább máshol lenne?",
+    "Valahogy úgy. És egyébként te vagy az egyetlen testvérem.",
+    "Nyugi, már csak egy hétig boldogítalak. És mikor mutatod be az új pasidat?",
+    "Jaj, de hosszú lesz ez az egy hét…"
+  ],
+  "question_of_the_day": "Szoktak nálad aludni vendégek? Örülsz ennek?",
+  "audio_duration_seconds": 57.62,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-30_félre-ne-érts_DIA-147.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:37:34+00:00",
+    "source_sha256": "fb931ce7b01576445f572af9e93c321749c7c74b38091c079d85bfbe295f671d",
+    "audio_sha256": "703494c1cc09a255603ed023693d366042e1409a66df92342a21866d828b57f6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.971,
+    "unmatched_recognized_words": [
+      {
+        "text": "csipke",
+        "start_seconds": 3.691,
+        "end_seconds": 4.056
+      },
+      {
+        "text": "azt",
+        "start_seconds": 11.666,
+        "end_seconds": 11.726
+      },
+      {
+        "text": "Aha!",
+        "start_seconds": 27.714,
+        "end_seconds": 27.82
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Félre ne érts, …",
+      "start_seconds": 0.8,
+      "end_seconds": 1.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 310
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó reggelt, Csipkerózsika!",
+      "start_seconds": 2.78,
+      "end_seconds": 4.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Csipkerózsika / rózsika!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó reggelt!",
+      "start_seconds": 5.73,
+      "end_seconds": 6.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy hallottam, későn érkeztél haza tegnap.",
+      "start_seconds": 7.41,
+      "end_seconds": 10.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen… Asszem 2-kor. Vagy nem is tudom.",
+      "start_seconds": 11.24,
+      "end_seconds": 14.22,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Asszem | Written / recognized: 2 / hiszem; kor / kettőkor,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezek szerint jól sikerült a randi?",
+      "start_seconds": 14.8,
+      "end_seconds": 17.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, elég jó volt. A Duna-parton sétáltunk…",
+      "start_seconds": 17.27,
+      "end_seconds": 20.42,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Duna | Written / recognized: parton / Dunaparton",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Éjjel 2-ig csak a Duna-parton sétáltatok?",
+      "start_seconds": 21.02,
+      "end_seconds": 24.58,
+      "word_match_coverage": 0.778,
+      "needs_review": false,
+      "line_index": 6,
+      "review_reason": "Not recognized: ig, Duna",
+      "recognition_notes": "Written / recognized: 2 / kettőig; parton / Dunaparton",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Igen. Éjjel, kettőig, csak a Dunaparton sétáltatok.",
+        "score": 1.0,
+        "previous_start": 21.02,
+        "previous_end": 25.67
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, igen.",
+      "start_seconds": 26.27,
+      "end_seconds": 27.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Képzeld / Képzel,",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha…",
+      "start_seconds": 27.82,
+      "end_seconds": 28.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor lesz már kész a fürdőszobád? Félre ne érts, nagyon örülök, hogy itt vagy nálam, de…",
+      "start_seconds": 30.0,
+      "end_seconds": 35.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: ne / nehéz,; érts / és",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "De most már jobban örülnél, ha a kedvenc testvéred inkább máshol lenne?",
+      "start_seconds": 35.78,
+      "end_seconds": 40.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valahogy úgy. És egyébként te vagy az egyetlen testvérem.",
+      "start_seconds": 40.44,
+      "end_seconds": 44.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, már csak egy hétig boldogítalak. És mikor mutatod be az új pasidat?",
+      "start_seconds": 44.66,
+      "end_seconds": 50.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de hosszú lesz ez az egy hét…",
+      "start_seconds": 50.75,
+      "end_seconds": 52.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktak nálad aludni vendégek? Örülsz ennek?",
+      "start_seconds": 53.7,
+      "end_seconds": 56.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

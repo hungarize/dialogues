@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-349",
+  "title": "kagyló",
+  "audio_filename": "2025-02-17_kagyló_DIA-349.mp3",
+  "source_page_url": "https://app.notion.com/p/kagyl-19c8e65dfc5880f3a53ae842de6b85c8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Luca, hol találom a mosdót?",
+    "Ott van, a hálószoba mellett.",
+    "Köszi.",
+    "…",
+    "Te, Luca, mi ez a rengeteg kagyló a fürdőszobában?",
+    "Ja, imádom a kagylókat. Mindig hozok haza a tengerpartról kagylót.",
+    "Hány darab van már, tudod?",
+    "Fogalmam sincs. Tényleg rengeteg van. A hálószobában is van még egy pár.",
+    "Igen?",
+    "Aha. Ott vannak a kedvenceim."
+  ],
+  "question_of_the_day": "Miből van rengeteg a lakásodban?",
+  "audio_duration_seconds": 33.729,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-17_kagyló_DIA-349.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:47:31+00:00",
+    "source_sha256": "fe22556b89111cd221d71ce000269d6f6ba9223af86d713ca7252b1c1e75635c",
+    "audio_sha256": "a3964b3c245f5c6d4f7209169c784f7384930a0bcd91c7d7fd43eb000f47357c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.833,
+    "unmatched_recognized_words": [
+      {
+        "text": "Kagyló",
+        "start_seconds": 0.975,
+        "end_seconds": 1.34
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kagyló",
+      "start_seconds": 0.98,
+      "end_seconds": 3.51,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Kajnó Lufth",
+        "score": 0.222,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Luca, hol találom a mosdót?",
+      "start_seconds": 3.74,
+      "end_seconds": 5.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ott van, a hálószoba mellett.",
+      "start_seconds": 6.31,
+      "end_seconds": 8.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 8.22,
+      "end_seconds": 9.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 9.08,
+      "end_seconds": 9.88,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, Luca, mi ez a rengeteg kagyló a fürdőszobában?",
+      "start_seconds": 11.27,
+      "end_seconds": 15.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, imádom a kagylókat. Mindig hozok haza a tengerpartról kagylót.",
+      "start_seconds": 15.35,
+      "end_seconds": 19.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hány darab van már, tudod?",
+      "start_seconds": 20.18,
+      "end_seconds": 21.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fogalmam sincs. Tényleg rengeteg van. A hálószobában is van még egy pár.",
+      "start_seconds": 22.21,
+      "end_seconds": 26.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 27.19,
+      "end_seconds": 27.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Ott vannak a kedvenceim.",
+      "start_seconds": 28.11,
+      "end_seconds": 30.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "closing_question",
+      "text": "Miből van rengeteg a lakásodban?",
+      "start_seconds": 31.35,
+      "end_seconds": 33.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

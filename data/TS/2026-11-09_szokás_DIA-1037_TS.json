@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1037",
+  "title": "szokás",
+  "audio_filename": "2026-11-09_szokás_DIA-1037.mp3",
+  "source_page_url": "https://app.notion.com/p/szok-s-4128e65dfc58801f859cc8730f6852c0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Játszom egy kicsit a telefonomon.",
+    "Most?",
+    "Igen.",
+    "Este 11 van.",
+    "Tudom.",
+    "Ez egy nagyon rossz szokásod. Nem jó este telefonozni.",
+    "Tudom. De nem tudok aludni.",
+    "Persze. Mert telefonozol. Miért nem olvasol inkább?",
+    "Nincs kedvem olvasni. Játszani szeretnék.",
+    "Szörnyű vagy."
+  ],
+  "question_of_the_day": "Te sokat telefonozol este?",
+  "audio_duration_seconds": 28.932,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_szokás_DIA-1037.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:05:12+00:00",
+    "source_sha256": "5e15ad0dca52e47d93b395c038218806ca85762bd5a397e5d4b1a100e42b3a2d",
+    "audio_sha256": "2b554272b24b438ba3d60cd3975d261b1a3283d07a7d459cbd34afd7a6a666eb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 136,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 16.521,
+        "end_seconds": 16.804
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 23.503,
+        "end_seconds": 23.789
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szokás",
+      "start_seconds": 0.54,
+      "end_seconds": 1.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 2.0,
+      "end_seconds": 3.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Játszom egy kicsit a telefonomon.",
+      "start_seconds": 3.76,
+      "end_seconds": 5.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most?",
+      "start_seconds": 5.89,
+      "end_seconds": 6.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 297
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 6.99,
+      "end_seconds": 7.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este 11 van.",
+      "start_seconds": 8.03,
+      "end_seconds": 9.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: 11 / tizenegy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom.",
+      "start_seconds": 9.36,
+      "end_seconds": 10.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy nagyon rossz szokásod. Nem jó este telefonozni.",
+      "start_seconds": 10.6,
+      "end_seconds": 13.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. De nem tudok aludni.",
+      "start_seconds": 14.24,
+      "end_seconds": 16.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Mert telefonozol. Miért nem olvasol inkább?",
+      "start_seconds": 16.93,
+      "end_seconds": 20.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs kedvem olvasni. Játszani szeretnék.",
+      "start_seconds": 20.74,
+      "end_seconds": 23.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szörnyű vagy.",
+      "start_seconds": 23.87,
+      "end_seconds": 24.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te sokat telefonozol este?",
+      "start_seconds": 26.03,
+      "end_seconds": 27.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

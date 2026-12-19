@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-861",
+  "title": "melegít",
+  "audio_filename": "2026-05-21_melegít_DIA-861.mp3",
+  "source_page_url": "https://app.notion.com/p/meleg-t-3658e65dfc5880648729c608a1ddeaee",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia! Milyen napod volt?",
+    "Szar. És hosszú. És éhen halok.",
+    "Van spagetti, de már hideg. Melegítek neked, jó?",
+    "Nem kell, köszi. Voltam a Burger Kingben. Itt a sok finomság.",
+    "Azta, jó nagy az a papírszatyor. Akkor tényleg szar napod volt.",
+    "Brutális volt. De nézd!",
+    "Mi ez? Húúú, epres gofri?",
+    "Igen, mert tudom, hogy imádod.",
+    "Köszi! Te, az ott három Whopper?",
+    "Tényleg éhen halok, na!"
+  ],
+  "question_of_the_day": "Te is eszel gyorskaját, ha nehéz napod van?",
+  "audio_duration_seconds": 40.266,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-21_melegít_DIA-861.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:43:13+00:00",
+    "source_sha256": "024da53e84ac99e906d0e7edf871b68ea5ac2c77dadce641c7aa9ef4b1ff43ee",
+    "audio_sha256": "29e0dce72f44dff90c9a6de330e49002f2c40e17f5c59c7eddcb66c3294355f9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "a!",
+        "start_seconds": 17.527,
+        "end_seconds": 17.568
+      },
+      {
+        "text": "papír,",
+        "start_seconds": 18.555,
+        "end_seconds": 18.898
+      },
+      {
+        "text": "gyors",
+        "start_seconds": 37.686,
+        "end_seconds": 38.029
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "melegít",
+      "start_seconds": 0.57,
+      "end_seconds": 1.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia! Milyen napod volt?",
+      "start_seconds": 1.7,
+      "end_seconds": 3.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szar. És hosszú. És éhen halok.",
+      "start_seconds": 3.83,
+      "end_seconds": 7.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van spagetti, de már hideg. Melegítek neked, jó?",
+      "start_seconds": 8.15,
+      "end_seconds": 11.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kell, köszi. Voltam a Burger Kingben. Itt a sok finomság.",
+      "start_seconds": 11.9,
+      "end_seconds": 16.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta, jó nagy az a papírszatyor. Akkor tényleg szar napod volt.",
+      "start_seconds": 16.91,
+      "end_seconds": 22.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Azta / Azt; papírszatyor / szatyor.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Brutális volt. De nézd!",
+      "start_seconds": 22.28,
+      "end_seconds": 24.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez? Húúú, epres gofri?",
+      "start_seconds": 24.81,
+      "end_seconds": 27.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, mert tudom, hogy imádod.",
+      "start_seconds": 27.82,
+      "end_seconds": 30.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi! Te, az ott három Whopper?",
+      "start_seconds": 30.25,
+      "end_seconds": 33.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Whopper / oper.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg éhen halok, na!",
+      "start_seconds": 33.83,
+      "end_seconds": 35.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is eszel gyorskaját, ha nehéz napod van?",
+      "start_seconds": 37.05,
+      "end_seconds": 39.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: gyorskaját / kaját,",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 215
+    }
+  ]
+}

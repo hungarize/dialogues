@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1058",
+  "title": "vásár",
+  "audio_filename": "2026-11-27_vásár_DIA-1058.mp3",
+  "source_page_url": "https://app.notion.com/p/v-s-r-4238e65dfc588068be3ce20dc5949e7a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen szép ez a vásár!",
+    "Ja. Csak egy pár aprócska baj van vele.",
+    "Mi a baj vele?",
+    "Egy: túl sok az ember.",
+    "Oké, ez igaz.",
+    "Kettő: túl hangos a zene.",
+    "Jó, ez is igaz.",
+    "Három: minden baromi drága.",
+    "Hát… Ez is igaz.",
+    "Egy kürtőskalács 4500 forint?? Egy pohár forralt bor 2000 forint??",
+    "Jaj, miért vagy ilyen negatív?"
+  ],
+  "question_of_the_day": "Szereted a karácsonyi vásárokat?",
+  "audio_duration_seconds": 34.172,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-27_vásár_DIA-1058.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:13:31+00:00",
+    "source_sha256": "451b4fb804cbd87b0635fe77decfe1fc3d8f1a0b5ff618fb7d28c6f549f716b1",
+    "audio_sha256": "dd7cc0e3d473775ffeaca4394778803c9b060b73dcf9c5cec759a764471916f6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "négyezer",
+        "start_seconds": 23.871,
+        "end_seconds": 24.354
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vásár",
+      "start_seconds": 0.58,
+      "end_seconds": 1.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen szép ez a vásár!",
+      "start_seconds": 2.41,
+      "end_seconds": 4.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja. Csak egy pár aprócska baj van vele.",
+      "start_seconds": 4.41,
+      "end_seconds": 7.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj vele?",
+      "start_seconds": 7.83,
+      "end_seconds": 8.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy: túl sok az ember.",
+      "start_seconds": 9.31,
+      "end_seconds": 11.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, ez igaz.",
+      "start_seconds": 11.53,
+      "end_seconds": 12.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kettő: túl hangos a zene.",
+      "start_seconds": 13.06,
+      "end_seconds": 15.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, ez is igaz.",
+      "start_seconds": 15.98,
+      "end_seconds": 17.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Három: minden baromi drága.",
+      "start_seconds": 17.76,
+      "end_seconds": 19.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Ez is igaz.",
+      "start_seconds": 20.22,
+      "end_seconds": 22.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy kürtőskalács 4500 forint?? Egy pohár forralt bor 2000 forint??",
+      "start_seconds": 22.65,
+      "end_seconds": 28.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: 4500 / ötszáz; 2000 / kétezer",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, miért vagy ilyen negatív?",
+      "start_seconds": 28.41,
+      "end_seconds": 30.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szereted a karácsonyi vásárokat?",
+      "start_seconds": 31.67,
+      "end_seconds": 33.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 268
+    }
+  ]
+}

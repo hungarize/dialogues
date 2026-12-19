@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-266",
+  "title": "történelem",
+  "audio_filename": "2025-02-21_történelem_DIA-266.mp3",
+  "source_page_url": "https://app.notion.com/p/t-rt-nelem-16e8e65dfc5880eb86a5c171df99ca0d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit olvasol?",
+    "Egy történelmi regényt.",
+    "Történelem? Fujj, az nagyon unalmas lehet.",
+    "Szerintem tök izgalmas. Tudtad például, hogy a legfiatalabb pápa 11 éves volt?",
+    "Azta, tényleg?",
+    "Aha, vagy hogy a történelem legrövidebb háborúja az angol–zanzibári háború volt?",
+    "Hány évig tartott?",
+    "Csak 40 (negyven) percig.",
+    "Komoly?",
+    "Aha. Nagyon jó ez a könyv, ha szeretnéd, szívesen kölcsönadom."
+  ],
+  "question_of_the_day": "Téged érdekel a történelem?",
+  "audio_duration_seconds": 31.39,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-21_történelem_DIA-266.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:49:21+00:00",
+    "source_sha256": "f172e43de709994031dd46646e0ecbaab305a91b39072462583c6798ac0563ad",
+    "audio_sha256": "1816b16a37638b48e19f97a73b5d71d74ec979b8cefa392596adacf772284c4e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.972,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 13.33,
+        "end_seconds": 13.371
+      },
+      {
+        "text": "adom.",
+        "start_seconds": 27.898,
+        "end_seconds": 28.06
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "történelem",
+      "start_seconds": 0.33,
+      "end_seconds": 1.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit olvasol?",
+      "start_seconds": 1.47,
+      "end_seconds": 2.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy történelmi regényt.",
+      "start_seconds": 2.52,
+      "end_seconds": 3.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Történelem? Fujj, az nagyon unalmas lehet.",
+      "start_seconds": 4.02,
+      "end_seconds": 6.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Fujj / Fúj,; az / ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem tök izgalmas. Tudtad például, hogy a legfiatalabb pápa 11 éves volt?",
+      "start_seconds": 7.12,
+      "end_seconds": 12.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta, tényleg?",
+      "start_seconds": 13.0,
+      "end_seconds": 14.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Azta / Azt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, vagy hogy a történelem legrövidebb háborúja az angol–zanzibári háború volt?",
+      "start_seconds": 14.23,
+      "end_seconds": 20.04,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: angol | Written / recognized: zanzibári / angol-zanzibári",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hány évig tartott?",
+      "start_seconds": 20.44,
+      "end_seconds": 21.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak 40 (negyven) percig.",
+      "start_seconds": 21.7,
+      "end_seconds": 22.31,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Csak 40 percig.",
+        "score": 1.0,
+        "previous_start": 21.7,
+        "previous_end": 22.31,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komoly?",
+      "start_seconds": 23.37,
+      "end_seconds": 23.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 332
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Nagyon jó ez a könyv, ha szeretnéd, szívesen kölcsönadom.",
+      "start_seconds": 24.24,
+      "end_seconds": 28.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: kölcsönadom / kölcsön",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged érdekel a történelem?",
+      "start_seconds": 28.78,
+      "end_seconds": 30.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 219
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1423",
+  "title": "baleset",
+  "audio_filename": "2024-02-16_baleset_DIA-1423.mp3",
+  "source_page_url": "https://app.notion.com/p/baleset-e94968f3eeef4e02912fe7832803fc86",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, tegnap repülőgép szimulátorban voltunk Józsival!",
+    "Uhhh .. az félelmetes lehetett.",
+    "Dehogy is, az egy nagyon király dolog, habár egy picit drága.",
+    "Ti még fizettetek is ezért? Én örülök, ha nem kell repülnöm.",
+    "Ja persze, hiszen te félsz a repüléstől, bár utazni meg szeretsz.",
+    "Igen, szeretek, de a földön: vonattal vagy autóval.",
+    "Ugye tudod, hogy habár mindig csak a repülőgép balesetekről ír az újság, autóbalesetben sokkal többen halnak meg évente?",
+    "Nem izgat. Az autóban van légzsák, meg biztonsági öv. A repülő ha lezuhan, akkor biztos a halál.",
+    "Nem biztos, mert lehet, hogy a vízre esik.",
+    "Nem tudok úszni.",
+    "Akkor gondolom hajózni sem szeretsz…",
+    "Te láttad a Titanicot? Nem gondolod, hogy azok után én hajóra ülök!",
+    "Ja persze, mit is képzeltem."
+  ],
+  "question_of_the_day": "Te félsz valamilyen közlekedési eszköztől? Volt már valamilyen baleseted?",
+  "audio_duration_seconds": 62.911,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-16_baleset_DIA-1423.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:53:01+00:00",
+    "source_sha256": "de917226407b4f86fac0a85ab64576505ca7965992bd54de56b8561644723e93",
+    "audio_sha256": "e790411e1e797d6ed94401996816601f20804ff47ba704fd5fbf16b8e1ab1880",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.969,
+    "unmatched_recognized_words": [
+      {
+        "text": "Bal",
+        "start_seconds": 0.53,
+        "end_seconds": 0.653
+      },
+      {
+        "text": "Úúú,",
+        "start_seconds": 5.541,
+        "end_seconds": 6.067
+      },
+      {
+        "text": "ha",
+        "start_seconds": 9.974,
+        "end_seconds": 10.054
+      },
+      {
+        "text": "ha",
+        "start_seconds": 26.645,
+        "end_seconds": 26.726
+      },
+      {
+        "text": "autó",
+        "start_seconds": 30.401,
+        "end_seconds": 30.804
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 51.322,
+        "end_seconds": 51.423
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "baleset",
+      "start_seconds": 0.44,
+      "end_seconds": 1.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: baleset / eset.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 249
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, tegnap repülőgép szimulátorban voltunk Józsival!",
+      "start_seconds": 1.46,
+      "end_seconds": 5.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Józsival / Józsivan.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Uhhh .. az félelmetes lehetett.",
+      "start_seconds": 6.11,
+      "end_seconds": 7.36,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "az félelmetes lehetett.",
+        "score": 0.909,
+        "previous_start": 6.11,
+        "previous_end": 7.36,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy is, az egy nagyon király dolog, habár egy picit drága.",
+      "start_seconds": 7.45,
+      "end_seconds": 11.19,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: is | Written / recognized: Dehogy / Dehogyis,; habár / bár",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ti még fizettetek is ezért? Én örülök, ha nem kell repülnöm.",
+      "start_seconds": 11.74,
+      "end_seconds": 15.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: fizettetek / fizettedek",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja persze, hiszen te félsz a repüléstől, bár utazni meg szeretsz.",
+      "start_seconds": 16.37,
+      "end_seconds": 21.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, szeretek, de a földön: vonattal vagy autóval.",
+      "start_seconds": 21.33,
+      "end_seconds": 24.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 294
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye tudod, hogy habár mindig csak a repülőgép balesetekről ír az újság, autóbalesetben sokkal többen halnak meg évente?",
+      "start_seconds": 25.48,
+      "end_seconds": 34.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: habár / bár; autóbalesetben / balesetben",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem izgat. Az autóban van légzsák, meg biztonsági öv. A repülő ha lezuhan, akkor biztos a halál.",
+      "start_seconds": 34.09,
+      "end_seconds": 41.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: légzsák / légzság,; biztonsági / disztonság; öv / jöv.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem biztos, mert lehet, hogy a vízre esik.",
+      "start_seconds": 41.89,
+      "end_seconds": 44.7,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: a",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudok úszni.",
+      "start_seconds": 45.06,
+      "end_seconds": 46.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor gondolom hajózni sem szeretsz…",
+      "start_seconds": 46.57,
+      "end_seconds": 49.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te láttad a Titanicot? Nem gondolod, hogy azok után én hajóra ülök!",
+      "start_seconds": 49.59,
+      "end_seconds": 54.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Titanicot / titanikot?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja persze, mit is képzeltem.",
+      "start_seconds": 54.16,
+      "end_seconds": 56.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te félsz valamilyen közlekedési eszköztől? Volt már valamilyen baleseted?",
+      "start_seconds": 57.48,
+      "end_seconds": 62.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 229
+    }
+  ]
+}

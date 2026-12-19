@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-163",
+  "title": "mennyei",
+  "audio_filename": "2024-10-17_mennyei_DIA-163.mp3",
+  "source_page_url": "https://app.notion.com/p/mennyei-1228e65dfc588075bedbe5ef4596aafa",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hm, Timi, ez a kacsa mennyei.",
+    "Tényleg? Örülök, hogy ízlik.",
+    "Gyakran szoktam rosé kacsamellet rendelni étteremben, de ez… Ez valami isteni finom.",
+    "Igen, most szerencsére tényleg egész jól sikerült.",
+    "Egész jól? Ez a legjobb kacsamell, amit életemben ettem. És a köret is nagyon ízlik. Mi ez?",
+    "Diós nudli.",
+    "És a mártás?",
+    "Az egy egyszerű szőlőmártás.",
+    "Nem is tudtam, hogy ilyen jó szakács vagy.",
+    "Köszönöm, kedves vagy. Szólj, ha kérsz még, van még mindenből!",
+    "Tényleg? Hát, szívesen ennék még, ha lehet."
+  ],
+  "question_of_the_day": "Milyen mennyei ételt ettél mostanában?",
+  "audio_duration_seconds": 42.996,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_mennyei_DIA-163.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:31:37+00:00",
+    "source_sha256": "96f03eac416b207d23cb823becb189c094f474edfb8fa73961ff619f202de0ca",
+    "audio_sha256": "411136aef2c933fdea5573a0cab1fa33a94af8077986724282eeab84271dcc2d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "kacsa",
+        "start_seconds": 9.125,
+        "end_seconds": 9.386
+      },
+      {
+        "text": "mell,",
+        "start_seconds": 19.628,
+        "end_seconds": 19.829
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 26.482,
+        "end_seconds": 26.583
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "mennyei",
+      "start_seconds": 0.44,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm, Timi, ez a kacsa mennyei.",
+      "start_seconds": 1.74,
+      "end_seconds": 4.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Hm / Hmm,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Örülök, hogy ízlik.",
+      "start_seconds": 5.26,
+      "end_seconds": 6.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gyakran szoktam rosé kacsamellet rendelni étteremben, de ez… Ez valami isteni finom.",
+      "start_seconds": 7.86,
+      "end_seconds": 14.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: rosé / rozé; kacsamellet / mellett",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, most szerencsére tényleg egész jól sikerült.",
+      "start_seconds": 14.47,
+      "end_seconds": 17.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egész jól? Ez a legjobb kacsamell, amit életemben ettem. És a köret is nagyon ízlik. Mi ez?",
+      "start_seconds": 17.38,
+      "end_seconds": 23.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: kacsamell / kacsa",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Diós nudli.",
+      "start_seconds": 23.85,
+      "end_seconds": 24.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "És a mártás?",
+      "start_seconds": 25.15,
+      "end_seconds": 26.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az egy egyszerű szőlőmártás.",
+      "start_seconds": 26.44,
+      "end_seconds": 28.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudtam, hogy ilyen jó szakács vagy.",
+      "start_seconds": 28.77,
+      "end_seconds": 30.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: szakács / szakás",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm, kedves vagy. Szólj, ha kérsz még, van még mindenből!",
+      "start_seconds": 31.4,
+      "end_seconds": 35.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Hát, szívesen ennék még, ha lehet.",
+      "start_seconds": 35.2,
+      "end_seconds": 38.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen mennyei ételt ettél mostanában?",
+      "start_seconds": 39.44,
+      "end_seconds": 41.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    }
+  ]
+}

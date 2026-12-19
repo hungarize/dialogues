@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-311",
+  "title": "dzsungel",
+  "audio_filename": "2025-02-06_dzsungel_DIA-311.mp3",
+  "source_page_url": "https://app.notion.com/p/dzsungel-1868e65dfc5880228f4efd79e4ab2b88",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, ne! Mi ez az új növény az ablakban?",
+    "Egy orchidea. Ugye, milyen szép?",
+    "Igen, nagyon szép, de nincs elég növény már a lakásban?",
+    "Nincs. Nagyon szeretem a növényeket.",
+    "Igen, azt tudom. Olyan a lakásunk, mint egy dzsungel.",
+    "Sajnos még nem.",
+    "Ugye nem lesz több növényünk?",
+    "A konyhaablakban még van egy kis hely.",
+    "Szerintem már egyik ablakban sincs hely."
+  ],
+  "question_of_the_day": "A te lakásod is olyan, mint egy dzsungel?",
+  "audio_duration_seconds": 37.146,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-06_dzsungel_DIA-311.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:39:43+00:00",
+    "source_sha256": "06fa6086f6fa6ceb2feeaafd3069c7c975a49e3f57315169cd6644c693416dd0",
+    "audio_sha256": "b25951814d288440bb94a80126c0c7b87cc1e3874d87e0b418bc586d937e9d6b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 174,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 21.446,
+        "end_seconds": 21.567
+      },
+      {
+        "text": "konyha",
+        "start_seconds": 26.965,
+        "end_seconds": 27.368
+      },
+      {
+        "text": "van",
+        "start_seconds": 27.972,
+        "end_seconds": 28.113
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "dzsungel",
+      "start_seconds": 0.67,
+      "end_seconds": 1.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: dzsungel / Dzungel.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne! Mi ez az új növény az ablakban?",
+      "start_seconds": 2.34,
+      "end_seconds": 5.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy orchidea. Ugye, milyen szép?",
+      "start_seconds": 6.17,
+      "end_seconds": 8.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: orchidea / orhidea.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, nagyon szép, de nincs elég növény már a lakásban?",
+      "start_seconds": 9.23,
+      "end_seconds": 14.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs. Nagyon szeretem a növényeket.",
+      "start_seconds": 14.46,
+      "end_seconds": 16.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, azt tudom. Olyan a lakásunk, mint egy dzsungel.",
+      "start_seconds": 17.14,
+      "end_seconds": 21.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: dzsungel / dsungel.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos még nem.",
+      "start_seconds": 21.33,
+      "end_seconds": 22.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye nem lesz több növényünk?",
+      "start_seconds": 24.28,
+      "end_seconds": 26.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "A konyhaablakban még van egy kis hely.",
+      "start_seconds": 26.84,
+      "end_seconds": 29.18,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: van | Written / recognized: konyhaablakban / ablakban",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem már egyik ablakban sincs hely.",
+      "start_seconds": 29.48,
+      "end_seconds": 32.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te lakásod is olyan, mint egy dzsungel?",
+      "start_seconds": 33.71,
+      "end_seconds": 35.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: dzsungel / gyungel?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 230
+    }
+  ]
+}

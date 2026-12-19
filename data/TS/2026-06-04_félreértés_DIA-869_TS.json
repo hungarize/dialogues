@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-869",
+  "title": "félreértés",
+  "audio_filename": "2026-06-04_félreértés_DIA-869.mp3",
+  "source_page_url": "https://app.notion.com/p/f-lre-rt-s-3668e65dfc588061bfced18427b3df86",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó napot kívánok!",
+    "Jó napot! Üdvözöljük Önöket szállodánkban. Már bejelentkeztek?",
+    "Igen-igen, online bejelentkeztünk.",
+    "Nagyszerű, akkor megmutatom a szobájukat. Ez lenne az.",
+    "Wow, szép tágas szoba, és fürdőszoba is nagyon tetszik, de …",
+    "Valami probléma van?",
+    "Szerintem itt valami félreértés lesz. Mi nem franciaágyas szobát kértünk.",
+    "Önök nem egy házaspár?",
+    "Jaj nem! Testvérek vagyunk, ő a húgom.",
+    "Elnézést kérek, csak a nevük miatt gondoltam… azonnal keresek Önöknek egy másik szobát, két külön ággyal.",
+    "Köszönjük.",
+    "És még egyszer elnézésüket kérem a félreértésért."
+  ],
+  "question_of_the_day": "Te keveredtél már félreértésbe valakivel?",
+  "audio_duration_seconds": 50.046,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-04_félreértés_DIA-869.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:49:00+00:00",
+    "source_sha256": "372ca4f8888e036317c7f61f72a74817bf251181bcdea3f4fa9b421703bc9c4b",
+    "audio_sha256": "36c2733cbeed7521742ddb6607f4ade83e842c7945c7f5e4d6bd28ad35ae1eed",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.993,
+    "unmatched_recognized_words": [
+      {
+        "text": "Váó,",
+        "start_seconds": 15.762,
+        "end_seconds": 16.263
+      },
+      {
+        "text": "a",
+        "start_seconds": 18.049,
+        "end_seconds": 18.089
+      },
+      {
+        "text": "ágyas",
+        "start_seconds": 27.129,
+        "end_seconds": 27.412
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "félreértés",
+      "start_seconds": 0.43,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot kívánok!",
+      "start_seconds": 1.74,
+      "end_seconds": 2.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot! Üdvözöljük Önöket szállodánkban. Már bejelentkeztek?",
+      "start_seconds": 3.26,
+      "end_seconds": 7.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen-igen, online bejelentkeztünk.",
+      "start_seconds": 7.89,
+      "end_seconds": 10.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyszerű, akkor megmutatom a szobájukat. Ez lenne az.",
+      "start_seconds": 10.65,
+      "end_seconds": 14.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Wow, szép tágas szoba, és fürdőszoba is nagyon tetszik, de …",
+      "start_seconds": 15.7,
+      "end_seconds": 20.86,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Wow",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami probléma van?",
+      "start_seconds": 21.46,
+      "end_seconds": 22.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem itt valami félreértés lesz. Mi nem franciaágyas szobát kértünk.",
+      "start_seconds": 23.3,
+      "end_seconds": 28.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: franciaágyas / francia",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Önök nem egy házaspár?",
+      "start_seconds": 29.06,
+      "end_seconds": 30.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj nem! Testvérek vagyunk, ő a húgom.",
+      "start_seconds": 30.75,
+      "end_seconds": 33.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést kérek, csak a nevük miatt gondoltam… azonnal keresek Önöknek egy másik szobát, két külön ággyal.",
+      "start_seconds": 34.48,
+      "end_seconds": 40.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: ággyal / ágyjal.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönjük.",
+      "start_seconds": 41.14,
+      "end_seconds": 41.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És még egyszer elnézésüket kérem a félreértésért.",
+      "start_seconds": 42.37,
+      "end_seconds": 45.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te keveredtél már félreértésbe valakivel?",
+      "start_seconds": 46.34,
+      "end_seconds": 49.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    }
+  ]
+}

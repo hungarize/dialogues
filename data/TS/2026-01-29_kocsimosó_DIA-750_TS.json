@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-750",
+  "title": "kocsimosó",
+  "audio_filename": "2026-01-29_kocsimosó_DIA-750.mp3",
+  "source_page_url": "https://app.notion.com/p/kocsimos-2f68e65dfc588044b7b7dc0689adfc3d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, szegény kis autóm, már megint nagyon koszos.",
+    "Itt egy kocsimosó, és most szabad.",
+    "De ez automata. Azt nem szeretem.",
+    "Miért?",
+    "Mert drága, és nem elég alapos.",
+    "És a másik benzinkúton? Szerintem ott van kézi mosó is.",
+    "Áh, az biztos túl messze van. Majd otthon lemosom.",
+    "Hiszem, ha látom…",
+    "Jó, igazad van. Túl lusta vagyok. Rendben, hol van az a másik benzinkút?",
+    "A kertészet mellett, a Kőbányai úton.",
+    "Jaa, azt ismerem. Okés, akkor irány kocsit mosni!"
+  ],
+  "question_of_the_day": "Van autód? Szoktál autómosóba menni?",
+  "audio_duration_seconds": 44.214,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_kocsimosó_DIA-750.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:43:08+00:00",
+    "source_sha256": "dad9e9f6ca6cffa8ff99946fc19d814edfd33823041779dda7b464c02b52398c",
+    "audio_sha256": "1ec19a2d6da0839fd949bf7b14722e0ba8c09c8b4208c3a0875c1843229a0647",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "mosó.",
+        "start_seconds": 0.855,
+        "end_seconds": 1.1
+      },
+      {
+        "text": "mosó,",
+        "start_seconds": 6.689,
+        "end_seconds": 7.073
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kocsimosó",
+      "start_seconds": 0.49,
+      "end_seconds": 1.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kocsimosó / Kocsi",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, szegény kis autóm, már megint nagyon koszos.",
+      "start_seconds": 1.99,
+      "end_seconds": 5.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Itt egy kocsimosó, és most szabad.",
+      "start_seconds": 5.88,
+      "end_seconds": 8.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: kocsimosó / kocsi",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ez automata. Azt nem szeretem.",
+      "start_seconds": 8.45,
+      "end_seconds": 11.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: automata / autómata,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 11.23,
+      "end_seconds": 11.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert drága, és nem elég alapos.",
+      "start_seconds": 12.09,
+      "end_seconds": 14.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "És a másik benzinkúton? Szerintem ott van kézi mosó is.",
+      "start_seconds": 15.3,
+      "end_seconds": 19.03,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: kézi | Written / recognized: mosó / kézimosó",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áh, az biztos túl messze van. Majd otthon lemosom.",
+      "start_seconds": 19.14,
+      "end_seconds": 22.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Áh / Á,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hiszem, ha látom…",
+      "start_seconds": 22.43,
+      "end_seconds": 23.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, igazad van. Túl lusta vagyok. Rendben, hol van az a másik benzinkút?",
+      "start_seconds": 24.19,
+      "end_seconds": 31.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kertészet mellett, a Kőbányai úton.",
+      "start_seconds": 31.62,
+      "end_seconds": 34.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Kőbányai / Kőbenyai",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaa, azt ismerem. Okés, akkor irány kocsit mosni!",
+      "start_seconds": 34.44,
+      "end_seconds": 38.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Jaa / Ja,",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van autód? Szoktál autómosóba menni?",
+      "start_seconds": 40.29,
+      "end_seconds": 43.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    }
+  ]
+}

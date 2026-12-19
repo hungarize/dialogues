@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-139",
+  "title": "valakire ráfér valami",
+  "audio_filename": "2024-10-17_valakire-ráfér-valami_DIA-139.mp3",
+  "source_page_url": "https://app.notion.com/p/valakire-r-f-r-valami-1218e65dfc58803e86c0c5a6252e0c51",
+  "language": "hu",
+  "dialogue_lines": [
+    "Luca, te szoktál masszázsra járni, igaz?",
+    "Igen. Miért?",
+    "Kaptam egy masszázskupont a tesómtól szülinapomra.",
+    "Az tök jó ajándék!",
+    "Aha… Persze. Annak, aki szeret masszázsra járni.",
+    "Miért, te nem szeretsz?",
+    "Még soha nem voltam, de nem is igazán vágyom rá. Nem mész el helyettem?",
+    "Ne már! Próbáld ki! Egyébként is rád férne…",
+    "Ezt hogy érted?",
+    "Nagyon feszült vagy mostanában.",
+    "Hát… ez igaz. Egy kis pihenés tényleg rám férne…",
+    "Akkor menj el a masszázsra! Gyerünk! Hidd el, jót fog tenni.",
+    "Ahh…",
+    "Na, hol van az a kupon? Foglaljak neked időpontot?"
+  ],
+  "question_of_the_day": "Fejezd be a mondatot: Rám férne egy (kis) …",
+  "audio_duration_seconds": 48.505,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_valakire-ráfér-valami_DIA-139.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:33:20+00:00",
+    "source_sha256": "889aa5ca2408e508cb5fc6b3ecc528760dc264a27764b238e29d463a136f787d",
+    "audio_sha256": "090b8e5d880deae28107dcca9397dd82409e1845a7cf65bea92f77483aae816b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.958,
+    "unmatched_recognized_words": [
+      {
+        "text": "szüli",
+        "start_seconds": 8.376,
+        "end_seconds": 8.617
+      },
+      {
+        "text": "Ú,",
+        "start_seconds": 9.482,
+        "end_seconds": 9.786
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 27.741,
+        "end_seconds": 28.165
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 30.562,
+        "end_seconds": 30.864
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "valakire ráfér valami",
+      "start_seconds": 0.54,
+      "end_seconds": 1.15,
+      "word_match_coverage": 0.333,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ráfér.",
+        "score": 0.417,
+        "previous_start": 0.51,
+        "previous_end": 1.17,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Luca, te szoktál masszázsra járni, igaz?",
+      "start_seconds": 2.17,
+      "end_seconds": 4.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Miért?",
+      "start_seconds": 5.04,
+      "end_seconds": 6.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kaptam egy masszázskupont a tesómtól szülinapomra.",
+      "start_seconds": 6.12,
+      "end_seconds": 9.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: tesómtól / tesomtól; szülinapomra / napomra.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az tök jó ajándék!",
+      "start_seconds": 9.81,
+      "end_seconds": 10.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha… Persze. Annak, aki szeret masszázsra járni.",
+      "start_seconds": 11.15,
+      "end_seconds": 15.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, te nem szeretsz?",
+      "start_seconds": 15.09,
+      "end_seconds": 16.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még soha nem voltam, de nem is igazán vágyom rá. Nem mész el helyettem?",
+      "start_seconds": 16.65,
+      "end_seconds": 21.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Próbáld ki! Egyébként is rád férne…",
+      "start_seconds": 22.04,
+      "end_seconds": 25.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt hogy érted?",
+      "start_seconds": 26.32,
+      "end_seconds": 27.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon feszült vagy mostanában.",
+      "start_seconds": 28.29,
+      "end_seconds": 29.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… ez igaz. Egy kis pihenés tényleg rám férne…",
+      "start_seconds": 31.05,
+      "end_seconds": 35.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor menj el a masszázsra! Gyerünk! Hidd el, jót fog tenni.",
+      "start_seconds": 35.6,
+      "end_seconds": 39.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: masszázsra / masszázsa.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh…",
+      "start_seconds": 39.43,
+      "end_seconds": 40.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Ahh / Áh...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, hol van az a kupon? Foglaljak neked időpontot?",
+      "start_seconds": 40.63,
+      "end_seconds": 43.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: az / ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "closing_question",
+      "text": "Fejezd be a mondatot: Rám férne egy (kis) …",
+      "start_seconds": 44.52,
+      "end_seconds": 47.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 115
+    }
+  ]
+}

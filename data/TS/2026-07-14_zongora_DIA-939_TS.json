@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-939",
+  "title": "zongora",
+  "audio_filename": "2026-07-14_zongora_DIA-939.mp3",
+  "source_page_url": "https://app.notion.com/p/zongora-3988e65dfc58805b8241f5c21b868c7c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz jövő pénteken?",
+    "Jövő pénteken? Dolgozom.",
+    "De este.",
+    "Ja, este ráérek. Miért?",
+    "Nem jössz velem Péter Bence koncertre?",
+    "Péter Bence? Ő ki?",
+    "Egy zseniális magyar zongorista.",
+    "Ó. Szóval… Ez egy zongorakoncert lesz?",
+    "Igen.",
+    "Hát… Nem tudom… Még soha nem voltam zongorakoncerten.",
+    "De szereted a zongorát?",
+    "Nem is tudom. Én inkább a könnyűzenét szeretem.",
+    "De Péter Bence könnyűzenét is játszik.",
+    "Igen?",
+    "Küldök neked pár YouTube videót.",
+    "Oké, köszi."
+  ],
+  "question_of_the_day": "Te szereted a zongorát?",
+  "audio_duration_seconds": 49.601,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-14_zongora_DIA-939.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:18:58+00:00",
+    "source_sha256": "48639a90be9db583a2109a84604f89acd8e356f31f307c878ef7d77ffd87ad62",
+    "audio_sha256": "4ea0766dd62e936ca9559494fb2506b2319ee1b48e7c35dca2e33ba80a396536",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "zongora",
+        "start_seconds": 22.193,
+        "end_seconds": 22.696
+      },
+      {
+        "text": "Igen.",
+        "start_seconds": 23.66,
+        "end_seconds": 23.92
+      },
+      {
+        "text": "zenét",
+        "start_seconds": 36.997,
+        "end_seconds": 37.299
+      },
+      {
+        "text": "zenét",
+        "start_seconds": 39.634,
+        "end_seconds": 39.936
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "zongora",
+      "start_seconds": 0.59,
+      "end_seconds": 1.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz jövő pénteken?",
+      "start_seconds": 1.85,
+      "end_seconds": 3.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jövő pénteken? Dolgozom.",
+      "start_seconds": 4.3,
+      "end_seconds": 6.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "dialogue",
+      "text": "De este.",
+      "start_seconds": 7.29,
+      "end_seconds": 7.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, este ráérek. Miért?",
+      "start_seconds": 8.48,
+      "end_seconds": 10.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 253
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem jössz velem Péter Bence koncertre?",
+      "start_seconds": 11.22,
+      "end_seconds": 13.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Péter Bence? Ő ki?",
+      "start_seconds": 14.33,
+      "end_seconds": 16.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy zseniális magyar zongorista.",
+      "start_seconds": 16.83,
+      "end_seconds": 19.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Szóval… Ez egy zongorakoncert lesz?",
+      "start_seconds": 19.65,
+      "end_seconds": 23.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: zongorakoncert / koncert",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 24.17,
+      "end_seconds": 24.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 260
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Nem tudom… Még soha nem voltam zongorakoncerten.",
+      "start_seconds": 24.82,
+      "end_seconds": 30.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "De szereted a zongorát?",
+      "start_seconds": 30.72,
+      "end_seconds": 32.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudom. Én inkább a könnyűzenét szeretem.",
+      "start_seconds": 34.21,
+      "end_seconds": 37.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: könnyűzenét / könnyű",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "De Péter Bence könnyűzenét is játszik.",
+      "start_seconds": 38.2,
+      "end_seconds": 40.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: könnyűzenét / könnyű",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 40.81,
+      "end_seconds": 41.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Küldök neked pár YouTube videót.",
+      "start_seconds": 42.23,
+      "end_seconds": 43.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, köszi.",
+      "start_seconds": 44.47,
+      "end_seconds": 45.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a zongorát?",
+      "start_seconds": 47.31,
+      "end_seconds": 48.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    }
+  ]
+}

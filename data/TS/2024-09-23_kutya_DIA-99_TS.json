@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-99",
+  "title": "kutya",
+  "audio_filename": "2024-09-23_kutya_DIA-99.mp3",
+  "source_page_url": "https://app.notion.com/p/kutya-1098e65dfc58802a8f68fb939b90b392",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, de cuki kutya! Nem is tudtam, hogy van kutyád!",
+    "Ő sajnos nem az én kutyám.",
+    "Akkor kié?",
+    "A húgomé, csak néha sétálok vele. Imádom a kutyákat.",
+    "Miért nincs kutyád?",
+    "Túl sokat dolgozom, alig vagyok otthon.",
+    "Ó, értem."
+  ],
+  "question_of_the_day": "Neked van kutyád?",
+  "audio_duration_seconds": 23.182,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-23_kutya_DIA-99.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:11:25+00:00",
+    "source_sha256": "53b71f374e5332ee6c829cc181816586d14f75169dd40a725ae1ad44354af37c",
+    "audio_sha256": "ff1b9d38a6cbdf42233904fe35b61e9e43528fd90942b65273fa68697f3fe6ac",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kutya",
+      "start_seconds": 0.54,
+      "end_seconds": 0.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de cuki kutya! Nem is tudtam, hogy van kutyád!",
+      "start_seconds": 1.8,
+      "end_seconds": 5.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ő sajnos nem az én kutyám.",
+      "start_seconds": 6.01,
+      "end_seconds": 7.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor kié?",
+      "start_seconds": 8.18,
+      "end_seconds": 9.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 154
+    },
+    {
+      "kind": "dialogue",
+      "text": "A húgomé, csak néha sétálok vele. Imádom a kutyákat.",
+      "start_seconds": 9.6,
+      "end_seconds": 13.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: húgomé / hugomé,",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nincs kutyád?",
+      "start_seconds": 14.4,
+      "end_seconds": 15.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túl sokat dolgozom, alig vagyok otthon.",
+      "start_seconds": 15.58,
+      "end_seconds": 18.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, értem.",
+      "start_seconds": 18.46,
+      "end_seconds": 20.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van kutyád?",
+      "start_seconds": 20.96,
+      "end_seconds": 22.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 183
+    }
+  ]
+}

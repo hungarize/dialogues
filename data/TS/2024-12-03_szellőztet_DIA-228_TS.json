@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-228",
+  "title": "szellőztet",
+  "audio_filename": "2024-12-03_szellőztet_DIA-228.mp3",
+  "source_page_url": "https://app.notion.com/p/szell-ztet-1508e65dfc58801a8d97f0d5d94516ff",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, mit csinálsz?",
+    "Kinyitom az ablakot.",
+    "Ne már! Nagyon hideg van!",
+    "Kell szellőztetni kicsit.",
+    "Nem, nem kell.",
+    "De igen, kell. Büdös van idebent.",
+    "Engem nem zavar a büdös.",
+    "De engem zavar. Öt percet kibírsz.",
+    "Hármat.",
+    "Négyet.",
+    "Oké. De ha megfázom…",
+    "Akkor főzök neked húslevest. De most már csend legyen!"
+  ],
+  "question_of_the_day": "Te gyakran szellőztetsz?",
+  "audio_duration_seconds": 31.15,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-03_szellőztet_DIA-228.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:00:37+00:00",
+    "source_sha256": "c2084e2df543bd0833a2ff03872f2de1be7ba5a6d4d1982eb9c8b1889966f183",
+    "audio_sha256": "61b91d190c8e9e028762389d6b3d65123f33767f76814e5e75737df340ac0b87",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "egy",
+        "start_seconds": 9.035,
+        "end_seconds": 9.116
+      },
+      {
+        "text": "ide",
+        "start_seconds": 13.255,
+        "end_seconds": 13.438
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 25.626,
+        "end_seconds": 25.767
+      },
+      {
+        "text": "Köszönöm!",
+        "start_seconds": 30.0,
+        "end_seconds": 30.78
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szellőztet",
+      "start_seconds": 0.44,
+      "end_seconds": 1.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, mit csinálsz?",
+      "start_seconds": 2.05,
+      "end_seconds": 3.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kinyitom az ablakot.",
+      "start_seconds": 3.8,
+      "end_seconds": 4.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Nagyon hideg van!",
+      "start_seconds": 5.2,
+      "end_seconds": 7.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kell szellőztetni kicsit.",
+      "start_seconds": 7.83,
+      "end_seconds": 9.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem kell.",
+      "start_seconds": 9.95,
+      "end_seconds": 11.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 150
+    },
+    {
+      "kind": "dialogue",
+      "text": "De igen, kell. Büdös van idebent.",
+      "start_seconds": 11.27,
+      "end_seconds": 13.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: idebent / bent.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Engem nem zavar a büdös.",
+      "start_seconds": 14.13,
+      "end_seconds": 15.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "De engem zavar. Öt percet kibírsz.",
+      "start_seconds": 15.77,
+      "end_seconds": 18.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hármat.",
+      "start_seconds": 18.65,
+      "end_seconds": 19.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Négyet.",
+      "start_seconds": 19.55,
+      "end_seconds": 20.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. De ha megfázom…",
+      "start_seconds": 20.62,
+      "end_seconds": 22.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor főzök neked húslevest. De most már csend legyen!",
+      "start_seconds": 23.18,
+      "end_seconds": 27.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran szellőztetsz?",
+      "start_seconds": 28.3,
+      "end_seconds": 29.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

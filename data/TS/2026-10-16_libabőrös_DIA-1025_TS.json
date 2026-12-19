@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1025",
+  "title": "libabőrös",
+  "audio_filename": "2026-10-16_libabőrös_DIA-1025.mp3",
+  "source_page_url": "https://app.notion.com/p/libab-r-s-3fa8e65dfc5880e29659cb5e84a00a4f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nézd!",
+    "Hm?",
+    "Libabőrös vagyok!",
+    "Ja, megértem. Zseniális. De pszt! Szeretném tovább hallgatni.",
+    "…",
+    "Ez kurva jó volt.",
+    "Igen. Eddig ez volt a kedvencem.",
+    "Nekem is. Mi volt ez a dal?",
+    "Nem tudod?",
+    "Nem.",
+    "Ne már! Az egyik kedvenc filmedben van.",
+    "Tényleg?",
+    "Aha.",
+    "Melyikben?",
+    "Az Eredetben. Hans Zimmer zenéje.",
+    "Zseniális. Hans Zimmer és Péter Bence is. Még mindig libabőrös vagyok."
+  ],
+  "question_of_the_day": "Érezted mostanában így magad koncerten, színházban vagy moziban?",
+  "audio_duration_seconds": 58.4,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-10-16_libabőrös_DIA-1025.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:54:10+00:00",
+    "source_sha256": "d522d78611d5423c4dd38ecebdc9aee56bac4bb92c130b9cf1f0227e6727195e",
+    "audio_sha256": "a1d7c31603f1bd116e4aa20d19b2535279f587a66e61b94a6ff69f413bad75f4",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": false,
+      "turn_agreement": 0.769
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.944,
+    "unmatched_recognized_words": [
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 15.72,
+        "end_seconds": 16.282
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 16.342,
+        "end_seconds": 16.543
+      },
+      {
+        "text": "megnéztétek!",
+        "start_seconds": 16.944,
+        "end_seconds": 21.66
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "libabőrös",
+      "start_seconds": 0.51,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd!",
+      "start_seconds": 5.05,
+      "end_seconds": 5.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm?",
+      "start_seconds": 6.34,
+      "end_seconds": 6.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Hm / Hmm?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 284
+    },
+    {
+      "kind": "dialogue",
+      "text": "Libabőrös vagyok!",
+      "start_seconds": 7.2,
+      "end_seconds": 8.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, megértem. Zseniális. De pszt! Szeretném tovább hallgatni.",
+      "start_seconds": 9.14,
+      "end_seconds": 14.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: pszt / psz,",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 16.45,
+      "end_seconds": 27.73,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 4,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "sound only"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez kurva jó volt.",
+      "start_seconds": 27.73,
+      "end_seconds": 28.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Eddig ez volt a kedvencem.",
+      "start_seconds": 29.62,
+      "end_seconds": 31.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem is. Mi volt ez a dal?",
+      "start_seconds": 32.4,
+      "end_seconds": 34.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudod?",
+      "start_seconds": 34.68,
+      "end_seconds": 35.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 35.62,
+      "end_seconds": 36.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Az egyik kedvenc filmedben van.",
+      "start_seconds": 36.67,
+      "end_seconds": 38.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg?",
+      "start_seconds": 39.3,
+      "end_seconds": 39.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 40.06,
+      "end_seconds": 40.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyikben?",
+      "start_seconds": 41.05,
+      "end_seconds": 41.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az Eredetben. Hans Zimmer zenéje.",
+      "start_seconds": 42.19,
+      "end_seconds": 44.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Zseniális. Hans Zimmer és Péter Bence is. Még mindig libabőrös vagyok.",
+      "start_seconds": 45.2,
+      "end_seconds": 50.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "closing_question",
+      "text": "Érezted mostanában így magad koncerten, színházban vagy moziban?",
+      "start_seconds": 53.12,
+      "end_seconds": 57.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 214
+    }
+  ]
+}

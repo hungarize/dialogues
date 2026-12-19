@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1356",
+  "title": "húsvét",
+  "audio_filename": "2025-04-18_húsvét_DIA-1356.mp3",
+  "source_page_url": "https://app.notion.com/p/h-sv-t-c8f81f618bcb4ca4b8d460f74b100a4a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csináltok húsvétkor?",
+    "Szombaton anyósomékhoz megyünk, vasárnap pedig anyukámékhoz. És eszünk, eszünk, eszünk egész hétvégén.",
+    "Ti is sonkát esztek húsvétkor?",
+    "Persze, az a hagyományos húsvéti étel.",
+    "Sajnos.",
+    "Sajnos? Te nem szereted?",
+    "Egyáltalán nem. Egy dolgot szeretek a húsvéti ételekben: a friss kalácsot.",
+    "Ó, azt én is imádom! De én a sonkát is szeretem. És a tojást. És a krumplisalátát.",
+    "Krumplisalátát?",
+    "Aha, anyukám mindig csinál krumplisalátát.",
+    "Az jól hangzik! Megyek én is hozzátok ebédelni, jó?"
+  ],
+  "question_of_the_day": "Ti mit esztek húsvétkor?",
+  "audio_duration_seconds": 46.562,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-18_húsvét_DIA-1356.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:31:45+00:00",
+    "source_sha256": "968dd8b58f39d973bd8cade74924d16304a1549de35caa66af96c7fb0ac334aa",
+    "audio_sha256": "dff0b9e5541cbc687a0bdaed700aaacaf37abf9bd7c8ca99d27f8593fc217e91",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 136,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "krumpli",
+        "start_seconds": 32.257,
+        "end_seconds": 32.618
+      },
+      {
+        "text": "salátát.",
+        "start_seconds": 32.659,
+        "end_seconds": 33.12
+      },
+      {
+        "text": "krumpli",
+        "start_seconds": 36.854,
+        "end_seconds": 37.176
+      },
+      {
+        "text": "Mmm,",
+        "start_seconds": 38.904,
+        "end_seconds": 39.105
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "húsvét",
+      "start_seconds": 0.55,
+      "end_seconds": 1.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csináltok húsvétkor?",
+      "start_seconds": 1.74,
+      "end_seconds": 3.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szombaton anyósomékhoz megyünk, vasárnap pedig anyukámékhoz. És eszünk, eszünk, eszünk egész hétvégén.",
+      "start_seconds": 3.85,
+      "end_seconds": 12.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ti is sonkát esztek húsvétkor?",
+      "start_seconds": 13.26,
+      "end_seconds": 15.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, az a hagyományos húsvéti étel.",
+      "start_seconds": 15.74,
+      "end_seconds": 18.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos.",
+      "start_seconds": 18.52,
+      "end_seconds": 19.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos? Te nem szereted?",
+      "start_seconds": 19.51,
+      "end_seconds": 21.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyáltalán nem. Egy dolgot szeretek a húsvéti ételekben: a friss kalácsot.",
+      "start_seconds": 21.57,
+      "end_seconds": 27.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, azt én is imádom! De én a sonkát is szeretem. És a tojást. És a krumplisalátát.",
+      "start_seconds": 27.33,
+      "end_seconds": 34.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: krumplisalátát / Krumpli",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Krumplisalátát?",
+      "start_seconds": 34.25,
+      "end_seconds": 35.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Krumplisalátát / salátát?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, anyukám mindig csinál krumplisalátát.",
+      "start_seconds": 35.3,
+      "end_seconds": 37.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: krumplisalátát / salátát.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az jól hangzik! Megyek én is hozzátok ebédelni, jó?",
+      "start_seconds": 39.12,
+      "end_seconds": 42.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 85
+    },
+    {
+      "kind": "closing_question",
+      "text": "Ti mit esztek húsvétkor?",
+      "start_seconds": 43.89,
+      "end_seconds": 45.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    }
+  ]
+}

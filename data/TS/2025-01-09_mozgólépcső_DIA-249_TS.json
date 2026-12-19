@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-249",
+  "title": "mozgólépcső",
+  "audio_filename": "2025-01-09_mozgólépcső_DIA-249.mp3",
+  "source_page_url": "https://app.notion.com/p/mozg-l-pcs-16e8e65dfc58801fa957dbeda847328d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elnézést, uram!",
+    "Igen?",
+    "Tudna segíteni nekem egy kicsit?",
+    "Persze, mit segíthetek?",
+    "Segítene lemenni a mozgólépcsőn? Sajnos nagyon fáj a csípőm, félek egyedül rálépni a mozgólépcsőre.",
+    "Szívesen segítek, persze, de van lift is. Az nem biztonságosabb?",
+    "Van lift?",
+    "Igen. Én úgy tudom, hogy a 3-as metró vonalán már minden megállónál van lift.",
+    "És azt tudja, hogy ebben a megállóban hol van a lift?",
+    "Igen. Jöjjön, elkísérem!",
+    "Ez igazán kedves Öntől. Köszönöm szépen."
+  ],
+  "question_of_the_day": "Te mit választasz inkább: a lépcsőt, a mozgólépcsőt vagy a liftet?",
+  "audio_duration_seconds": 40.866,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-09_mozgólépcső_DIA-249.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:22:47+00:00",
+    "source_sha256": "54cd650e5b41975e7991a596a9a7cba1c60eae5a61d44a1366be2e8d33f39279",
+    "audio_sha256": "994902806e991a1aafaf15c81dcd568db9d61b4805f1be41dc170c521cc7752b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 168,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "Mozgó",
+        "start_seconds": 0.467,
+        "end_seconds": 0.874
+      },
+      {
+        "text": "mozgó",
+        "start_seconds": 9.032,
+        "end_seconds": 9.376
+      },
+      {
+        "text": "mozgó",
+        "start_seconds": 13.473,
+        "end_seconds": 13.816
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 32.823,
+        "end_seconds": 32.924
+      },
+      {
+        "text": "mozgó",
+        "start_seconds": 38.713,
+        "end_seconds": 39.055
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "mozgólépcső",
+      "start_seconds": 0.92,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: mozgólépcső / lépcső.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést, uram!",
+      "start_seconds": 1.68,
+      "end_seconds": 2.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 2.87,
+      "end_seconds": 3.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudna segíteni nekem egy kicsit?",
+      "start_seconds": 3.72,
+      "end_seconds": 5.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, mit segíthetek?",
+      "start_seconds": 5.75,
+      "end_seconds": 7.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Segítene lemenni a mozgólépcsőn? Sajnos nagyon fáj a csípőm, félek egyedül rálépni a mozgólépcsőre.",
+      "start_seconds": 7.93,
+      "end_seconds": 14.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: mozgólépcsőn / lépcsőn.; mozgólépcsőre / lépcsőre.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szívesen segítek, persze, de van lift is. Az nem biztonságosabb?",
+      "start_seconds": 14.75,
+      "end_seconds": 19.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van lift?",
+      "start_seconds": 19.98,
+      "end_seconds": 20.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Én úgy tudom, hogy a 3-as metró vonalán már minden megállónál van lift.",
+      "start_seconds": 21.43,
+      "end_seconds": 27.07,
+      "word_match_coverage": 0.867,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: 3, metró | Written / recognized: as / 3-as; vonalán / metrovonalán",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "És azt tudja, hogy ebben a megállóban hol van a lift?",
+      "start_seconds": 27.59,
+      "end_seconds": 30.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Jöjjön, elkísérem!",
+      "start_seconds": 30.63,
+      "end_seconds": 32.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez igazán kedves Öntől. Köszönöm szépen.",
+      "start_seconds": 33.12,
+      "end_seconds": 35.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit választasz inkább: a lépcsőt, a mozgólépcsőt vagy a liftet?",
+      "start_seconds": 36.4,
+      "end_seconds": 40.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: mozgólépcsőt / lépcsőt",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 155
+    }
+  ]
+}

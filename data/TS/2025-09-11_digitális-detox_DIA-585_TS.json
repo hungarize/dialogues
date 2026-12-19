@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-585",
+  "title": "digitális detox",
+  "audio_filename": "2025-09-11_digitális-detox_DIA-585.mp3",
+  "source_page_url": "https://app.notion.com/p/digit-lis-detox-26a8e65dfc5880d398abe0fd4221795f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hihetetlen, hogy Feri megnősült!",
+    "Feri? Melyik Feri?",
+    "Hát a Csordás Feri! Nem láttad Facebookon?",
+    "Dehogy láttam! Utálom a Facebookot, soha nem használom.",
+    "De hát tegnap is a Messengeren beszéltünk!",
+    "Igen, a Messenger appot használom, de a Facebookot nem.",
+    "Nahát! Én sajnos túl sok időt töltök Facebookon. És Instagramon is.",
+    "Én azt sem használom. Nem szeretem a közösségi médiát.",
+    "Instagramot sem használsz?? Én azt imádom! A TikTokról nem is beszélve.",
+    "Még tiktokozol is?",
+    "Aha… Azt hiszem, egy kicsit függő vagyok.",
+    "Én mostanában töröltem az összes profilomat, és szerintem nagyon jó döntés volt.",
+    "Hát… Egy kis digitális detox lehet, hogy nekem is jót tenne."
+  ],
+  "question_of_the_day": "Neked is szükséged lenne egy digitális detoxra?",
+  "audio_duration_seconds": 56.962,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-11_digitális-detox_DIA-585.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:12:11+00:00",
+    "source_sha256": "f835adeccde3331a586b96c3b8bd86bb0f263bb5fed22c8276f3240132b8b137",
+    "audio_sha256": "79068b6e46b306860f94ecb147dc4680d1a5840585b2af3883b123977d584484",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 9.156,
+        "end_seconds": 9.196
+      },
+      {
+        "text": "Na",
+        "start_seconds": 20.542,
+        "end_seconds": 20.683
+      },
+      {
+        "text": "Jó,",
+        "start_seconds": 25.581,
+        "end_seconds": 25.743
+      },
+      {
+        "text": "most",
+        "start_seconds": 30.809,
+        "end_seconds": 30.991
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "digitális detox",
+      "start_seconds": 0.97,
+      "end_seconds": 2.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hihetetlen, hogy Feri megnősült!",
+      "start_seconds": 3.29,
+      "end_seconds": 5.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Feri? Melyik Feri?",
+      "start_seconds": 5.58,
+      "end_seconds": 6.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát a Csordás Feri! Nem láttad Facebookon?",
+      "start_seconds": 7.09,
+      "end_seconds": 9.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Csordás / csodás",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy láttam! Utálom a Facebookot, soha nem használom.",
+      "start_seconds": 10.1,
+      "end_seconds": 13.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát tegnap is a Messengeren beszéltünk!",
+      "start_seconds": 13.57,
+      "end_seconds": 16.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, a Messenger appot használom, de a Facebookot nem.",
+      "start_seconds": 16.44,
+      "end_seconds": 20.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! Én sajnos túl sok időt töltök Facebookon. És Instagramon is.",
+      "start_seconds": 20.37,
+      "end_seconds": 25.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Nahát / hát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én azt sem használom. Nem szeretem a közösségi médiát.",
+      "start_seconds": 25.95,
+      "end_seconds": 29.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Instagramot sem használsz?? Én azt imádom! A TikTokról nem is beszélve.",
+      "start_seconds": 30.15,
+      "end_seconds": 35.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Instagramot / Instagram; sem / se",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még tiktokozol is?",
+      "start_seconds": 35.76,
+      "end_seconds": 36.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Még / Meg",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 349
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha… Azt hiszem, egy kicsit függő vagyok.",
+      "start_seconds": 37.08,
+      "end_seconds": 40.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: egy / hogy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én mostanában töröltem az összes profilomat, és szerintem nagyon jó döntés volt.",
+      "start_seconds": 40.51,
+      "end_seconds": 45.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Egy kis digitális detox lehet, hogy nekem is jót tenne.",
+      "start_seconds": 46.35,
+      "end_seconds": 50.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked is szükséged lenne egy digitális detoxra?",
+      "start_seconds": 52.25,
+      "end_seconds": 54.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-613",
+  "title": "bolhapiac",
+  "audio_filename": "2025-09-25_bolhapiac_DIA-613.mp3",
+  "source_page_url": "https://app.notion.com/p/bolhapiac-2788e65dfc5880f586e0d112810c4a21",
+  "language": "hu",
+  "dialogue_lines": [
+    "Anita!?",
+    "Igen?",
+    "Mi ez a lámpa a nappaliban?",
+    "Jaj, ugye, milyen szép?",
+    "Ha a szép alatt azt érted, hogy régi, kopott, ócska, akkor igen, persze, nagyon szép.",
+    "Jaj, ne már! Gyönyörű antik darab.",
+    "Honnan van?",
+    "A bolhapiacon vettem.",
+    "A bolhapiacon VETTED? Te ezért pénzt adtál?",
+    "Igen, de nagyon jó üzlet volt.",
+    "Mennyit fizettél érte?",
+    "12 ezret.",
+    "Hogy mennyit?",
+    "Mint mondtam, ez egy gyönyörű antik lámpa. A hülyének is megéri 12 ezret fizetni érte.",
+    "Ezek szerint én nem vagyok elég hülye. Veled ellentétben.",
+    "Jaj, szörnyű vagy. Legközelebb elviszlek magammal a bolhapiacra. Keress magadnak te is valami kincset.",
+    "A kincs alatt lomot értesz, ugye?",
+    "Hhh…"
+  ],
+  "question_of_the_day": "Jártál már bolhapiacon? Vettél valamit?",
+  "audio_duration_seconds": 60.131,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_bolhapiac_DIA-613.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:24:13+00:00",
+    "source_sha256": "469acac332423830d1e9df19bb6b47ed5dbee9867fe1f985a53944279cbdf361",
+    "audio_sha256": "701de4a46660a0a1688a1dbc7c58e3c25315dbd13b9e5c3e5c4bdacc04f727cb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.928,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 25.963,
+        "end_seconds": 26.246
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 27.68,
+        "end_seconds": 28.869
+      },
+      {
+        "text": "Áh.",
+        "start_seconds": 54.406,
+        "end_seconds": 54.489
+      },
+      {
+        "text": "Jeltem",
+        "start_seconds": 56.106,
+        "end_seconds": 56.508
+      },
+      {
+        "text": "Bolha",
+        "start_seconds": 56.809,
+        "end_seconds": 57.091
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bolhapiac",
+      "start_seconds": 0.48,
+      "end_seconds": 1.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Anita!?",
+      "start_seconds": 2.31,
+      "end_seconds": 3.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 3.61,
+      "end_seconds": 4.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a lámpa a nappaliban?",
+      "start_seconds": 4.91,
+      "end_seconds": 6.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ugye, milyen szép?",
+      "start_seconds": 7.26,
+      "end_seconds": 8.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha a szép alatt azt érted, hogy régi, kopott, ócska, akkor igen, persze, nagyon szép.",
+      "start_seconds": 9.07,
+      "end_seconds": 15.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne már! Gyönyörű antik darab.",
+      "start_seconds": 15.76,
+      "end_seconds": 18.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan van?",
+      "start_seconds": 18.37,
+      "end_seconds": 19.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "A bolhapiacon vettem.",
+      "start_seconds": 19.29,
+      "end_seconds": 20.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "A bolhapiacon VETTED? Te ezért pénzt adtál?",
+      "start_seconds": 21.17,
+      "end_seconds": 25.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de nagyon jó üzlet volt.",
+      "start_seconds": 26.29,
+      "end_seconds": 27.9,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: de",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mennyit fizettél érte?",
+      "start_seconds": 28.99,
+      "end_seconds": 30.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "12 ezret.",
+      "start_seconds": 30.82,
+      "end_seconds": 31.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: 12 / Tizenkét",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mennyit?",
+      "start_seconds": 33.11,
+      "end_seconds": 34.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mint mondtam, ez egy gyönyörű antik lámpa. A hülyének is megéri 12 ezret fizetni érte.",
+      "start_seconds": 34.82,
+      "end_seconds": 41.07,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: 12 | Written / recognized: ezret / tizenkétezret",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezek szerint én nem vagyok elég hülye. Veled ellentétben.",
+      "start_seconds": 41.2,
+      "end_seconds": 44.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, szörnyű vagy. Legközelebb elviszlek magammal a bolhapiacra. Keress magadnak te is valami kincset.",
+      "start_seconds": 45.18,
+      "end_seconds": 51.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "recognition_notes": "Written / recognized: Jaj / Aj,; elviszlek / elvészlek; Keress / Keresd",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kincs alatt lomot értesz, ugye?",
+      "start_seconds": 52.15,
+      "end_seconds": 54.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hhh…",
+      "start_seconds": 54.1,
+      "end_seconds": 54.79,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 17,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Jártál már bolhapiacon? Vettél valamit?",
+      "start_seconds": 56.03,
+      "end_seconds": 59.22,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: Jártál | Written / recognized: bolhapiacon / piacon.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 114
+    }
+  ]
+}

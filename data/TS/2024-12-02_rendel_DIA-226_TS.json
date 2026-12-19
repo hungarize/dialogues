@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-226",
+  "title": "rendel",
+  "audio_filename": "2024-12-02_rendel_DIA-226.mp3",
+  "source_page_url": "https://app.notion.com/p/rendel-14f8e65dfc5880468e79e21255845aa1",
+  "language": "hu",
+  "dialogue_lines": [
+    "Van itthon kaja?",
+    "Nincs. Nem volt időm főzni.",
+    "Rendelünk valamit?",
+    "Szendvics nem jó?",
+    "Ehh… Inkább valami meleget szeretnék enni.",
+    "Melegszendvics?",
+    "Nem, nem. Rendelünk egy pizzát?",
+    "Hát, az sokkal jobb, mint a melegszendvics.",
+    "Igen, tényleg sokkal jobb."
+  ],
+  "question_of_the_day": "Gyakran rendelsz házhoz ételt?",
+  "audio_duration_seconds": 22.912,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-02_rendel_DIA-226.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:57:31+00:00",
+    "source_sha256": "b8cc37deb7e38a8d79da23a1968479f80fd01eb66e3bc9fe5327bef6d7a3d484",
+    "audio_sha256": "eb75a49e752f3d1f1a15167bcbdde98c92c656b3987173a77054b2e2b1c8de62",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 169,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Meleg",
+        "start_seconds": 11.625,
+        "end_seconds": 12.031
+      },
+      {
+        "text": "meleg",
+        "start_seconds": 17.134,
+        "end_seconds": 17.376
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rendel",
+      "start_seconds": 0.22,
+      "end_seconds": 1.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van itthon kaja?",
+      "start_seconds": 1.35,
+      "end_seconds": 2.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 266
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs. Nem volt időm főzni.",
+      "start_seconds": 2.7,
+      "end_seconds": 5.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendelünk valamit?",
+      "start_seconds": 5.35,
+      "end_seconds": 6.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 281
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szendvics nem jó?",
+      "start_seconds": 6.63,
+      "end_seconds": 7.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Szendvics / Szenvics",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ehh… Inkább valami meleget szeretnék enni.",
+      "start_seconds": 7.8,
+      "end_seconds": 10.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melegszendvics?",
+      "start_seconds": 12.09,
+      "end_seconds": 12.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Melegszendvics / szendvics?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem. Rendelünk egy pizzát?",
+      "start_seconds": 13.09,
+      "end_seconds": 15.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, az sokkal jobb, mint a melegszendvics.",
+      "start_seconds": 15.53,
+      "end_seconds": 17.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: melegszendvics / szendvics.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tényleg sokkal jobb.",
+      "start_seconds": 18.08,
+      "end_seconds": 19.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 341
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran rendelsz házhoz ételt?",
+      "start_seconds": 20.18,
+      "end_seconds": 22.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 123
+    }
+  ]
+}

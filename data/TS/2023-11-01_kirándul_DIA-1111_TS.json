@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1111",
+  "title": "kirándul",
+  "audio_filename": "2023-11-01_kirándul_DIA-1111.mp3",
+  "source_page_url": "https://app.notion.com/p/kir-ndul-51bd96822e81442690414c6ab734acfc",
+  "language": "hu",
+  "dialogue_lines": [
+    "Sanyi, te szoktál kirándulni, ugye?",
+    "Aha. Ha szép az idő, hétvégente el szoktunk menni a hegyekbe. Miért?",
+    "A hétvégén olvastam egy cikket a Kéktúráról. Az tudod, hogy mi?",
+    "Persze.",
+    "Te megcsináltad már?",
+    "Nem. Mostanában nem szoktunk messzire menni. Régen sokat jártunk a Mátrába és a Bükkbe, de mostanában inkább csak a Pilisben kirándulunk.",
+    "Értem. És nem szeretnéd megcsinálni a Kéktúrát? Én nagyon szeretném, de egyedül félek.",
+    "Ó. Hát… Végül is… Miért ne?",
+    "Szuper! Még Tomit is szeretném megkérdezni. Úgy tudom, ő is szokott kirándulni.",
+    "Ó, igen, Tomi imád kirándulni! És ő szerintem már egyszer megcsinálta a Kéktúrát."
+  ],
+  "question_of_the_day": "Te szoktál kirándulni? Kirándultál már Magyarországon?",
+  "audio_duration_seconds": 49.778,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-11-01_kirándul_DIA-1111.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:04:22+00:00",
+    "source_sha256": "f54a3176b1c84632eb90f5af8842515928b2be1dcf3770ffa661ab62c843b3eb",
+    "audio_sha256": "1d5fb4753d2629a0962ee48f5f3bb0cbd289b4fa572b636d2d74ee6f391f41ef",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "kék",
+        "start_seconds": 10.591,
+        "end_seconds": 10.852
+      },
+      {
+        "text": "kék",
+        "start_seconds": 27.818,
+        "end_seconds": 28.019
+      },
+      {
+        "text": "kék",
+        "start_seconds": 43.676,
+        "end_seconds": 43.878
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kirándul",
+      "start_seconds": 0.17,
+      "end_seconds": 0.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sanyi, te szoktál kirándulni, ugye?",
+      "start_seconds": 1.43,
+      "end_seconds": 3.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Ha szép az idő, hétvégente el szoktunk menni a hegyekbe. Miért?",
+      "start_seconds": 3.59,
+      "end_seconds": 7.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "A hétvégén olvastam egy cikket a Kéktúráról. Az tudod, hogy mi?",
+      "start_seconds": 8.66,
+      "end_seconds": 12.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Kéktúráról / túráról.; Az / Azt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 13.01,
+      "end_seconds": 13.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te megcsináltad már?",
+      "start_seconds": 14.07,
+      "end_seconds": 15.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Mostanában nem szoktunk messzire menni. Régen sokat jártunk a Mátrába és a Bükkbe, de mostanában inkább csak a Pilisben kirándulunk.",
+      "start_seconds": 15.61,
+      "end_seconds": 24.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Bükkbe / Bükbe,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Értem. És nem szeretnéd megcsinálni a Kéktúrát? Én nagyon szeretném, de egyedül félek.",
+      "start_seconds": 25.0,
+      "end_seconds": 30.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Kéktúrát / túrát?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Hát… Végül is… Miért ne?",
+      "start_seconds": 31.15,
+      "end_seconds": 33.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper! Még Tomit is szeretném megkérdezni. Úgy tudom, ő is szokott kirándulni.",
+      "start_seconds": 34.04,
+      "end_seconds": 39.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, igen, Tomi imád kirándulni! És ő szerintem már egyszer megcsinálta a Kéktúrát.",
+      "start_seconds": 39.5,
+      "end_seconds": 44.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Kéktúrát / túrát.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál kirándulni? Kirándultál már Magyarországon?",
+      "start_seconds": 45.22,
+      "end_seconds": 48.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 254
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1196",
+  "title": "nehéz",
+  "audio_filename": "2024-01-04_nehéz_DIA-1196.mp3",
+  "source_page_url": "https://app.notion.com/p/neh-z-7d7c45b4e48f44058e3bf6076bd81890",
+  "language": "hu",
+  "dialogue_lines": [
+    "Bocsánat! Van egy kérdésem.",
+    "Igen, Josh?",
+    "Nem értem, mit jelent az, hogy “rokonszenves”.",
+    "Azt jelenti, hogy “szimpatikus”. Szinonimák.",
+    "Ja, értem, köszönöm. És hogy van magyarul, hogy “nem szimpatikus”?",
+    "Ellenszenves.",
+    "Hú, ez nehéz szó. De köszönöm.",
+    "Nincs mit. Nincs más kérdésed?",
+    "Most nincs, köszönöm.",
+    "Jól van. Mindenki ért mindent? Senkinek nincs kérdése? Akkor megyünk tovább. A következő feladat…"
+  ],
+  "question_of_the_day": "Neked mi egy nehéz szó magyarul?",
+  "audio_duration_seconds": 38.923,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-04_nehéz_DIA-1196.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:28:39+00:00",
+    "source_sha256": "8b23dcae22fb7fd2deb7e6891b1738a1ef1cf5463ceeb6ce8e3c74dd0efe70be",
+    "audio_sha256": "0914ecbf3438bce9dd95bf7d7970d2eef182b3c56491f526485273528a4460a7",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szembes.",
+        "start_seconds": 8.558,
+        "end_seconds": 8.88
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nehéz",
+      "start_seconds": 0.47,
+      "end_seconds": 1.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocsánat! Van egy kérdésem.",
+      "start_seconds": 1.73,
+      "end_seconds": 4.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Josh?",
+      "start_seconds": 4.59,
+      "end_seconds": 5.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Josh / Csos?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem értem, mit jelent az, hogy “rokonszenves”.",
+      "start_seconds": 5.54,
+      "end_seconds": 8.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: rokonszenves / rokon",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt jelenti, hogy “szimpatikus”. Szinonimák.",
+      "start_seconds": 9.82,
+      "end_seconds": 12.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, értem, köszönöm. És hogy van magyarul, hogy “nem szimpatikus”?",
+      "start_seconds": 12.75,
+      "end_seconds": 18.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ellenszenves.",
+      "start_seconds": 18.55,
+      "end_seconds": 19.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Ellenszenves / Ellenszembes.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, ez nehéz szó. De köszönöm.",
+      "start_seconds": 19.86,
+      "end_seconds": 22.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs mit. Nincs más kérdésed?",
+      "start_seconds": 23.2,
+      "end_seconds": 25.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most nincs, köszönöm.",
+      "start_seconds": 25.72,
+      "end_seconds": 27.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van. Mindenki ért mindent? Senkinek nincs kérdése? Akkor megyünk tovább. A következő feladat…",
+      "start_seconds": 27.37,
+      "end_seconds": 34.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mi egy nehéz szó magyarul?",
+      "start_seconds": 36.24,
+      "end_seconds": 38.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    }
+  ]
+}

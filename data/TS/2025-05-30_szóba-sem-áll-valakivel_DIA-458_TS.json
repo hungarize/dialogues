@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-458",
+  "title": "szóba sem áll valakivel",
+  "audio_filename": "2025-05-30_szóba-sem-áll-valakivel_DIA-458.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-ba-sem-ll-valakivel-2018e65dfc58800eaa3ceb0bd5d5f702",
+  "language": "hu",
+  "dialogue_lines": [
+    "Miért vagy ilyen morcos?",
+    "Ne is kérdezd…",
+    "Na, ki vele!",
+    "A tesómék bejelentették, hogy külföldre költöznek.",
+    "De jó! Hova mennek?",
+    "Svédországba.",
+    "Hát ez szuper! És ez miért baj?",
+    "Anyámék nagyon mérgesek. Szóba sem állnak a tesómékkal.",
+    "Pff… Miért?",
+    "Nem értik, hogy miért akarnak elköltözni innen. Szerintük Magyarország a legjobb hely a világon.",
+    "Ó, istenkém… És mennyi időre mennek?",
+    "Ezt még ők sem tudják. Mindenesetre úgy érzik, most kell egy kis változás.",
+    "Hát ezt megértem."
+  ],
+  "question_of_the_day": "Neked sok ismerősöd költözött külföldre?",
+  "audio_duration_seconds": 43.613,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_szóba-sem-áll-valakivel_DIA-458.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:02:06+00:00",
+    "source_sha256": "2a00a65f807bcb9835989b4f185274912f73cd6122d4dcdff7128a3015189867",
+    "audio_sha256": "1aff61ab18b2b4373fc902e955ff1ec92f90d9a3146bbd6f464987d038a0b136",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 133,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.978,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na,",
+        "start_seconds": 4.342,
+        "end_seconds": 4.627
+      },
+      {
+        "text": "itt",
+        "start_seconds": 17.704,
+        "end_seconds": 17.764
+      },
+      {
+        "text": "Minden",
+        "start_seconds": 35.069,
+        "end_seconds": 35.33
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szóba sem áll valakivel",
+      "start_seconds": 0.61,
+      "end_seconds": 1.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért vagy ilyen morcos?",
+      "start_seconds": 2.85,
+      "end_seconds": 3.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne is kérdezd…",
+      "start_seconds": 4.69,
+      "end_seconds": 5.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, ki vele!",
+      "start_seconds": 5.88,
+      "end_seconds": 7.0,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 2,
+      "review_reason": "Not recognized: ki",
+      "recognition_notes": "Written / recognized: vele / kivele?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Na, ki vele?",
+        "score": 1.0,
+        "previous_start": 5.88,
+        "previous_end": 7.0
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "A tesómék bejelentették, hogy külföldre költöznek.",
+      "start_seconds": 7.6,
+      "end_seconds": 10.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "De jó! Hova mennek?",
+      "start_seconds": 11.27,
+      "end_seconds": 12.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Svédországba.",
+      "start_seconds": 13.2,
+      "end_seconds": 13.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ez szuper! És ez miért baj?",
+      "start_seconds": 14.21,
+      "end_seconds": 16.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Anyámék nagyon mérgesek. Szóba sem állnak a tesómékkal.",
+      "start_seconds": 17.23,
+      "end_seconds": 21.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Anyámék / Anyám,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff… Miért?",
+      "start_seconds": 21.32,
+      "end_seconds": 22.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem értik, hogy miért akarnak elköltözni innen. Szerintük Magyarország a legjobb hely a világon.",
+      "start_seconds": 23.16,
+      "end_seconds": 28.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, istenkém… És mennyi időre mennek?",
+      "start_seconds": 29.33,
+      "end_seconds": 32.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt még ők sem tudják. Mindenesetre úgy érzik, most kell egy kis változás.",
+      "start_seconds": 32.92,
+      "end_seconds": 38.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Mindenesetre / esetre",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ezt megértem.",
+      "start_seconds": 38.32,
+      "end_seconds": 39.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked sok ismerősöd költözött külföldre?",
+      "start_seconds": 40.65,
+      "end_seconds": 43.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 262
+    }
+  ]
+}

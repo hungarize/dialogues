@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-987",
+  "title": "rémisztő",
+  "audio_filename": "2026-09-17_rémisztő_DIA-987.mp3",
+  "source_page_url": "https://app.notion.com/p/r-miszt-3dd8e65dfc58801dae51f5fc449c7829",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem tetszik ez a hely.",
+    "Miért?",
+    "Nagyon rémisztő.",
+    "Rémisztő? De miért?",
+    "Sötét van… Nincsenek emberek… Mint egy horrorfilmben.",
+    "Aha… Pont, mint egy horrorfilmben.",
+    "Jaj!",
+    "Most mi van?",
+    "Egy fekete macska!",
+    "Már egy cuki cica is rémisztő?",
+    "És az a sötét ruhás ember ott?",
+    "Na jó. Ő tényleg egy kicsit rémisztő."
+  ],
+  "question_of_the_day": "Szerinted mi rémisztő?",
+  "audio_duration_seconds": 32.978,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-09-17_rémisztő_DIA-987.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:40:44+00:00",
+    "source_sha256": "bf3156746b40a6b8a64b98d66e9eeb2acecec608dfd861914c75b1be7f248bbf",
+    "audio_sha256": "be978ae9e0cc3d1a5be4ac09a597ea7ebe520187b657b3e499be50a862adaa20",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ő,",
+        "start_seconds": 26.742,
+        "end_seconds": 27.125
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rémisztő",
+      "start_seconds": 0.57,
+      "end_seconds": 1.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tetszik ez a hely.",
+      "start_seconds": 2.85,
+      "end_seconds": 4.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 4.3,
+      "end_seconds": 4.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon rémisztő.",
+      "start_seconds": 5.32,
+      "end_seconds": 6.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rémisztő? De miért?",
+      "start_seconds": 6.66,
+      "end_seconds": 8.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sötét van… Nincsenek emberek… Mint egy horrorfilmben.",
+      "start_seconds": 8.96,
+      "end_seconds": 13.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha… Pont, mint egy horrorfilmben.",
+      "start_seconds": 13.46,
+      "end_seconds": 16.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: horrorfilmben / horrorfilmmen.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj!",
+      "start_seconds": 16.53,
+      "end_seconds": 17.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 354
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mi van?",
+      "start_seconds": 17.56,
+      "end_seconds": 18.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy fekete macska!",
+      "start_seconds": 18.69,
+      "end_seconds": 20.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már egy cuki cica is rémisztő?",
+      "start_seconds": 21.29,
+      "end_seconds": 23.41,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: cuki | Written / recognized: cica / cukicica",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "És az a sötét ruhás ember ott?",
+      "start_seconds": 24.69,
+      "end_seconds": 26.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na jó. Ő tényleg egy kicsit rémisztő.",
+      "start_seconds": 27.25,
+      "end_seconds": 29.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted mi rémisztő?",
+      "start_seconds": 30.92,
+      "end_seconds": 32.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-642",
+  "title": "nemzeti",
+  "audio_filename": "2025-10-23_nemzeti_DIA-642.mp3",
+  "source_page_url": "https://app.notion.com/p/nemzeti-2948e65dfc5880dba4a0f3f8344ed1cf",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ma elmegyek a Nemzeti Múzeumba. Eljössz velem?",
+    "Várjál, bocsi, megismételnéd? Azt hiszem, nem hallottam jól.",
+    "A Nemzeti Múzeumba megyek. Nincs kedved eljönni velem?",
+    "Akkor jól hallottam. Te? Múzeumba? Hogyhogy?",
+    "Ma ingyenes.",
+    "Ingyenes?",
+    "Igen, minden fontos nemzeti ünnepen ingyenes a belépő.",
+    "Nahát, nem is tudtam. De mióta érdekel téged a Nemzeti Múzeum?",
+    "Nem érdekel annyira, de nagyon le vagyok égve, nincs pénzem mozira, ezért most csak ingyenes helyekre megyek."
+  ],
+  "question_of_the_day": "A te országodban is ingyenesek a múzeumok a nemzeti ünnepeken?",
+  "audio_duration_seconds": 44.897,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-10-23_nemzeti_DIA-642.mp3",
+    "best_candidate": "2025-10-23_nemzeti_DIA-642.mp3",
+    "best_candidate_folder": "2025 - Classic",
+    "best_candidate_score": 0.185,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:46:15+00:00",
+    "source_sha256": "ee83fccd06ad1a1e8b633749409ad7d6d732655992e55f66df7c07fd61bdd1db",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.971,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 26.126,
+        "end_seconds": 26.227
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nemzeti",
+      "start_seconds": 0.74,
+      "end_seconds": 1.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma elmegyek a Nemzeti Múzeumba. Eljössz velem?",
+      "start_seconds": 2.93,
+      "end_seconds": 6.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Múzeumba / Múzeumban.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várjál, bocsi, megismételnéd? Azt hiszem, nem hallottam jól.",
+      "start_seconds": 6.36,
+      "end_seconds": 10.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Nemzeti Múzeumba megyek. Nincs kedved eljönni velem?",
+      "start_seconds": 11.07,
+      "end_seconds": 14.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Múzeumba / Múzeumban",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor jól hallottam. Te? Múzeumba? Hogyhogy?",
+      "start_seconds": 15.19,
+      "end_seconds": 19.03,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Te | Written / recognized: Múzeumba / Múzeumban",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma ingyenes.",
+      "start_seconds": 20.05,
+      "end_seconds": 20.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 249
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ingyenes?",
+      "start_seconds": 21.11,
+      "end_seconds": 21.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, minden fontos nemzeti ünnepen ingyenes a belépő.",
+      "start_seconds": 22.26,
+      "end_seconds": 25.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát, nem is tudtam. De mióta érdekel téged a Nemzeti Múzeum?",
+      "start_seconds": 26.08,
+      "end_seconds": 30.8,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: De | Written / recognized: Nahát / hát,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem érdekel annyira, de nagyon le vagyok égve, nincs pénzem mozira, ezért most csak ingyenes helyekre megyek.",
+      "start_seconds": 31.57,
+      "end_seconds": 38.83,
+      "word_match_coverage": 0.941,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: le | Written / recognized: vagyok / levagyok; égve / jégve,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te országodban is ingyenesek a múzeumok a nemzeti ünnepeken?",
+      "start_seconds": 40.3,
+      "end_seconds": 43.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 220
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-558",
+  "title": "fegyver",
+  "audio_filename": "2025-08-12_fegyver_DIA-558.mp3",
+  "source_page_url": "https://app.notion.com/p/fegyver-24c8e65dfc58802ba2bcfa333925ea53",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hellooo Lisa! Nagyon csinos vagy ma!",
+    "Köszi Feri! Mizu? Nem unatkozol itt egyedül egész nap?",
+    "Ez egy fegyverbolt, itt mindig történik valami.",
+    "Igaz. És … kész van?",
+    "Igen! Tessék, az új pisztolytokod!",
+    "Oh, de jó! Nagyon szép munka, tényleg.",
+    "Örülök, hogy tetszik.",
+    "Imádom! De … van rajta egy karcolás.",
+    "Hol?",
+    "Itt van, látod?",
+    "Basszus! Biztos amikor a táskámban volt…",
+    "Nem számít. Így is nagyon tetszik! Mennyi lesz?",
+    "Tizenháromezer (13000) forint.",
+    "Tessék!",
+    "Köszönöm szépen. És mikor próbálod ki?",
+    "Ma délután megyek a lőtérre. Már alig várom!"
+  ],
+  "question_of_the_day": "Te használtál már fegyvert?",
+  "audio_duration_seconds": 57.961,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_fegyver_DIA-558.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:51:41+00:00",
+    "source_sha256": "f6f079ed8f7f4d20f3c4eb8d81e4c9a587d311d5f10400245fc11d5894147efc",
+    "audio_sha256": "2363d8aae0d86bbcd23bcb7dd2a11535b1e98de83e67eadec2ebe880d5364086",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 2.922,
+        "end_seconds": 2.943
+      },
+      {
+        "text": "A",
+        "start_seconds": 5.222,
+        "end_seconds": 5.243
+      },
+      {
+        "text": "Úúúú,",
+        "start_seconds": 7.713,
+        "end_seconds": 8.097
+      },
+      {
+        "text": "Hé,",
+        "start_seconds": 17.263,
+        "end_seconds": 17.714
+      },
+      {
+        "text": "kicsik!",
+        "start_seconds": 17.734,
+        "end_seconds": 17.898
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fegyver",
+      "start_seconds": 0.86,
+      "end_seconds": 1.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hellooo Lisa! Nagyon csinos vagy ma!",
+      "start_seconds": 6.58,
+      "end_seconds": 9.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Hellooo / Helló,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi Feri! Mizu? Nem unatkozol itt egyedül egész nap?",
+      "start_seconds": 9.65,
+      "end_seconds": 14.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy fegyverbolt, itt mindig történik valami.",
+      "start_seconds": 14.32,
+      "end_seconds": 17.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igaz. És … kész van?",
+      "start_seconds": 17.21,
+      "end_seconds": 20.25,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 3,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "placed between neighbours",
+        "score": 0.667,
+        "heard": "Hé, kicsik! És kész van!"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen! Tessék, az új pisztolytokod!",
+      "start_seconds": 20.79,
+      "end_seconds": 24.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oh, de jó! Nagyon szép munka, tényleg.",
+      "start_seconds": 24.61,
+      "end_seconds": 27.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Oh / Ó,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Örülök, hogy tetszik.",
+      "start_seconds": 28.15,
+      "end_seconds": 29.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádom! De … van rajta egy karcolás.",
+      "start_seconds": 29.51,
+      "end_seconds": 33.26,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: De | Written / recognized: karcolás / garcolás."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol?",
+      "start_seconds": 33.73,
+      "end_seconds": 34.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Hol / Hól"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Itt van, látod?",
+      "start_seconds": 34.89,
+      "end_seconds": 35.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9
+    },
+    {
+      "kind": "dialogue",
+      "text": "Basszus! Biztos amikor a táskámban volt…",
+      "start_seconds": 36.67,
+      "end_seconds": 39.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Basszus / Baszus!"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem számít. Így is nagyon tetszik! Mennyi lesz?",
+      "start_seconds": 40.4,
+      "end_seconds": 44.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tizenháromezer (13000) forint.",
+      "start_seconds": 44.6,
+      "end_seconds": 45.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Tizenháromezer / 13.000"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék!",
+      "start_seconds": 46.49,
+      "end_seconds": 46.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm szépen. És mikor próbálod ki?",
+      "start_seconds": 47.02,
+      "end_seconds": 50.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma délután megyek a lőtérre. Már alig várom!",
+      "start_seconds": 51.02,
+      "end_seconds": 54.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te használtál már fegyvert?",
+      "start_seconds": 55.32,
+      "end_seconds": 57.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-100",
+  "title": "mesebeli",
+  "audio_filename": "2024-09-23_mesebeli_DIA-100.mp3",
+  "source_page_url": "https://app.notion.com/p/mesebeli-1098e65dfc58804e95d9e5c5c1c91afe",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te meséltél nekem Sintráról?",
+    "Igen, miért?",
+    "Most foglaltunk repülőjegyet Lisszabonba. Csak négy napot leszünk ott. Szerinted érdemes elmenni Sintrába?",
+    "Jaj, igen, mindenképp érdemes elmenni! Az egy varázslatos hely!",
+    "Komolyan?",
+    "Igen. Várak, kastélyok, hegyek, kertek… Ah, egy mesebeli hely!",
+    "Messze van Lisszabontól?",
+    "Nem nagyon, vonattal azt hiszem egy óra. De érdemes egy egész napot ott tölteni. Csodálatos lesz!"
+  ],
+  "question_of_the_day": "Te milyen mesebeli helyen jártál?",
+  "audio_duration_seconds": 36.633,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-23_mesebeli_DIA-100.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:11:42+00:00",
+    "source_sha256": "6bcc07909515f416c7ece3d3b3c2a1f38f9be7248ef3860b2a3e83fc21684650",
+    "audio_sha256": "688e566f1d8ba6ea38145b5dfe8a2c034bfa76fa208d6bdd18605407e893dea7",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aha,",
+        "start_seconds": 4.023,
+        "end_seconds": 4.247
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "mesebeli",
+      "start_seconds": 0.44,
+      "end_seconds": 1.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te meséltél nekem Sintráról?",
+      "start_seconds": 1.94,
+      "end_seconds": 3.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, miért?",
+      "start_seconds": 4.29,
+      "end_seconds": 5.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most foglaltunk repülőjegyet Lisszabonba. Csak négy napot leszünk ott. Szerinted érdemes elmenni Sintrába?",
+      "start_seconds": 5.53,
+      "end_seconds": 12.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, igen, mindenképp érdemes elmenni! Az egy varázslatos hely!",
+      "start_seconds": 12.51,
+      "end_seconds": 16.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 16.84,
+      "end_seconds": 17.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Várak, kastélyok, hegyek, kertek… Ah, egy mesebeli hely!",
+      "start_seconds": 18.18,
+      "end_seconds": 23.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Messze van Lisszabontól?",
+      "start_seconds": 24.17,
+      "end_seconds": 25.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem nagyon, vonattal azt hiszem egy óra. De érdemes egy egész napot ott tölteni. Csodálatos lesz!",
+      "start_seconds": 26.42,
+      "end_seconds": 33.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: vonattal / Vonaltal",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen mesebeli helyen jártál?",
+      "start_seconds": 34.05,
+      "end_seconds": 36.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

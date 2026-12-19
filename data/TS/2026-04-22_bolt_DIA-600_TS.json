@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-600",
+  "title": "bolt",
+  "audio_filename": "2026-04-22_bolt_DIA-600.mp3",
+  "source_page_url": "https://app.notion.com/p/bolt-2788e65dfc58807a9008f35e1bb3226a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te, Edi?",
+    "Igen?",
+    "Nem megyünk el kirándulni délután?",
+    "Délután boltba megyünk. Üres a hűtő.",
+    "Remek.",
+    "Most mi a baj?",
+    "Rühellek boltba menni.",
+    "Miért?",
+    "Túl sok ember van ott. Főleg hétvégén. Miért nem rendelünk online?",
+    "Mert gyümölcsöt és zöldséget is akarok venni. Azt nem lehet online rendelni.",
+    "Ahh, rendben. Essünk túl rajta!",
+    "Ez az! Csak pozitívan! Gyorsan bevásárolunk és utána kirándulunk.",
+    "Nem, nem. Nekem a bolt után regenerálódni kell."
+  ],
+  "question_of_the_day": "Te szeretsz boltba menni?",
+  "audio_duration_seconds": 40.973,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-04-22_bolt_DIA-600.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:22:08+00:00",
+    "source_sha256": "c88de6af52e53e11ec5a4c409a4db493deaf0d12ba5ee4034032e3c6efa76d80",
+    "audio_sha256": "22d6d1c8b02550512db715f5efc5222a65c3a7fbacc34638fd662abcd5f36352",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 2,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.979,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 8.79,
+        "end_seconds": 8.912
+      },
+      {
+        "text": "Jaj,",
+        "start_seconds": 24.382,
+        "end_seconds": 25.107
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bolt",
+      "start_seconds": 0.41,
+      "end_seconds": 0.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 270
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, Edi?",
+      "start_seconds": 1.92,
+      "end_seconds": 2.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 2.75,
+      "end_seconds": 3.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem megyünk el kirándulni délután?",
+      "start_seconds": 3.61,
+      "end_seconds": 5.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Délután boltba megyünk. Üres a hűtő.",
+      "start_seconds": 5.9,
+      "end_seconds": 8.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Remek.",
+      "start_seconds": 8.67,
+      "end_seconds": 9.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mi a baj?",
+      "start_seconds": 9.98,
+      "end_seconds": 10.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rühellek boltba menni.",
+      "start_seconds": 11.2,
+      "end_seconds": 12.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 13.06,
+      "end_seconds": 13.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túl sok ember van ott. Főleg hétvégén. Miért nem rendelünk online?",
+      "start_seconds": 13.95,
+      "end_seconds": 19.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert gyümölcsöt és zöldséget is akarok venni. Azt nem lehet online rendelni.",
+      "start_seconds": 19.68,
+      "end_seconds": 23.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: zöldséget / szöldséget",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh, rendben. Essünk túl rajta!",
+      "start_seconds": 24.24,
+      "end_seconds": 27.08,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez az! Csak pozitívan! Gyorsan bevásárolunk és utána kirándulunk.",
+      "start_seconds": 27.33,
+      "end_seconds": 31.64,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: kirándulunk",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem. Nekem a bolt után regenerálódni kell.",
+      "start_seconds": 31.68,
+      "end_seconds": 36.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 155
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz boltba menni?",
+      "start_seconds": 38.76,
+      "end_seconds": 39.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    }
+  ]
+}

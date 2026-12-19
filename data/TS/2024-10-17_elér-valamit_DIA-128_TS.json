@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-128",
+  "title": "elér valamit",
+  "audio_filename": "2024-10-17_elér-valamit_DIA-128.mp3",
+  "source_page_url": "https://app.notion.com/p/el-r-valamit-11d8e65dfc5880fa93f5cfbfc6d0e749",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit nézel ilyen gondterhelten?",
+    "Megtaláltam az újévi fogadalmaim listáját.",
+    "Haha! És?",
+    "Hát… Jó sok célom volt erre az évre.",
+    "És hányat értél el?",
+    "Egyet sem.",
+    "Hm. Valószínűleg nem voltak túl realisztikus célok. Muti!",
+    "Hé, add vissza!",
+    "“Lefutom a maratont.” - Ez volt a célod? Az év végéig?",
+    "Hát…",
+    "Úgy, hogy még a sarokig sem tudsz elfutni?",
+    "Jó, ez tényleg nem volt túl realisztikus.",
+    "“Rendet rakok a szekrényekben.” - Na, ez egy jó cél.",
+    "Igen, ezt meg tudom csinálni év végéig. Segítesz?",
+    "Kizárt. Nekem más céljaim vannak."
+  ],
+  "question_of_the_day": "Neked milyen céljaid voltak az év végéig? Elérted őket?",
+  "audio_duration_seconds": 54.335,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_elér-valamit_DIA-128.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:29:40+00:00",
+    "source_sha256": "5df8ada2da212caeff721ee42d7f10260badb57fe968ec918a595c97e6064bf2",
+    "audio_sha256": "b836692b23696f23fd649e1f0aef924ef39868816d6e01414a50b26e88d42686",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "jod",
+        "start_seconds": 24.01,
+        "end_seconds": 24.214
+      },
+      {
+        "text": "Ha,",
+        "start_seconds": 25.283,
+        "end_seconds": 25.644
+      },
+      {
+        "text": "őőőő...",
+        "start_seconds": 30.629,
+        "end_seconds": 30.791
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "elér valamit",
+      "start_seconds": 0.77,
+      "end_seconds": 1.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit nézel ilyen gondterhelten?",
+      "start_seconds": 3.03,
+      "end_seconds": 5.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: gondterhelten / gonterhelten?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megtaláltam az újévi fogadalmaim listáját.",
+      "start_seconds": 5.58,
+      "end_seconds": 8.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haha! És?",
+      "start_seconds": 9.03,
+      "end_seconds": 10.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Jó sok célom volt erre az évre.",
+      "start_seconds": 10.73,
+      "end_seconds": 13.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hányat értél el?",
+      "start_seconds": 14.11,
+      "end_seconds": 15.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyet sem.",
+      "start_seconds": 16.49,
+      "end_seconds": 17.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Valószínűleg nem voltak túl realisztikus célok. Muti!",
+      "start_seconds": 19.12,
+      "end_seconds": 23.11,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: Hm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hé, add vissza!",
+      "start_seconds": 23.79,
+      "end_seconds": 24.91,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hi, odvissza!",
+        "score": 0.762,
+        "previous_start": 23.79,
+        "previous_end": 24.91,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "“Lefutom a maratont.” - Ez volt a célod? Az év végéig?",
+      "start_seconds": 25.77,
+      "end_seconds": 29.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát…",
+      "start_seconds": 30.22,
+      "end_seconds": 30.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy, hogy még a sarokig sem tudsz elfutni?",
+      "start_seconds": 31.79,
+      "end_seconds": 34.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, ez tényleg nem volt túl realisztikus.",
+      "start_seconds": 34.49,
+      "end_seconds": 36.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: ez / ezt; tényleg / ennek",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "“Rendet rakok a szekrényekben.” - Na, ez egy jó cél.",
+      "start_seconds": 37.51,
+      "end_seconds": 41.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: szekrényekben / szekrényben.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, ezt meg tudom csinálni év végéig. Segítesz?",
+      "start_seconds": 42.08,
+      "end_seconds": 45.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kizárt. Nekem más céljaim vannak.",
+      "start_seconds": 45.99,
+      "end_seconds": 48.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: Kizárt / K-kizárt.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked milyen céljaid voltak az év végéig? Elérted őket?",
+      "start_seconds": 49.95,
+      "end_seconds": 53.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    }
+  ]
+}

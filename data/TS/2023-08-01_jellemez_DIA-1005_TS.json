@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1005",
+  "title": "jellemez",
+  "audio_filename": "2023-08-01_jellemez_DIA-1005.mp3",
+  "source_page_url": "https://app.notion.com/p/jellemez-3ea8e65dfc5880558e21e9383778b935",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hm, ez érdekes kérdés… Melyik három szóval jellemeznél engem?",
+    "Ajaj, úgy érzem, ez egy csapda.",
+    "Mi? Már miért lenne ez egy csapda?",
+    "Attól tartok, bármit mondok, az nem lesz jó válasz.",
+    "Jaj, itt nincs jó vagy rossz válasz! Csak kíváncsi vagyok, te mit mondanál.",
+    "Ööö… Muszáj?",
+    "Na, légyszi!",
+    "Oké… Kedves?",
+    "Ennél általánosabbat nem tudsz mondani?",
+    "Hm. Édesszájú?",
+    "Komolyan, szerinted ez a legfontosabb tulajdonságom?",
+    "Mondtam én, hogy ez egy csapda! A harmadik szavam a “veszélyes”..."
+  ],
+  "question_of_the_day": "Melyik három szóval jellemeznéd magad?",
+  "audio_duration_seconds": 46.928,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-08-01_jellemez_DIA-1005.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:54:08+00:00",
+    "source_sha256": "0d9ae8646d5cbb91c98b8ee6aefcb908bef7fb82885fdf939cdde365ff7ef05e",
+    "audio_sha256": "775ee8604903692e16909ced8c99a18f93463cb789ef55ff3b5bc0e6e18ea0c6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.948,
+    "unmatched_recognized_words": [
+      {
+        "text": "szí.",
+        "start_seconds": 25.139,
+        "end_seconds": 25.22
+      },
+      {
+        "text": "Édes",
+        "start_seconds": 34.548,
+        "end_seconds": 34.975
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "jellemez",
+      "start_seconds": 0.47,
+      "end_seconds": 1.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm, ez érdekes kérdés… Melyik három szóval jellemeznél engem?",
+      "start_seconds": 2.59,
+      "end_seconds": 7.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Hm / Hmm,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajaj, úgy érzem, ez egy csapda.",
+      "start_seconds": 8.21,
+      "end_seconds": 11.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Már miért lenne ez egy csapda?",
+      "start_seconds": 11.34,
+      "end_seconds": 13.39,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: egy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Attól tartok, bármit mondok, az nem lesz jó válasz.",
+      "start_seconds": 14.26,
+      "end_seconds": 17.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, itt nincs jó vagy rossz válasz! Csak kíváncsi vagyok, te mit mondanál.",
+      "start_seconds": 17.75,
+      "end_seconds": 21.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Muszáj?",
+      "start_seconds": 22.42,
+      "end_seconds": 23.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Ööö / Öööm...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, légyszi!",
+      "start_seconds": 24.45,
+      "end_seconds": 25.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: légyszi / légy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké… Kedves?",
+      "start_seconds": 26.3,
+      "end_seconds": 28.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ennél általánosabbat nem tudsz mondani?",
+      "start_seconds": 29.97,
+      "end_seconds": 32.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Édesszájú?",
+      "start_seconds": 32.46,
+      "end_seconds": 35.52,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 9,
+      "review_reason": "Not recognized: Hm",
+      "recognition_notes": "Written / recognized: Édesszájú / szájú.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 165,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Mi? Édes szájú.",
+        "score": 0.909,
+        "previous_start": 34.46,
+        "previous_end": 35.52
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan, szerinted ez a legfontosabb tulajdonságom?",
+      "start_seconds": 35.87,
+      "end_seconds": 39.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mondtam én, hogy ez egy csapda! A harmadik szavam a “veszélyes”...",
+      "start_seconds": 39.19,
+      "end_seconds": 43.29,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: a | Written / recognized: szavam / szavama",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "closing_question",
+      "text": "Melyik három szóval jellemeznéd magad?",
+      "start_seconds": 44.28,
+      "end_seconds": 46.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    }
+  ]
+}

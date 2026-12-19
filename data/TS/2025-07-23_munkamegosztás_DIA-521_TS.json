@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-521",
+  "title": "munkamegosztás",
+  "audio_filename": "2025-07-23_munkamegosztás_DIA-521.mp3",
+  "source_page_url": "https://app.notion.com/p/munkamegoszt-s-2378e65dfc5880459d32fde14bad9457",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tele van a szennyestartó, be kéne rakni egy mosást.",
+    "Hát, akkor rakj be egy mosást!",
+    "Nem tudod te berakni?",
+    "Mint látod, most dolgom van.",
+    "De sose tudom, hogy melyik mosószer kell a színes ruhákhoz, és melyik a feketéhez, és melyik a fehérhez, és melyik a bugyikhoz, és melyik a zoknikhoz, és…",
+    "Jaj istenem… Akkor berakom én a mosást. De te teregetsz!",
+    "Ah, úgy utálok teregetni…",
+    "Nem fogok mindent én csinálni. Tudod, munkamegosztás...",
+    "Jó, jó, megcsinálom a teregetést. De cserébe elmosogatsz?",
+    "Cserébe?? Én főztem, te mosogatsz. Tudod, …",
+    "Munkamegosztás, tudom, tudom. Ez a kedvenc szavad mostanában."
+  ],
+  "question_of_the_day": "Nálatok ki végzi a házimunkát?",
+  "audio_duration_seconds": 53.581,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_munkamegosztás_DIA-521.mp3",
+    "best_candidate": "2025-07-23_munkamegosztás_DIA-521.mp3",
+    "best_candidate_folder": "2025 - Classic",
+    "best_candidate_score": 0.462,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:44:41+00:00",
+    "source_sha256": "470d0e27b261fd8d43e4c8e7876d2c86633982cb71777c2d35ec7c3c0e8f952d",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "tartó,",
+        "start_seconds": 4.171,
+        "end_seconds": 4.836
+      },
+      {
+        "text": "még",
+        "start_seconds": 20.919,
+        "end_seconds": 21.1
+      },
+      {
+        "text": "még",
+        "start_seconds": 22.167,
+        "end_seconds": 22.368
+      },
+      {
+        "text": "munka",
+        "start_seconds": 33.066,
+        "end_seconds": 33.388
+      },
+      {
+        "text": "házi",
+        "start_seconds": 51.974,
+        "end_seconds": 52.257
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "munkamegosztás",
+      "start_seconds": 0.78,
+      "end_seconds": 1.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tele van a szennyestartó, be kéne rakni egy mosást.",
+      "start_seconds": 2.83,
+      "end_seconds": 6.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: szennyestartó / szennyes",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, akkor rakj be egy mosást!",
+      "start_seconds": 6.69,
+      "end_seconds": 8.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Hát / Hett!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 365
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudod te berakni?",
+      "start_seconds": 9.26,
+      "end_seconds": 10.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mint látod, most dolgom van.",
+      "start_seconds": 11.12,
+      "end_seconds": 12.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "De sose tudom, hogy melyik mosószer kell a színes ruhákhoz, és melyik a feketéhez, és melyik a fehérhez, és melyik a bugyikhoz, és melyik a zoknikhoz, és…",
+      "start_seconds": 13.53,
+      "end_seconds": 23.72,
+      "word_match_coverage": 0.926,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: melyik, melyik | Written / recognized: a / az; zoknikhoz / oknikhoz,",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 155
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj istenem… Akkor berakom én a mosást. De te teregetsz!",
+      "start_seconds": 23.76,
+      "end_seconds": 27.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ah, úgy utálok teregetni…",
+      "start_seconds": 28.02,
+      "end_seconds": 30.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem fogok mindent én csinálni. Tudod, munkamegosztás...",
+      "start_seconds": 30.51,
+      "end_seconds": 34.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: munkamegosztás / megosztás!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, megcsinálom a teregetést. De cserébe elmosogatsz?",
+      "start_seconds": 34.83,
+      "end_seconds": 39.55,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Jó | Written / recognized: jó / Nyomjó!; elmosogatsz / elmosogat?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Cserébe?? Én főztem, te mosogatsz. Tudod, …",
+      "start_seconds": 39.82,
+      "end_seconds": 43.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 258
+    },
+    {
+      "kind": "dialogue",
+      "text": "Munkamegosztás, tudom, tudom. Ez a kedvenc szavad mostanában.",
+      "start_seconds": 44.74,
+      "end_seconds": 49.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Munkamegosztás / Munkamegoztás,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok ki végzi a házimunkát?",
+      "start_seconds": 50.9,
+      "end_seconds": 52.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: házimunkát / munkát?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    }
+  ]
+}

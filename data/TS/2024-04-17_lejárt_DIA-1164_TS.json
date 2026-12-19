@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1164",
+  "title": "lejárt",
+  "audio_filename": "2024-04-17_lejárt_DIA-1164.mp3",
+  "source_page_url": "https://app.notion.com/p/lej-rt-7030378ab45546679e6f06c81b43d3c9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem mész ma a boltba?",
+    "Nem terveztem. Miért?",
+    "Tök üres a hűtő. De szó szerint. Nincs benne semmi.",
+    "Az nem lehet!",
+    "De tényleg. Jó, egy darab paradicsomot és egy liter tejet találtam. De az is lejárt.",
+    "Hm. Mikor járt le?",
+    "Tegnapelőtt.",
+    "Akkor annak még semmi baja.",
+    "Én meg nem iszom!",
+    "Majd én megiszom.",
+    "Jó, de akkor is kellene venni még valamit, nem? A lejárt tej és az egy darab paradicsom kevés lesz vacsorára.",
+    "Oké, menjünk el a Sparba.",
+    "Ne felejtsünk el ropit venni!",
+    "Minek?",
+    "Jól jöhet még neked a lejárt tej után."
+  ],
+  "question_of_the_day": "Szoktál lejárt ételeket enni?",
+  "audio_duration_seconds": 45.557,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-17_lejárt_DIA-1164.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:21:50+00:00",
+    "source_sha256": "2d59bf6733ab84db214ce7dfb37474022c49e3c99db6dec66b454b8dfbb14de0",
+    "audio_sha256": "8093af1ed6a328c2de40724d2123cedcdb2734fd9ff6fe4c1209fa9e6d28d279",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 0.933
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "előtt.",
+        "start_seconds": 19.015,
+        "end_seconds": 19.22
+      },
+      {
+        "text": "nem?",
+        "start_seconds": 27.619,
+        "end_seconds": 27.7
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 38.342,
+        "end_seconds": 38.805
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lejárt",
+      "start_seconds": 0.65,
+      "end_seconds": 1.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem mész ma a boltba?",
+      "start_seconds": 1.92,
+      "end_seconds": 3.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 313
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem terveztem. Miért?",
+      "start_seconds": 4.05,
+      "end_seconds": 5.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tök üres a hűtő. De szó szerint. Nincs benne semmi.",
+      "start_seconds": 6.18,
+      "end_seconds": 9.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 243
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nem lehet!",
+      "start_seconds": 9.4,
+      "end_seconds": 10.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "De tényleg. Jó, egy darab paradicsomot és egy liter tejet találtam. De az is lejárt.",
+      "start_seconds": 10.54,
+      "end_seconds": 16.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Mikor járt le?",
+      "start_seconds": 16.67,
+      "end_seconds": 18.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Hm / Hmm...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tegnapelőtt.",
+      "start_seconds": 18.52,
+      "end_seconds": 19.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Tegnapelőtt / Tegnap",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor annak még semmi baja.",
+      "start_seconds": 19.65,
+      "end_seconds": 21.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én meg nem iszom!",
+      "start_seconds": 21.6,
+      "end_seconds": 22.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Majd én megiszom.",
+      "start_seconds": 23.16,
+      "end_seconds": 24.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, de akkor is kellene venni még valamit, nem? A lejárt tej és az egy darab paradicsom kevés lesz vacsorára.",
+      "start_seconds": 25.3,
+      "end_seconds": 32.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, menjünk el a Sparba.",
+      "start_seconds": 32.69,
+      "end_seconds": 34.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Sparba / spárba.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne felejtsünk el ropit venni!",
+      "start_seconds": 35.34,
+      "end_seconds": 36.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minek?",
+      "start_seconds": 37.23,
+      "end_seconds": 37.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól jöhet még neked a lejárt tej után.",
+      "start_seconds": 38.94,
+      "end_seconds": 41.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: Jól / jó",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál lejárt ételeket enni?",
+      "start_seconds": 42.42,
+      "end_seconds": 44.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    }
+  ]
+}

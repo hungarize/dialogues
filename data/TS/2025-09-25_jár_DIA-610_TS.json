@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-610",
+  "title": "jár",
+  "audio_filename": "2025-09-25_jár_DIA-610.mp3",
+  "source_page_url": "https://app.notion.com/p/j-r-2788e65dfc5880ea9357eb2541b3ada4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a nagy ronda épület?",
+    "Ez a kedvenc színházam.",
+    "Jaj, ne haragudj.",
+    "Semmi baj, tényleg egy picit csúnya már.",
+    "Nem is tudtam, hogy jársz színházba.",
+    "A párommal imádjuk a színházat és minden hónapban jövünk.",
+    "Mióta jártok?",
+    "Már 10 éve.",
+    "10 éve? Azta!",
+    "Te jársz valahova?",
+    "Csak moziba, de ritkán van jó film.",
+    "Jövő héten is színházba megyünk, nincs kedved jönni?",
+    "De, szívesen! Köszi!"
+  ],
+  "question_of_the_day": "Gyakran jársz színházba?",
+  "audio_duration_seconds": 36.98,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_jár_DIA-610.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:27:04+00:00",
+    "source_sha256": "7d936ad2fd856326c1de0274f40da9a02f9aabe5dd984fe46bc61d2f7d9b9843",
+    "audio_sha256": "67e2a1fb2f55c9bf614dd6fddc5785cbfbd7cde4500b6f9d68d741b2fdfbaa9d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 12.143,
+        "end_seconds": 12.244
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 18.443,
+        "end_seconds": 18.625
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "jár",
+      "start_seconds": 0.74,
+      "end_seconds": 1.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a nagy ronda épület?",
+      "start_seconds": 2.26,
+      "end_seconds": 4.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez a kedvenc színházam.",
+      "start_seconds": 4.89,
+      "end_seconds": 6.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne haragudj.",
+      "start_seconds": 7.14,
+      "end_seconds": 8.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Jaj / Aj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi baj, tényleg egy picit csúnya már.",
+      "start_seconds": 8.75,
+      "end_seconds": 11.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudtam, hogy jársz színházba.",
+      "start_seconds": 12.11,
+      "end_seconds": 14.1,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Nem | Written / recognized: is / és",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "A párommal imádjuk a színházat és minden hónapban jövünk.",
+      "start_seconds": 14.39,
+      "end_seconds": 18.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mióta jártok?",
+      "start_seconds": 19.04,
+      "end_seconds": 19.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 306
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már 10 éve.",
+      "start_seconds": 20.11,
+      "end_seconds": 21.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 10 / tíz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "10 éve? Azta!",
+      "start_seconds": 21.63,
+      "end_seconds": 23.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: 10 / Tíz; Azta / Aztal!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jársz valahova?",
+      "start_seconds": 23.7,
+      "end_seconds": 24.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak moziba, de ritkán van jó film.",
+      "start_seconds": 25.3,
+      "end_seconds": 27.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jövő héten is színházba megyünk, nincs kedved jönni?",
+      "start_seconds": 27.91,
+      "end_seconds": 31.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, szívesen! Köszi!",
+      "start_seconds": 31.81,
+      "end_seconds": 33.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran jársz színházba?",
+      "start_seconds": 34.58,
+      "end_seconds": 36.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

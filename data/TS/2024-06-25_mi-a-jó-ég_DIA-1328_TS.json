@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1328",
+  "title": "Mi a jó ég?",
+  "audio_filename": "2024-06-25_mi-a-jó-ég_DIA-1328.mp3",
+  "source_page_url": "https://app.notion.com/p/mi-a-j-g-bc05ba8b5b6241f39a4a521f69faae8d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te próbáltad már valaha a teqballt?",
+    "A mit?",
+    "Teqballt.",
+    "Mi a jó ég az a teqball?",
+    "A foci és a pingpong kombinációja.",
+    "… Most éppen próbálom elképzelni, hogyan lehet a focit a pingponggal kombinálni. … Próbálom… Próbálom… Nem megy.",
+    "Hát… Van egy asztal, mint a pingpongban.",
+    "Igen…",
+    "De a lábaddal kell rúgni a labdát.",
+    "A pingponglabdát?",
+    "Nem, nem, egy focilabdát.",
+    "Aha. Az elég nehéz lehet.",
+    "Igen. De szeretném kipróbálni. Van egy teqball asztal a parkban. Kipróbáljuk?",
+    "Én és a foci? Megőrültél? Keressünk inkább egy pingpongasztalt és pingpongozzunk!"
+  ],
+  "question_of_the_day": "Te milyen sportot szeretnél kipróbálni?",
+  "audio_duration_seconds": 56.881,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-25_mi-a-jó-ég_DIA-1328.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:10:49+00:00",
+    "source_sha256": "bfdac2027ab4676c2d3f0afb656969b01210a60a50e57546ebffe170bdeb0662",
+    "audio_sha256": "10c9a76cee976bbc2920fb083f06b94468df41a852ce5d4f69859f04ae53f106",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": false,
+      "turn_agreement": 0.786
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.981,
+    "unmatched_recognized_words": [
+      {
+        "text": "tagbolt?",
+        "start_seconds": 9.716,
+        "end_seconds": 10.14
+      },
+      {
+        "text": "labdát?",
+        "start_seconds": 34.595,
+        "end_seconds": 34.94
+      },
+      {
+        "text": "foci",
+        "start_seconds": 36.012,
+        "end_seconds": 36.255
+      },
+      {
+        "text": "tagból",
+        "start_seconds": 43.452,
+        "end_seconds": 43.834
+      },
+      {
+        "text": "asztalt",
+        "start_seconds": 51.016,
+        "end_seconds": 51.377
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Mi a jó ég?",
+      "start_seconds": 0.69,
+      "end_seconds": 1.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te próbáltad már valaha a teqballt?",
+      "start_seconds": 2.78,
+      "end_seconds": 4.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: teqballt / tagbolt?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "A mit?",
+      "start_seconds": 5.35,
+      "end_seconds": 5.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Teqballt.",
+      "start_seconds": 6.43,
+      "end_seconds": 7.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Teqballt / Tagbolt.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a jó ég az a teqball?",
+      "start_seconds": 7.88,
+      "end_seconds": 10.38,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: teqball",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "A foci és a pingpong kombinációja.",
+      "start_seconds": 10.78,
+      "end_seconds": 13.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "… Most éppen próbálom elképzelni, hogyan lehet a focit a pingponggal kombinálni. … Próbálom… Próbálom… Nem megy.",
+      "start_seconds": 16.43,
+      "end_seconds": 25.91,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: a",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Van egy asztal, mint a pingpongban.",
+      "start_seconds": 26.54,
+      "end_seconds": 29.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen…",
+      "start_seconds": 29.4,
+      "end_seconds": 29.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 158
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a lábaddal kell rúgni a labdát.",
+      "start_seconds": 31.1,
+      "end_seconds": 33.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "A pingponglabdát?",
+      "start_seconds": 33.83,
+      "end_seconds": 34.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: pingponglabdát / pingpong",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem, egy focilabdát.",
+      "start_seconds": 35.2,
+      "end_seconds": 36.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: focilabdát / labdát.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Az elég nehéz lehet.",
+      "start_seconds": 37.5,
+      "end_seconds": 40.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. De szeretném kipróbálni. Van egy teqball asztal a parkban. Kipróbáljuk?",
+      "start_seconds": 40.69,
+      "end_seconds": 45.56,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: teqball",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én és a foci? Megőrültél? Keressünk inkább egy pingpongasztalt és pingpongozzunk!",
+      "start_seconds": 45.98,
+      "end_seconds": 52.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: pingpongasztalt / pingpong",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen sportot szeretnél kipróbálni?",
+      "start_seconds": 53.96,
+      "end_seconds": 56.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 158
+    }
+  ]
+}

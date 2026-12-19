@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-753",
+  "title": "napszemüveg",
+  "audio_filename": "2026-01-29_napszemüveg_DIA-753.mp3",
+  "source_page_url": "https://app.notion.com/p/napszem-veg-2f68e65dfc58807d8874cecd02ed0ef2",
+  "language": "hu",
+  "dialogue_lines": [
+    "A fenébe is, Helga! Kész vagy már?",
+    "Azt hiszem igen.",
+    "Jézusom, így biztos elkésünk.",
+    "Kész vagyok. … Jaj nem. Hol van a napszemüvegem?",
+    "Esik az eső. Miért kell napszemüveg?",
+    "Mert lehet, hogy délután sütni fog a nap.",
+    "Helga! Komolyan?",
+    "Valahol itt van … áh, megvan!",
+    "Heuréka.",
+    "Huh. Na, most már mehetünk.",
+    "Hála a jó istennek!"
+  ],
+  "question_of_the_day": "Te hordasz napszemüveget?",
+  "audio_duration_seconds": 34.499,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_napszemüveg_DIA-753.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:45:59+00:00",
+    "source_sha256": "89c8d5f37c1ba17f13bffcac02b65d8b319695fda46cbf246e88eb8c13804db4",
+    "audio_sha256": "997f5285fabab4bd9d44b59c3cfa6c91f6285d6beb7f430d6960ae8bd9f50ee9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Áh,",
+        "start_seconds": 20.229,
+        "end_seconds": 20.391
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "napszemüveg",
+      "start_seconds": 0.51,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "A fenébe is, Helga! Kész vagy már?",
+      "start_seconds": 2.0,
+      "end_seconds": 4.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt hiszem igen.",
+      "start_seconds": 5.21,
+      "end_seconds": 6.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 267
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, így biztos elkésünk.",
+      "start_seconds": 6.41,
+      "end_seconds": 9.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kész vagyok. … Jaj nem. Hol van a napszemüvegem?",
+      "start_seconds": 9.66,
+      "end_seconds": 13.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Esik az eső. Miért kell napszemüveg?",
+      "start_seconds": 13.82,
+      "end_seconds": 16.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert lehet, hogy délután sütni fog a nap.",
+      "start_seconds": 16.68,
+      "end_seconds": 19.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Helga! Komolyan?",
+      "start_seconds": 20.45,
+      "end_seconds": 21.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valahol itt van … áh, megvan!",
+      "start_seconds": 21.89,
+      "end_seconds": 24.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Heuréka.",
+      "start_seconds": 24.93,
+      "end_seconds": 26.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh. Na, most már mehetünk.",
+      "start_seconds": 26.34,
+      "end_seconds": 28.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hála a jó istennek!",
+      "start_seconds": 28.76,
+      "end_seconds": 30.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hordasz napszemüveget?",
+      "start_seconds": 32.26,
+      "end_seconds": 33.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hordasz / holdasz; napszemüveget / napszeműveget?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 218
+    }
+  ]
+}

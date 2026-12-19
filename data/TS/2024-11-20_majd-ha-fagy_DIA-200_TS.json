@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-200",
+  "title": "Majd ha fagy.",
+  "audio_filename": "2024-11-20_majd-ha-fagy_DIA-200.mp3",
+  "source_page_url": "https://app.notion.com/p/Majd-ha-fagy-13b8e65dfc5880dc89dad658febc868b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Beszéltél már a könyvelővel?",
+    "Még nem. Majd beszélek vele.",
+    "Jó, de mikor?",
+    "Majd.",
+    "Mit jelent, hogy majd?",
+    "Egyszer. Valamikor. Ha lesz időm. És kedvem.",
+    "Ismerlek. Kedved soha nem lesz. És valószínűleg időd sem, mert csak arra találsz időt, amihez van kedved.",
+    "Jaj, ne nyaggass már állandóan! Váltsunk témát!",
+    "Ugye tudod, hogy addig foglak nyaggatni, amíg nem írsz neki?",
+    "Majd csak feladod valamikor…",
+    "Majd ha fagy."
+  ],
+  "question_of_the_day": "Neked van könyvelőd? Szeretsz a pénzügyekkel foglalkozni?",
+  "audio_duration_seconds": 38.722,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-11-20_majd-ha-fagy_DIA-200.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:54:55+00:00",
+    "source_sha256": "ff5f5054aacd321d7c8052a9f5995e4b67077a75e989746349eed31f8d18ab31",
+    "audio_sha256": "30d3237a9ac77020f0d02555de46cd34ad064b9b5390ae5f6bf94cd69f92c320",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Az",
+        "start_seconds": 9.507,
+        "end_seconds": 9.628
+      },
+      {
+        "text": "Ki?",
+        "start_seconds": 28.9,
+        "end_seconds": 28.98
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Majd ha fagy.",
+      "start_seconds": 0.58,
+      "end_seconds": 1.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 285
+    },
+    {
+      "kind": "dialogue",
+      "text": "Beszéltél már a könyvelővel?",
+      "start_seconds": 2.05,
+      "end_seconds": 3.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem. Majd beszélek vele.",
+      "start_seconds": 4.27,
+      "end_seconds": 6.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, de mikor?",
+      "start_seconds": 6.5,
+      "end_seconds": 7.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Majd.",
+      "start_seconds": 8.13,
+      "end_seconds": 8.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit jelent, hogy majd?",
+      "start_seconds": 9.44,
+      "end_seconds": 10.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyszer. Valamikor. Ha lesz időm. És kedvem.",
+      "start_seconds": 11.26,
+      "end_seconds": 14.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ismerlek. Kedved soha nem lesz. És valószínűleg időd sem, mert csak arra találsz időt, amihez van kedved.",
+      "start_seconds": 15.39,
+      "end_seconds": 21.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: időd / időt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne nyaggass már állandóan! Váltsunk témát!",
+      "start_seconds": 22.3,
+      "end_seconds": 25.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: nyaggass / nyaggasd",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye tudod, hogy addig foglak nyaggatni, amíg nem írsz neki?",
+      "start_seconds": 25.77,
+      "end_seconds": 29.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Majd csak feladod valamikor…",
+      "start_seconds": 30.04,
+      "end_seconds": 31.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Majd ha fagy.",
+      "start_seconds": 32.12,
+      "end_seconds": 33.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van könyvelőd? Szeretsz a pénzügyekkel foglalkozni?",
+      "start_seconds": 34.33,
+      "end_seconds": 37.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 234
+    }
+  ]
+}

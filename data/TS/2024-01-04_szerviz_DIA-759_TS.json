@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-759",
+  "title": "szerviz",
+  "audio_filename": "2024-01-04_szerviz_DIA-759.mp3",
+  "source_page_url": "https://app.notion.com/p/szerviz-2f6b661f1b0645848008c74631825281",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szilvi, de jó, hogy itt vagy!",
+    "Igen, én is nagyon örülök.",
+    "Autóval vagy?",
+    "Nem. Képzeld, szervizben van az autóm. Most busszal, villamossal járok mindenhova. És néha biciklivel.",
+    "Szuper!",
+    "Szuper? Ez miért szuper?",
+    "Mert ha nem autóval vagy, akkor iszunk!",
+    "Haha, jó ötlet! És mit iszunk?",
+    "Mit szeretnél? Sört? Bort? Pálinkát?",
+    "Pálinkát! És utána bort.",
+    "Rendben."
+  ],
+  "question_of_the_day": "Te gyakran jársz autóval a városban?",
+  "audio_duration_seconds": 34.416,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-04_szerviz_DIA-759.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:30:00+00:00",
+    "source_sha256": "98df1c6d2ee313b1a9c6dddb5fed1039fa2af245ccdfaabb489e325a93d3767c",
+    "audio_sha256": "f20c9a62a09f4cbfbba4be0b46c10e3339b54343fb8d8d6d15bcc3dc75bccfd9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Az",
+        "start_seconds": 21.302,
+        "end_seconds": 21.826
+      },
+      {
+        "text": "Ú,",
+        "start_seconds": 28.091,
+        "end_seconds": 28.252
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szerviz",
+      "start_seconds": 0.22,
+      "end_seconds": 0.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szerviz / Szerbiz.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szilvi, de jó, hogy itt vagy!",
+      "start_seconds": 1.48,
+      "end_seconds": 3.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, én is nagyon örülök.",
+      "start_seconds": 3.37,
+      "end_seconds": 5.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Autóval vagy?",
+      "start_seconds": 5.31,
+      "end_seconds": 6.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Képzeld, szervizben van az autóm. Most busszal, villamossal járok mindenhova. És néha biciklivel.",
+      "start_seconds": 6.79,
+      "end_seconds": 14.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: busszal / pusszal,",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper!",
+      "start_seconds": 14.22,
+      "end_seconds": 15.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper? Ez miért szuper?",
+      "start_seconds": 15.62,
+      "end_seconds": 17.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert ha nem autóval vagy, akkor iszunk!",
+      "start_seconds": 17.91,
+      "end_seconds": 21.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haha, jó ötlet! És mit iszunk?",
+      "start_seconds": 21.64,
+      "end_seconds": 23.71,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Haha",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szeretnél? Sört? Bort? Pálinkát?",
+      "start_seconds": 23.91,
+      "end_seconds": 26.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pálinkát! És utána bort.",
+      "start_seconds": 27.1,
+      "end_seconds": 29.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben.",
+      "start_seconds": 29.54,
+      "end_seconds": 30.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran jársz autóval a városban?",
+      "start_seconds": 31.39,
+      "end_seconds": 33.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 216
+    }
+  ]
+}

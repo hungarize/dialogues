@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-171",
+  "title": "Hányadik?",
+  "audio_filename": "2024-11-07_hányadik_DIA-171.mp3",
+  "source_page_url": "https://app.notion.com/p/h-nyadik-12f8e65dfc5880118349c82c44a731ba",
+  "language": "hu",
+  "dialogue_lines": [
+    "Holnap megyek megnézni egy lakást.",
+    "Hányadik kerületben van?",
+    "A tizenkilencedikben.",
+    "Az jó, az közel van a munkahelyedhez.",
+    "Igen, és elég jó a közlekedés is.",
+    "Szuper. És hányadik emeleten van a lakás?",
+    "A hatodikon.",
+    "Huh. Ugye lift van?",
+    "Persze, van.",
+    "Az jó. A harmadik emeletre még szívesen felsétálok, de a hatodikra…"
+  ],
+  "question_of_the_day": "Te hányadik kerületben laksz? Hányadik emeleten?",
+  "audio_duration_seconds": 30.145,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-11-07_hányadik_DIA-171.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:47:16+00:00",
+    "source_sha256": "8a2377e88af53da5251f4e59a52b49d520212fda294d2920382f2015dfce95f6",
+    "audio_sha256": "d104981156a2e733d5a2d5fbcaa05c9f7458a86f2ff3e2b96c11a681990b346c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 133,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 30.0,
+        "end_seconds": 30.024
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Hányadik?",
+      "start_seconds": 0.28,
+      "end_seconds": 0.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Holnap megyek megnézni egy lakást.",
+      "start_seconds": 1.88,
+      "end_seconds": 3.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hányadik kerületben van?",
+      "start_seconds": 4.19,
+      "end_seconds": 5.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "A tizenkilencedikben.",
+      "start_seconds": 5.88,
+      "end_seconds": 7.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az jó, az közel van a munkahelyedhez.",
+      "start_seconds": 7.66,
+      "end_seconds": 9.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, és elég jó a közlekedés is.",
+      "start_seconds": 10.33,
+      "end_seconds": 12.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper. És hányadik emeleten van a lakás?",
+      "start_seconds": 12.71,
+      "end_seconds": 15.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "A hatodikon.",
+      "start_seconds": 15.82,
+      "end_seconds": 16.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh. Ugye lift van?",
+      "start_seconds": 17.1,
+      "end_seconds": 18.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, van.",
+      "start_seconds": 18.76,
+      "end_seconds": 19.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az jó. A harmadik emeletre még szívesen felsétálok, de a hatodikra…",
+      "start_seconds": 20.28,
+      "end_seconds": 25.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hányadik kerületben laksz? Hányadik emeleten?",
+      "start_seconds": 26.32,
+      "end_seconds": 29.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    }
+  ]
+}

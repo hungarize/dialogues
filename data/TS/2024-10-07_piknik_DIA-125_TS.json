@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-125",
+  "title": "piknik",
+  "audio_filename": "2024-10-07_piknik_DIA-125.mp3",
+  "source_page_url": "https://app.notion.com/p/piknik-1178e65dfc58804ba332ff485b84e3b9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi a terved szombatra?",
+    "Még nincs tervem. Miért?",
+    "Piknik a Margitszigeten?",
+    "Piknik??",
+    "Igen.",
+    "Jól hangzik. Szeretek piknikezni. Kivel megyünk?",
+    "Egy pár kollégámmal.",
+    "Ismerek valakit?",
+    "Igen, szerintem Gergőt ismered.",
+    "Ó, ő jófej. Szuper!"
+  ],
+  "question_of_the_day": "Szeretsz piknikezni?",
+  "audio_duration_seconds": 25.178,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-07_piknik_DIA-125.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:20:06+00:00",
+    "source_sha256": "2e6322f4eb07d339e115fbf135f853670ed4d00a0056b178e746e0df92b64494",
+    "audio_sha256": "a3ba59ec48883205957734498b4e4f24fd92c77fd02bcceec3ab1c502aaba94c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.8
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Margit",
+        "start_seconds": 6.272,
+        "end_seconds": 6.657
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "piknik",
+      "start_seconds": 0.24,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a terved szombatra?",
+      "start_seconds": 1.59,
+      "end_seconds": 3.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nincs tervem. Miért?",
+      "start_seconds": 3.67,
+      "end_seconds": 5.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Piknik a Margitszigeten?",
+      "start_seconds": 5.77,
+      "end_seconds": 7.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Margitszigeten / szigeten.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Piknik??",
+      "start_seconds": 7.55,
+      "end_seconds": 8.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 8.54,
+      "end_seconds": 9.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 272
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól hangzik. Szeretek piknikezni. Kivel megyünk?",
+      "start_seconds": 9.56,
+      "end_seconds": 13.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy pár kollégámmal.",
+      "start_seconds": 13.56,
+      "end_seconds": 15.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ismerek valakit?",
+      "start_seconds": 16.19,
+      "end_seconds": 17.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 280
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, szerintem Gergőt ismered.",
+      "start_seconds": 17.7,
+      "end_seconds": 19.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 243
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, ő jófej. Szuper!",
+      "start_seconds": 20.34,
+      "end_seconds": 21.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: ő / jó; jófej / fej.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szeretsz piknikezni?",
+      "start_seconds": 22.77,
+      "end_seconds": 24.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

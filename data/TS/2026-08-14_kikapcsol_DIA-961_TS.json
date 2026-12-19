@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-961",
+  "title": "kikapcsol",
+  "audio_filename": "2026-08-14_kikapcsol_DIA-961.mp3",
+  "source_page_url": "https://app.notion.com/p/kikapcsol-3ac8e65dfc588007b0dec3ed41fc95c6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Úristen! Te Gyűrűk urát nézel?!",
+    "Igen.",
+    "Imádom a Gyűrűk urát! Nézem veled.",
+    "De én most akarom kikapcsolni.",
+    "Kikapcsolni?! A Gyűrűk urát?!",
+    "Igen.",
+    "Miért? Nem tetszik?",
+    "Nem igazán. A könyv sokkal jobb.",
+    "Szerintem a könyv tök unalmas.",
+    "Unalmas?? Ne már! Az az egyik kedvenc könyvem.",
+    "Szerintem a film jobb. Bocsi.",
+    "Pff… Akkor nézed egyedül?",
+    "Aha, persze! Csinálsz légyszi popcornt?"
+  ],
+  "question_of_the_day": "Szereted a Gyűrűk urát? A könyvet vagy a filmet?",
+  "audio_duration_seconds": 41.228,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-08-14_kikapcsol_DIA-961.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:32:16+00:00",
+    "source_sha256": "45b4435587e04cc566165ef6ba13b3d84203621fe474eaee4b7d28c4e8bc9ff3",
+    "audio_sha256": "1622c9d0c2318b31243bf282e48429c1bb478052bd0acd801a8f823ec2db1884",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 184,
+      "alternating_turns": true,
+      "turn_agreement": 0.846
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.983,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ki",
+        "start_seconds": 0.49,
+        "end_seconds": 0.592
+      },
+      {
+        "text": "ki",
+        "start_seconds": 10.895,
+        "end_seconds": 10.995
+      },
+      {
+        "text": "Ki",
+        "start_seconds": 12.303,
+        "end_seconds": 12.464
+      },
+      {
+        "text": "Puh,",
+        "start_seconds": 29.642,
+        "end_seconds": 29.965
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kikapcsol",
+      "start_seconds": 0.46,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kikapcsol / kapcsol?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úristen! Te Gyűrűk urát nézel?!",
+      "start_seconds": 2.27,
+      "end_seconds": 4.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Gyűrűk / gyűrű; urát / kurát",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 5.7,
+      "end_seconds": 6.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádom a Gyűrűk urát! Nézem veled.",
+      "start_seconds": 6.25,
+      "end_seconds": 9.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Gyűrűk / gyűrű; urát / kurát!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "De én most akarom kikapcsolni.",
+      "start_seconds": 9.4,
+      "end_seconds": 11.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: kikapcsolni / kapcsolni.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kikapcsolni?! A Gyűrűk urát?!",
+      "start_seconds": 12.27,
+      "end_seconds": 14.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Kikapcsolni / kapcsolni; Gyűrűk / gyűrű; urát / kurát?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 155
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 15.32,
+      "end_seconds": 15.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Nem tetszik?",
+      "start_seconds": 16.22,
+      "end_seconds": 18.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem igazán. A könyv sokkal jobb.",
+      "start_seconds": 18.93,
+      "end_seconds": 21.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem a könyv tök unalmas.",
+      "start_seconds": 21.24,
+      "end_seconds": 23.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Unalmas?? Ne már! Az az egyik kedvenc könyvem.",
+      "start_seconds": 23.45,
+      "end_seconds": 26.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem a film jobb. Bocsi.",
+      "start_seconds": 27.42,
+      "end_seconds": 29.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff… Akkor nézed egyedül?",
+      "start_seconds": 30.6,
+      "end_seconds": 31.86,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 11,
+      "review_reason": "Not recognized: Pff",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 237,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "pff, akkor nézed egyedül.",
+        "score": 1.0,
+        "previous_start": 30.6,
+        "previous_end": 31.86
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, persze! Csinálsz légyszi popcornt?",
+      "start_seconds": 32.02,
+      "end_seconds": 35.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: légyszi / lesz-e",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szereted a Gyűrűk urát? A könyvet vagy a filmet?",
+      "start_seconds": 37.16,
+      "end_seconds": 40.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Gyűrűk / gyűrű; urát / kurát?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 272
+    }
+  ]
+}

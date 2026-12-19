@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-240",
+  "title": "rosszkor",
+  "audio_filename": "2024-12-19_rosszkor_DIA-240.mp3",
+  "source_page_url": "https://app.notion.com/p/rosszkor-1608e65dfc5880038c20d4baada11b00",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Lilla! Máté vagyok.",
+    "Szia, Máté, mi újság?",
+    "Nem hívlak rosszkor?",
+    "Hát… Most éppen nem vagyok otthon. Miért? Mi van?",
+    "Hol vagy? Nagyon nagy a zaj.",
+    "Éppen a metrón ülök. Fodrászhoz megyek.",
+    "Már megint? Nem a múlt héten voltál?",
+    "De igen, de nem tetszik a hajam.",
+    "Nagyon rosszul hallak. Akkor majd később visszahívlak, jó?",
+    "Rendben. Szia!",
+    "Szia!"
+  ],
+  "question_of_the_day": "Te kit hívsz gyakran?",
+  "audio_duration_seconds": 32.383,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-19_rosszkor_DIA-240.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:08:44+00:00",
+    "source_sha256": "5d43f175b176eddc3685b910b75cc99502deadacd92532f732a02d0c54718342",
+    "audio_sha256": "0021f0ec80d62f0832f3760e1beee533cb5b7f619079ff940ad7fb4e5f44ba7b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 164,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.923,
+    "unmatched_recognized_words": [
+      {
+        "text": "Roszkor",
+        "start_seconds": 1.072,
+        "end_seconds": 1.36
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rosszkor",
+      "start_seconds": 0.0,
+      "end_seconds": 1.57,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Szia!",
+        "score": 0.286,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Lilla! Máté vagyok.",
+      "start_seconds": 3.23,
+      "end_seconds": 4.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Máté, mi újság?",
+      "start_seconds": 5.34,
+      "end_seconds": 6.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem hívlak rosszkor?",
+      "start_seconds": 7.06,
+      "end_seconds": 8.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: rosszkor / Roszkor?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Most éppen nem vagyok otthon. Miért? Mi van?",
+      "start_seconds": 8.66,
+      "end_seconds": 12.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol vagy? Nagyon nagy a zaj.",
+      "start_seconds": 13.14,
+      "end_seconds": 14.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Éppen a metrón ülök. Fodrászhoz megyek.",
+      "start_seconds": 15.29,
+      "end_seconds": 17.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már megint? Nem a múlt héten voltál?",
+      "start_seconds": 17.89,
+      "end_seconds": 21.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "De igen, de nem tetszik a hajam.",
+      "start_seconds": 21.27,
+      "end_seconds": 23.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon rosszul hallak. Akkor majd később visszahívlak, jó?",
+      "start_seconds": 23.47,
+      "end_seconds": 27.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Szia!",
+      "start_seconds": 27.78,
+      "end_seconds": 28.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 257
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia!",
+      "start_seconds": 29.08,
+      "end_seconds": 29.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te kit hívsz gyakran?",
+      "start_seconds": 30.63,
+      "end_seconds": 31.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    }
+  ]
+}

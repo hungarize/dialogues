@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-166",
+  "title": "lekakil",
+  "audio_filename": "2024-10-31_lekakil_DIA-166.mp3",
+  "source_page_url": "https://app.notion.com/p/lekakil-1298e65dfc5880629ebbefc910d9e3bf",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na mizu? Nagyon magad alatt voltál tegnap.",
+    "A tegnapról inkább ne is beszéljünk. Szörnyű nap volt és hazafelé még egy madár is leszart.",
+    "Fuujjj. Az nagyon undi.",
+    "Tudom. Még most is kiráz a hideg a gondolattól.",
+    "Azt elhiszem. Szegény. De tudod mit mondanak: ha lekakál egy madár, akkor sok pénz áll a házhoz.",
+    "Te még mindig hiszel az ilyen hülye babonákban?",
+    "Miért?",
+    "36 éves vagy, az istenért.",
+    "Attól még lehet igaz.",
+    "Miért, te nyertél a lottón, miután lekakilt egy madár?",
+    "Még nem történt velem ilyen, de ki tudja. Pozitívan kell hozzáállni.",
+    "Bennem a tegnap után nem maradt túl sok pozitivitás."
+  ],
+  "question_of_the_day": "Téged kakilt már le madár vagy más állat? Szerencséd lett utána?",
+  "audio_duration_seconds": 51.77,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-31_lekakil_DIA-166.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:38:49+00:00",
+    "source_sha256": "61eb95562f6b0527f74e53f451454926f4c34ce02d8bb3539cbaeb0a910fc4cd",
+    "audio_sha256": "b293e8bb6ea384fb8901516ce46136993a659a57b6172d6d708133c9e7229dd6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "Lek",
+        "start_seconds": 0.551,
+        "end_seconds": 0.714
+      },
+      {
+        "text": "a",
+        "start_seconds": 0.755,
+        "end_seconds": 0.816
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lekakil",
+      "start_seconds": 0.9,
+      "end_seconds": 1.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: lekakil / kil."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na mizu? Nagyon magad alatt voltál tegnap.",
+      "start_seconds": 2.35,
+      "end_seconds": 5.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "A tegnapról inkább ne is beszéljünk. Szörnyű nap volt és hazafelé még egy madár is leszart.",
+      "start_seconds": 5.77,
+      "end_seconds": 12.0,
+      "word_match_coverage": 0.938,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: A",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fuujjj. Az nagyon undi.",
+      "start_seconds": 12.18,
+      "end_seconds": 14.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Fuujjj / Fúj,; undi / útdi.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. Még most is kiráz a hideg a gondolattól.",
+      "start_seconds": 14.49,
+      "end_seconds": 17.88,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: a | Written / recognized: kiráz / kiráza; hideg / hileg",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt elhiszem. Szegény. De tudod mit mondanak: ha lekakál egy madár, akkor sok pénz áll a házhoz.",
+      "start_seconds": 17.98,
+      "end_seconds": 25.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te még mindig hiszel az ilyen hülye babonákban?",
+      "start_seconds": 25.84,
+      "end_seconds": 28.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 28.27,
+      "end_seconds": 28.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "36 éves vagy, az istenért.",
+      "start_seconds": 28.78,
+      "end_seconds": 31.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Attól még lehet igaz.",
+      "start_seconds": 31.54,
+      "end_seconds": 32.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, te nyertél a lottón, miután lekakilt egy madár?",
+      "start_seconds": 33.33,
+      "end_seconds": 36.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: lottón / lottól,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem történt velem ilyen, de ki tudja. Pozitívan kell hozzáállni.",
+      "start_seconds": 37.36,
+      "end_seconds": 41.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bennem a tegnap után nem maradt túl sok pozitivitás.",
+      "start_seconds": 42.56,
+      "end_seconds": 45.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged kakilt már le madár vagy más állat? Szerencséd lett utána?",
+      "start_seconds": 46.88,
+      "end_seconds": 51.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

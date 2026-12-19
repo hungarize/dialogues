@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-917",
+  "title": "értékes",
+  "audio_filename": "2026-06-17_értékes_DIA-917.mp3",
+  "source_page_url": "https://app.notion.com/p/rt-kes-36c8e65dfc58809ba4c4eca6c668595b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen szép a gyűrűd! Még nem is láttam rajtad!",
+    "A nagymamámtól örököltem.",
+    "Nagyon szép ez a fehér kő benne. Biztos nagyon értékes.",
+    "Nem drágakő, de ettől függetlenül tényleg értékes nekem, mert nagyon szerettem a nagymamámat.",
+    "Ó, ez nagyon kedves emlék akkor.",
+    "Igen.",
+    "Mikor hunyt el a nagyid?",
+    "Három héttel ezelőtt. Most hétvégén volt a temetése.",
+    "Ó, nem is tudtam! Részvétem.",
+    "Köszönöm."
+  ],
+  "question_of_the_day": "Neked van valami emléked a nagyszüleidtől?",
+  "audio_duration_seconds": 37.268,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-17_értékes_DIA-917.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:01:14+00:00",
+    "source_sha256": "3590a18f465d86e8e2da1e776299039354c5c57994b54a7b33031d853c4c3ca9",
+    "audio_sha256": "eaf3d8c0fb27a834b95d12932e44d9b6baee7502ff660e8c7ad14cab5c94af69",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Á,",
+        "start_seconds": 11.641,
+        "end_seconds": 11.901
+      },
+      {
+        "text": "kő,",
+        "start_seconds": 12.924,
+        "end_seconds": 13.125
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "értékes",
+      "start_seconds": 0.48,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 168
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen szép a gyűrűd! Még nem is láttam rajtad!",
+      "start_seconds": 1.99,
+      "end_seconds": 5.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "A nagymamámtól örököltem.",
+      "start_seconds": 5.48,
+      "end_seconds": 7.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szép ez a fehér kő benne. Biztos nagyon értékes.",
+      "start_seconds": 7.32,
+      "end_seconds": 11.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem drágakő, de ettől függetlenül tényleg értékes nekem, mert nagyon szerettem a nagymamámat.",
+      "start_seconds": 12.22,
+      "end_seconds": 18.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: drágakő / drága",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, ez nagyon kedves emlék akkor.",
+      "start_seconds": 18.71,
+      "end_seconds": 20.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 21.09,
+      "end_seconds": 21.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor hunyt el a nagyid?",
+      "start_seconds": 22.03,
+      "end_seconds": 23.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Három héttel ezelőtt. Most hétvégén volt a temetése.",
+      "start_seconds": 23.65,
+      "end_seconds": 27.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, nem is tudtam! Részvétem.",
+      "start_seconds": 27.5,
+      "end_seconds": 30.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Részvétem / Részvétel.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm.",
+      "start_seconds": 31.23,
+      "end_seconds": 31.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van valami emléked a nagyszüleidtől?",
+      "start_seconds": 33.15,
+      "end_seconds": 35.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nagyszüleidtől / nagyszüleiddől?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1136",
+  "title": "majom",
+  "audio_filename": "2024-04-05_majom_DIA-1136.mp3",
+  "source_page_url": "https://app.notion.com/p/majom-62e1a8ef61b543018b536e4538d3c40c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te már megint a Pokémonos játékkal játszol?",
+    "Muszáj kicsim, egy csomó új Pokémon van itt a közelben.",
+    "Annak a zöldnek mi a neve?",
+    "Az a káposztás majom.",
+    "Hogy mi?",
+    "Káposztás majom. Mert olyan, mint egy majom és van a kezében egy káposzta.",
+    "Nem hiszem el, hogy ez az igazi neve.",
+    "Persze, hogy nem. De ez viccesebb.",
+    "Káposztás majom. Ez rohadt jó! Mindegyiknek adsz valami vicces nevet?",
+    "Nem, csak neki. Ő a kedvencem."
+  ],
+  "question_of_the_day": "Te játszol valamilyen telefonos játékkal?",
+  "audio_duration_seconds": 38.186,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-05_majom_DIA-1136.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:14:19+00:00",
+    "source_sha256": "0e4b00cf848bf0f1fb1677907232f5a86057b410c29dc59474cfa55f2c78774d",
+    "audio_sha256": "ecf7f1de6d8b864d5b02dc016ca814f3d13c8ca75fc334ea9451448f63cfdeb0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 26.753,
+        "end_seconds": 26.895
+      },
+      {
+        "text": "jó.",
+        "start_seconds": 27.399,
+        "end_seconds": 27.46
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "majom",
+      "start_seconds": 0.51,
+      "end_seconds": 1.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te már megint a Pokémonos játékkal játszol?",
+      "start_seconds": 1.8,
+      "end_seconds": 4.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Muszáj kicsim, egy csomó új Pokémon van itt a közelben.",
+      "start_seconds": 4.58,
+      "end_seconds": 8.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Annak a zöldnek mi a neve?",
+      "start_seconds": 8.63,
+      "end_seconds": 9.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az a káposztás majom.",
+      "start_seconds": 10.27,
+      "end_seconds": 11.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mi?",
+      "start_seconds": 12.69,
+      "end_seconds": 13.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Káposztás majom. Mert olyan, mint egy majom és van a kezében egy káposzta.",
+      "start_seconds": 13.98,
+      "end_seconds": 19.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem hiszem el, hogy ez az igazi neve.",
+      "start_seconds": 19.93,
+      "end_seconds": 22.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, hogy nem. De ez viccesebb.",
+      "start_seconds": 22.54,
+      "end_seconds": 24.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Káposztás majom. Ez rohadt jó! Mindegyiknek adsz valami vicces nevet?",
+      "start_seconds": 25.13,
+      "end_seconds": 30.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, csak neki. Ő a kedvencem.",
+      "start_seconds": 30.74,
+      "end_seconds": 33.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te játszol valamilyen telefonos játékkal?",
+      "start_seconds": 34.44,
+      "end_seconds": 36.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 221
+    }
+  ]
+}

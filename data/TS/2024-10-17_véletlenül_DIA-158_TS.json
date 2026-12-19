@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-158",
+  "title": "véletlenül",
+  "audio_filename": "2024-10-17_véletlenül_DIA-158.mp3",
+  "source_page_url": "https://app.notion.com/p/v-letlen-l-1228e65dfc588000831bfa5a30dcdb31",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, milyen volt a találkozás a spanyol diákoddal?",
+    "Jó volt nagyon, de…",
+    "Mi de?",
+    "A vége egy kicsit ciki volt. Megcsókolt. De véletlenül.",
+    "Hogy lehet véletlenül megcsókolni valakit?",
+    "Jó, jó, nem csókolt meg, csak véletlenül a számra adott puszit. Úgy tűnik, a spanyolok a másik oldalra adnak először puszit…",
+    "Ha-ha, biztos, hogy véletlen volt?",
+    "Pff, igen, egész biztos.",
+    "Látod, ezért nem pusziszkodom én senkivel. Csak a baj van vele.",
+    "Igen, én is jobban szeretem az ölelést.",
+    "Ölelést? Áh, az még rosszabb. Max egy kézfogás. De a legjobb az integetés. És kész."
+  ],
+  "question_of_the_day": "A te országodban hogyan köszönnek egymásnak az emberek? Te hogyan szeretsz köszönni?",
+  "audio_duration_seconds": 53.53,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_véletlenül_DIA-158.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:33:53+00:00",
+    "source_sha256": "35474eb8086707772ffc742bd97bdb07549436b4cb1c64f19854835d5bdb3818",
+    "audio_sha256": "992df24dca9155d353d83c17fd43420c8c6c908a81ef1b26d63ac73d2a518abb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.955,
+    "unmatched_recognized_words": [
+      {
+        "text": "Volt?",
+        "start_seconds": 28.7,
+        "end_seconds": 28.876
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "véletlenül",
+      "start_seconds": 0.65,
+      "end_seconds": 1.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, milyen volt a találkozás a spanyol diákoddal?",
+      "start_seconds": 2.36,
+      "end_seconds": 5.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó volt nagyon, de…",
+      "start_seconds": 5.87,
+      "end_seconds": 7.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi de?",
+      "start_seconds": 7.78,
+      "end_seconds": 7.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "A vége egy kicsit ciki volt. Megcsókolt. De véletlenül.",
+      "start_seconds": 9.87,
+      "end_seconds": 14.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy lehet véletlenül megcsókolni valakit?",
+      "start_seconds": 14.56,
+      "end_seconds": 17.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, nem csókolt meg, csak véletlenül a számra adott puszit. Úgy tűnik, a spanyolok a másik oldalra adnak először puszit…",
+      "start_seconds": 18.09,
+      "end_seconds": 25.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha, biztos, hogy véletlen volt?",
+      "start_seconds": 27.2,
+      "end_seconds": 29.06,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Biztos, hogy véletlen volt.",
+        "score": 0.917,
+        "previous_start": 27.2,
+        "previous_end": 29.06,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff, igen, egész biztos.",
+      "start_seconds": 29.34,
+      "end_seconds": 31.24,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 266,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Igen, egész biztos.",
+        "score": 0.909,
+        "previous_start": 29.31,
+        "previous_end": 31.26,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Látod, ezért nem pusziszkodom én senkivel. Csak a baj van vele.",
+      "start_seconds": 31.9,
+      "end_seconds": 35.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, én is jobban szeretem az ölelést.",
+      "start_seconds": 35.8,
+      "end_seconds": 37.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ölelést? Áh, az még rosszabb. Max egy kézfogás. De a legjobb az integetés. És kész.",
+      "start_seconds": 38.21,
+      "end_seconds": 45.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Áh / Ah,; az / ez; kézfogás / készfogás.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te országodban hogyan köszönnek egymásnak az emberek? Te hogyan szeretsz köszönni?",
+      "start_seconds": 46.79,
+      "end_seconds": 51.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    }
+  ]
+}

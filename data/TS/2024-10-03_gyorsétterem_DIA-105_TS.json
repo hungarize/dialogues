@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-105",
+  "title": "gyorsétterem",
+  "audio_filename": "2024-10-03_gyorsétterem_DIA-105.mp3",
+  "source_page_url": "https://app.notion.com/p/gyors-tterem-10a8e65dfc5880b2b11ff432eb4604b6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Éhen halok. Nem eszünk valamit?",
+    "Én is elég éhes vagyok. Mit szeretnél enni?",
+    "Van egy Meki a közelben.",
+    "Jaj, ne! Nem szeretem a gyorséttermeket.",
+    "Ó, én sajnos imádom a sült krumplit a Mekiben.",
+    "Na jó, az tényleg elég finom. De inkább valami egészségeset szeretnék enni.",
+    "Hát, van saláta is…",
+    "Nagyon szeretnél sült krumplit enni?",
+    "Nagyon!",
+    "Ahh… Oké… Akkor ma gyorsétteremben ebédelünk.",
+    "Juppi!"
+  ],
+  "question_of_the_day": "Te szeretsz gyorsétteremben enni?",
+  "audio_duration_seconds": 38.722,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-03_gyorsétterem_DIA-105.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:19:23+00:00",
+    "source_sha256": "03d86f22149222ea98703b7717259ee74ba2ffb3220b6ee407ef600ca21202b0",
+    "audio_sha256": "f6db11cb0bb413186dbe3cd769efb88d1286ed228720505eda94871c69318d6c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 162,
+      "alternating_turns": true,
+      "turn_agreement": 0.818
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Gyors",
+        "start_seconds": 0.65,
+        "end_seconds": 0.934
+      },
+      {
+        "text": "gyors",
+        "start_seconds": 13.032,
+        "end_seconds": 13.355
+      },
+      {
+        "text": "gyors",
+        "start_seconds": 32.291,
+        "end_seconds": 32.573
+      },
+      {
+        "text": "gyors",
+        "start_seconds": 36.707,
+        "end_seconds": 36.97
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "gyorsétterem",
+      "start_seconds": 0.99,
+      "end_seconds": 1.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: gyorsétterem / étterem.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Éhen halok. Nem eszünk valamit?",
+      "start_seconds": 3.6,
+      "end_seconds": 6.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is elég éhes vagyok. Mit szeretnél enni?",
+      "start_seconds": 6.45,
+      "end_seconds": 9.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van egy Meki a közelben.",
+      "start_seconds": 9.57,
+      "end_seconds": 11.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne! Nem szeretem a gyorséttermeket.",
+      "start_seconds": 11.39,
+      "end_seconds": 14.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: gyorséttermeket / éttermeket.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, én sajnos imádom a sült krumplit a Mekiben.",
+      "start_seconds": 14.4,
+      "end_seconds": 17.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na jó, az tényleg elég finom. De inkább valami egészségeset szeretnék enni.",
+      "start_seconds": 18.43,
+      "end_seconds": 23.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, van saláta is…",
+      "start_seconds": 24.17,
+      "end_seconds": 26.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 245
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szeretnél sült krumplit enni?",
+      "start_seconds": 27.31,
+      "end_seconds": 29.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon!",
+      "start_seconds": 29.27,
+      "end_seconds": 30.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Oké… Akkor ma gyorsétteremben ebédelünk.",
+      "start_seconds": 30.93,
+      "end_seconds": 33.88,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Ahh | Written / recognized: gyorsétteremben / étteremben",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juppi!",
+      "start_seconds": 34.0,
+      "end_seconds": 35.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz gyorsétteremben enni?",
+      "start_seconds": 36.06,
+      "end_seconds": 37.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: gyorsétteremben / étteremben",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 208
+    }
+  ]
+}

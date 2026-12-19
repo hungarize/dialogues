@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-319",
+  "title": "ínycsiklandó",
+  "audio_filename": "2025-02-06_ínycsiklandó_DIA-319.mp3",
+  "source_page_url": "https://app.notion.com/p/nycsikland-1878e65dfc58804ca5f6ed82670ee779",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hmm, mi ez az ínycsiklandó illat?",
+    "Kalácsot sütöttem.",
+    "Kalácsot? Lehet kapni fagyasztott kalácsot, vagy mi?",
+    "Ha-ha, nagyon vicces vagy. Találtam egy gyors és könnyű receptet. Nem tudom, milyen, de az illata tényleg nagyon jó.",
+    "És jól is néz ki.",
+    "Megkóstolod?",
+    "Persze.",
+    "Várj, vettem finom vajat is hozzá.",
+    "Nahát, friss, meleg kalács vajjal? Mit ünneplünk?",
+    "Na, milyen?",
+    "Hmm… Nagyon finom!",
+    "Tényleg? De szuper!",
+    "Akkor mostantól minden este meleg kaláccsal vársz?",
+    "Na persze… Majd a következő évfordulónkon.",
+    "Ma van az évfordulónk?",
+    "Nyugi, csak vicceltem."
+  ],
+  "question_of_the_day": "Szoktál sütni?",
+  "audio_duration_seconds": 49.235,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-06_ínycsiklandó_DIA-319.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:43:35+00:00",
+    "source_sha256": "692599904d8e1b093ec39680f30984b5c896f99e73b362696fb2cd2a787de8e8",
+    "audio_sha256": "d3c5a0ddc4675519cba74068605426144cb52d04df718d023ac061828e0a7b0c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 170,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.952,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 24.863,
+        "end_seconds": 25.024
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 33.233,
+        "end_seconds": 33.395
+      },
+      {
+        "text": "Jó,",
+        "start_seconds": 44.344,
+        "end_seconds": 44.587
+      },
+      {
+        "text": "itt",
+        "start_seconds": 44.648,
+        "end_seconds": 44.729
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ínycsiklandó",
+      "start_seconds": 0.6,
+      "end_seconds": 1.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: ínycsiklandó / Incsiklandó.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm, mi ez az ínycsiklandó illat?",
+      "start_seconds": 2.63,
+      "end_seconds": 5.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: ínycsiklandó / incsiklandó",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kalácsot sütöttem.",
+      "start_seconds": 5.44,
+      "end_seconds": 6.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kalácsot? Lehet kapni fagyasztott kalácsot, vagy mi?",
+      "start_seconds": 6.7,
+      "end_seconds": 10.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha, nagyon vicces vagy. Találtam egy gyors és könnyű receptet. Nem tudom, milyen, de az illata tényleg nagyon jó.",
+      "start_seconds": 10.54,
+      "end_seconds": 18.16,
+      "word_match_coverage": 0.95,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Ha | Written / recognized: ha / Haha,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "És jól is néz ki.",
+      "start_seconds": 18.57,
+      "end_seconds": 19.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 301
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megkóstolod?",
+      "start_seconds": 20.08,
+      "end_seconds": 20.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 21.06,
+      "end_seconds": 21.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj, vettem finom vajat is hozzá.",
+      "start_seconds": 22.34,
+      "end_seconds": 24.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát, friss, meleg kalács vajjal? Mit ünneplünk?",
+      "start_seconds": 25.11,
+      "end_seconds": 28.98,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: kalács | Written / recognized: Nahát / hát,; vajjal / kalácsvajjal.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, milyen?",
+      "start_seconds": 29.71,
+      "end_seconds": 30.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 303
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm… Nagyon finom!",
+      "start_seconds": 31.63,
+      "end_seconds": 32.53,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Mmm, nagyon finom!",
+        "score": 0.929,
+        "previous_start": 31.63,
+        "previous_end": 32.53,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? De szuper!",
+      "start_seconds": 32.63,
+      "end_seconds": 33.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor mostantól minden este meleg kaláccsal vársz?",
+      "start_seconds": 34.96,
+      "end_seconds": 38.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 157
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na persze… Majd a következő évfordulónkon.",
+      "start_seconds": 38.54,
+      "end_seconds": 41.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma van az évfordulónk?",
+      "start_seconds": 42.55,
+      "end_seconds": 43.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 159
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, csak vicceltem.",
+      "start_seconds": 44.17,
+      "end_seconds": 45.7,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 15,
+      "review_reason": "Not recognized: Nyugi",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Nyugicsak vicceltem.",
+        "score": 1.0,
+        "previous_start": 44.17,
+        "previous_end": 45.7
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál sütni?",
+      "start_seconds": 47.09,
+      "end_seconds": 48.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    }
+  ]
+}

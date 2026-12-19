@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-555",
+  "title": "tankönyv",
+  "audio_filename": "2025-08-12_tankönyv_DIA-555.mp3",
+  "source_page_url": "https://app.notion.com/p/tank-nyv-2478e65dfc588023bd4aec0c4be260db",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a rengeteg spanyolkönyv a polcodon?",
+    "Ja, hát ezekből tanulok.",
+    "Mindből?",
+    "Igen. Nem tehetek róla, imádom a tankönyveket… Olyan szépek.",
+    "Pff. Hát, én nem szeretem őket.",
+    "Hogyhogy?",
+    "Nem tudom, soha nem szerettem tankönyvből tanulni.",
+    "Akkor hogyan tanultál meg angolul?",
+    "Filmekből és számítógépes játékokból.",
+    "Pff."
+  ],
+  "question_of_the_day": "Te szeretsz tankönyvből nyelvet tanulni?",
+  "audio_duration_seconds": 31.016,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_tankönyv_DIA-555.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:01:22+00:00",
+    "source_sha256": "6012683653960558242690773241b99fb24a72a8b3884dce9b7c90014ff92bf2",
+    "audio_sha256": "bef9d8056c369dd06884b4218c3d8549f42b50d65afccb20ff80fd65e0e3b28c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.903,
+    "unmatched_recognized_words": [
+      {
+        "text": "könyv",
+        "start_seconds": 3.474,
+        "end_seconds": 3.716
+      },
+      {
+        "text": "a",
+        "start_seconds": 26.608,
+        "end_seconds": 26.648
+      },
+      {
+        "text": "Milyen",
+        "start_seconds": 27.932,
+        "end_seconds": 28.153
+      },
+      {
+        "text": "használsz",
+        "start_seconds": 28.855,
+        "end_seconds": 29.277
+      },
+      {
+        "text": "a",
+        "start_seconds": 29.317,
+        "end_seconds": 29.337
+      },
+      {
+        "text": "magyar",
+        "start_seconds": 29.377,
+        "end_seconds": 29.658
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tankönyv",
+      "start_seconds": 0.73,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 168
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a rengeteg spanyolkönyv a polcodon?",
+      "start_seconds": 2.0,
+      "end_seconds": 4.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: spanyolkönyv / spanyol",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, hát ezekből tanulok.",
+      "start_seconds": 4.8,
+      "end_seconds": 6.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindből?",
+      "start_seconds": 6.8,
+      "end_seconds": 7.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nem tehetek róla, imádom a tankönyveket… Olyan szépek.",
+      "start_seconds": 7.9,
+      "end_seconds": 12.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff. Hát, én nem szeretem őket.",
+      "start_seconds": 13.29,
+      "end_seconds": 14.91,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Pff",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 15.25,
+      "end_seconds": 15.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, soha nem szerettem tankönyvből tanulni.",
+      "start_seconds": 16.17,
+      "end_seconds": 19.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor hogyan tanultál meg angolul?",
+      "start_seconds": 19.41,
+      "end_seconds": 21.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 166
+    },
+    {
+      "kind": "dialogue",
+      "text": "Filmekből és számítógépes játékokból.",
+      "start_seconds": 21.5,
+      "end_seconds": 24.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff.",
+      "start_seconds": 24.19,
+      "end_seconds": 24.99,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz tankönyvből nyelvet tanulni?",
+      "start_seconds": 26.05,
+      "end_seconds": 30.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szeretsz / szereted; tankönyvből / tankönyveket?; nyelvet / tankönyveket; tanulni / tanuláshoz?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    }
+  ]
+}

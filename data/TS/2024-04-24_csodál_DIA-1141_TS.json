@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1141",
+  "title": "csodál",
+  "audio_filename": "2024-04-24_csodál_DIA-1141.mp3",
+  "source_page_url": "https://app.notion.com/p/csod-l-653e07474b204e90a09123835530e46b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Herbert! Milyen volt a nyelvórád?",
+    "Jaj, ne is mondd! Megint nagyon rossz volt.",
+    "Na miért? Nem jó a tanárod?",
+    "De, a tanárom remek. A csoporttal van a baj.",
+    "A diáktársaiddal? Miért, milyenek?",
+    "Az egyik mindig mindent háromszor megkérdez, a másik meg állandóan a telefonját nyomogatja. Így nem lehet nyelvet tanulni.",
+    "Ez tényleg elég idegesítő lehet.",
+    "Nekem mondod? Én komolyan csodálom a tanáromat.",
+    "Csodálod? Miért?",
+    "Hát szerintem, aki egy ilyen csoportot el tud viselni, az egy fantasztikus ember."
+  ],
+  "question_of_the_day": "Neked volt tanárod, akit csodáltál?",
+  "audio_duration_seconds": 45.356,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-24_csodál_DIA-1141.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:24:45+00:00",
+    "source_sha256": "0bd36a44aaa23c0ca8b9268a99f2a1a30dff0567627d38f5c0999028217d7f90",
+    "audio_sha256": "14c20ff76b0aa0ccce25d8b23760c33bc63bed87dc696617decaa143321ba7c1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hmm,",
+        "start_seconds": 27.021,
+        "end_seconds": 27.364
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "csodál",
+      "start_seconds": 0.46,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Herbert! Milyen volt a nyelvórád?",
+      "start_seconds": 1.9,
+      "end_seconds": 4.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne is mondd! Megint nagyon rossz volt.",
+      "start_seconds": 4.37,
+      "end_seconds": 7.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na miért? Nem jó a tanárod?",
+      "start_seconds": 7.98,
+      "end_seconds": 9.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, a tanárom remek. A csoporttal van a baj.",
+      "start_seconds": 9.95,
+      "end_seconds": 13.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "A diáktársaiddal? Miért, milyenek?",
+      "start_seconds": 13.59,
+      "end_seconds": 15.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az egyik mindig mindent háromszor megkérdez, a másik meg állandóan a telefonját nyomogatja. Így nem lehet nyelvet tanulni.",
+      "start_seconds": 16.87,
+      "end_seconds": 26.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez tényleg elég idegesítő lehet.",
+      "start_seconds": 27.61,
+      "end_seconds": 29.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem mondod? Én komolyan csodálom a tanáromat.",
+      "start_seconds": 29.44,
+      "end_seconds": 33.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csodálod? Miért?",
+      "start_seconds": 33.55,
+      "end_seconds": 35.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát szerintem, aki egy ilyen csoportot el tud viselni, az egy fantasztikus ember.",
+      "start_seconds": 35.53,
+      "end_seconds": 40.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked volt tanárod, akit csodáltál?",
+      "start_seconds": 42.13,
+      "end_seconds": 44.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 219
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1216",
+  "title": "környezetbarát",
+  "audio_filename": "2024-09-13_környezetbarát_DIA-1216.mp3",
+  "source_page_url": "https://app.notion.com/p/k-rnyezetbar-t-870f91f9008d4e9abd2eb195169751b6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Megyek a piacra. Kell valami?",
+    "Miért mész a piacra? Este megyünk a Tescóba, nem?",
+    "De a Tescóban nem olyan friss a zöldség és a gyümölcs, mint a piacon.",
+    "Szerintem semmi baj nincs a zöldséggel és a gyümölccsel a Tescóban.",
+    "Én jobban szeretem a piacot. Olcsóbb is. És környezetbarát.",
+    "Oké… akkor ha már a piacra mész, hozol légyszi két kiló paprikát és egy kiló paradicsomot?",
+    "Persze. Lecsót eszünk?",
+    "Aha.",
+    "Húú, akkor hozok vöröshagymát is.",
+    "Rendben."
+  ],
+  "question_of_the_day": "Hol vásárolsz általában zöldséget és gyümölcsöt: a piacon vagy a boltban?",
+  "audio_duration_seconds": 40.464,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-13_környezetbarát_DIA-1216.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:06:03+00:00",
+    "source_sha256": "935dd9b1c94a26a8feb74ccee5129b027cf40fad625bb254a2315c9708bdc334",
+    "audio_sha256": "6004c586fc185207e9ea37bfd1dacede75a0e1cd486e744b48ed99877f81be04",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hogy",
+        "start_seconds": 18.663,
+        "end_seconds": 18.885
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "környezetbarát",
+      "start_seconds": 0.44,
+      "end_seconds": 1.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megyek a piacra. Kell valami?",
+      "start_seconds": 2.02,
+      "end_seconds": 4.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért mész a piacra? Este megyünk a Tescóba, nem?",
+      "start_seconds": 4.43,
+      "end_seconds": 7.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Tescóba / Tesco-ba,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a Tescóban nem olyan friss a zöldség és a gyümölcs, mint a piacon.",
+      "start_seconds": 7.88,
+      "end_seconds": 11.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Tescóban / Tesco-ban",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem semmi baj nincs a zöldséggel és a gyümölccsel a Tescóban.",
+      "start_seconds": 12.26,
+      "end_seconds": 16.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: gyümölccsel / gyümölcsed; Tescóban / Tesco-ban.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én jobban szeretem a piacot. Olcsóbb is. És környezetbarát.",
+      "start_seconds": 16.57,
+      "end_seconds": 21.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Olcsóbb / csóbb",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké… akkor ha már a piacra mész, hozol légyszi két kiló paprikát és egy kiló paradicsomot?",
+      "start_seconds": 21.59,
+      "end_seconds": 27.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: hozol / hozzon; légyszi / létszik",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Lecsót eszünk?",
+      "start_seconds": 27.9,
+      "end_seconds": 29.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 29.48,
+      "end_seconds": 30.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds male; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Húú, akkor hozok vöröshagymát is.",
+      "start_seconds": 30.61,
+      "end_seconds": 32.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Húú / Ú,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben.",
+      "start_seconds": 32.93,
+      "end_seconds": 33.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "closing_question",
+      "text": "Hol vásárolsz általában zöldséget és gyümölcsöt: a piacon vagy a boltban?",
+      "start_seconds": 34.62,
+      "end_seconds": 39.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

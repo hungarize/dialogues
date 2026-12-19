@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1319",
+  "title": "nyelvtan",
+  "audio_filename": "2024-07-01_nyelvtan_DIA-1319.mp3",
+  "source_page_url": "https://app.notion.com/p/nyelvtan-b49ee3efcbf249feabc41d54cddb4ca1",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem akarsz németül tanulni? Van most egy új kurzus az egyetemen.",
+    "Hülye vagy? A német nagyon nehéz.",
+    "Mi nehéz benne?",
+    "A nyelvtan.",
+    "Szerintem nagyon logikus.",
+    "Horror. Az a sok szabály.",
+    "A magyar nyelvtan nehezebb.",
+    "Igen, de a magyar az anyanyelvem. Nekem könnyű."
+  ],
+  "question_of_the_day": "Szerinted nehéz a magyar nyelvtan?",
+  "audio_duration_seconds": 26.616,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-01_nyelvtan_DIA-1319.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:11:54+00:00",
+    "source_sha256": "fb881103070cefd474915b118c228bfbd8bca348c3cf9055d0ddf95e529986e2",
+    "audio_sha256": "e45e40033f0de963dcd0888b46acd32dc6cd1a92c5267b3d4428eb865f755d3a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nyelvtan",
+      "start_seconds": 0.44,
+      "end_seconds": 1.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem akarsz németül tanulni? Van most egy új kurzus az egyetemen.",
+      "start_seconds": 2.04,
+      "end_seconds": 6.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hülye vagy? A német nagyon nehéz.",
+      "start_seconds": 6.51,
+      "end_seconds": 9.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi nehéz benne?",
+      "start_seconds": 9.65,
+      "end_seconds": 10.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "A nyelvtan.",
+      "start_seconds": 11.1,
+      "end_seconds": 12.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nagyon logikus.",
+      "start_seconds": 12.47,
+      "end_seconds": 13.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 168
+    },
+    {
+      "kind": "dialogue",
+      "text": "Horror. Az a sok szabály.",
+      "start_seconds": 14.27,
+      "end_seconds": 16.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "A magyar nyelvtan nehezebb.",
+      "start_seconds": 17.29,
+      "end_seconds": 18.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de a magyar az anyanyelvem. Nekem könnyű.",
+      "start_seconds": 19.38,
+      "end_seconds": 22.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted nehéz a magyar nyelvtan?",
+      "start_seconds": 23.8,
+      "end_seconds": 25.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    }
+  ]
+}

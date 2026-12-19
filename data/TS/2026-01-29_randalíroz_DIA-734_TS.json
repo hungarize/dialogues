@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-734",
+  "title": "randalíroz",
+  "audio_filename": "2026-01-29_randalíroz_DIA-734.mp3",
+  "source_page_url": "https://app.notion.com/p/randal-roz-2e38e65dfc588098935df10c64a71e33",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Viki! Nahát, micsoda meglepetés. Nem szoktalak látni ebben a kávézóban, pláne nem hétvégente.",
+    "Leléptem otthonról pár órára. Kikészülök a gyerekeimtől.",
+    "Mit csináltak már megint? Rossz fát tettek a tűzre?",
+    "Egész nap randalíroznak otthon. Az egyik az emeleten rohangál, a másik szétpakol mindent a kertben.",
+    "Ugyan már, de hiszen gyerekek. Ez a dolguk.",
+    "A férjem is pontosan ezt mondta, szóval mondtam neki, hogy rendben, akkor most néhány óráig ő vigyáz rájuk.",
+    "Lehet, hogy neki jobban megy a dolog.",
+    "Már háromszor hívott, amióta eljöttem otthonról. De nem vettem fel.",
+    "Na szép! És ha ég a ház?",
+    "Arra vannak a tűzoltók. Komolyan, ha tudom, hogy ennyire az agyamra mennek, akkor nem szülöm meg őket, az egyszer biztos.",
+    "Ugye sejted, hogy én mit tennék…",
+    "Biztosan vennél nekik egy Nintendót.",
+    "És egy Xbox-ot!",
+    "Nevetni fogsz, de a mai események fényében ezt egyre kevésbé tartom hülye ötletnek."
+  ],
+  "question_of_the_day": "Te sokat randalíroztál, amikor gyerek voltál?",
+  "audio_duration_seconds": 68.296,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_randalíroz_DIA-734.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:47:22+00:00",
+    "source_sha256": "04b7d00f47291530ba7868dfb015eacc6752d470f08692f74ea1b4603146637c",
+    "audio_sha256": "d465ecea4ab487ee3a8a62b3f558e5fbf66ec62da57ffc5bcd577fd0b66c307a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 2,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 3.37,
+        "end_seconds": 3.491
+      },
+      {
+        "text": "a",
+        "start_seconds": 4.28,
+        "end_seconds": 4.3
+      },
+      {
+        "text": "randdal",
+        "start_seconds": 65.151,
+        "end_seconds": 65.574
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "randalíroz",
+      "start_seconds": 0.45,
+      "end_seconds": 1.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Viki! Nahát, micsoda meglepetés. Nem szoktalak látni ebben a kávézóban, pláne nem hétvégente.",
+      "start_seconds": 2.16,
+      "end_seconds": 9.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Nahát / hát,; szoktalak / szoktanak"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Leléptem otthonról pár órára. Kikészülök a gyerekeimtől.",
+      "start_seconds": 9.61,
+      "end_seconds": 13.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csináltak már megint? Rossz fát tettek a tűzre?",
+      "start_seconds": 13.58,
+      "end_seconds": 16.79,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: fát | Written / recognized: Rossz / Rosszfát"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egész nap randalíroznak otthon. Az egyik az emeleten rohangál, a másik szétpakol mindent a kertben.",
+      "start_seconds": 17.26,
+      "end_seconds": 24.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: randalíroznak / randdalíroznak; szétpakol / szétpakva; kertben / keltben."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugyan már, de hiszen gyerekek. Ez a dolguk.",
+      "start_seconds": 24.46,
+      "end_seconds": 27.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4
+    },
+    {
+      "kind": "dialogue",
+      "text": "A férjem is pontosan ezt mondta, szóval mondtam neki, hogy rendben, akkor most néhány óráig ő vigyáz rájuk.",
+      "start_seconds": 27.78,
+      "end_seconds": 34.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: vigyáz / vigyázz"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, hogy neki jobban megy a dolog.",
+      "start_seconds": 35.1,
+      "end_seconds": 36.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már háromszor hívott, amióta eljöttem otthonról. De nem vettem fel.",
+      "start_seconds": 37.13,
+      "end_seconds": 41.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: hívott / hívottam,; amióta / mióta; vettem / bettem"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na szép! És ha ég a ház?",
+      "start_seconds": 41.92,
+      "end_seconds": 43.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Arra vannak a tűzoltók. Komolyan, ha tudom, hogy ennyire az agyamra mennek, akkor nem szülöm meg őket, az egyszer biztos.",
+      "start_seconds": 44.24,
+      "end_seconds": 51.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye sejted, hogy én mit tennék…",
+      "start_seconds": 51.92,
+      "end_seconds": 53.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztosan vennél nekik egy Nintendót.",
+      "start_seconds": 54.2,
+      "end_seconds": 56.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11
+    },
+    {
+      "kind": "dialogue",
+      "text": "És egy Xbox-ot!",
+      "start_seconds": 56.65,
+      "end_seconds": 57.87,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Xbox / XBoxot.",
+      "auto_review": {
+        "result": "confirmed",
+        "method": "phrase",
+        "score": 1.0,
+        "heard": "és egy XBoxot."
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nevetni fogsz, de a mai események fényében ezt egyre kevésbé tartom hülye ötletnek.",
+      "start_seconds": 58.61,
+      "end_seconds": 63.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te sokat randalíroztál, amikor gyerek voltál?",
+      "start_seconds": 64.67,
+      "end_seconds": 67.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: randalíroztál / írosztál,"
+    }
+  ]
+}

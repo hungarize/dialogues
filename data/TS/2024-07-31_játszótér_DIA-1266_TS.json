@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1266",
+  "title": "játszótér",
+  "audio_filename": "2024-07-31_játszótér_DIA-1266.mp3",
+  "source_page_url": "https://app.notion.com/p/j-tsz-t-r-9b556e5844a942c3a5907c533b1e9321",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hol találkozunk Marcsival?",
+    "A játszótéren a Városligetben.",
+    "Ez komoly?",
+    "Miért, mi a baj?",
+    "Utálom a játszótereket.",
+    "Utálod?",
+    "Túl sok a gyerek.",
+    "A játszótéren általában gyerekek vannak.",
+    "Igen, és a gyerekek nagyon hangosak.",
+    "Akkor hol szeretnél találkozni?",
+    "Mit tudom én, egy kávézóban például.",
+    "Rendben, írok Marcsinak."
+  ],
+  "question_of_the_day": "Szeretsz játszótérre menni?",
+  "audio_duration_seconds": 30.346,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-31_játszótér_DIA-1266.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:37:25+00:00",
+    "source_sha256": "6e117b59e35a2c7fdd5d9ac6b871f029299318006be7f9d0dbfff7cbf17bd4a4",
+    "audio_sha256": "f396da10649281ef2592761adb7da37aab3e60ac6a7356b79fd3b7d1f48f29f2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 30.021,
+        "end_seconds": 30.043
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "játszótér",
+      "start_seconds": 0.43,
+      "end_seconds": 1.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol találkozunk Marcsival?",
+      "start_seconds": 1.94,
+      "end_seconds": 3.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "A játszótéren a Városligetben.",
+      "start_seconds": 4.01,
+      "end_seconds": 5.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez komoly?",
+      "start_seconds": 6.17,
+      "end_seconds": 6.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, mi a baj?",
+      "start_seconds": 7.49,
+      "end_seconds": 8.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 269
+    },
+    {
+      "kind": "dialogue",
+      "text": "Utálom a játszótereket.",
+      "start_seconds": 9.03,
+      "end_seconds": 10.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Utálod?",
+      "start_seconds": 10.95,
+      "end_seconds": 11.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túl sok a gyerek.",
+      "start_seconds": 11.99,
+      "end_seconds": 13.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "dialogue",
+      "text": "A játszótéren általában gyerekek vannak.",
+      "start_seconds": 13.87,
+      "end_seconds": 16.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, és a gyerekek nagyon hangosak.",
+      "start_seconds": 16.49,
+      "end_seconds": 19.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor hol szeretnél találkozni?",
+      "start_seconds": 19.63,
+      "end_seconds": 21.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit tudom én, egy kávézóban például.",
+      "start_seconds": 21.65,
+      "end_seconds": 24.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, írok Marcsinak.",
+      "start_seconds": 25.07,
+      "end_seconds": 26.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szeretsz játszótérre menni?",
+      "start_seconds": 27.64,
+      "end_seconds": 29.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    }
+  ]
+}

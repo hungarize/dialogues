@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1041",
+  "title": "felpróbál",
+  "audio_filename": "2026-11-09_felpróbál_DIA-1041.mp3",
+  "source_page_url": "https://app.notion.com/p/felpr-b-l-4128e65dfc588052b242daddeb41ddcd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elnézést!",
+    "Miben segíthetek?",
+    "Szeretném felpróbálni ezt a cipőt. Van belőle 42-es?",
+    "Egy pillanat, máris megnézem.",
+    "Köszönöm.",
+    "Sajnos fekete nincs, csak sötétkék.",
+    "Rendben, felpróbálom a sötétkéket.",
+    "Máris adom.",
+    "Köszönöm. …",
+    "Jó a méret?",
+    "A méret jó, de a fekete jobban tetszik. Megrendelem online a feketét.",
+    "Rendben.",
+    "Köszönöm szépen a segítséget!",
+    "Nincs mit. Viszlát!"
+  ],
+  "question_of_the_day": "Te szoktál online cipőt venni, vagy inkább boltban vásárolsz?",
+  "audio_duration_seconds": 41.216,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_felpróbál_DIA-1041.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:00:22+00:00",
+    "source_sha256": "1c26be86efb2538d87922d9c6a27909f679b132834c20f282998d8bc57bbfea5",
+    "audio_sha256": "e42744d3a4039628efa3314c52b59b356caf8a720ebf34a123c8668efae719d2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.993,
+    "unmatched_recognized_words": [
+      {
+        "text": "is",
+        "start_seconds": 11.234,
+        "end_seconds": 11.355
+      },
+      {
+        "text": "kék.",
+        "start_seconds": 16.098,
+        "end_seconds": 16.28
+      },
+      {
+        "text": "sötét",
+        "start_seconds": 18.915,
+        "end_seconds": 19.237
+      },
+      {
+        "text": "is",
+        "start_seconds": 20.271,
+        "end_seconds": 20.374
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "felpróbál",
+      "start_seconds": 0.74,
+      "end_seconds": 1.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést!",
+      "start_seconds": 2.42,
+      "end_seconds": 3.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miben segíthetek?",
+      "start_seconds": 3.77,
+      "end_seconds": 4.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretném felpróbálni ezt a cipőt. Van belőle 42-es?",
+      "start_seconds": 5.08,
+      "end_seconds": 9.06,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: 42 | Written / recognized: es / 42-es?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy pillanat, máris megnézem.",
+      "start_seconds": 10.29,
+      "end_seconds": 12.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: máris / már",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm.",
+      "start_seconds": 12.16,
+      "end_seconds": 13.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos fekete nincs, csak sötétkék.",
+      "start_seconds": 14.27,
+      "end_seconds": 16.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: sötétkék / sötét",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, felpróbálom a sötétkéket.",
+      "start_seconds": 17.7,
+      "end_seconds": 19.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: sötétkéket / kéket.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Máris adom.",
+      "start_seconds": 19.97,
+      "end_seconds": 20.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Máris / Már",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm. …",
+      "start_seconds": 20.97,
+      "end_seconds": 21.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó a méret?",
+      "start_seconds": 23.53,
+      "end_seconds": 24.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 257
+    },
+    {
+      "kind": "dialogue",
+      "text": "A méret jó, de a fekete jobban tetszik. Megrendelem online a feketét.",
+      "start_seconds": 25.92,
+      "end_seconds": 31.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben.",
+      "start_seconds": 31.41,
+      "end_seconds": 31.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm szépen a segítséget!",
+      "start_seconds": 32.24,
+      "end_seconds": 33.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs mit. Viszlát!",
+      "start_seconds": 33.98,
+      "end_seconds": 35.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál online cipőt venni, vagy inkább boltban vásárolsz?",
+      "start_seconds": 36.52,
+      "end_seconds": 40.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 190
+    }
+  ]
+}

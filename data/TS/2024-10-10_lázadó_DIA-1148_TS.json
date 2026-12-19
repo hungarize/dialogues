@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1148",
+  "title": "lázadó",
+  "audio_filename": "2024-10-10_lázadó_DIA-1148.mp3",
+  "source_page_url": "https://app.notion.com/p/l-zad-6977e53d5d124d33a96af84ad9dd2a21",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a könyv a lányod könyvespolcán?",
+    "Melyik?",
+    "Esti mesék lázadó lányoknak…",
+    "Ó, az egy nagyon érdekes könyv! Minden oldalon bemutat egy nőt, aki valami fontosat csinált. Jane Austen, Michelle Obama, Kleopátra, Coco Chanel…",
+    "Ja, látom, az alcíme az, hogy 100 különleges nő története. Érdekesen hangzik!",
+    "Az is. Elég zseniális könyv.",
+    "Elolvastad?",
+    "Mi az, hogy! Sőt, már a második részt is megvettem.",
+    "Valld be: igazából nem is a lányodnak vetted, hanem magadnak.",
+    "Hát… Mindkettőnknek, na."
+  ],
+  "question_of_the_day": "Te milyen nőket tennél bele ebbe a könyvbe?",
+  "audio_duration_seconds": 43.776,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-10_lázadó_DIA-1148.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:21:01+00:00",
+    "source_sha256": "81d67a140b38999a0645393fa5713303e9d86f076151a7e81fe3a3c5539e3879",
+    "audio_sha256": "654086be1d3180a630e2182724ac1882746f4c69e6b867c3e079fd29ebf4b1b1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "polcán?",
+        "start_seconds": 3.838,
+        "end_seconds": 4.12
+      },
+      {
+        "text": "is",
+        "start_seconds": 21.008,
+        "end_seconds": 21.169
+      },
+      {
+        "text": "is",
+        "start_seconds": 27.416,
+        "end_seconds": 27.517
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lázadó",
+      "start_seconds": 0.35,
+      "end_seconds": 0.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a könyv a lányod könyvespolcán?",
+      "start_seconds": 2.14,
+      "end_seconds": 3.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: könyvespolcán / könyves",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyik?",
+      "start_seconds": 4.58,
+      "end_seconds": 5.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Esti mesék lázadó lányoknak…",
+      "start_seconds": 5.6,
+      "end_seconds": 7.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, az egy nagyon érdekes könyv! Minden oldalon bemutat egy nőt, aki valami fontosat csinált. Jane Austen, Michelle Obama, Kleopátra, Coco Chanel…",
+      "start_seconds": 8.06,
+      "end_seconds": 18.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: az / ez; Kleopátra / Cleopatra,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, látom, az alcíme az, hogy 100 különleges nő története. Érdekesen hangzik!",
+      "start_seconds": 19.17,
+      "end_seconds": 25.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: 100 / száz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az is. Elég zseniális könyv.",
+      "start_seconds": 25.94,
+      "end_seconds": 27.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: zseniális / senjel",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elolvastad?",
+      "start_seconds": 28.16,
+      "end_seconds": 29.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az, hogy! Sőt, már a második részt is megvettem.",
+      "start_seconds": 29.1,
+      "end_seconds": 32.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valld be: igazából nem is a lányodnak vetted, hanem magadnak.",
+      "start_seconds": 32.96,
+      "end_seconds": 36.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Valld / Vald",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Mindkettőnknek, na.",
+      "start_seconds": 36.9,
+      "end_seconds": 38.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen nőket tennél bele ebbe a könyvbe?",
+      "start_seconds": 40.04,
+      "end_seconds": 42.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

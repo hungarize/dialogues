@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-554",
+  "title": "érettségizik",
+  "audio_filename": "2025-08-04_érettségizik_DIA-554.mp3",
+  "source_page_url": "https://app.notion.com/p/retts-gizik-2448e65dfc58801895dffb1855c2de23",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mikor érettségiztünk?",
+    "Én 1999-ben érettségiztem. Hogy te mikor érettségiztél, azt nem tudom.",
+    "Hát, de egyidősek vagyunk, nem?",
+    "De. De én 5 évig jártam gimnáziumba.",
+    "Mi? Megbuktál??? Te?",
+    "Dehogy buktam meg!",
+    "Hát akkor?",
+    "Kéttannyelvű gimnáziumba jártam, ott az első évben csak nyelvet tanultunk.",
+    "Ja!",
+    "Szóval szerintem te egy évvel korábban érettségiztél."
+  ],
+  "question_of_the_day": "Mikor érettségiztél?",
+  "audio_duration_seconds": 32.959,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-04_érettségizik_DIA-554.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:49:03+00:00",
+    "source_sha256": "76238c6e9fce410ba8ef5b4bfc669df18bf82ca5b4e9e7177da5191e1b04b005",
+    "audio_sha256": "71dfd8e449e6d88b13158246ea90436d1e7587ff287e2385f2d5314fc797c38f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "De",
+        "start_seconds": 17.864,
+        "end_seconds": 17.986
+      },
+      {
+        "text": "Két",
+        "start_seconds": 20.402,
+        "end_seconds": 20.604
+      },
+      {
+        "text": "el?",
+        "start_seconds": 31.879,
+        "end_seconds": 32.0
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "érettségizik",
+      "start_seconds": 0.53,
+      "end_seconds": 1.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor érettségiztünk?",
+      "start_seconds": 2.15,
+      "end_seconds": 3.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én 1999-ben érettségiztem. Hogy te mikor érettségiztél, azt nem tudom.",
+      "start_seconds": 3.94,
+      "end_seconds": 9.36,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: 1999 | Written / recognized: ben / 1999-ben",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, de egyidősek vagyunk, nem?",
+      "start_seconds": 9.83,
+      "end_seconds": 11.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "De. De én 5 évig jártam gimnáziumba.",
+      "start_seconds": 12.09,
+      "end_seconds": 14.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 5 / öt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Megbuktál??? Te?",
+      "start_seconds": 14.96,
+      "end_seconds": 16.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy buktam meg!",
+      "start_seconds": 17.81,
+      "end_seconds": 19.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Dehogy / hogy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát akkor?",
+      "start_seconds": 19.26,
+      "end_seconds": 20.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kéttannyelvű gimnáziumba jártam, ott az első évben csak nyelvet tanultunk.",
+      "start_seconds": 20.38,
+      "end_seconds": 25.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Kéttannyelvű / tannyelvű",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja!",
+      "start_seconds": 25.14,
+      "end_seconds": 25.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval szerintem te egy évvel korábban érettségiztél.",
+      "start_seconds": 26.75,
+      "end_seconds": 29.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mikor érettségiztél?",
+      "start_seconds": 30.79,
+      "end_seconds": 32.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: érettségiztél / érettségizt",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    }
+  ]
+}

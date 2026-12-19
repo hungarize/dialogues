@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1215",
+  "title": "munkaidő",
+  "audio_filename": "2023-10-13_munkaidő_DIA-1215.mp3",
+  "source_page_url": "https://app.notion.com/p/munkaid-85f6aae06bda43b3ad21de16a0962cb0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Edit. Van egy perced?",
+    "Ne haragudj, de rohanok a gyerekért az oviba!",
+    "Most? Ugye tudod, hogy 4-ig tart a munkaidőd?",
+    "Tudom, de felhívtak, hogy azonnal menjek érte, mert sír.",
+    "Négy éves. Az a dolga, hogy néha sírjon.",
+    "Ezt mondd az óvodának. Sajnálom, tudod, hogy általában nem szoktam korábban eljönni.",
+    "Rendben menj, de este még szeretnék veled beszélni telefonon egy fontos projektről.",
+    "Este színházba megyünk a férjemmel. De tudod mit, a kocsiból felhívlak.",
+    "Edit, ez nagyon fontos.",
+    "Jó, jó, esküszöm felhívlak, amint hazaértem a gyerekkel az oviból."
+  ],
+  "question_of_the_day": "Neked rugalmas a munkaidőd? Meddig dolgozol?",
+  "audio_duration_seconds": 45.628,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-10-13_munkaidő_DIA-1215.mp3",
+    "best_candidate": "2023-10-13_munkaidő_DIA-1215.mp3",
+    "best_candidate_folder": "10. Október-November-December (Classic) ✅",
+    "best_candidate_score": 0.356,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:00:25+00:00",
+    "source_sha256": "6768a26d88f28284a0d0aeb2c3006bab540d83b8cdd43728af262fc1f3b8d5ba",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.921,
+    "unmatched_recognized_words": [
+      {
+        "text": "Itt",
+        "start_seconds": 4.428,
+        "end_seconds": 4.63
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 19.343,
+        "end_seconds": 19.444
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "munkaidő",
+      "start_seconds": 0.73,
+      "end_seconds": 1.54,
+      "word_match_coverage": 0.167,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Edit. Van egy perced?",
+      "start_seconds": 3.92,
+      "end_seconds": 5.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Edit / Edi!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne haragudj, de rohanok a gyerekért az oviba!",
+      "start_seconds": 6.08,
+      "end_seconds": 8.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: oviba / obiba.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most? Ugye tudod, hogy 4-ig tart a munkaidőd?",
+      "start_seconds": 8.62,
+      "end_seconds": 12.03,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: ig | Written / recognized: 4 / négyik",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, de felhívtak, hogy azonnal menjek érte, mert sír.",
+      "start_seconds": 12.46,
+      "end_seconds": 15.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Négy éves. Az a dolga, hogy néha sírjon.",
+      "start_seconds": 16.09,
+      "end_seconds": 18.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt mondd az óvodának. Sajnálom, tudod, hogy általában nem szoktam korábban eljönni.",
+      "start_seconds": 19.26,
+      "end_seconds": 24.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: mondd / mond",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben menj, de este még szeretnék veled beszélni telefonon egy fontos projektről.",
+      "start_seconds": 24.83,
+      "end_seconds": 30.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este színházba megyünk a férjemmel. De tudod mit, a kocsiból felhívlak.",
+      "start_seconds": 30.33,
+      "end_seconds": 34.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Edit, ez nagyon fontos.",
+      "start_seconds": 34.91,
+      "end_seconds": 37.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, esküszöm felhívlak, amint hazaértem a gyerekkel az oviból.",
+      "start_seconds": 37.46,
+      "end_seconds": 41.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked rugalmas a munkaidőd? Meddig dolgozol?",
+      "start_seconds": 42.02,
+      "end_seconds": 45.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    }
+  ]
+}

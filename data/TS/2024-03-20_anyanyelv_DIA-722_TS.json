@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-722",
+  "title": "anyanyelv",
+  "audio_filename": "2024-03-20_anyanyelv_DIA-722.mp3",
+  "source_page_url": "https://app.notion.com/p/anyanyelv-2cedf51e75664940a915c548fafcd5f4",
+  "language": "hu",
+  "dialogue_lines": [
+    "John, mi az anyanyelved? Az angol vagy a francia?",
+    "Mindkettő. Az anyám francia, az apám angol. Szóval folyékonyan beszélek angolul és franciául is. Ja, és folyékonyan beszélek spanyolul is. De a spanyol nem az anyanyelvem.",
+    "Beszélsz spanyolul is? Nahát!",
+    "Igen. Nagyon szeretem a spanyol nyelvet.",
+    "És persze magyarul is beszélsz.",
+    "Igen, egy kicsit beszélek magyarul is.",
+    "Szóval 4 nyelven beszélsz?",
+    "Hát… Szerintem csak 3 nyelven beszélek. Még nem tudok jól magyarul. És te?",
+    "Én csak két nyelven beszélek. A magyar az anyanyelvem, és beszélek angolul is. Most svédül tanulok."
+  ],
+  "question_of_the_day": "Neked mi az anyanyelved?",
+  "audio_duration_seconds": 44.954,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-20_anyanyelv_DIA-722.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:05:59+00:00",
+    "source_sha256": "32c6e3f1bdf68a70067bf6b95ced8adcbbb6c17421c17381bdc1c2b5e0d00462",
+    "audio_sha256": "b0082e3905c617dfdf27955bc40db7bb35531b6969dce1005326bf980166a335",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 135,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 18.756,
+        "end_seconds": 18.917
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "anyanyelv",
+      "start_seconds": 0.49,
+      "end_seconds": 1.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "John, mi az anyanyelved? Az angol vagy a francia?",
+      "start_seconds": 1.77,
+      "end_seconds": 4.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindkettő. Az anyám francia, az apám angol. Szóval folyékonyan beszélek angolul és franciául is. Ja, és folyékonyan beszélek spanyolul is. De a spanyol nem az anyanyelvem.",
+      "start_seconds": 5.39,
+      "end_seconds": 16.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Beszélsz spanyolul is? Nahát!",
+      "start_seconds": 17.28,
+      "end_seconds": 19.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Beszélsz / Beszél; Nahát / hát.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nagyon szeretem a spanyol nyelvet.",
+      "start_seconds": 19.42,
+      "end_seconds": 21.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "És persze magyarul is beszélsz.",
+      "start_seconds": 22.2,
+      "end_seconds": 24.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, egy kicsit beszélek magyarul is.",
+      "start_seconds": 24.6,
+      "end_seconds": 26.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval 4 nyelven beszélsz?",
+      "start_seconds": 27.42,
+      "end_seconds": 29.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 4 / négy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Szerintem csak 3 nyelven beszélek. Még nem tudok jól magyarul. És te?",
+      "start_seconds": 29.45,
+      "end_seconds": 35.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én csak két nyelven beszélek. A magyar az anyanyelvem, és beszélek angolul is. Most svédül tanulok.",
+      "start_seconds": 35.54,
+      "end_seconds": 42.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mi az anyanyelved?",
+      "start_seconds": 42.74,
+      "end_seconds": 44.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    }
+  ]
+}

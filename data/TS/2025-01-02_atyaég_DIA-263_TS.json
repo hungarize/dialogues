@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-263",
+  "title": "Atyaég!",
+  "audio_filename": "2025-01-02_atyaég_DIA-263.mp3",
+  "source_page_url": "https://app.notion.com/p/Atya-g-16e8e65dfc5880e09678c92f1f7c6cda",
+  "language": "hu",
+  "dialogue_lines": [
+    "Atyaég, csináljunk egy új képet!",
+    "Miért? Ez tök cuki lett!",
+    "Jaj, dehogyis! Olyan a fejem, mint egy malacnak.",
+    "Mi van? Hát te tök hülye vagy.",
+    "Nézd meg! Pontosan úgy nézek ki, mint egy malac. Röf-röf.",
+    "Bolond vagy te. Tök cuki vagy ezen a képen.",
+    "Egy malac vagyok.",
+    "A malac egy cuki állat.",
+    "Töröld ki!",
+    "Dehogy törlöm! Nekem nagyon tetszik. De ha annyira szeretnéd, csinálhatunk még egy képet.",
+    "Jó.",
+    "Csíííz!",
+    "Jézusom, ez még rosszabb lett! Szörnyű fényképarcom van."
+  ],
+  "question_of_the_day": "Neked jó fényképarcod van? Általában jó képek készülnek rólad?",
+  "audio_duration_seconds": 43.01,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-02_atyaég_DIA-263.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:13:40+00:00",
+    "source_sha256": "855cf3795deecd1b9f056b81f794fbee11c62377072cdada63c7d70102a36224",
+    "audio_sha256": "6c6be0eddfb4dd865a033e208a37558d374dd231bfa2dedfcc69cb7aa7a995ed",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.927,
+    "unmatched_recognized_words": [
+      {
+        "text": "ég.",
+        "start_seconds": 0.916,
+        "end_seconds": 1.12
+      },
+      {
+        "text": "ég,",
+        "start_seconds": 2.367,
+        "end_seconds": 2.508
+      },
+      {
+        "text": "Nio.",
+        "start_seconds": 29.381,
+        "end_seconds": 29.567
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Atyaég!",
+      "start_seconds": 0.38,
+      "end_seconds": 1.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Atyaég / Atya",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Atyaég, csináljunk egy új képet!",
+      "start_seconds": 1.8,
+      "end_seconds": 3.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Atyaég / Atya",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Ez tök cuki lett!",
+      "start_seconds": 4.17,
+      "end_seconds": 5.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, dehogyis! Olyan a fejem, mint egy malacnak.",
+      "start_seconds": 5.88,
+      "end_seconds": 8.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van? Hát te tök hülye vagy.",
+      "start_seconds": 8.95,
+      "end_seconds": 11.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd meg! Pontosan úgy nézek ki, mint egy malac. Röf-röf.",
+      "start_seconds": 11.52,
+      "end_seconds": 14.73,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Röf | Written / recognized: röf / Röf-röf.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bolond vagy te. Tök cuki vagy ezen a képen.",
+      "start_seconds": 15.4,
+      "end_seconds": 18.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy malac vagyok.",
+      "start_seconds": 18.54,
+      "end_seconds": 19.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "A malac egy cuki állat.",
+      "start_seconds": 19.81,
+      "end_seconds": 21.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Töröld ki!",
+      "start_seconds": 22.06,
+      "end_seconds": 22.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy törlöm! Nekem nagyon tetszik. De ha annyira szeretnéd, csinálhatunk még egy képet.",
+      "start_seconds": 23.27,
+      "end_seconds": 29.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Dehogy / Tehogy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 150
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó.",
+      "start_seconds": 29.68,
+      "end_seconds": 30.2,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Jó.",
+        "score": 1.0,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csíííz!",
+      "start_seconds": 30.89,
+      "end_seconds": 31.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Csíííz / Csííz.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, ez még rosszabb lett! Szörnyű fényképarcom van.",
+      "start_seconds": 32.23,
+      "end_seconds": 36.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked jó fényképarcod van? Általában jó képek készülnek rólad?",
+      "start_seconds": 37.81,
+      "end_seconds": 42.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 130
+    }
+  ]
+}

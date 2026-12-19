@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1056",
+  "title": "szenteste",
+  "audio_filename": "2026-11-27_szenteste_DIA-1056.mp3",
+  "source_page_url": "https://app.notion.com/p/szenteste-4238e65dfc58801d9627d76198c8260b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Van már programod szentestére?",
+    "Nincs. Idén nem utazom haza.",
+    "Akkor nincs kedved nálam karácsonyozni?",
+    "Tényleg? Nem szeretnék zavarni.",
+    "Dehogy zavarsz! Én is egyedül leszek.",
+    "Hogyhogy?",
+    "Patrik síelni megy a barátaival.",
+    "Karácsonykor?",
+    "Igen.",
+    "Hmm. Akkor nagyon szívesen töltöm veled a szentestét.",
+    "Szuper! Szereted a halászlét?",
+    "Persze! Tudsz halászlét főzni?",
+    "Dehogy! Egy étteremből rendelek.",
+    "Haha. Oké. Én viszek bejglit."
+  ],
+  "question_of_the_day": "Te hol töltöd a szentestét?",
+  "audio_duration_seconds": 38.521,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-27_szenteste_DIA-1056.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:12:56+00:00",
+    "source_sha256": "3333778409a663225c05de7f45e0ea86be081531206ea0c7a05ce666d3a21f6e",
+    "audio_sha256": "7822783314f48c4b2e0d5178336e6b5bc3a4ab8539204e690445dc2f3cf80dbd",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.98,
+    "unmatched_recognized_words": [
+      {
+        "text": "este.",
+        "start_seconds": 0.877,
+        "end_seconds": 1.06
+      },
+      {
+        "text": "Szent",
+        "start_seconds": 2.953,
+        "end_seconds": 3.176
+      },
+      {
+        "text": "Szent",
+        "start_seconds": 23.736,
+        "end_seconds": 23.998
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szenteste",
+      "start_seconds": 0.42,
+      "end_seconds": 1.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szenteste / Szent",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van már programod szentestére?",
+      "start_seconds": 2.05,
+      "end_seconds": 3.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: szentestére / estére?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 294
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs. Idén nem utazom haza.",
+      "start_seconds": 4.06,
+      "end_seconds": 6.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 151
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor nincs kedved nálam karácsonyozni?",
+      "start_seconds": 6.47,
+      "end_seconds": 8.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 267
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Nem szeretnék zavarni.",
+      "start_seconds": 9.09,
+      "end_seconds": 11.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy zavarsz! Én is egyedül leszek.",
+      "start_seconds": 12.16,
+      "end_seconds": 14.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 14.51,
+      "end_seconds": 15.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Patrik síelni megy a barátaival.",
+      "start_seconds": 15.9,
+      "end_seconds": 17.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: síelni / síjjelni",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Karácsonykor?",
+      "start_seconds": 18.22,
+      "end_seconds": 19.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 19.52,
+      "end_seconds": 19.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm. Akkor nagyon szívesen töltöm veled a szentestét.",
+      "start_seconds": 21.57,
+      "end_seconds": 24.52,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Hmm | Written / recognized: szentestét / estét.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper! Szereted a halászlét?",
+      "start_seconds": 24.7,
+      "end_seconds": 26.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 256
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Tudsz halászlét főzni?",
+      "start_seconds": 27.12,
+      "end_seconds": 29.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy! Egy étteremből rendelek.",
+      "start_seconds": 29.52,
+      "end_seconds": 31.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haha. Oké. Én viszek bejglit.",
+      "start_seconds": 32.0,
+      "end_seconds": 34.76,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: Haha | Written / recognized: bejglit / Beiglit.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hol töltöd a szentestét?",
+      "start_seconds": 36.16,
+      "end_seconds": 37.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 170
+    }
+  ]
+}

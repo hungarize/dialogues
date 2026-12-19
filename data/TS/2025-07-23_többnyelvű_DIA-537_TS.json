@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-537",
+  "title": "többnyelvű",
+  "audio_filename": "2025-07-23_többnyelvű_DIA-537.mp3",
+  "source_page_url": "https://app.notion.com/p/t-bbnyelv-2388e65dfc588081977ffb1a83be0673",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, de aranyos a kisbabád!",
+    "Igen. Ő Milenia.",
+    "Milenia? Milyen különleges neve van!",
+    "A férjem nagymamájáról kapta a nevét.",
+    "A férjed spanyol?",
+    "Portugál.",
+    "Ó, milyen szerencsés a kis Milenia! Kétnyelvű családban nő fel!",
+    "Hát, igazából nem csak kétnyelvű, többnyelvű. Én nem beszélek portugálul, a férjem pedig nem beszél magyarul, szóval otthon angolul beszélünk.",
+    "Három nyelven fog beszélni ez a kislány? Milyen mázlista!",
+    "Igen.",
+    "Bárcsak én is többnyelvű családba születtem volna! Most nem lenne problémám a nyelvtanulással."
+  ],
+  "question_of_the_day": "Neked többnyelvű a családod?",
+  "audio_duration_seconds": 41.871,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_többnyelvű_DIA-537.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:47:45+00:00",
+    "source_sha256": "1582854b58be40273644e47709634b11835c9540cd92332ad2268e64629916b7",
+    "audio_sha256": "a815754d6008ecc76f092c846f79ce1da83b1d3b06251a502e8c2b103d5f49fd",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Több",
+        "start_seconds": 0.489,
+        "end_seconds": 0.693
+      },
+      {
+        "text": "kis",
+        "start_seconds": 3.014,
+        "end_seconds": 3.196
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 4.124,
+        "end_seconds": 4.307
+      },
+      {
+        "text": "több",
+        "start_seconds": 20.596,
+        "end_seconds": 20.838
+      },
+      {
+        "text": "több",
+        "start_seconds": 33.727,
+        "end_seconds": 33.928
+      },
+      {
+        "text": "több",
+        "start_seconds": 39.869,
+        "end_seconds": 40.03
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "többnyelvű",
+      "start_seconds": 0.46,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: többnyelvű / nyelvű.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de aranyos a kisbabád!",
+      "start_seconds": 1.84,
+      "end_seconds": 3.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: kisbabád / babád!",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Ő Milenia.",
+      "start_seconds": 4.35,
+      "end_seconds": 5.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Milenia / Milénia.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milenia? Milyen különleges neve van!",
+      "start_seconds": 5.88,
+      "end_seconds": 8.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Milenia / Milénia?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "A férjem nagymamájáról kapta a nevét.",
+      "start_seconds": 9.16,
+      "end_seconds": 11.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "A férjed spanyol?",
+      "start_seconds": 11.48,
+      "end_seconds": 12.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: férjed / férje",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Portugál.",
+      "start_seconds": 12.77,
+      "end_seconds": 13.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, milyen szerencsés a kis Milenia! Kétnyelvű családban nő fel!",
+      "start_seconds": 13.73,
+      "end_seconds": 18.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Milenia / Milénia,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, igazából nem csak kétnyelvű, többnyelvű. Én nem beszélek portugálul, a férjem pedig nem beszél magyarul, szóval otthon angolul beszélünk.",
+      "start_seconds": 18.52,
+      "end_seconds": 27.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: többnyelvű / nyelvű.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Három nyelven fog beszélni ez a kislány? Milyen mázlista!",
+      "start_seconds": 27.42,
+      "end_seconds": 31.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: mázlista / mázdista.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 32.03,
+      "end_seconds": 32.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bárcsak én is többnyelvű családba születtem volna! Most nem lenne problémám a nyelvtanulással.",
+      "start_seconds": 33.0,
+      "end_seconds": 38.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: többnyelvű / nyelvű",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked többnyelvű a családod?",
+      "start_seconds": 39.51,
+      "end_seconds": 41.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: többnyelvű / nyelvű",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 190
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-333",
+  "title": "pokróc",
+  "audio_filename": "2025-07-23_pokróc_DIA-333.mp3",
+  "source_page_url": "https://app.notion.com/p/pokr-c-18d8e65dfc58809191e8df08b4c2c744",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te meg mit csinálsz?",
+    "Umm, ülök a kanapén. Talán baj?",
+    "Hol a pokróc?",
+    "Milyen pokróc?",
+    "Ami a kanapén volt. Ami azért van ott, hogy azon ülj!",
+    "Ja, azt eltettem a szekrénybe. Nem tetszett a színe és kényelmetlen volt rajta ülni.",
+    "Hát ez az! A szép új kanapéra nem ülünk le úgy, hogy nincs rajta pokróc!",
+    "Ez egy kanapé, drágám. Azért vettük, hogy üljünk rajta.",
+    "De hát…",
+    "Nincs dehát. Azért ezt a kanapét vettem, mert imádom a színét. Nem fogom eltakarni egy ronda pokróccal. Majd ha a te pénzedből veszünk kanapét, akkor megmondhatod, hogy hogyan üljek rajta."
+  ],
+  "question_of_the_day": "Nálad van pokróc a kanapén? Szerinted hülyeség?",
+  "audio_duration_seconds": 47.23,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_pokróc_DIA-333.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:45:37+00:00",
+    "source_sha256": "61191cbc7c9e7d972394fa8fbc85fb201b39076d15aa9fb46b2181bdfa2622dc",
+    "audio_sha256": "69a500d5856dbf26d48722aa5b7ebeb8771b4c832a0368b8e76ed4815a2b197f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 178,
+      "alternating_turns": true,
+      "turn_agreement": 0.8
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.986,
+    "unmatched_recognized_words": [
+      {
+        "text": "de",
+        "start_seconds": 30.312,
+        "end_seconds": 30.434
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "pokróc",
+      "start_seconds": 0.51,
+      "end_seconds": 1.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te meg mit csinálsz?",
+      "start_seconds": 2.37,
+      "end_seconds": 3.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 267
+    },
+    {
+      "kind": "dialogue",
+      "text": "Umm, ülök a kanapén. Talán baj?",
+      "start_seconds": 4.76,
+      "end_seconds": 6.74,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: Umm",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol a pokróc?",
+      "start_seconds": 7.0,
+      "end_seconds": 8.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen pokróc?",
+      "start_seconds": 8.58,
+      "end_seconds": 9.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ami a kanapén volt. Ami azért van ott, hogy azon ülj!",
+      "start_seconds": 9.96,
+      "end_seconds": 13.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: kanapén / kanapéna",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, azt eltettem a szekrénybe. Nem tetszett a színe és kényelmetlen volt rajta ülni.",
+      "start_seconds": 14.13,
+      "end_seconds": 19.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ez az! A szép új kanapéra nem ülünk le úgy, hogy nincs rajta pokróc!",
+      "start_seconds": 19.95,
+      "end_seconds": 24.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy kanapé, drágám. Azért vettük, hogy üljünk rajta.",
+      "start_seconds": 25.2,
+      "end_seconds": 28.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát…",
+      "start_seconds": 29.19,
+      "end_seconds": 29.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs dehát. Azért ezt a kanapét vettem, mert imádom a színét. Nem fogom eltakarni egy ronda pokróccal. Majd ha a te pénzedből veszünk kanapét, akkor megmondhatod, hogy hogyan üljek rajta.",
+      "start_seconds": 29.97,
+      "end_seconds": 41.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: dehát / hát.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálad van pokróc a kanapén? Szerinted hülyeség?",
+      "start_seconds": 43.23,
+      "end_seconds": 46.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    }
+  ]
+}

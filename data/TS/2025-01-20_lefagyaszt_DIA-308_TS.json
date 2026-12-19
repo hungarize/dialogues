@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-308",
+  "title": "lefagyaszt",
+  "audio_filename": "2025-01-20_lefagyaszt_DIA-308.mp3",
+  "source_page_url": "https://app.notion.com/p/lefagyaszt-1808e65dfc58804aa24af7b9671f847a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Janiii, csörög a telefonod!",
+    "Megyek már, megyek… Halló? … Szia, Szilvi, mi újság, itt vagytok? … Micsoda? … Ó. Nagyon sajnálom. … Rendben. … Jobbulást neki! Szia!",
+    "Mi az? Nem jönnek?",
+    "Nem. Robi lázas.",
+    "Ó, basszus. Ah, egész nap főztem… Mit csinálunk ennyi kajával?",
+    "Hívjuk át Lucáékat!",
+    "Ez jó ötlet, de Lucáék vegetáriánusok, ők nem fognak pörköltet enni.",
+    "Akkor Lucáékkal eszünk paradicsomlevest és sütit, a pörköltet pedig lefagyasztjuk.",
+    "Lefagyasztjuk? Soha nem szoktunk lefagyasztani kaját.",
+    "Hát, most akkor kipróbáljuk.",
+    "Oké."
+  ],
+  "question_of_the_day": "Te szoktál lefagyasztani ételt?",
+  "audio_duration_seconds": 57.156,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-20_lefagyaszt_DIA-308.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:31:32+00:00",
+    "source_sha256": "acd839420e6561e1ea2c7c14a1d003484cdc787df3054d9a5c9bf6273f28df07",
+    "audio_sha256": "9b981bc7a27684713e5fe2355ec943676e14414f1ee186c79706790eb9989e37",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szia.",
+        "start_seconds": 23.399,
+        "end_seconds": 23.5
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 24.486,
+        "end_seconds": 24.588
+      },
+      {
+        "text": "Jézus!",
+        "start_seconds": 28.72,
+        "end_seconds": 29.021
+      },
+      {
+        "text": "Hm,",
+        "start_seconds": 53.153,
+        "end_seconds": 53.255
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lefagyaszt",
+      "start_seconds": 0.57,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Janiii, csörög a telefonod!",
+      "start_seconds": 1.82,
+      "end_seconds": 3.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Janiii / Jani,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 246
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megyek már, megyek… Halló? … Szia, Szilvi, mi újság, itt vagytok? … Micsoda? … Ó. Nagyon sajnálom. … Rendben. … Jobbulást neki! Szia!",
+      "start_seconds": 4.21,
+      "end_seconds": 23.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Jobbulást / Jobbulás",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az? Nem jönnek?",
+      "start_seconds": 24.36,
+      "end_seconds": 25.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Robi lázas.",
+      "start_seconds": 26.11,
+      "end_seconds": 27.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, basszus. Ah, egész nap főztem… Mit csinálunk ennyi kajával?",
+      "start_seconds": 27.93,
+      "end_seconds": 33.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Ah / Á,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hívjuk át Lucáékat!",
+      "start_seconds": 34.2,
+      "end_seconds": 35.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez jó ötlet, de Lucáék vegetáriánusok, ők nem fognak pörköltet enni.",
+      "start_seconds": 36.33,
+      "end_seconds": 40.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor Lucáékkal eszünk paradicsomlevest és sütit, a pörköltet pedig lefagyasztjuk.",
+      "start_seconds": 41.23,
+      "end_seconds": 46.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lefagyasztjuk? Soha nem szoktunk lefagyasztani kaját.",
+      "start_seconds": 46.91,
+      "end_seconds": 50.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, most akkor kipróbáljuk.",
+      "start_seconds": 50.51,
+      "end_seconds": 52.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 53.1,
+      "end_seconds": 53.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál lefagyasztani ételt?",
+      "start_seconds": 54.58,
+      "end_seconds": 56.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 202
+    }
+  ]
+}

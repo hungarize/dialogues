@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-900",
+  "title": "komfortos",
+  "audio_filename": "2026-11-09_komfortos_DIA-900.mp3",
+  "source_page_url": "https://app.notion.com/p/komfortos-3688e65dfc5880b78921e8110e1a4546",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem ülsz le?",
+    "Nem, köszi, egész nap csak ülök az irodában. Most jólesik egy kicsit állni.",
+    "Jó, de akkor én is felállok, mert ez így nagyon fura.",
+    "Mi fura? Hogy én állok, te pedig ülsz?",
+    "Igen.",
+    "Miért?",
+    "Nem tudom. Nem fura így beszélgetni? Hogy te lenézel rám, én meg felnézek rád?",
+    "Nekem nem. De tudod mit? Menjünk ki a konyhába! Megcsinálom a vacsorát, te pedig közben ülhetsz a bárszéken. Az jó magas.",
+    "Jó! … Na, ez így sokkal jobb.",
+    "Most már komfortosan érzed magad?",
+    "Abszolút.",
+    "Figyi, ideadnád légyszi a tojást a hűtőből?",
+    "Jaj, most ültem le."
+  ],
+  "question_of_the_day": "Te is sokat ülsz napközben? Vagy jólesik leülni a nap végén?",
+  "audio_duration_seconds": 46.969,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_komfortos_DIA-900.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:02:09+00:00",
+    "source_sha256": "8589f36c6df861f6311c8506136afb0cab34d9303ae7b115a683d3d1097532b9",
+    "audio_sha256": "04768ea7ffeb30cc8efb7a7cd844089f87062b377edaa95b20432d3a337c298e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.846
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.974,
+    "unmatched_recognized_words": [
+      {
+        "text": "jól",
+        "start_seconds": 5.904,
+        "end_seconds": 6.046
+      },
+      {
+        "text": "Igen,",
+        "start_seconds": 29.12,
+        "end_seconds": 29.568
+      },
+      {
+        "text": "szia",
+        "start_seconds": 38.431,
+        "end_seconds": 38.593
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 40.006,
+        "end_seconds": 40.148
+      },
+      {
+        "text": "jól",
+        "start_seconds": 44.726,
+        "end_seconds": 44.887
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "komfortos",
+      "start_seconds": 0.51,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem ülsz le?",
+      "start_seconds": 1.75,
+      "end_seconds": 2.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: ülsz / ősz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, köszi, egész nap csak ülök az irodában. Most jólesik egy kicsit állni.",
+      "start_seconds": 3.03,
+      "end_seconds": 7.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: jólesik / esik",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, de akkor én is felállok, mert ez így nagyon fura.",
+      "start_seconds": 8.14,
+      "end_seconds": 10.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi fura? Hogy én állok, te pedig ülsz?",
+      "start_seconds": 11.25,
+      "end_seconds": 13.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 13.93,
+      "end_seconds": 14.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 15.43,
+      "end_seconds": 16.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Nem fura így beszélgetni? Hogy te lenézel rám, én meg felnézek rád?",
+      "start_seconds": 16.34,
+      "end_seconds": 21.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem nem. De tudod mit? Menjünk ki a konyhába! Megcsinálom a vacsorát, te pedig közben ülhetsz a bárszéken. Az jó magas.",
+      "start_seconds": 21.91,
+      "end_seconds": 30.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: vacsorát / vacsalát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó! … Na, ez így sokkal jobb.",
+      "start_seconds": 30.56,
+      "end_seconds": 33.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most már komfortosan érzed magad?",
+      "start_seconds": 33.77,
+      "end_seconds": 35.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Abszolút.",
+      "start_seconds": 35.78,
+      "end_seconds": 36.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Figyi, ideadnád légyszi a tojást a hűtőből?",
+      "start_seconds": 36.98,
+      "end_seconds": 39.56,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: a | Written / recognized: légyszi / légy",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, most ültem le.",
+      "start_seconds": 39.56,
+      "end_seconds": 41.11,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Na, most ültem le. Te",
+        "score": 0.828,
+        "previous_start": 40.19,
+        "previous_end": 41.13,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is sokat ülsz napközben? Vagy jólesik leülni a nap végén?",
+      "start_seconds": 42.69,
+      "end_seconds": 46.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: jólesik / esik",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    }
+  ]
+}

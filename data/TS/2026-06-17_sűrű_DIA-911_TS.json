@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-911",
+  "title": "sűrű",
+  "audio_filename": "2026-06-17_sűrű_DIA-911.mp3",
+  "source_page_url": "https://app.notion.com/p/s-r-36b8e65dfc58805abb2df14d5e2a771a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem iszunk egy kávét valamikor a héten?",
+    "Jaj, nagyon sajnálom, de nagyon sűrű hetem van.",
+    "Ó, tényleg?",
+    "Igen. Minden délután van valami dolgom.",
+    "Hogyhogy?",
+    "Holnap Lucát viszem balettra. Holnapután a kutyát viszem állatorvoshoz. Pénteken színházba megyek. A hétvégén meg elutazom.",
+    "Komolyan? Hova?",
+    "Egy konferenciára.",
+    "Külföldre?",
+    "Nem, csak Debrecenbe.",
+    "Hú, tényleg sűrű heted van! A jövő heted is ilyen sűrű?",
+    "Nem, az egy kicsit jobb. Kedd délután jó neked?",
+    "Igen, szerintem jó lesz."
+  ],
+  "question_of_the_day": "Neked sűrű heted van?",
+  "audio_duration_seconds": 45.165,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-17_sűrű_DIA-911.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:59:59+00:00",
+    "source_sha256": "f2e914a93c3ed517ba10870990ef415915ae7cdf578e05fa48efb7a674ea5edd",
+    "audio_sha256": "958829108707fcf54279b71ea2316ff1e55abc747eab9bdf6dbb6ad42e18722e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.996,
+    "unmatched_recognized_words": [
+      {
+        "text": "utána",
+        "start_seconds": 16.963,
+        "end_seconds": 17.326
+      },
+      {
+        "text": "be.",
+        "start_seconds": 28.84,
+        "end_seconds": 28.962
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "sűrű",
+      "start_seconds": 0.6,
+      "end_seconds": 1.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem iszunk egy kávét valamikor a héten?",
+      "start_seconds": 1.91,
+      "end_seconds": 4.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nagyon sajnálom, de nagyon sűrű hetem van.",
+      "start_seconds": 4.61,
+      "end_seconds": 7.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, tényleg?",
+      "start_seconds": 7.81,
+      "end_seconds": 8.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Minden délután van valami dolgom.",
+      "start_seconds": 9.16,
+      "end_seconds": 12.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 12.75,
+      "end_seconds": 13.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Holnap Lucát viszem balettra. Holnapután a kutyát viszem állatorvoshoz. Pénteken színházba megyek. A hétvégén meg elutazom.",
+      "start_seconds": 14.1,
+      "end_seconds": 23.05,
+      "word_match_coverage": 0.938,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: a | Written / recognized: balettra / Baletra.; Holnapután / Holnap",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Hova?",
+      "start_seconds": 23.42,
+      "end_seconds": 24.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy konferenciára.",
+      "start_seconds": 24.94,
+      "end_seconds": 26.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Külföldre?",
+      "start_seconds": 26.39,
+      "end_seconds": 27.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, csak Debrecenbe.",
+      "start_seconds": 27.44,
+      "end_seconds": 29.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, tényleg sűrű heted van! A jövő heted is ilyen sűrű?",
+      "start_seconds": 29.85,
+      "end_seconds": 34.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Hú / Fú,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, az egy kicsit jobb. Kedd délután jó neked?",
+      "start_seconds": 34.83,
+      "end_seconds": 37.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 281
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, szerintem jó lesz.",
+      "start_seconds": 39.06,
+      "end_seconds": 40.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked sűrű heted van?",
+      "start_seconds": 42.08,
+      "end_seconds": 43.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    }
+  ]
+}

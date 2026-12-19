@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-382",
+  "title": "újra meg újra",
+  "audio_filename": "2025-03-31_újra-meg-újra_DIA-382.mp3",
+  "source_page_url": "https://app.notion.com/p/jra-meg-jra-1c68e65dfc588040bbccd5fa1788801a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem unod még ezt a számot?",
+    "Jaj, dehogy! Egész nap tudnám hallgatni. Újra meg újra. Megállás nélkül.",
+    "Hát, én már nagyon unom. Hallgathatnál valami mást.",
+    "Nem tetszik?",
+    "Egyszer-kétszer még jó volt, de tényleg újra meg újra ezt hallgatod. Napok óta.",
+    "Mert ez a legjobb dal, amit mostanában hallottam. Te is biztos szoktál ilyet csinálni.",
+    "Milyet?",
+    "Hát hogy újra meg újra meghallgatsz egy dalt, ami tetszik.",
+    "Persze. De nem napokig, megállás nélkül."
+  ],
+  "question_of_the_day": "Te melyik dalt tudnád meghallgatni újra meg újra?",
+  "audio_duration_seconds": 37.047,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-03-31_újra-meg-újra_DIA-382.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:12:44+00:00",
+    "source_sha256": "f25a48e49bc52e0294483befbe5ef05d24fc598c8459e5893cf9fb346601d2ac",
+    "audio_sha256": "5f0d03190ec8ef3b16fbfde95f02a27ff57ded1dd3b1dcdb050423b70241be17",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "meg",
+        "start_seconds": 8.256,
+        "end_seconds": 8.417
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "újra meg újra",
+      "start_seconds": 0.57,
+      "end_seconds": 1.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem unod még ezt a számot?",
+      "start_seconds": 2.09,
+      "end_seconds": 3.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 278
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, dehogy! Egész nap tudnám hallgatni. Újra meg újra. Megállás nélkül.",
+      "start_seconds": 3.76,
+      "end_seconds": 9.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Megállás / állás",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 143
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, én már nagyon unom. Hallgathatnál valami mást.",
+      "start_seconds": 9.53,
+      "end_seconds": 12.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tetszik?",
+      "start_seconds": 12.89,
+      "end_seconds": 13.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyszer-kétszer még jó volt, de tényleg újra meg újra ezt hallgatod. Napok óta.",
+      "start_seconds": 14.31,
+      "end_seconds": 18.98,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Egyszer | Written / recognized: kétszer / Egyszer-kétszer",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert ez a legjobb dal, amit mostanában hallottam. Te is biztos szoktál ilyet csinálni.",
+      "start_seconds": 19.14,
+      "end_seconds": 24.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyet?",
+      "start_seconds": 25.01,
+      "end_seconds": 25.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát hogy újra meg újra meghallgatsz egy dalt, ami tetszik.",
+      "start_seconds": 25.84,
+      "end_seconds": 29.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. De nem napokig, megállás nélkül.",
+      "start_seconds": 29.56,
+      "end_seconds": 32.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te melyik dalt tudnád meghallgatni újra meg újra?",
+      "start_seconds": 33.39,
+      "end_seconds": 36.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    }
+  ]
+}

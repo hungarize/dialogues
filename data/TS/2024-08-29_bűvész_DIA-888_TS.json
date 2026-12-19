@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-888",
+  "title": "bűvész",
+  "audio_filename": "2024-08-29_bűvész_DIA-888.mp3",
+  "source_page_url": "https://app.notion.com/p/b-v-sz-3682f830356a40b6adef59e368616c0d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nézd, mit találtam a szekrény mélyén!",
+    "Óóóóóóóóó! Ez a régi bűvészkészletem!",
+    "Bűvészkészleeet?",
+    "Aha. Amikor gyerek voltam, imádtam bűvészkedni! Azt terveztem, hogy én leszek a nagy Hajbadíni.",
+    "Nahát, mik ki nem derülnek rólad!",
+    "Te mi akartál lenni?",
+    "Hóember.",
+    "Mi van?",
+    "A hóembereket mindenki szereti, és mindenkinek hiányzik, amikor elolvad.",
+    "Na, ez sokkal realisztikusabb, mint a bűvész. Tényleg."
+  ],
+  "question_of_the_day": "Te mi akartál lenni, amikor gyerek voltál?",
+  "audio_duration_seconds": 39.096,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-08-29_bűvész_DIA-888.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:55:36+00:00",
+    "source_sha256": "f94fc32724185c6b06533b605671422d5b2444feb9d1b4d1973b784617ce1395",
+    "audio_sha256": "769bc0a65631f4dfb2bccd835b14d95ba81591022a587270c82bf3a79e5c8d1d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.969,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 4.843,
+        "end_seconds": 5.527
+      },
+      {
+        "text": "Na",
+        "start_seconds": 18.103,
+        "end_seconds": 18.265
+      },
+      {
+        "text": "még",
+        "start_seconds": 18.749,
+        "end_seconds": 18.89
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bűvész",
+      "start_seconds": 1.15,
+      "end_seconds": 1.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd, mit találtam a szekrény mélyén!",
+      "start_seconds": 2.3,
+      "end_seconds": 4.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Óóóóóóóóó! Ez a régi bűvészkészletem!",
+      "start_seconds": 5.72,
+      "end_seconds": 7.77,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: Óóóóóóóóó",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bűvészkészleeet?",
+      "start_seconds": 8.38,
+      "end_seconds": 9.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Bűvészkészleeet / Bűvészkészlet?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Amikor gyerek voltam, imádtam bűvészkedni! Azt terveztem, hogy én leszek a nagy Hajbadíni.",
+      "start_seconds": 10.44,
+      "end_seconds": 17.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát, mik ki nem derülnek rólad!",
+      "start_seconds": 18.34,
+      "end_seconds": 20.17,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: mik | Written / recognized: Nahát / hát,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te mi akartál lenni?",
+      "start_seconds": 20.83,
+      "end_seconds": 22.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hóember.",
+      "start_seconds": 22.61,
+      "end_seconds": 23.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van?",
+      "start_seconds": 24.23,
+      "end_seconds": 25.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 249
+    },
+    {
+      "kind": "dialogue",
+      "text": "A hóembereket mindenki szereti, és mindenkinek hiányzik, amikor elolvad.",
+      "start_seconds": 25.72,
+      "end_seconds": 30.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, ez sokkal realisztikusabb, mint a bűvész. Tényleg.",
+      "start_seconds": 30.86,
+      "end_seconds": 34.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mi akartál lenni, amikor gyerek voltál?",
+      "start_seconds": 36.05,
+      "end_seconds": 38.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 171
+    }
+  ]
+}

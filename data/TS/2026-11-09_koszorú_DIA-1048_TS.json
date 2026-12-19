@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1048",
+  "title": "koszorú",
+  "audio_filename": "2026-11-09_koszorú_DIA-1048.mp3",
+  "source_page_url": "https://app.notion.com/p/koszor-4138e65dfc588005bb29e27a2c17ff38",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a koszorú? Meghalt valaki?",
+    "Jaj, dehogy. Ez az adventi koszorúm lesz, csak még nincs kész. Nem volt rózsaszín gyertya a boltban, de holnap veszek.",
+    "Advent? De hát … még csak november van.",
+    "November vége, és a következő vasárnap már advent első vasárnapja lesz.",
+    "Hogy mi? De hát… még csak most volt nyár. És… és…",
+    "Bizony, repül az idő. Jövő héten már december lesz.",
+    "Neeeeee! Nyarat akarok. Napsütést, strandot és negyven fokot.",
+    "Miért nem mész Ausztráliába? Ott most nyár van.",
+    "Szerinted drága a repülőjegy?",
+    "Umm, ez csak egy vicc volt.",
+    "Én komolyan gondolom. Lehet, idén ott karácsonyozom!"
+  ],
+  "question_of_the_day": "Te szereted a telet?",
+  "audio_duration_seconds": 56.816,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_koszorú_DIA-1048.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:02:32+00:00",
+    "source_sha256": "7f004597e33fb481da55ac38b820327a1bc8cb0e8756a26e40b6e5847a55f552",
+    "audio_sha256": "0672f95df5942558e5ac66c7701becf7411d38699efccce2b0f2848304b93de1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 165,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.969,
+    "unmatched_recognized_words": [
+      {
+        "text": "Öhm...",
+        "start_seconds": 46.535,
+        "end_seconds": 46.805
+      },
+      {
+        "text": "így",
+        "start_seconds": 51.272,
+        "end_seconds": 51.373
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "koszorú",
+      "start_seconds": 0.57,
+      "end_seconds": 1.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: koszorú / Kosszorú!"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a koszorú? Meghalt valaki?",
+      "start_seconds": 2.5,
+      "end_seconds": 4.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, dehogy. Ez az adventi koszorúm lesz, csak még nincs kész. Nem volt rózsaszín gyertya a boltban, de holnap veszek.",
+      "start_seconds": 4.97,
+      "end_seconds": 12.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: koszorúm / koszorum; gyertya / gyártya"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Advent? De hát … még csak november van.",
+      "start_seconds": 13.32,
+      "end_seconds": 17.13,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: De | Written / recognized: hát / Tehát"
+    },
+    {
+      "kind": "dialogue",
+      "text": "November vége, és a következő vasárnap már advent első vasárnapja lesz.",
+      "start_seconds": 17.52,
+      "end_seconds": 22.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mi? De hát… még csak most volt nyár. És… és…",
+      "start_seconds": 22.98,
+      "end_seconds": 29.42,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: És"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bizony, repül az idő. Jövő héten már december lesz.",
+      "start_seconds": 29.5,
+      "end_seconds": 33.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5
+    },
+    {
+      "kind": "dialogue",
+      "text": "Neeeeee! Nyarat akarok. Napsütést, strandot és negyven fokot.",
+      "start_seconds": 33.95,
+      "end_seconds": 40.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: negyven / 40"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem mész Ausztráliába? Ott most nyár van.",
+      "start_seconds": 41.07,
+      "end_seconds": 43.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerinted drága a repülőjegy?",
+      "start_seconds": 44.31,
+      "end_seconds": 46.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Umm, ez csak egy vicc volt.",
+      "start_seconds": 47.12,
+      "end_seconds": 48.03,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Umm | Written / recognized: vicc / víz"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én komolyan gondolom. Lehet, idén ott karácsonyozom!",
+      "start_seconds": 48.74,
+      "end_seconds": 52.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: idén / én"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a telet?",
+      "start_seconds": 54.47,
+      "end_seconds": 55.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

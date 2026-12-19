@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-542",
+  "title": "előadást tart",
+  "audio_filename": "2025-08-12_előadást-tart_DIA-542.mp3",
+  "source_page_url": "https://app.notion.com/p/el-ad-st-tart-23b8e65dfc58801f8edce9ebd366e6cc",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Motivációs levelet írok, de elakadtam. Segítesz?",
+    "Persze, lássuk… “... kommunikációs menedzser vagyok, számos konferencián tartottam előadást…” … mondjuk ez nem teljesen igaz.",
+    "Mi? Kommunikációs menedzser vagyok. Ez a foglalkozásom.",
+    "Igen, az oké. De számos konferencián tartottál előadást?",
+    "Igen! Tartottam előadásokat!",
+    "De “számos” konferencián? Kettőn voltál. Abból az egyiket mi szerveztük.",
+    "Most akkor segítesz vagy nem? Mert van “számos” másik ember, akit meg tudok kérni helyetted.",
+    "Mármint a férjedet és a kétéves fiadat? Az is csak két ember."
+  ],
+  "question_of_the_day": "Te tartottál előadásokat? Mikor és hol tartottál legutóbb előadást?",
+  "audio_duration_seconds": 57.108,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_előadást-tart_DIA-542.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:51:14+00:00",
+    "source_sha256": "aedb8c06864fe74303592ce5013d0e79b9859246cd65419509441b6a33b95605",
+    "audio_sha256": "b7e5f7f9c5488d1ece03165def0a18ce7d65b128ca17dec3ebd8e1cdcf25f73b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "Mert",
+        "start_seconds": 44.101,
+        "end_seconds": 44.302
+      },
+      {
+        "text": "két",
+        "start_seconds": 46.068,
+        "end_seconds": 46.309
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "előadást tart",
+      "start_seconds": 0.9,
+      "end_seconds": 2.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 2.83,
+      "end_seconds": 3.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Motivációs levelet írok, de elakadtam. Segítesz?",
+      "start_seconds": 4.22,
+      "end_seconds": 8.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, lássuk… “... kommunikációs menedzser vagyok, számos konferencián tartottam előadást…” … mondjuk ez nem teljesen igaz.",
+      "start_seconds": 9.11,
+      "end_seconds": 20.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Kommunikációs menedzser vagyok. Ez a foglalkozásom.",
+      "start_seconds": 20.42,
+      "end_seconds": 23.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, az oké. De számos konferencián tartottál előadást?",
+      "start_seconds": 24.39,
+      "end_seconds": 28.76,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: az",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen! Tartottam előadásokat!",
+      "start_seconds": 29.22,
+      "end_seconds": 31.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "De “számos” konferencián? Kettőn voltál. Abból az egyiket mi szerveztük.",
+      "start_seconds": 31.41,
+      "end_seconds": 37.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most akkor segítesz vagy nem? Mert van “számos” másik ember, akit meg tudok kérni helyetted.",
+      "start_seconds": 38.09,
+      "end_seconds": 43.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mármint a férjedet és a kétéves fiadat? Az is csak két ember.",
+      "start_seconds": 44.02,
+      "end_seconds": 49.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Mármint / mint; kétéves / éves",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tartottál előadásokat? Mikor és hol tartottál legutóbb előadást?",
+      "start_seconds": 51.6,
+      "end_seconds": 56.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 229
+    }
+  ]
+}

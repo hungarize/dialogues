@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-527",
+  "title": "felesleges",
+  "audio_filename": "2025-12-05_felesleges_DIA-527.mp3",
+  "source_page_url": "https://app.notion.com/p/felesleges-2378e65dfc588078aa21d21221f7e696",
+  "language": "hu",
+  "dialogue_lines": [
+    "Vettem Fruzsikának egy zenélő babát Mikulásra. Imádni fogja!",
+    "Anya, ne már! Kértelek, hogy ne vegyél neki játékot.",
+    "De hát Mikulás van!",
+    "És? Mondtam, hogy túl sok felesleges játéka van, nem kell neki még több.",
+    "De ilyen még nincs.",
+    "Ez egy nagyon rossz érv. Pónilova, helikoptere és Louis Vuitton táskája sincs, mégsem fogunk venni neki.",
+    "De hát erre van a Mikulás!",
+    "Rengeteg más dolgot is vehetnél neki. Például könyvet.",
+    "Az olyan unalmas…",
+    "Imádja a könyveket, és az tényleg nem felesleges ajándék."
+  ],
+  "question_of_the_day": "Te gyakran kapsz felesleges dolgokat?",
+  "audio_duration_seconds": 47.432,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-05_felesleges_DIA-527.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:19:28+00:00",
+    "source_sha256": "fc8736f6940880f6b451fd154a863535fe50d44e346f1d7c6a4cd508d7dec4b4",
+    "audio_sha256": "1e831b83dd65695905e2cedac6fca3dd3a15837206ecdaa61f551319ed31df86",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.995,
+    "unmatched_recognized_words": [
+      {
+        "text": "neki",
+        "start_seconds": 27.193,
+        "end_seconds": 27.476
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 35.925,
+        "end_seconds": 36.229
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "felesleges",
+      "start_seconds": 0.65,
+      "end_seconds": 1.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vettem Fruzsikának egy zenélő babát Mikulásra. Imádni fogja!",
+      "start_seconds": 2.35,
+      "end_seconds": 6.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Anya, ne már! Kértelek, hogy ne vegyél neki játékot.",
+      "start_seconds": 7.23,
+      "end_seconds": 11.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: játékot / játékót.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát Mikulás van!",
+      "start_seconds": 11.66,
+      "end_seconds": 13.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 246
+    },
+    {
+      "kind": "dialogue",
+      "text": "És? Mondtam, hogy túl sok felesleges játéka van, nem kell neki még több.",
+      "start_seconds": 13.53,
+      "end_seconds": 18.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ilyen még nincs.",
+      "start_seconds": 18.55,
+      "end_seconds": 20.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 290
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy nagyon rossz érv. Pónilova, helikoptere és Louis Vuitton táskája sincs, mégsem fogunk venni neki.",
+      "start_seconds": 20.57,
+      "end_seconds": 27.98,
+      "word_match_coverage": 0.938,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: neki",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát erre van a Mikulás!",
+      "start_seconds": 28.61,
+      "end_seconds": 30.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rengeteg más dolgot is vehetnél neki. Például könyvet.",
+      "start_seconds": 31.22,
+      "end_seconds": 35.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az olyan unalmas…",
+      "start_seconds": 36.27,
+      "end_seconds": 37.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádja a könyveket, és az tényleg nem felesleges ajándék.",
+      "start_seconds": 37.78,
+      "end_seconds": 41.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran kapsz felesleges dolgokat?",
+      "start_seconds": 43.76,
+      "end_seconds": 45.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    }
+  ]
+}

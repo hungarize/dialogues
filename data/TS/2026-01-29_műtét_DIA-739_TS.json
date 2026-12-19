@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-739",
+  "title": "műtét",
+  "audio_filename": "2026-01-29_műtét_DIA-739.mp3",
+  "source_page_url": "https://app.notion.com/p/m-t-t-2f58e65dfc58804da4bbc15fc4efc89b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Elena!",
+    "Szia! Ööö… Tomi?",
+    "Igen?",
+    "Miért van rajtad napszemüveg?",
+    "Hát, tegnap szemműtétem volt.",
+    "Tessék?",
+    "Megműtötték a szememet.",
+    "Te jó ég! Mi történt?",
+    "Ja, semmi. Csak elegem volt a kontaktlencséből.",
+    "Nem is tudtam, hogy szemüveges vagy.",
+    "Most már csak voltam. Remélem.",
+    "Jól sikerült a műtét?",
+    "Igen, de még érzékeny a szemem.",
+    "Akkor mit keresel itt egyáltalán? Menj haza és pihenj!",
+    "Áh.. Nem akarom elpazarolni a szabadnapjaimat."
+  ],
+  "question_of_the_day": "Neked volt már műtéted? Jól sikerült?",
+  "audio_duration_seconds": 39.705,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_műtét_DIA-739.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:45:42+00:00",
+    "source_sha256": "9638e7634acb4cf3d741e4a5f221683d32c4f67425fdcdeef7928b7d44fa173f",
+    "audio_sha256": "07287ee9907109aecbd8c323f2ed556403f134ce344b00934837013d9b5ed8f9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.982,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nem,",
+        "start_seconds": 15.062,
+        "end_seconds": 15.525
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 18.623,
+        "end_seconds": 18.784
+      },
+      {
+        "text": "szabad",
+        "start_seconds": 33.575,
+        "end_seconds": 33.917
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "műtét",
+      "start_seconds": 0.46,
+      "end_seconds": 1.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Elena!",
+      "start_seconds": 1.75,
+      "end_seconds": 2.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia! Ööö… Tomi?",
+      "start_seconds": 2.97,
+      "end_seconds": 5.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Ööö / Őő,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 5.53,
+      "end_seconds": 6.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért van rajtad napszemüveg?",
+      "start_seconds": 6.46,
+      "end_seconds": 8.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, tegnap szemműtétem volt.",
+      "start_seconds": 8.46,
+      "end_seconds": 10.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék?",
+      "start_seconds": 11.05,
+      "end_seconds": 11.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megműtötték a szememet.",
+      "start_seconds": 11.78,
+      "end_seconds": 13.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Megműtötték / Megbűtötték",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég! Mi történt?",
+      "start_seconds": 13.28,
+      "end_seconds": 14.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 278
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, semmi. Csak elegem volt a kontaktlencséből.",
+      "start_seconds": 15.47,
+      "end_seconds": 18.3,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Ja",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudtam, hogy szemüveges vagy.",
+      "start_seconds": 18.55,
+      "end_seconds": 20.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most már csak voltam. Remélem.",
+      "start_seconds": 21.09,
+      "end_seconds": 23.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól sikerült a műtét?",
+      "start_seconds": 23.45,
+      "end_seconds": 24.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 266
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de még érzékeny a szemem.",
+      "start_seconds": 25.09,
+      "end_seconds": 27.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor mit keresel itt egyáltalán? Menj haza és pihenj!",
+      "start_seconds": 27.84,
+      "end_seconds": 31.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áh.. Nem akarom elpazarolni a szabadnapjaimat.",
+      "start_seconds": 32.18,
+      "end_seconds": 34.65,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Not recognized: Áh | Written / recognized: szabadnapjaimat / napjaimat.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked volt már műtéted? Jól sikerült?",
+      "start_seconds": 35.89,
+      "end_seconds": 38.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 221
+    }
+  ]
+}

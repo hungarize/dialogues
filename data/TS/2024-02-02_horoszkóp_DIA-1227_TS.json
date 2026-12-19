@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1227",
+  "title": "horoszkóp",
+  "audio_filename": "2024-02-02_horoszkóp_DIA-1227.mp3",
+  "source_page_url": "https://app.notion.com/p/horoszk-p-89d870fc56554a3a9876d4c9a34c5724",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a hirtelen jókedv?",
+    "Semmi, semmi, csak olvastam.",
+    "És mi jót olvastál?",
+    "Hát… a horoszkópom szerint ebben a hónapban rám talál az igaz szerelem.",
+    "A horoszkópod szerint? Te hiszel ezekben a baromságokban?",
+    "Szerintem nem baromság. Miért kell neked állandóan ilyen ünneprontónak lenned?",
+    "Nem tudom. Mit ír erről a horoszkópod?",
+    "Lássuk csak! Te oroszlán vagy, igaz? A horoszkóp szerint egy seggfej vagy.",
+    "Jé, a barátnőm szerint is! Tetszene neki ez a horoszkóp."
+  ],
+  "question_of_the_day": "Szoktál horoszkópot olvasni? Mi a horoszkópod?",
+  "audio_duration_seconds": 42.996,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-02_horoszkóp_DIA-1227.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:42:18+00:00",
+    "source_sha256": "53fef2bfcf1f45224a060da44d5aad3c69f6daa8dbdf5916adb05b6dc78b88ca",
+    "audio_sha256": "e969591e7f1ec4d7e267d0d1ddfe6c19d004138e91d4d59538aef205ce135e4f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.955,
+    "unmatched_recognized_words": [
+      {
+        "text": "ez",
+        "start_seconds": 20.188,
+        "end_seconds": 20.33
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "horoszkóp",
+      "start_seconds": 0.56,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a hirtelen jókedv?",
+      "start_seconds": 3.25,
+      "end_seconds": 4.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi, semmi, csak olvastam.",
+      "start_seconds": 4.7,
+      "end_seconds": 6.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: olvastam / óvastam.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mi jót olvastál?",
+      "start_seconds": 7.48,
+      "end_seconds": 9.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… a horoszkópom szerint ebben a hónapban rám talál az igaz szerelem.",
+      "start_seconds": 9.38,
+      "end_seconds": 14.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "A horoszkópod szerint? Te hiszel ezekben a baromságokban?",
+      "start_seconds": 15.18,
+      "end_seconds": 19.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: horoszkópod / horoszkópot",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nem baromság. Miért kell neked állandóan ilyen ünneprontónak lenned?",
+      "start_seconds": 19.67,
+      "end_seconds": 24.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Mit ír erről a horoszkópod?",
+      "start_seconds": 24.94,
+      "end_seconds": 27.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lássuk csak! Te oroszlán vagy, igaz? A horoszkóp szerint egy seggfej vagy.",
+      "start_seconds": 27.89,
+      "end_seconds": 34.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: seggfej / segfej",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jé, a barátnőm szerint is! Tetszene neki ez a horoszkóp.",
+      "start_seconds": 35.12,
+      "end_seconds": 39.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál horoszkópot olvasni? Mi a horoszkópod?",
+      "start_seconds": 40.53,
+      "end_seconds": 42.18,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 230,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Szoktál horoszkópot olvasni?",
+        "score": 0.781,
+        "previous_start": 40.5,
+        "previous_end": 42.2,
+        "method": "placed between neighbours"
+      }
+    }
+  ]
+}

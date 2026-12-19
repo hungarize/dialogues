@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-561",
+  "title": "kettesben",
+  "audio_filename": "2025-08-12_kettesben_DIA-561.mp3",
+  "source_page_url": "https://app.notion.com/p/kettesben-24c8e65dfc58808881e7e009da0afb37",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, de jó nyaralni a szüleinkkel a Balatonnál... Na, mit csináljunk ma délután?",
+    "Hajókázzunk?",
+    "Hmmm, ne, az anyukám tengeribeteg. Nem bírja a hajókázást.",
+    "De hát ez nem is tenger, ez csak a Balaton!",
+    "Mindegy. A hullámokal van a baj... Nem szaunázunk inkább?",
+    "Tudod, hogy az én anyukám utálja a szaunát.",
+    "Ja igen... Akkor menjünk fel a kilátóhoz?",
+    "Elfelejtetted, hogy az apukádnak fáj a térde? És lusta is...",
+    "Ahh igazad van. De nincs itt semmi más.",
+    "Akkor maradjunk a strandon és lángosozzunk.",
+    "Mint tegnap. És tegnapelőtt. De rendben.",
+    "Na, még mindig azt gondolod, hogy jó nyaralni a szüleinkkel?",
+    "Nem. Jövőre inkább csak kettesben megyünk valahova."
+  ],
+  "question_of_the_day": "Te szeretsz a családoddal nyaralni?",
+  "audio_duration_seconds": 56.304,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_kettesben_DIA-561.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:52:40+00:00",
+    "source_sha256": "5ad6929ff2405ce81a0ee66ce7912bc890e156d2150155f840e78d39493e199b",
+    "audio_sha256": "62ef2914542c45ce5fa07fa3c6d69d2382907cb7d5211a96ad065b562e8bd568",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.984,
+    "unmatched_recognized_words": [
+      {
+        "text": "beteg.",
+        "start_seconds": 11.698,
+        "end_seconds": 12.04
+      },
+      {
+        "text": "Jó,",
+        "start_seconds": 32.441,
+        "end_seconds": 32.502
+      },
+      {
+        "text": "előtt",
+        "start_seconds": 41.757,
+        "end_seconds": 41.98
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kettesben",
+      "start_seconds": 0.52,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de jó nyaralni a szüleinkkel a Balatonnál... Na, mit csináljunk ma délután?",
+      "start_seconds": 1.99,
+      "end_seconds": 7.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hajókázzunk?",
+      "start_seconds": 8.24,
+      "end_seconds": 9.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmmm, ne, az anyukám tengeribeteg. Nem bírja a hajókázást.",
+      "start_seconds": 9.56,
+      "end_seconds": 13.84,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Hmmm | Written / recognized: tengeribeteg / tengeri",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát ez nem is tenger, ez csak a Balaton!",
+      "start_seconds": 14.37,
+      "end_seconds": 16.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindegy. A hullámokal van a baj... Nem szaunázunk inkább?",
+      "start_seconds": 16.9,
+      "end_seconds": 21.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: hullámokal / hullámokkal",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, hogy az én anyukám utálja a szaunát.",
+      "start_seconds": 21.88,
+      "end_seconds": 24.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja igen... Akkor menjünk fel a kilátóhoz?",
+      "start_seconds": 24.55,
+      "end_seconds": 27.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elfelejtetted, hogy az apukádnak fáj a térde? És lusta is...",
+      "start_seconds": 28.15,
+      "end_seconds": 32.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: térde / térbe?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh igazad van. De nincs itt semmi más.",
+      "start_seconds": 32.77,
+      "end_seconds": 35.92,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor maradjunk a strandon és lángosozzunk.",
+      "start_seconds": 36.56,
+      "end_seconds": 39.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mint tegnap. És tegnapelőtt. De rendben.",
+      "start_seconds": 39.89,
+      "end_seconds": 43.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: tegnapelőtt / tegnap",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, még mindig azt gondolod, hogy jó nyaralni a szüleinkkel?",
+      "start_seconds": 44.13,
+      "end_seconds": 47.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: nyaralni / bonyaralni",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Jövőre inkább csak kettesben megyünk valahova.",
+      "start_seconds": 48.21,
+      "end_seconds": 51.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz a családoddal nyaralni?",
+      "start_seconds": 53.29,
+      "end_seconds": 55.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

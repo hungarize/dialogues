@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1023",
+  "title": "fogócskázik",
+  "audio_filename": "2026-10-16_fogócskázik_DIA-1023.mp3",
+  "source_page_url": "https://app.notion.com/p/fog-csk-zik-3fa8e65dfc5880d28b30d60aea9ef4bd",
+  "language": "hu",
+  "dialogue_lines": [
+    "A gyerekek fogócskázni akarnak. Jössz te is?",
+    "Jaj, ne, mindig is utáltam fogócskázni!",
+    "Tényleg? Én imádtam fogócskázni. Az volt az egyik kedvenc játékom.",
+    "Ne már! Mi a jó abban?",
+    "Nem tudom, vicces.",
+    "Szerintem egyáltalán nem vicces. A bújócska, na az vicces! Nem bújócskázunk inkább? Bár abban is rossz voltam.",
+    "Hogyhogy?",
+    "Mindig engem találtak meg először, mert nem bírtam ki nevetés nélkül.",
+    "Na, erre kíváncsi vagyok. Viki, Dávid, nem bújócskázunk inkább anyával?"
+  ],
+  "question_of_the_day": "Szerettél gyerekkorodban fogócskázni? És bújócskázni?",
+  "audio_duration_seconds": 41.996,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-10-16_fogócskázik_DIA-1023.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:44:58+00:00",
+    "source_sha256": "41236cf545aa63c1bda8ae3c4c33699a9b525d4b3c34c5bc3e888583413f10ef",
+    "audio_sha256": "b463a95946458974c0d4da59f7461bb342aa8d8ae9e8b786a3684af7141a771f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jaj,",
+        "start_seconds": 12.583,
+        "end_seconds": 12.765
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fogócskázik",
+      "start_seconds": 0.61,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "A gyerekek fogócskázni akarnak. Jössz te is?",
+      "start_seconds": 2.57,
+      "end_seconds": 5.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne, mindig is utáltam fogócskázni!",
+      "start_seconds": 5.21,
+      "end_seconds": 8.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Én imádtam fogócskázni. Az volt az egyik kedvenc játékom.",
+      "start_seconds": 8.36,
+      "end_seconds": 12.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Mi a jó abban?",
+      "start_seconds": 12.8,
+      "end_seconds": 13.92,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: a | Written / recognized: Mi / Milyen",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, vicces.",
+      "start_seconds": 14.2,
+      "end_seconds": 15.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem egyáltalán nem vicces. A bújócska, na az vicces! Nem bújócskázunk inkább? Bár abban is rossz voltam.",
+      "start_seconds": 15.69,
+      "end_seconds": 24.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: bújócska / bujócska.; bújócskázunk / bujócskázunk",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 24.86,
+      "end_seconds": 25.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindig engem találtak meg először, mert nem bírtam ki nevetés nélkül.",
+      "start_seconds": 26.26,
+      "end_seconds": 30.22,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: ki | Written / recognized: nevetés / kinevetés",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, erre kíváncsi vagyok. Viki, Dávid, nem bújócskázunk inkább anyával?",
+      "start_seconds": 31.04,
+      "end_seconds": 35.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: bújócskázunk / bujócskázunk",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerettél gyerekkorodban fogócskázni? És bújócskázni?",
+      "start_seconds": 37.57,
+      "end_seconds": 41.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Szerettél / Szeretnél; bújócskázni / bujócskázni?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 225
+    }
+  ]
+}

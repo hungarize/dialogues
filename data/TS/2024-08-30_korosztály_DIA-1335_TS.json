@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1335",
+  "title": "korosztály",
+  "audio_filename": "2024-08-30_korosztály_DIA-1335.mp3",
+  "source_page_url": "https://app.notion.com/p/koroszt-ly-c100962215bc48e5b2798189a41abb94",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Emese! Hallottam, hogy nemsokára születésnapod lesz. Mennyi idős leszel?",
+    "Szia, Gábor! Igen, jövő héten én is belépek a harmincas korosztályba.",
+    "Boldog születésnapot előre is! Várod már?",
+    "Nem tudom. A harminc már olyan öregnek hangzik.",
+    "Ez hülyeség. Szerintem manapság a harminc az új húsz. Nézz csak meg engem, én minden héten bulizni meg koncertre járok.",
+    "Talán igazad van. Biztosan minden korosztálynak megvan a maga szépsége.",
+    "Ez a beszéd! Jézusom, már ennyi az idő? Bocs, de mennem kell, mert egy óra múlva kezdődik a koncert a Budapest Parkban.",
+    "Te tényleg minden héten bulizni mész?",
+    "Jaj, ne legyél már ilyen boomer. Egyszer élünk! Na cső!"
+  ],
+  "question_of_the_day": "Melyik korosztályhoz tartozol? Szerinted milyen ez a korosztály?",
+  "audio_duration_seconds": 55.09,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-08-30_korosztály_DIA-1335.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:57:49+00:00",
+    "source_sha256": "5a9dff2787f66a62a719af3210c60aba0bb46a07340363bfd5ccb43cb607f4a8",
+    "audio_sha256": "34d1cb276e483a9b5c68d00cbaf406097f752e2d3c480d754ad77718ee1a2965",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "nem",
+        "start_seconds": 3.712,
+        "end_seconds": 3.833
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 27.843,
+        "end_seconds": 28.124
+      },
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 54.2,
+        "end_seconds": 54.384
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 54.65,
+        "end_seconds": 54.835
+      },
+      {
+        "text": "megnézted!",
+        "start_seconds": 54.855,
+        "end_seconds": 55.06
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "korosztály",
+      "start_seconds": 0.53,
+      "end_seconds": 1.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Emese! Hallottam, hogy nemsokára születésnapod lesz. Mennyi idős leszel?",
+      "start_seconds": 1.79,
+      "end_seconds": 6.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: nemsokára / sokára",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Gábor! Igen, jövő héten én is belépek a harmincas korosztályba.",
+      "start_seconds": 7.05,
+      "end_seconds": 11.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Boldog születésnapot előre is! Várod már?",
+      "start_seconds": 12.04,
+      "end_seconds": 15.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. A harminc már olyan öregnek hangzik.",
+      "start_seconds": 15.69,
+      "end_seconds": 18.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez hülyeség. Szerintem manapság a harminc az új húsz. Nézz csak meg engem, én minden héten bulizni meg koncertre járok.",
+      "start_seconds": 19.16,
+      "end_seconds": 27.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Nézz / Nézd",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán igazad van. Biztosan minden korosztálynak megvan a maga szépsége.",
+      "start_seconds": 27.83,
+      "end_seconds": 32.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez a beszéd! Jézusom, már ennyi az idő? Bocs, de mennem kell, mert egy óra múlva kezdődik a koncert a Budapest Parkban.",
+      "start_seconds": 32.83,
+      "end_seconds": 42.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: mennem / elmennem",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te tényleg minden héten bulizni mész?",
+      "start_seconds": 42.54,
+      "end_seconds": 44.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne legyél már ilyen boomer. Egyszer élünk! Na cső!",
+      "start_seconds": 45.0,
+      "end_seconds": 49.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: boomer / búmer.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "closing_question",
+      "text": "Melyik korosztályhoz tartozol? Szerinted milyen ez a korosztály?",
+      "start_seconds": 50.37,
+      "end_seconds": 54.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    }
+  ]
+}

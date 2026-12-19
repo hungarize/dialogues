@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1176",
+  "title": "édes",
+  "audio_filename": "2025-04-03_édes_DIA-1176.mp3",
+  "source_page_url": "https://app.notion.com/p/des-7446def5aac640418f3292d653d7996d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Anna, kérsz valamit inni?",
+    "Igen, kérek szépen.",
+    "Mit kérsz?",
+    "Egy csésze teát kérek.",
+    "Gyümölcstea jó lesz?",
+    "Persze.",
+    "Cukrot, citromot kérsz?",
+    "Igen, cukrot és citromot is kérek. És van itthon méz?",
+    "Igen, van.",
+    "Akkor egy kanál mézet is kérek.",
+    "Mézet és cukrot is kérsz? Nem lesz túl édes a tea?",
+    "Nem. Az édes tea nagyon finom.",
+    "Oké. És hány cukrot kérsz?",
+    "Kettőt."
+  ],
+  "question_of_the_day": "Milyen teát szeretsz inni? És hogyan iszod a teát?",
+  "audio_duration_seconds": 39.151,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-03_édes_DIA-1176.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:30:01+00:00",
+    "source_sha256": "751a6eb15f245c7cf99400ebcb22ae7dcc12255a16006c956e98c3179d24a629",
+    "audio_sha256": "188d7192fb2f6a6c392db68a23f62e9db3868fbd7d705190b5307245e0883f59",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "tea",
+        "start_seconds": 10.37,
+        "end_seconds": 10.613
+      },
+      {
+        "text": "Ú,",
+        "start_seconds": 17.925,
+        "end_seconds": 18.067
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "édes",
+      "start_seconds": 0.9,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Anna, kérsz valamit inni?",
+      "start_seconds": 3.43,
+      "end_seconds": 5.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, kérek szépen.",
+      "start_seconds": 5.56,
+      "end_seconds": 6.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit kérsz?",
+      "start_seconds": 6.98,
+      "end_seconds": 7.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 261
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy csésze teát kérek.",
+      "start_seconds": 7.84,
+      "end_seconds": 9.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gyümölcstea jó lesz?",
+      "start_seconds": 9.65,
+      "end_seconds": 11.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Gyümölcstea / Gyümölcs",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 11.41,
+      "end_seconds": 11.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Cukrot, citromot kérsz?",
+      "start_seconds": 12.52,
+      "end_seconds": 14.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 157
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, cukrot és citromot is kérek. És van itthon méz?",
+      "start_seconds": 14.76,
+      "end_seconds": 19.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, van.",
+      "start_seconds": 19.85,
+      "end_seconds": 20.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor egy kanál mézet is kérek.",
+      "start_seconds": 20.94,
+      "end_seconds": 22.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mézet és cukrot is kérsz? Nem lesz túl édes a tea?",
+      "start_seconds": 23.24,
+      "end_seconds": 27.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Az édes tea nagyon finom.",
+      "start_seconds": 27.7,
+      "end_seconds": 30.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. És hány cukrot kérsz?",
+      "start_seconds": 30.79,
+      "end_seconds": 33.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: cukrot / cukrat",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kettőt.",
+      "start_seconds": 33.57,
+      "end_seconds": 34.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen teát szeretsz inni? És hogyan iszod a teát?",
+      "start_seconds": 35.4,
+      "end_seconds": 38.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    }
+  ]
+}

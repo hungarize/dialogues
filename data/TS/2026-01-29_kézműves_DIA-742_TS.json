@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-742",
+  "title": "kézműves",
+  "audio_filename": "2026-01-29_kézműves_DIA-742.mp3",
+  "source_page_url": "https://app.notion.com/p/k-zm-ves-2f58e65dfc588088be46ed0767a53121",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hova mész?",
+    "Mondtam. A kézműves vásárba Krisztivel.",
+    "Ja, az ma van?",
+    "Igen.",
+    "Ahhh…",
+    "Mi az?",
+    "Csak előre félek, mivel állítasz haza. Egy tizedik bögrével? Egy századik fülbevalóval? Egy ezredik füzettel?",
+    "Lehet, hogy mindegyikkel.",
+    "Hhhh…",
+    "Most mondd, hogy nem gyönyörűek a bögréink!",
+    "De, gyönyörűek. De szerintem az IKEA-s bögrék ugyanolyan gyönyörűek, csak tizedannyiba kerülnek.",
+    "Persze, mert azok nem kézműves bögrék. És mindenkinek olyan van.",
+    "Jól van, nekem mindegy. Csinálj, amit akarsz! Csak maradjon pénzed az izlandi utazásra!",
+    "Talán nem fogok félmillió forintot elkölteni a vásárban.",
+    "Ki tudja?"
+  ],
+  "question_of_the_day": "Te szereted a kézműves dolgokat? Szoktál kézműves vásárba járni?",
+  "audio_duration_seconds": 56.077,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_kézműves_DIA-742.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:43:44+00:00",
+    "source_sha256": "69d32deee0223b311d8302fb882554d34588a2157a871e4a158418e5d558690f",
+    "audio_sha256": "68686321b1b62efeb0847a1c69cb48f2bc0a247cd1b370a77a8396df0c0df8a3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.857
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.937,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 22.765,
+        "end_seconds": 22.966
+      },
+      {
+        "text": "tized",
+        "start_seconds": 31.256,
+        "end_seconds": 31.577
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 48.067,
+        "end_seconds": 48.189
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kézműves",
+      "start_seconds": 0.54,
+      "end_seconds": 1.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész?",
+      "start_seconds": 2.02,
+      "end_seconds": 2.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mondtam. A kézműves vásárba Krisztivel.",
+      "start_seconds": 3.06,
+      "end_seconds": 5.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, az ma van?",
+      "start_seconds": 6.18,
+      "end_seconds": 7.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 7.45,
+      "end_seconds": 8.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahhh…",
+      "start_seconds": 8.66,
+      "end_seconds": 9.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Ahhh / Áh...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az?",
+      "start_seconds": 9.62,
+      "end_seconds": 10.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak előre félek, mivel állítasz haza. Egy tizedik bögrével? Egy századik fülbevalóval? Egy ezredik füzettel?",
+      "start_seconds": 10.94,
+      "end_seconds": 19.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, hogy mindegyikkel.",
+      "start_seconds": 19.71,
+      "end_seconds": 21.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hhhh…",
+      "start_seconds": 21.34,
+      "end_seconds": 23.05,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hát",
+        "score": 0.286,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mondd, hogy nem gyönyörűek a bögréink!",
+      "start_seconds": 23.05,
+      "end_seconds": 25.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, gyönyörűek. De szerintem az IKEA-s bögrék ugyanolyan gyönyörűek, csak tizedannyiba kerülnek.",
+      "start_seconds": 25.72,
+      "end_seconds": 32.68,
+      "word_match_coverage": 0.923,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: s | Written / recognized: IKEA / IKEA-s; tizedannyiba / angyiba",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, mert azok nem kézműves bögrék. És mindenkinek olyan van.",
+      "start_seconds": 33.24,
+      "end_seconds": 37.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, nekem mindegy. Csinálj, amit akarsz! Csak maradjon pénzed az izlandi utazásra!",
+      "start_seconds": 38.07,
+      "end_seconds": 43.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán nem fogok félmillió forintot elkölteni a vásárban.",
+      "start_seconds": 44.24,
+      "end_seconds": 47.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki tudja?",
+      "start_seconds": 48.25,
+      "end_seconds": 49.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a kézműves dolgokat? Szoktál kézműves vásárba járni?",
+      "start_seconds": 50.88,
+      "end_seconds": 55.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 224
+    }
+  ]
+}

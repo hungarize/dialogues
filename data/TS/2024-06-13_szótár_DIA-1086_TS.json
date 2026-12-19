@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1086",
+  "title": "szótár",
+  "audio_filename": "2024-06-13_szótár_DIA-1086.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-t-r-48840bf71f4247fc8add4fe98e9f86f1",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi van a laptopod alatt?",
+    "Az angol-magyar szótáram.",
+    "Miért?",
+    "Nagyon alacsonyan van a laptopom. Néztem állványokat, de nagyon drágák.",
+    "Ezért a szótárt használod?",
+    "Persze. Másra úgysem jó.",
+    "Miért, nem használsz angol szótárt?",
+    "Nyomtatottat nem…",
+    "Hogyhogy?",
+    "Minek? Rengeteg online szótár van. Sokkal gyorsabb és praktikusabb, mint a nyomtatott szótárban keresgélni.",
+    "Hát, ez igaz."
+  ],
+  "question_of_the_day": "Te milyen szótárt használsz a magyartanuláshoz? Van nyomtatott szótárad?",
+  "audio_duration_seconds": 37.146,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-13_szótár_DIA-1086.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:07:08+00:00",
+    "source_sha256": "be86de2978d6e2e18842227990b17b92c536c4064304de22b62ad4caf21ef692",
+    "audio_sha256": "1dc4dce71b0844d2a8f9d3fc9b78e7bac7416cf73ed5db6ec70124280500e776",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.955,
+    "unmatched_recognized_words": [
+      {
+        "text": "magyar",
+        "start_seconds": 33.392,
+        "end_seconds": 33.674
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szótár",
+      "start_seconds": 0.19,
+      "end_seconds": 0.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van a laptopod alatt?",
+      "start_seconds": 2.13,
+      "end_seconds": 3.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az angol-magyar szótáram.",
+      "start_seconds": 3.96,
+      "end_seconds": 5.61,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 1,
+      "review_reason": "Not recognized: angol",
+      "recognition_notes": "Written / recognized: magyar / angol-magyar; szótáram / szótárom.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Az angol-magyar szótára.",
+        "score": 0.976,
+        "previous_start": 3.96,
+        "previous_end": 5.61
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 5.85,
+      "end_seconds": 6.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon alacsonyan van a laptopom. Néztem állványokat, de nagyon drágák.",
+      "start_seconds": 7.11,
+      "end_seconds": 12.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezért a szótárt használod?",
+      "start_seconds": 12.7,
+      "end_seconds": 14.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Másra úgysem jó.",
+      "start_seconds": 14.76,
+      "end_seconds": 16.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, nem használsz angol szótárt?",
+      "start_seconds": 17.46,
+      "end_seconds": 19.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyomtatottat nem…",
+      "start_seconds": 19.98,
+      "end_seconds": 20.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 21.63,
+      "end_seconds": 22.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minek? Rengeteg online szótár van. Sokkal gyorsabb és praktikusabb, mint a nyomtatott szótárban keresgélni.",
+      "start_seconds": 22.62,
+      "end_seconds": 29.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ez igaz.",
+      "start_seconds": 29.7,
+      "end_seconds": 30.65,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 311,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ez igaz.",
+        "score": 0.8,
+        "previous_start": 30.09,
+        "previous_end": 30.67,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen szótárt használsz a magyartanuláshoz? Van nyomtatott szótárad?",
+      "start_seconds": 31.93,
+      "end_seconds": 36.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: magyartanuláshoz / tanuláshoz?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    }
+  ]
+}

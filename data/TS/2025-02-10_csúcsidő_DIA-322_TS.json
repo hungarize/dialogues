@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-322",
+  "title": "csúcsidő",
+  "audio_filename": "2025-02-10_csúcsidő_DIA-322.mp3",
+  "source_page_url": "https://app.notion.com/p/cs-csid-1878e65dfc5880bdafaae01b1949564b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, akkor most üljünk le és foglaljunk időpontot influenza oltásra!",
+    "Oké.",
+    "Nézzük… Melyik nap érsz rá?",
+    "Szerda után bármikor.",
+    "Oksi. Hmm… csütörtökön 7:30-ra van szabad időpont.",
+    "Jaj, az nem jó! Utálok reggel csúcsidőben közlekedni.",
+    "Délután negyed hat?",
+    "Az meg a délutáni csúcsidő. Nincs valami a két csúcsidő között?",
+    "Csütörtökre nincs.",
+    "És péntekre?",
+    "Negyed egy.",
+    "Jaj, az meg ebédidő.",
+    "És?",
+    "Éhes leszek.",
+    "Hát egyél előtte valamit!",
+    "Ahh… Inkább menjünk jövő héten!",
+    "Szó sem lehet róla. Mindig találsz valami kifogást. Már le is foglaltam a péntek negyed egyet."
+  ],
+  "question_of_the_day": "A te városodban mikor van a csúcsidő? Milyen csúcsidőben közlekedni a városban?",
+  "audio_duration_seconds": 56.84,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-10_csúcsidő_DIA-322.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:44:39+00:00",
+    "source_sha256": "c5f3f215291b7eadb39d0a0ea5c8ff098c69355d31677372fb5c14a18c792d86",
+    "audio_sha256": "502b74e892dbcb49f230396500e036f772d0b7d0651982aed683537bf86524e4",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 0.941
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jaj,",
+        "start_seconds": 25.025,
+        "end_seconds": 25.367
+      },
+      {
+        "text": "hát",
+        "start_seconds": 25.408,
+        "end_seconds": 25.528
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 29.964,
+        "end_seconds": 30.288
+      },
+      {
+        "text": "él",
+        "start_seconds": 39.391,
+        "end_seconds": 39.512
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 40.541,
+        "end_seconds": 40.885
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "csúcsidő",
+      "start_seconds": 0.76,
+      "end_seconds": 1.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, akkor most üljünk le és foglaljunk időpontot influenza oltásra!",
+      "start_seconds": 2.16,
+      "end_seconds": 6.42,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: oltásra | Written / recognized: influenza / influenzaoltásra",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 6.85,
+      "end_seconds": 7.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézzük… Melyik nap érsz rá?",
+      "start_seconds": 7.93,
+      "end_seconds": 10.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerda után bármikor.",
+      "start_seconds": 11.14,
+      "end_seconds": 12.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oksi. Hmm… csütörtökön 7:30-ra van szabad időpont.",
+      "start_seconds": 13.09,
+      "end_seconds": 18.34,
+      "word_match_coverage": 0.778,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Oksi / Oksí!; csütörtökön / Csütörtök; 30 / a; ra / 7.30-ra",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Oksí! Csütörtök a 7.30-ra van szabad időpont.",
+        "score": 0.932,
+        "previous_start": 13.09,
+        "previous_end": 18.34,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, az nem jó! Utálok reggel csúcsidőben közlekedni.",
+      "start_seconds": 18.64,
+      "end_seconds": 21.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Délután negyed hat?",
+      "start_seconds": 23.22,
+      "end_seconds": 24.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az meg a délutáni csúcsidő. Nincs valami a két csúcsidő között?",
+      "start_seconds": 25.55,
+      "end_seconds": 29.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csütörtökre nincs.",
+      "start_seconds": 30.35,
+      "end_seconds": 31.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Csütörtökre / csitörtökre",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "És péntekre?",
+      "start_seconds": 31.76,
+      "end_seconds": 32.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 168
+    },
+    {
+      "kind": "dialogue",
+      "text": "Negyed egy.",
+      "start_seconds": 33.75,
+      "end_seconds": 34.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, az meg ebédidő.",
+      "start_seconds": 34.86,
+      "end_seconds": 36.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 36.82,
+      "end_seconds": 37.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Éhes leszek.",
+      "start_seconds": 37.47,
+      "end_seconds": 38.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát egyél előtte valamit!",
+      "start_seconds": 38.51,
+      "end_seconds": 40.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: egyél / egy",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Inkább menjünk jövő héten!",
+      "start_seconds": 41.01,
+      "end_seconds": 42.5,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 15,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szó sem lehet róla. Mindig találsz valami kifogást. Már le is foglaltam a péntek negyed egyet.",
+      "start_seconds": 42.68,
+      "end_seconds": 49.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te városodban mikor van a csúcsidő? Milyen csúcsidőben közlekedni a városban?",
+      "start_seconds": 50.66,
+      "end_seconds": 55.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    }
+  ]
+}

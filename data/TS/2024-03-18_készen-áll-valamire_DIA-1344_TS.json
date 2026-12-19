@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1344",
+  "title": "készen áll valamire",
+  "audio_filename": "2024-03-18_készen-áll-valamire_DIA-1344.mp3",
+  "source_page_url": "https://app.notion.com/p/k-szen-ll-valamire-c440b0ace2464bb096e392b812c5783d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Figyu! Szerintem készen állunk a következő lépésre.",
+    "Következő lépés? Miről beszélsz?",
+    "A kapcsolatunkban.",
+    "Ööö… én még nem szeretnék gyereket.",
+    "Jézusom, én sem! Egy kutyára gondoltam.",
+    "Kutya? A lakásban?",
+    "Igen, miért ne? Lakásban is lehet kutyát tartani.",
+    "Én ezt másként látom. Szerintem egy kutyának a kertben van a helye.",
+    "Hm. Hát, ebben nem értünk egyet. És ha egyszer kertes házba költözünk, bejöhet a kutya a házba?",
+    "Nem. A kutyának kint van a helye.",
+    "Ó. Hm. Hát… Lehet, hogy nem állunk készen a következő lépésre."
+  ],
+  "question_of_the_day": "Szerinted hol van a kutya helye: a lakásban vagy a kertben?",
+  "audio_duration_seconds": 49.041,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-18_készen-áll-valamire_DIA-1344.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:05:38+00:00",
+    "source_sha256": "30b2e9b45d8d39dcec231f398f558a95f30d261c69703c2e8d36c3af3b62f4d9",
+    "audio_sha256": "8d65d569aea49e2586dab164d586798fdce5f29c3b23cafeaa4c6b99c63de298",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.98,
+    "unmatched_recognized_words": [
+      {
+        "text": "Öhm,",
+        "start_seconds": 12.042,
+        "end_seconds": 12.606
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "készen áll valamire",
+      "start_seconds": 0.53,
+      "end_seconds": 1.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Figyu! Szerintem készen állunk a következő lépésre.",
+      "start_seconds": 2.71,
+      "end_seconds": 6.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Figyu / Figyelj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Következő lépés? Miről beszélsz?",
+      "start_seconds": 6.92,
+      "end_seconds": 9.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kapcsolatunkban.",
+      "start_seconds": 10.29,
+      "end_seconds": 11.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… én még nem szeretnék gyereket.",
+      "start_seconds": 12.95,
+      "end_seconds": 14.65,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Ööö",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, én sem! Egy kutyára gondoltam.",
+      "start_seconds": 14.73,
+      "end_seconds": 17.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kutya? A lakásban?",
+      "start_seconds": 18.28,
+      "end_seconds": 20.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, miért ne? Lakásban is lehet kutyát tartani.",
+      "start_seconds": 20.37,
+      "end_seconds": 23.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én ezt másként látom. Szerintem egy kutyának a kertben van a helye.",
+      "start_seconds": 24.0,
+      "end_seconds": 28.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Hát, ebben nem értünk egyet. És ha egyszer kertes házba költözünk, bejöhet a kutya a házba?",
+      "start_seconds": 28.26,
+      "end_seconds": 34.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. A kutyának kint van a helye.",
+      "start_seconds": 35.14,
+      "end_seconds": 37.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Hm. Hát… Lehet, hogy nem állunk készen a következő lépésre.",
+      "start_seconds": 37.94,
+      "end_seconds": 43.51,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Hm",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted hol van a kutya helye: a lakásban vagy a kertben?",
+      "start_seconds": 44.45,
+      "end_seconds": 47.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1359",
+  "title": "hülyeség",
+  "audio_filename": "2024-05-23_hülyeség_DIA-1359.mp3",
+  "source_page_url": "https://app.notion.com/p/h-lyes-g-ca356019e246412183fbef265ad101b9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Öregszem.",
+    "Most a miatt a pár ősz hajszál miatt aggódsz?",
+    "Mi? Van ősz hajszálam?",
+    "Ja, neeem. Csak rosszul láttam. Miért mondod, hogy öregszel?",
+    "Egyre több hülyeséget csinálok.",
+    "Mint például?",
+    "Só helyett cukrot tettem a húslevesbe.",
+    "Mi? Cukros húslevest fogunk enni ebédre?",
+    "Dehogy! Már kiöntöttem. Csinálok valami mást. A múltkor meg meglocsoltam a művirágot is.",
+    "Jaj, ne aggódj! Mindenki csinál hülyeségeket. Én a minap kutyakaját vettem a macskának."
+  ],
+  "question_of_the_day": "Milyen hülyeséget csináltál mostanában?",
+  "audio_duration_seconds": 42.273,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-23_hülyeség_DIA-1359.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:46:12+00:00",
+    "source_sha256": "3e14af304df7d757520039143e0cee245a64b20d60ce29bec90d9510fa93357c",
+    "audio_sha256": "be18b03dada3bfc3043b8d3385c61fedbc6c865ba575b22191e1b5c37769d30e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.991,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ah,",
+        "start_seconds": 1.527,
+        "end_seconds": 1.669
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hülyeség",
+      "start_seconds": 0.23,
+      "end_seconds": 0.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Öregszem.",
+      "start_seconds": 1.97,
+      "end_seconds": 2.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most a miatt a pár ősz hajszál miatt aggódsz?",
+      "start_seconds": 3.26,
+      "end_seconds": 6.48,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: a | Written / recognized: miatt / amiatt; aggódsz / taggódsz?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Van ősz hajszálam?",
+      "start_seconds": 6.66,
+      "end_seconds": 8.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, neeem. Csak rosszul láttam. Miért mondod, hogy öregszel?",
+      "start_seconds": 9.12,
+      "end_seconds": 14.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: neeem / nem,; öregszel / öregszem?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyre több hülyeséget csinálok.",
+      "start_seconds": 14.55,
+      "end_seconds": 16.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mint például?",
+      "start_seconds": 16.76,
+      "end_seconds": 17.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Só helyett cukrot tettem a húslevesbe.",
+      "start_seconds": 18.3,
+      "end_seconds": 21.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Cukros húslevest fogunk enni ebédre?",
+      "start_seconds": 21.4,
+      "end_seconds": 25.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy! Már kiöntöttem. Csinálok valami mást. A múltkor meg meglocsoltam a művirágot is.",
+      "start_seconds": 25.2,
+      "end_seconds": 31.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: kiöntöttem / kijöntöttem.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne aggódj! Mindenki csinál hülyeségeket. Én a minap kutyakaját vettem a macskának.",
+      "start_seconds": 32.02,
+      "end_seconds": 37.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: hülyeségeket / hülyességeket.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen hülyeséget csináltál mostanában?",
+      "start_seconds": 39.07,
+      "end_seconds": 41.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hülyeséget / hülyességet",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 171
+    }
+  ]
+}

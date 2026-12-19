@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-902",
+  "title": "szakmai",
+  "audio_filename": "2026-10-09_szakmai_DIA-902.mp3",
+  "source_page_url": "https://app.notion.com/p/szakmai-3688e65dfc5880c68a02f2d9ac6f941a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, a mai órán húsz diák volt. Annyira nehéz volt így tanítani!",
+    "Ne is mondd, az egyik szakmai gyakorlatomat általános iskolában végeztem. A negyedik osztályban huszonnyolcan voltak. Nem volt semmi hely a teremben.",
+    "Hú, huszonnyolc tíz-tizenegy éves egy angolórán? Az fincsi. De miért voltál te általános iskolában a szakmai gyakorlaton?",
+    "Ez egy remek kérdés. Oda osztottak be…",
+    "De máshol is voltál, nem?",
+    "Persze, több szakmai gyakorlatom is volt. Voltam gimnáziumban és nyelviskolában is.",
+    "És azokat szeretted?",
+    "Igen, imádtam őket. De egyébként az általános iskolát is szerettem, de elég volt az a fél év."
+  ],
+  "question_of_the_day": "Neked volt szakmai gyakorlatod? Szeretted csinálni?",
+  "audio_duration_seconds": 51.48,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-10-09_szakmai_DIA-902.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:42:51+00:00",
+    "source_sha256": "ff00b54e6fd0e1b86684d3fe50c26fb5b7c7d478b26d229aad77ab2b1f0d4fab",
+    "audio_sha256": "7628492a389031b027f2bac096ed6c47062e223607d6aa3ccb3e7d54404f9178",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "itt",
+        "start_seconds": 6.434,
+        "end_seconds": 6.535
+      },
+      {
+        "text": "28-an",
+        "start_seconds": 14.09,
+        "end_seconds": 14.714
+      },
+      {
+        "text": "órán.",
+        "start_seconds": 20.389,
+        "end_seconds": 20.63
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szakmai",
+      "start_seconds": 0.57,
+      "end_seconds": 1.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, a mai órán húsz diák volt. Annyira nehéz volt így tanítani!",
+      "start_seconds": 2.08,
+      "end_seconds": 7.29,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: így | Written / recognized: húsz / 20",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne is mondd, az egyik szakmai gyakorlatomat általános iskolában végeztem. A negyedik osztályban huszonnyolcan voltak. Nem volt semmi hely a teremben.",
+      "start_seconds": 7.63,
+      "end_seconds": 17.97,
+      "word_match_coverage": 0.952,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: huszonnyolcan",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, huszonnyolc tíz-tizenegy éves egy angolórán? Az fincsi. De miért voltál te általános iskolában a szakmai gyakorlaton?",
+      "start_seconds": 18.2,
+      "end_seconds": 28.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: huszonnyolc / 28,; tíz / 10,; tizenegy / 11; angolórán / angol",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy remek kérdés. Oda osztottak be…",
+      "start_seconds": 28.71,
+      "end_seconds": 31.32,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Oda | Written / recognized: osztottak / Odaosztottak",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "De máshol is voltál, nem?",
+      "start_seconds": 32.09,
+      "end_seconds": 33.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, több szakmai gyakorlatom is volt. Voltam gimnáziumban és nyelviskolában is.",
+      "start_seconds": 33.88,
+      "end_seconds": 39.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "És azokat szeretted?",
+      "start_seconds": 39.44,
+      "end_seconds": 40.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, imádtam őket. De egyébként az általános iskolát is szerettem, de elég volt az a fél év.",
+      "start_seconds": 40.87,
+      "end_seconds": 46.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: az / ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked volt szakmai gyakorlatod? Szeretted csinálni?",
+      "start_seconds": 47.6,
+      "end_seconds": 50.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 130
+    }
+  ]
+}

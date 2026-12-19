@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-967",
+  "title": "kukac",
+  "audio_filename": "2026-08-14_kukac_DIA-967.mp3",
+  "source_page_url": "https://app.notion.com/p/kukac-3ac8e65dfc58809d86d0c65caf08f10c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elküldöd légyszi a tegnapi képeket?",
+    "Aha. Google Drive-on megosztom, jó?",
+    "Persze.",
+    "Mi az e-mail-címed?",
+    "kicsilany@freemail.hu.",
+    "Olyan vicces, hogy magyarul azt mondjuk, “kukac”.",
+    "Igen. Kreatívabb, mint az angol.",
+    "Az biztos.",
+    "Olaszul “csiga”.",
+    "Tényleg? Az is vicces. Szóval… kicsilany@freemail.hu?",
+    "Igen.",
+    "Máris küldöm.",
+    "Köszi!"
+  ],
+  "question_of_the_day": "A te nyelveden minek nevezik a @ szimbólumot?",
+  "audio_duration_seconds": 38.725,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-08-14_kukac_DIA-967.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:33:17+00:00",
+    "source_sha256": "85095ac728bb4daa298c3a88161db5c7aef6dbf67fd21e33faf879882f82558b",
+    "audio_sha256": "2141f7bafd4e0552bf087134c2c73e981d40101ad0f238872df909983fdf83f7",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.901,
+    "unmatched_recognized_words": [
+      {
+        "text": "szia",
+        "start_seconds": 2.67,
+        "end_seconds": 2.852
+      },
+      {
+        "text": "Ja,",
+        "start_seconds": 16.523,
+        "end_seconds": 16.624
+      },
+      {
+        "text": "hát",
+        "start_seconds": 16.664,
+        "end_seconds": 16.805
+      },
+      {
+        "text": "is",
+        "start_seconds": 30.805,
+        "end_seconds": 30.948
+      },
+      {
+        "text": "kukac",
+        "start_seconds": 36.092,
+        "end_seconds": 36.535
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kukac",
+      "start_seconds": 0.57,
+      "end_seconds": 1.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elküldöd légyszi a tegnapi képeket?",
+      "start_seconds": 1.93,
+      "end_seconds": 3.96,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: a | Written / recognized: légyszi / légy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 274
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Google Drive-on megosztom, jó?",
+      "start_seconds": 4.31,
+      "end_seconds": 7.36,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: on | Written / recognized: Drive / Drive-on",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 161
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 7.55,
+      "end_seconds": 7.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az e-mail-címed?",
+      "start_seconds": 8.3,
+      "end_seconds": 9.49,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: e | Written / recognized: mail / e-mail",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 86
+    },
+    {
+      "kind": "dialogue",
+      "text": "kicsilany@freemail.hu.",
+      "start_seconds": 10.01,
+      "end_seconds": 12.38,
+      "word_match_coverage": 0.333,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: kicsilany / kicsilánykukac.fremare.hu",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Kicsi lány kukac! Prima.hu",
+        "score": 0.7,
+        "previous_start": 10.46,
+        "previous_end": 12.4,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan vicces, hogy magyarul azt mondjuk, “kukac”.",
+      "start_seconds": 13.39,
+      "end_seconds": 16.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Kreatívabb, mint az angol.",
+      "start_seconds": 16.84,
+      "end_seconds": 19.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az biztos.",
+      "start_seconds": 19.32,
+      "end_seconds": 20.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olaszul “csiga”.",
+      "start_seconds": 21.03,
+      "end_seconds": 22.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 280
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Az is vicces. Szóval… kicsilany@freemail.hu?",
+      "start_seconds": 22.61,
+      "end_seconds": 29.18,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: kicsilany / kicsilánykukac.fremare.hu",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Tényleg? Az is vicces. Szóval... Kicsilány kukacprimer.hu",
+        "score": 0.828,
+        "previous_start": 22.6,
+        "previous_end": 29.2,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 29.39,
+      "end_seconds": 29.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Máris küldöm.",
+      "start_seconds": 30.49,
+      "end_seconds": 31.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Máris / Már",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi!",
+      "start_seconds": 31.97,
+      "end_seconds": 32.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te nyelveden minek nevezik a @ szimbólumot?",
+      "start_seconds": 33.84,
+      "end_seconds": 37.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    }
+  ]
+}

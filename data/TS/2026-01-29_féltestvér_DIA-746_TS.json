@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-746",
+  "title": "féltestvér",
+  "audio_filename": "2026-01-29_féltestvér_DIA-746.mp3",
+  "source_page_url": "https://app.notion.com/p/f-ltestv-r-2f58e65dfc5880febbe9cdb460e76fae",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen volt a hétvégéd?",
+    "Ó, szuper. Most volt apám 60. (hatvanadik) születésnapja.",
+    "Ó, gratulálok! Volt nagy családi buli?",
+    "Igen. Mindenki ott volt. Várj… Itt egy fotó.",
+    "Hú, nagy családod van!",
+    "Igen.",
+    "Kik ők?",
+    "Ő a féltestvérem, ő pedig a mostohatestvérem.",
+    "Van mostohatestvéred?",
+    "Igen. A mostohaanyámnak, azaz apám feleségének is van egy gyereke.",
+    "Hú, akkor igazi mozaikcsalád vagytok.",
+    "Az biztos!",
+    "Szereted őket?",
+    "Persze, nagyon. Igazi testvérek vagyunk."
+  ],
+  "question_of_the_day": "Van testvéred, féltestvéred vagy mostohatestvéred?",
+  "audio_duration_seconds": 42.045,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_féltestvér_DIA-746.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:40:25+00:00",
+    "source_sha256": "60e5808e5b10f4adc501840e2f47d0a6cd2b55f3114e81145eba71130ca95ae9",
+    "audio_sha256": "17d49c15148e314e67935bcc3f4eb4152a90c8b96bc9341f293b4030e3858c13",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "mostoha",
+        "start_seconds": 21.215,
+        "end_seconds": 21.657
+      },
+      {
+        "text": "mostoha",
+        "start_seconds": 22.947,
+        "end_seconds": 23.393
+      },
+      {
+        "text": "mostoha",
+        "start_seconds": 25.185,
+        "end_seconds": 25.567
+      },
+      {
+        "text": "mozaik",
+        "start_seconds": 30.112,
+        "end_seconds": 30.474
+      },
+      {
+        "text": "fél",
+        "start_seconds": 39.107,
+        "end_seconds": 39.268
+      },
+      {
+        "text": "most",
+        "start_seconds": 40.014,
+        "end_seconds": 40.175
+      },
+      {
+        "text": "oha",
+        "start_seconds": 40.215,
+        "end_seconds": 40.376
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "féltestvér",
+      "start_seconds": 0.61,
+      "end_seconds": 1.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen volt a hétvégéd?",
+      "start_seconds": 2.01,
+      "end_seconds": 3.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, szuper. Most volt apám 60. (hatvanadik) születésnapja.",
+      "start_seconds": 3.75,
+      "end_seconds": 7.0,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: hatvanadik",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, gratulálok! Volt nagy családi buli?",
+      "start_seconds": 7.38,
+      "end_seconds": 10.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Mindenki ott volt. Várj… Itt egy fotó.",
+      "start_seconds": 10.21,
+      "end_seconds": 14.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, nagy családod van!",
+      "start_seconds": 14.59,
+      "end_seconds": 16.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 16.67,
+      "end_seconds": 17.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kik ők?",
+      "start_seconds": 17.57,
+      "end_seconds": 18.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 392
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ő a féltestvérem, ő pedig a mostohatestvérem.",
+      "start_seconds": 18.54,
+      "end_seconds": 22.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: mostohatestvérem / testvérem.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van mostohatestvéred?",
+      "start_seconds": 22.53,
+      "end_seconds": 24.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: mostohatestvéred / testvéred?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. A mostohaanyámnak, azaz apám feleségének is van egy gyereke.",
+      "start_seconds": 24.44,
+      "end_seconds": 28.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: mostohaanyámnak / anyámnak,",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, akkor igazi mozaikcsalád vagytok.",
+      "start_seconds": 28.96,
+      "end_seconds": 31.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Hú / Ú,; mozaikcsalád / család",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az biztos!",
+      "start_seconds": 31.45,
+      "end_seconds": 32.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szereted őket?",
+      "start_seconds": 32.67,
+      "end_seconds": 33.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 281
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, nagyon. Igazi testvérek vagyunk.",
+      "start_seconds": 33.65,
+      "end_seconds": 36.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van testvéred, féltestvéred vagy mostohatestvéred?",
+      "start_seconds": 38.12,
+      "end_seconds": 41.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: féltestvéred / testvéred,; mostohatestvéred / testvéred?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 210
+    }
+  ]
+}

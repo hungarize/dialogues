@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-993",
+  "title": "bakancslista",
+  "audio_filename": "2026-09-17_bakancslista_DIA-993.mp3",
+  "source_page_url": "https://app.notion.com/p/bakancslista-3dd8e65dfc588097972bdad9833138fa",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jövőre Marokkóba utazunk.",
+    "Marokkóba? Miért pont Marokkóba?",
+    "Mert szeretnék tevén ülni.",
+    "Tevén ülni?",
+    "Igen. Rajta van a bakancslistámon.",
+    "És csak Marokkóban lehet tevén ülni?",
+    "Nem. De Marokkóban van csigaleves is.",
+    "És az is rajta van a bakancslistádon?",
+    "Aha.",
+    "Az én bakancslistámon csak szép, csendes tengerpartok vannak…",
+    "Az is van Marokkóban. Majd keresünk egyet.",
+    "Oké."
+  ],
+  "question_of_the_day": "Neked mi van a bakancslistádon?",
+  "audio_duration_seconds": 39.096,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-09-17_bakancslista_DIA-993.mp3",
+    "best_candidate": "2026-09-17_bakancslista_DIA-993.mp3",
+    "best_candidate_folder": "2026 - Start",
+    "best_candidate_score": 0.312,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:36:18+00:00",
+    "source_sha256": "0b35c7b4d85c52d696e192f54cf098b96e5a41bf0b79f5ea3e059d8b7d648b83",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.96,
+    "unmatched_recognized_words": [
+      {
+        "text": "Bakány",
+        "start_seconds": 0.839,
+        "end_seconds": 1.229
+      },
+      {
+        "text": "van",
+        "start_seconds": 7.218,
+        "end_seconds": 7.38
+      },
+      {
+        "text": "pakács",
+        "start_seconds": 13.682,
+        "end_seconds": 14.046
+      },
+      {
+        "text": "bakancs",
+        "start_seconds": 26.839,
+        "end_seconds": 27.22
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 31.151,
+        "end_seconds": 31.314
+      },
+      {
+        "text": "Marokk!",
+        "start_seconds": 31.905,
+        "end_seconds": 32.068
+      },
+      {
+        "text": "bakancs",
+        "start_seconds": 37.315,
+        "end_seconds": 37.699
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bakancslista",
+      "start_seconds": 1.25,
+      "end_seconds": 1.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: bakancslista / slista."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jövőre Marokkóba utazunk.",
+      "start_seconds": 2.97,
+      "end_seconds": 4.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Marokkóba? Miért pont Marokkóba?",
+      "start_seconds": 5.31,
+      "end_seconds": 8.16,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Marokkóba / Marokkóban?",
+      "auto_review": {
+        "result": "confirmed",
+        "method": "placed between neighbours",
+        "score": 0.889,
+        "heard": "Marokkóba Miért van Marokkóban?"
+      },
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert szeretnék tevén ülni.",
+      "start_seconds": 8.47,
+      "end_seconds": 10.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tevén ülni?",
+      "start_seconds": 10.85,
+      "end_seconds": 11.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Rajta van a bakancslistámon.",
+      "start_seconds": 12.07,
+      "end_seconds": 14.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Igen / MIGYEN?; bakancslistámon / listámom.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "És csak Marokkóban lehet tevén ülni?",
+      "start_seconds": 15.83,
+      "end_seconds": 17.85,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: És",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. De Marokkóban van csigaleves is.",
+      "start_seconds": 18.51,
+      "end_seconds": 21.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "És az is rajta van a bakancslistádon?",
+      "start_seconds": 22.29,
+      "end_seconds": 24.29,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: És",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 24.47,
+      "end_seconds": 24.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az én bakancslistámon csak szép, csendes tengerpartok vannak…",
+      "start_seconds": 26.38,
+      "end_seconds": 30.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: bakancslistámon / listámon",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az is van Marokkóban. Majd keresünk egyet.",
+      "start_seconds": 31.09,
+      "end_seconds": 34.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Marokkóban / Akkorban",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 34.55,
+      "end_seconds": 35.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mi van a bakancslistádon?",
+      "start_seconds": 36.51,
+      "end_seconds": 38.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: bakancslistádon / listádon?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 91
+    }
+  ]
+}

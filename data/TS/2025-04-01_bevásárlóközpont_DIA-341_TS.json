@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-341",
+  "title": "bevásárlóközpont",
+  "audio_filename": "2025-04-01_bevásárlóközpont_DIA-341.mp3",
+  "source_page_url": "https://app.notion.com/p/bev-s-rl-k-zpont-1988e65dfc58802d9958e205250187f9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem akarsz venni végre egy új cipőt?",
+    "Miért? Nincs semmi baja a cipőmnek.",
+    "Igen? Tényleg?",
+    "Jó… Egy kicsit tényleg régi és csúnya már.",
+    "Akkor holnap elmegyünk cipőt venni?",
+    "Ahh… Jó… Hova akarsz menni?",
+    "Az új bevásárlóközpontba.",
+    "Jaj, ne! Utálom a bevásárlóközpontokat.",
+    "Tudom. De ott sok cipőbolt van. Biztos találunk jó cipőt neked.",
+    "Ahh… De utána eszünk valami finomat, ugye?",
+    "Persze."
+  ],
+  "question_of_the_day": "Te szereted a bevásárlóközpontokat?",
+  "audio_duration_seconds": 41.871,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-01_bevásárlóközpont_DIA-341.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:13:05+00:00",
+    "source_sha256": "84bf96e8332b86f990bec8417bc7c4024216a8ddda80d1d4b7edda098d9dc1ce",
+    "audio_sha256": "7ae180222c1f523d89feea185678daff4a1ef1994fdf90461124d7356ff3af6e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "bevásárló",
+        "start_seconds": 39.587,
+        "end_seconds": 40.233
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bevásárlóközpont",
+      "start_seconds": 1.02,
+      "end_seconds": 1.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem akarsz venni végre egy új cipőt?",
+      "start_seconds": 3.12,
+      "end_seconds": 5.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Nincs semmi baja a cipőmnek.",
+      "start_seconds": 5.83,
+      "end_seconds": 8.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Tényleg?",
+      "start_seconds": 8.67,
+      "end_seconds": 9.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó… Egy kicsit tényleg régi és csúnya már.",
+      "start_seconds": 10.8,
+      "end_seconds": 14.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor holnap elmegyünk cipőt venni?",
+      "start_seconds": 15.23,
+      "end_seconds": 17.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Jó… Hova akarsz menni?",
+      "start_seconds": 17.85,
+      "end_seconds": 21.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Ahh / Áh,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az új bevásárlóközpontba.",
+      "start_seconds": 21.65,
+      "end_seconds": 23.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne! Utálom a bevásárlóközpontokat.",
+      "start_seconds": 23.57,
+      "end_seconds": 27.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. De ott sok cipőbolt van. Biztos találunk jó cipőt neked.",
+      "start_seconds": 27.8,
+      "end_seconds": 32.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… De utána eszünk valami finomat, ugye?",
+      "start_seconds": 34.38,
+      "end_seconds": 36.49,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 36.89,
+      "end_seconds": 37.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a bevásárlóközpontokat?",
+      "start_seconds": 38.92,
+      "end_seconds": 41.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: bevásárlóközpontokat / központokat?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

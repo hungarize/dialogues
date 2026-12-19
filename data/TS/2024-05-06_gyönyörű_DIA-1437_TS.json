@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1437",
+  "title": "gyönyörű",
+  "audio_filename": "2024-05-06_gyönyörű_DIA-1437.mp3",
+  "source_page_url": "https://app.notion.com/p/gy-ny-r-f0b10582875c428d84fa980df69801c2",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia! Mit nézel? Mi ez?",
+    "Egy képeslap. Egy barátomtól.",
+    "De szép! Ez hol van?",
+    "Spanyolországban.",
+    "Wow, gyönyörű ez a ház!",
+    "Igen, nagyon tetszik, mert minden színes és vidám.",
+    "Még soha nem voltam Spanyolországban, de azt mondják, gyönyörű ország.",
+    "Igen, de szerintem Magyarország is gyönyörű. Budapesten a házak, a Mátrában a hegyek…",
+    "És persze ott a Balaton!",
+    "Igen, Tihany nagyon szép nyáron!"
+  ],
+  "question_of_the_day": "Szerinted melyik ország gyönyörű?",
+  "audio_duration_seconds": 35.196,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-06_gyönyörű_DIA-1437.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:38:46+00:00",
+    "source_sha256": "8a20d643d58470b1c2b9678bda5f9de2f3057cae80e9616e76f7ae26b6615aba",
+    "audio_sha256": "4bf4bac4085e007734fa4026a777ddebba38eb61b03ac0c1e402ccfcaabc5808",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 135,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "lap.",
+        "start_seconds": 4.808,
+        "end_seconds": 5.01
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "gyönyörű",
+      "start_seconds": 0.46,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia! Mit nézel? Mi ez?",
+      "start_seconds": 1.47,
+      "end_seconds": 3.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy képeslap. Egy barátomtól.",
+      "start_seconds": 4.09,
+      "end_seconds": 6.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: képeslap / képes",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "De szép! Ez hol van?",
+      "start_seconds": 6.42,
+      "end_seconds": 8.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Spanyolországban.",
+      "start_seconds": 8.8,
+      "end_seconds": 9.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Wow, gyönyörű ez a ház!",
+      "start_seconds": 10.12,
+      "end_seconds": 12.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, nagyon tetszik, mert minden színes és vidám.",
+      "start_seconds": 12.5,
+      "end_seconds": 15.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még soha nem voltam Spanyolországban, de azt mondják, gyönyörű ország.",
+      "start_seconds": 16.13,
+      "end_seconds": 20.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de szerintem Magyarország is gyönyörű. Budapesten a házak, a Mátrában a hegyek…",
+      "start_seconds": 20.93,
+      "end_seconds": 27.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "És persze ott a Balaton!",
+      "start_seconds": 27.22,
+      "end_seconds": 28.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Tihany nagyon szép nyáron!",
+      "start_seconds": 29.43,
+      "end_seconds": 31.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Tihany / tihaj",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted melyik ország gyönyörű?",
+      "start_seconds": 32.34,
+      "end_seconds": 34.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

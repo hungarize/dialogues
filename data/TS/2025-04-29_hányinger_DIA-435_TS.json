@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-435",
+  "title": "hányinger",
+  "audio_filename": "2025-04-29_hányinger_DIA-435.mp3",
+  "source_page_url": "https://app.notion.com/p/h-nyinger-1e38e65dfc5880d08a47c6f57efdf072",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mikor érünk már Korzikára?",
+    "Hát… 3 óra az út, és kábé egy órája indultunk.",
+    "Jesszusom! Hülye ötlet volt komppal jönni.",
+    "Hányingered van?",
+    "Ja.",
+    "Komolyan? Pedig olyan hatalmas ez a komp, én nem is érzek semmit.",
+    "Úgy tűnik, én a hatalmas kompokon is tengeribeteg leszek.",
+    "Ó, sajnálom.",
+    "Korzikán van repülőtér? Lehet, hogy én inkább hazarepülök…",
+    "Ne viccelj, és otthagyjuk a kocsit Korzikán?",
+    "Dehogy, te majd hazahozod.",
+    "Megőrültél? Biztos, hogy nem vezetek egyedül haza.",
+    "Akkor Olaszországban összeszedsz a reptéren.",
+    "Vagy inkább veszünk valami gyógyszert hányinger ellen."
+  ],
+  "question_of_the_day": "Neked is hányingered van a hajókon?",
+  "audio_duration_seconds": 51.624,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_hányinger_DIA-435.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:37:05+00:00",
+    "source_sha256": "45a44be2f71b188f04ebf9eca83b9f5135ec199c01cdbd25c84677763281c4c7",
+    "audio_sha256": "295c50a73696a1ca7dceaba3edb08a090efa9771dc7c249980947cdd7c00ced0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.857
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hány",
+        "start_seconds": 0.489,
+        "end_seconds": 0.775
+      },
+      {
+        "text": "Hány",
+        "start_seconds": 12.705,
+        "end_seconds": 12.95
+      },
+      {
+        "text": "beteg",
+        "start_seconds": 23.237,
+        "end_seconds": 23.539
+      },
+      {
+        "text": "ott",
+        "start_seconds": 31.448,
+        "end_seconds": 31.609
+      },
+      {
+        "text": "De",
+        "start_seconds": 33.825,
+        "end_seconds": 33.946
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 38.429,
+        "end_seconds": 38.529
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hányinger",
+      "start_seconds": 0.46,
+      "end_seconds": 1.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hányinger / inger?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor érünk már Korzikára?",
+      "start_seconds": 1.89,
+      "end_seconds": 3.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… 3 óra az út, és kábé egy órája indultunk.",
+      "start_seconds": 4.15,
+      "end_seconds": 8.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 3 / három; kábé / kb.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszusom! Hülye ötlet volt komppal jönni.",
+      "start_seconds": 8.6,
+      "end_seconds": 12.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Jesszusom / Esztusom,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hányingered van?",
+      "start_seconds": 12.99,
+      "end_seconds": 13.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Hányingered / ingered",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja.",
+      "start_seconds": 14.02,
+      "end_seconds": 14.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Pedig olyan hatalmas ez a komp, én nem is érzek semmit.",
+      "start_seconds": 14.99,
+      "end_seconds": 18.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: komp / kompp,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy tűnik, én a hatalmas kompokon is tengeribeteg leszek.",
+      "start_seconds": 20.46,
+      "end_seconds": 24.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: tengeribeteg / tengeri",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, sajnálom.",
+      "start_seconds": 24.37,
+      "end_seconds": 25.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Korzikán van repülőtér? Lehet, hogy én inkább hazarepülök…",
+      "start_seconds": 25.74,
+      "end_seconds": 30.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Korzikán / Korszikán",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 157
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne viccelj, és otthagyjuk a kocsit Korzikán?",
+      "start_seconds": 30.53,
+      "end_seconds": 33.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: viccelj / vipce,; otthagyjuk / hagyjuk; Korzikán / Korszikán.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy, te majd hazahozod.",
+      "start_seconds": 34.01,
+      "end_seconds": 36.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Dehogy / hogy?",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megőrültél? Biztos, hogy nem vezetek egyedül haza.",
+      "start_seconds": 36.89,
+      "end_seconds": 40.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor Olaszországban összeszedsz a reptéren.",
+      "start_seconds": 41.07,
+      "end_seconds": 43.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vagy inkább veszünk valami gyógyszert hányinger ellen.",
+      "start_seconds": 44.47,
+      "end_seconds": 47.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: hányinger / Hánninger",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked is hányingered van a hajókon?",
+      "start_seconds": 48.9,
+      "end_seconds": 50.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hányingered / Hánningered; hajókon / hajókom?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

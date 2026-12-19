@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-678",
+  "title": "tisztít",
+  "audio_filename": "2025-11-20_tisztít_DIA-678.mp3",
+  "source_page_url": "https://app.notion.com/p/tiszt-t-2b18e65dfc5880b1b92cda22af32195d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "A csizmámat tisztítom.",
+    "Éjjel 11-kor?",
+    "Igen.",
+    "És miért most csinálod ezt?",
+    "Hát mert holnap jön a Mikulás! És csak tiszta csizmába hoz ajándékot.",
+    "Ööö… 37 éves vagy. Ugye tudod, hogy a Mikulás nem létezik?",
+    "Jaj már, miért vagy ilyen komoly?",
+    "Nem komoly vagyok, csak reális.",
+    "Te nem tisztítod ki a csizmádat? Lehet, hogy neked is hoz valamit a Mikulás.",
+    "Például egy új telefont? Az belefér a csizmámba.",
+    "Nem ilyen gazdag a Mikulás."
+  ],
+  "question_of_the_day": "A te országodban mikor jön a Mikulás? Mit hoz?",
+  "audio_duration_seconds": 43.166,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-11-20_tisztít_DIA-678.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:00:16+00:00",
+    "source_sha256": "78dd6a88f6ac3d413ae4486f406b575ee574a549beca4aa047c44d32370ac419",
+    "audio_sha256": "c1dde37b7fe6a8425f9966efd5a76c68751e0a29651f5c6e6604a13da3ebf8eb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.97,
+    "unmatched_recognized_words": [
+      {
+        "text": "Öhm,",
+        "start_seconds": 14.762,
+        "end_seconds": 15.487
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 31.224,
+        "end_seconds": 31.647
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tisztít",
+      "start_seconds": 0.48,
+      "end_seconds": 1.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 2.19,
+      "end_seconds": 3.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "A csizmámat tisztítom.",
+      "start_seconds": 3.4,
+      "end_seconds": 4.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Éjjel 11-kor?",
+      "start_seconds": 5.2,
+      "end_seconds": 6.44,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 2,
+      "review_reason": "Not recognized: kor",
+      "recognition_notes": "Written / recognized: 11 / tizenegykor?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Éjjel 11-kor?",
+        "score": 1.0,
+        "previous_start": 5.2,
+        "previous_end": 6.44
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 6.84,
+      "end_seconds": 7.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "És miért most csinálod ezt?",
+      "start_seconds": 7.77,
+      "end_seconds": 9.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát mert holnap jön a Mikulás! És csak tiszta csizmába hoz ajándékot.",
+      "start_seconds": 9.46,
+      "end_seconds": 14.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… 37 éves vagy. Ugye tudod, hogy a Mikulás nem létezik?",
+      "start_seconds": 14.64,
+      "end_seconds": 20.62,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: Ööö",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj már, miért vagy ilyen komoly?",
+      "start_seconds": 20.78,
+      "end_seconds": 22.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem komoly vagyok, csak reális.",
+      "start_seconds": 23.09,
+      "end_seconds": 25.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te nem tisztítod ki a csizmádat? Lehet, hogy neked is hoz valamit a Mikulás.",
+      "start_seconds": 26.04,
+      "end_seconds": 30.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Például egy új telefont? Az belefér a csizmámba.",
+      "start_seconds": 31.73,
+      "end_seconds": 34.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem ilyen gazdag a Mikulás.",
+      "start_seconds": 35.91,
+      "end_seconds": 37.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te országodban mikor jön a Mikulás? Mit hoz?",
+      "start_seconds": 38.74,
+      "end_seconds": 42.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 122
+    }
+  ]
+}

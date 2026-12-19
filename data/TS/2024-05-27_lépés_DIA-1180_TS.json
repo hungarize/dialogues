@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1180",
+  "title": "lépés",
+  "audio_filename": "2024-05-27_lépés_DIA-1180.mp3",
+  "source_page_url": "https://app.notion.com/p/l-p-s-76b23e9319db4d52ad2f368af98cec12",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen messze van a színház?",
+    "2 megálló villamossal, vagy 10 perc gyalog.",
+    "És mennyi időnk van odaérni?",
+    "20 percünk.",
+    "Akkor gyalogoljunk!",
+    "Oké… Miért?",
+    "Egész nap a gép előtt ültem és Hungarize dialógusokat írtam. A lépésszámlálóm szerint még csak 2200 lépést tettem meg ma.",
+    "2200-at? Az semmi!",
+    "Tudom. Ez a home office hátránya.",
+    "Vegyél egy kutyát! Nekem simán megvan egy nap a 10000 lépésem a kutyasétáltatásnak köszönhetően.",
+    "Inkább egy futópadot veszek.",
+    "Igazad van, nehogy kimozdulj otthonról… Minek is a friss levegő…"
+  ],
+  "question_of_the_day": "Te hány lépést teszel meg egy nap? Eleget mozogsz?",
+  "audio_duration_seconds": 44.015,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-27_lépés_DIA-1180.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:48:42+00:00",
+    "source_sha256": "d8d152186887dd6c3804e88dda560af7fbaf5941ccd4d8005611a4d7cd75c594",
+    "audio_sha256": "feb955f4323b0c38f9ae46d90e57ae6d571d99f48fd8f2a9d07b5cdf67a35b32",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "lépés",
+        "start_seconds": 17.021,
+        "end_seconds": 17.363
+      },
+      {
+        "text": "400",
+        "start_seconds": 19.791,
+        "end_seconds": 20.034
+      },
+      {
+        "text": "lépést",
+        "start_seconds": 20.075,
+        "end_seconds": 20.48
+      },
+      {
+        "text": "tettem",
+        "start_seconds": 20.521,
+        "end_seconds": 20.906
+      },
+      {
+        "text": "meg",
+        "start_seconds": 20.926,
+        "end_seconds": 20.987
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 27.72,
+        "end_seconds": 27.881
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lépés",
+      "start_seconds": 0.34,
+      "end_seconds": 0.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen messze van a színház?",
+      "start_seconds": 1.43,
+      "end_seconds": 2.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "2 megálló villamossal, vagy 10 perc gyalog.",
+      "start_seconds": 3.25,
+      "end_seconds": 6.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 2 / Két; 10 / tíz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mennyi időnk van odaérni?",
+      "start_seconds": 6.57,
+      "end_seconds": 8.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "20 percünk.",
+      "start_seconds": 8.65,
+      "end_seconds": 9.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 20 / Húsz",
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds male; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor gyalogoljunk!",
+      "start_seconds": 9.59,
+      "end_seconds": 11.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké… Miért?",
+      "start_seconds": 11.73,
+      "end_seconds": 12.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egész nap a gép előtt ültem és Hungarize dialógusokat írtam. A lépésszámlálóm szerint még csak 2200 lépést tettem meg ma.",
+      "start_seconds": 13.04,
+      "end_seconds": 19.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Hungarize / hangreis; dialógusokat / dialogusokat; lépésszámlálóm / szemlálom",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "2200-at? Az semmi!",
+      "start_seconds": 20.75,
+      "end_seconds": 23.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 2200 / ma.; at / 2200-at.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. Ez a home office hátránya.",
+      "start_seconds": 23.96,
+      "end_seconds": 26.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vegyél egy kutyát! Nekem simán megvan egy nap a 10000 lépésem a kutyasétáltatásnak köszönhetően.",
+      "start_seconds": 26.73,
+      "end_seconds": 33.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: 10000 / tízezer; kutyasétáltatásnak / kutyasételtetésnek",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Inkább egy futópadot veszek.",
+      "start_seconds": 33.66,
+      "end_seconds": 35.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igazad van, nehogy kimozdulj otthonról… Minek is a friss levegő…",
+      "start_seconds": 35.78,
+      "end_seconds": 39.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Minek / mindegy; is / kis",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hány lépést teszel meg egy nap? Eleget mozogsz?",
+      "start_seconds": 40.55,
+      "end_seconds": 43.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

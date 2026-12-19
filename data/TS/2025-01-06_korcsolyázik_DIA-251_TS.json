@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-251",
+  "title": "korcsolyázik",
+  "audio_filename": "2025-01-06_korcsolyázik_DIA-251.mp3",
+  "source_page_url": "https://app.notion.com/p/korcsoly-zik-16e8e65dfc588037aa48dd1a6fa9a9b7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz holnap?",
+    "Mikor? Délelőtt, délután, este?",
+    "Késő délután, kora este.",
+    "A szüleimnél ebédelek, de utána szabad vagyok. Miért?",
+    "Nem megyünk el korcsolyázni?",
+    "Úgy érted jégkorcsolyázni?",
+    "Tél van. Persze, hogy jégkorcsolyázni!",
+    "Hát… Ööö… Én nem tudok jégkorizni.",
+    "Tényleg??",
+    "Tényleg. Igazából még soha nem voltam jégkorizni.",
+    "Oké. Akkor holnap délután 5-kor találkozunk a városligeti korcsolyapályán.",
+    "Jaj!"
+  ],
+  "question_of_the_day": "Te tudsz jégkorcsolyázni?",
+  "audio_duration_seconds": 39.928,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-06_korcsolyázik_DIA-251.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:17:21+00:00",
+    "source_sha256": "027c2a7e607c6389f768cab64e992e9a4ab40dff13597822881d9fee7bd7f9a3",
+    "audio_sha256": "34c214a8559f08068bba3c19f0b37f0919c95c6726d5840d2e144ebd522df8c7",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.967,
+    "unmatched_recognized_words": [
+      {
+        "text": "Dél",
+        "start_seconds": 4.388,
+        "end_seconds": 4.63
+      },
+      {
+        "text": "pályán.",
+        "start_seconds": 34.719,
+        "end_seconds": 35.08
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "korcsolyázik",
+      "start_seconds": 0.45,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz holnap?",
+      "start_seconds": 2.06,
+      "end_seconds": 3.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor? Délelőtt, délután, este?",
+      "start_seconds": 3.44,
+      "end_seconds": 6.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Délelőtt / előtt,",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Késő délután, kora este.",
+      "start_seconds": 7.37,
+      "end_seconds": 9.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "A szüleimnél ebédelek, de utána szabad vagyok. Miért?",
+      "start_seconds": 10.34,
+      "end_seconds": 13.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem megyünk el korcsolyázni?",
+      "start_seconds": 14.4,
+      "end_seconds": 15.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 265
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy érted jégkorcsolyázni?",
+      "start_seconds": 16.38,
+      "end_seconds": 18.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tél van. Persze, hogy jégkorcsolyázni!",
+      "start_seconds": 18.52,
+      "end_seconds": 20.89,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: van | Written / recognized: Tél / Tényleg?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Ööö… Én nem tudok jégkorizni.",
+      "start_seconds": 21.38,
+      "end_seconds": 24.37,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ööö",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg??",
+      "start_seconds": 24.77,
+      "end_seconds": 25.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg. Igazából még soha nem voltam jégkorizni.",
+      "start_seconds": 25.64,
+      "end_seconds": 29.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Akkor holnap délután 5-kor találkozunk a városligeti korcsolyapályán.",
+      "start_seconds": 30.25,
+      "end_seconds": 35.22,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: 5 | Written / recognized: kor / ötkor; korcsolyapályán / Korcsolya",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj!",
+      "start_seconds": 35.67,
+      "end_seconds": 35.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tudsz jégkorcsolyázni?",
+      "start_seconds": 38.04,
+      "end_seconds": 39.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 220
+    }
+  ]
+}

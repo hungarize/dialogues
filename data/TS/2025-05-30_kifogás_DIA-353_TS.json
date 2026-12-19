@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-353",
+  "title": "kifogás",
+  "audio_filename": "2025-05-30_kifogás_DIA-353.mp3",
+  "source_page_url": "https://app.notion.com/p/kifog-s-1a68e65dfc58808986befd6774cfa732",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hé, miért nem mosogattál el? Megígérted, hogy elmosogatsz!",
+    "Bocs, nem volt időm.",
+    "Miért nem volt időd?",
+    "Mert még dolgom volt.",
+    "Mi dolgod volt?",
+    "Meg kellett néznem valamit.",
+    "Mit kellett megnézned?",
+    "Miért kell neked mindenről tudnod?",
+    "Nem kell nekem mindenről tudnom, de azt tudni szeretném, mi fontosabb az ígéretednél. Szóval, mi a kifogásod?",
+    "Mert meg akartam nézni a Squid Game utolsó részét, jó?",
+    "Sejtettem, hogy valami szuper fontos dolgod volt..."
+  ],
+  "question_of_the_day": "Te gyakran halogatod a házimunkát?",
+  "audio_duration_seconds": 40.464,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_kifogás_DIA-353.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:58:31+00:00",
+    "source_sha256": "752bde367499e3f1e13c4dc892bc7dee1e32bc0ab18be17d39818c892b7b840d",
+    "audio_sha256": "f655c515a69a25f9c08d03bae34e9c042703d6234d0fa017fac7e562aac8e558",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "hogy",
+        "start_seconds": 22.973,
+        "end_seconds": 23.134
+      },
+      {
+        "text": "házi",
+        "start_seconds": 38.693,
+        "end_seconds": 38.996
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kifogás",
+      "start_seconds": 0.48,
+      "end_seconds": 1.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hé, miért nem mosogattál el? Megígérted, hogy elmosogatsz!",
+      "start_seconds": 1.5,
+      "end_seconds": 5.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocs, nem volt időm.",
+      "start_seconds": 5.79,
+      "end_seconds": 7.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem volt időd?",
+      "start_seconds": 7.56,
+      "end_seconds": 8.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert még dolgom volt.",
+      "start_seconds": 9.13,
+      "end_seconds": 10.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi dolgod volt?",
+      "start_seconds": 10.94,
+      "end_seconds": 11.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meg kellett néznem valamit.",
+      "start_seconds": 12.77,
+      "end_seconds": 14.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 156
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit kellett megnézned?",
+      "start_seconds": 14.62,
+      "end_seconds": 15.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért kell neked mindenről tudnod?",
+      "start_seconds": 16.61,
+      "end_seconds": 18.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kell nekem mindenről tudnom, de azt tudni szeretném, mi fontosabb az ígéretednél. Szóval, mi a kifogásod?",
+      "start_seconds": 19.36,
+      "end_seconds": 27.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert meg akartam nézni a Squid Game utolsó részét, jó?",
+      "start_seconds": 28.84,
+      "end_seconds": 32.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sejtettem, hogy valami szuper fontos dolgod volt...",
+      "start_seconds": 32.97,
+      "end_seconds": 36.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran halogatod a házimunkát?",
+      "start_seconds": 37.46,
+      "end_seconds": 39.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: házimunkát / munkát?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 115
+    }
+  ]
+}

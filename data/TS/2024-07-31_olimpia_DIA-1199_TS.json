@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1199",
+  "title": "olimpia",
+  "audio_filename": "2024-07-31_olimpia_DIA-1199.mp3",
+  "source_page_url": "https://app.notion.com/p/olimpia-7f3f3f1d7160485eadec681c7fff07cb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz este? Ráérsz?",
+    "Nem érek rá, bocsi.",
+    "Ó, miért?",
+    "Munka után hazamegyek, leülök a kanapéra, és egész este tévét nézek.",
+    "Mit nézel?",
+    "Természetesen az olimpiát! Ma este játszik a magyar vízilabda csapat.",
+    "Igen, tudom. Tomival és Szilvivel megyünk a városba nézni a meccset. Nem jössz velünk?",
+    "De, nagyon szívesen! Társaságban jobb meccset nézni, mint egyedül.",
+    "Az biztos.",
+    "Köszönöm a meghívást!"
+  ],
+  "question_of_the_day": "Te nézed az olimpiát?",
+  "audio_duration_seconds": 34.221,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-31_olimpia_DIA-1199.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:40:06+00:00",
+    "source_sha256": "4104054667e02125c62304b5a30b101175df6d2cb02716685328f50d58e5f6b3",
+    "audio_sha256": "1067d461fe68518015a33b6d664e2bf4f47f2cd5bd1a46e48f1ddbbae48a942c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 13.025,
+        "end_seconds": 13.206
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "olimpia",
+      "start_seconds": 0.51,
+      "end_seconds": 1.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz este? Ráérsz?",
+      "start_seconds": 1.65,
+      "end_seconds": 3.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem érek rá, bocsi.",
+      "start_seconds": 3.95,
+      "end_seconds": 5.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, miért?",
+      "start_seconds": 5.57,
+      "end_seconds": 6.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Munka után hazamegyek, leülök a kanapéra, és egész este tévét nézek.",
+      "start_seconds": 6.83,
+      "end_seconds": 11.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit nézel?",
+      "start_seconds": 11.67,
+      "end_seconds": 12.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Természetesen az olimpiát! Ma este játszik a magyar vízilabda csapat.",
+      "start_seconds": 13.34,
+      "end_seconds": 17.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom. Tomival és Szilvivel megyünk a városba nézni a meccset. Nem jössz velünk?",
+      "start_seconds": 18.51,
+      "end_seconds": 23.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, nagyon szívesen! Társaságban jobb meccset nézni, mint egyedül.",
+      "start_seconds": 24.16,
+      "end_seconds": 28.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az biztos.",
+      "start_seconds": 29.03,
+      "end_seconds": 29.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm a meghívást!",
+      "start_seconds": 29.98,
+      "end_seconds": 31.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te nézed az olimpiát?",
+      "start_seconds": 32.58,
+      "end_seconds": 33.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 214
+    }
+  ]
+}

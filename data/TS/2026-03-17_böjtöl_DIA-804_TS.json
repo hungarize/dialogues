@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-804",
+  "title": "böjtöl",
+  "audio_filename": "2026-03-17_böjtöl_DIA-804.mp3",
+  "source_page_url": "https://app.notion.com/p/b-jt-l-3268e65dfc58801baabbdb3a0da8d82f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Megyek ebédelni. Jössz velem?",
+    "Hova mész?",
+    "A Zing Burgerbe.",
+    "Ó. Akkor szerintem inkább nem megyek veled, bocsi.",
+    "Miért? Nem szereted a hamburgert?",
+    "De, szeretem, csak most nem eszem húst.",
+    "Tessék? Mióta vagy vegetáriánus?",
+    "Nem vagyok vegetáriánus, csak böjtölök.",
+    "Komolyan?",
+    "Igen. Az én családom nagyon vallásos. Húsvét előtt 40 napig nem eszünk húst.",
+    "Nahát! Ezt nem tudtam. Akkor pizza?",
+    "Az jó lesz."
+  ],
+  "question_of_the_day": "Te szoktál böjtölni?",
+  "audio_duration_seconds": 38.17,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-17_böjtöl_DIA-804.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:01:42+00:00",
+    "source_sha256": "525589b85dd4ef22d55dca92c312ce40d38ac2c98601dc400559e0b665ab178e",
+    "audio_sha256": "a254ed8ad0cf4e1c65f723b8821dcda4e4872655300d198885e41679405f86d2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.976,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 30.263,
+        "end_seconds": 30.405
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "böjtöl",
+      "start_seconds": 0.64,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megyek ebédelni. Jössz velem?",
+      "start_seconds": 2.13,
+      "end_seconds": 4.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész?",
+      "start_seconds": 4.57,
+      "end_seconds": 5.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Zing Burgerbe.",
+      "start_seconds": 5.57,
+      "end_seconds": 6.8,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: A / Az; Burgerbe / Inkburgerbe.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Az én burgerbe.",
+        "score": 0.88,
+        "previous_start": 5.95,
+        "previous_end": 6.82,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Akkor szerintem inkább nem megyek veled, bocsi.",
+      "start_seconds": 7.13,
+      "end_seconds": 10.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Nem szereted a hamburgert?",
+      "start_seconds": 11.03,
+      "end_seconds": 13.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, szeretem, csak most nem eszem húst.",
+      "start_seconds": 13.68,
+      "end_seconds": 16.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék? Mióta vagy vegetáriánus?",
+      "start_seconds": 16.68,
+      "end_seconds": 19.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem vagyok vegetáriánus, csak böjtölök.",
+      "start_seconds": 19.76,
+      "end_seconds": 22.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 23.27,
+      "end_seconds": 23.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Az én családom nagyon vallásos. Húsvét előtt 40 napig nem eszünk húst.",
+      "start_seconds": 24.33,
+      "end_seconds": 29.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! Ezt nem tudtam. Akkor pizza?",
+      "start_seconds": 30.16,
+      "end_seconds": 33.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Nahát / hát,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az jó lesz.",
+      "start_seconds": 33.74,
+      "end_seconds": 34.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál böjtölni?",
+      "start_seconds": 36.06,
+      "end_seconds": 37.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: böjtölni / bőtölni?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    }
+  ]
+}

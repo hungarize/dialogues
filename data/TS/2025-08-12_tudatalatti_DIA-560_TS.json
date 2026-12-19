@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-560",
+  "title": "tudatalatti",
+  "audio_filename": "2025-08-12_tudatalatti_DIA-560.mp3",
+  "source_page_url": "https://app.notion.com/p/tudatalatti-24c8e65dfc5880809e82c7ec2d052bbf",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ezt nem hiszem el!",
+    "Mi az?",
+    "Ma reggel úgy ébredtem, hogy úgy tudok beszélni magyarul, mint egy anyanyelvű!",
+    "Igen, de melyik országhoz tartozó anyanyelvű?",
+    "Ha-ha! Nagyon vicces. De tényleg, ez igaz. Mióta felébredtem, folyékonyan tudok beszélni magyarul! És ez nem minden! A nyelvtanom tökéletes, a szókincsem gazdag és változatos, és szépen tudok beszélgetni bármilyen témáról!",
+    "Hűha! Ez tényleg csodálatos! Hogy a fenébe történt ez?",
+    "Nos, tegnap este elaludtam, miközben hallgattam a Daily Dose of Hungarian-t. Biztosan minden régi dialógust lejátszott a telefonom. Amikor felébredtem, mind a 2000 Hungarize dialógus felszívódott a tudatalattimban!",
+    "Ó, most már biztos vagyok benne, hogy hazudsz!",
+    "Most miért? A tudatalatti tanulás tudományos tény!",
+    "Ezt nem tudom. Lehet. De nem ezzel van a bajom.",
+    "Na, akkor mivel?",
+    "Azzal, hogy hallgatás közben elaludtál - a Daily Dose of Hungarian túl izgalmas ehhez!"
+  ],
+  "question_of_the_day": "Szerinted is jó Hungarize dialógusokat hallgatni? 😁",
+  "audio_duration_seconds": 79.63,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_tudatalatti_DIA-560.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:02:22+00:00",
+    "source_sha256": "91cce8e0093ece47ea7f3bfb2ad15bdf299f9265138fb3162e2eba0d2c607f72",
+    "audio_sha256": "97da1fd8fd2d1338b78fbfd77ff8bcd19f79e9bc41562667a886043b8280e195",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "Tudat",
+        "start_seconds": 0.428,
+        "end_seconds": 0.694
+      },
+      {
+        "text": "Aha,",
+        "start_seconds": 10.602,
+        "end_seconds": 11.085
+      },
+      {
+        "text": "hát",
+        "start_seconds": 32.704,
+        "end_seconds": 33.126
+      },
+      {
+        "text": "de",
+        "start_seconds": 34.492,
+        "end_seconds": 34.773
+      },
+      {
+        "text": "és",
+        "start_seconds": 46.781,
+        "end_seconds": 47.002
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tudatalatti",
+      "start_seconds": 0.39,
+      "end_seconds": 1.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: tudatalatti / alatti."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt nem hiszem el!",
+      "start_seconds": 1.93,
+      "end_seconds": 3.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 252
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az?",
+      "start_seconds": 3.62,
+      "end_seconds": 4.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma reggel úgy ébredtem, hogy úgy tudok beszélni magyarul, mint egy anyanyelvű!",
+      "start_seconds": 4.92,
+      "end_seconds": 10.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de melyik országhoz tartozó anyanyelvű?",
+      "start_seconds": 11.12,
+      "end_seconds": 14.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha! Nagyon vicces. De tényleg, ez igaz. Mióta felébredtem, folyékonyan tudok beszélni magyarul! És ez nem minden! A nyelvtanom tökéletes, a szókincsem gazdag és változatos, és szépen tudok beszélgetni bármilyen témáról!",
+      "start_seconds": 14.6,
+      "end_seconds": 31.73,
+      "word_match_coverage": 0.969,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ha | Written / recognized: ha / Haha,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hűha! Ez tényleg csodálatos! Hogy a fenébe történt ez?",
+      "start_seconds": 32.25,
+      "end_seconds": 36.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Hűha / Hű,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nos, tegnap este elaludtam, miközben hallgattam a Daily Dose of Hungarian-t. Biztosan minden régi dialógust lejátszott a telefonom. Amikor felébredtem, mind a 2000 Hungarize dialógus felszívódott a tudatalattimban!",
+      "start_seconds": 36.85,
+      "end_seconds": 53.9,
+      "word_match_coverage": 0.966,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: t | Written / recognized: dialógust / dialógus; 2000 / kétezer; Hungarize / hangereis",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, most már biztos vagyok benne, hogy hazudsz!",
+      "start_seconds": 54.35,
+      "end_seconds": 57.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most miért? A tudatalatti tanulás tudományos tény!",
+      "start_seconds": 58.02,
+      "end_seconds": 62.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt nem tudom. Lehet. De nem ezzel van a bajom.",
+      "start_seconds": 63.01,
+      "end_seconds": 66.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, akkor mivel?",
+      "start_seconds": 66.99,
+      "end_seconds": 68.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azzal, hogy hallgatás közben elaludtál - a Daily Dose of Hungarian túl izgalmas ehhez!",
+      "start_seconds": 68.63,
+      "end_seconds": 74.28,
+      "word_match_coverage": 0.923,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: Dose | Written / recognized: Daily / Davidoz; Hungarian / Hungary-en",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 265
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted is jó Hungarize dialógusokat hallgatni? 😁",
+      "start_seconds": 75.59,
+      "end_seconds": 78.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Hungarize / hangerezt; dialógusokat / dialogusokat",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

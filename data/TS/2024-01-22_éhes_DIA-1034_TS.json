@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1034",
+  "title": "éhes",
+  "audio_filename": "2024-01-22_éhes_DIA-1034.mp3",
+  "source_page_url": "https://app.notion.com/p/hes-40c4a9b82e4c44baa283f5f10a981492",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te, Veronika, mennyi az idő?",
+    "Fél tizenkettő van. Miért?",
+    "Nagyon éhes vagyok… Nem jössz velem ebédelni?",
+    "Én is nagyon éhes vagyok, de sajnos most nincs időm ebédelni. 12-kor kezdődik a következő órám.",
+    "Ó, kár. Akkor megyek egyedül.",
+    "Jó étvágyat! … Ó, Tomi?",
+    "Igen?",
+    "Hova mész ebédelni?",
+    "Szerintem a görög étterembe a sarkon.",
+    "Szuper! Hozol nekem légyszi egy gyros-t? Az órám után megeszem.",
+    "Persze.",
+    "Köszönöm szépen!"
+  ],
+  "question_of_the_day": "Te éhes vagy?",
+  "audio_duration_seconds": 38.923,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-22_éhes_DIA-1034.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:37:16+00:00",
+    "source_sha256": "d13eee7bbf5b1b82ad1f61fb05776a777566b134300ebbde47e4e1438847ec6f",
+    "audio_sha256": "e1c75cafbda565a46fd3e487bab25787a5c56f297b417e3a26f16da414ae8959",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.818
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 30.241,
+        "end_seconds": 30.382
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "éhes",
+      "start_seconds": 0.46,
+      "end_seconds": 1.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, Veronika, mennyi az idő?",
+      "start_seconds": 2.14,
+      "end_seconds": 4.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fél tizenkettő van. Miért?",
+      "start_seconds": 4.78,
+      "end_seconds": 6.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon éhes vagyok… Nem jössz velem ebédelni?",
+      "start_seconds": 7.12,
+      "end_seconds": 10.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is nagyon éhes vagyok, de sajnos most nincs időm ebédelni. 12-kor kezdődik a következő órám.",
+      "start_seconds": 11.31,
+      "end_seconds": 17.88,
+      "word_match_coverage": 0.941,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: kor | Written / recognized: 12 / Tizenkettőkor",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, kár. Akkor megyek egyedül.",
+      "start_seconds": 17.98,
+      "end_seconds": 21.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó étvágyat! … Ó, Tomi?",
+      "start_seconds": 21.79,
+      "end_seconds": 24.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 24.67,
+      "end_seconds": 25.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész ebédelni?",
+      "start_seconds": 25.61,
+      "end_seconds": 26.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem a görög étterembe a sarkon.",
+      "start_seconds": 27.19,
+      "end_seconds": 30.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 282
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper! Hozol nekem légyszi egy gyros-t? Az órám után megeszem.",
+      "start_seconds": 30.16,
+      "end_seconds": 34.51,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: t | Written / recognized: légyszi / Léci,; gyros / gyiroszt?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 34.78,
+      "end_seconds": 35.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm szépen!",
+      "start_seconds": 35.81,
+      "end_seconds": 36.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te éhes vagy?",
+      "start_seconds": 37.43,
+      "end_seconds": 38.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1049",
+  "title": "megment",
+  "audio_filename": "2024-02-09_megment_DIA-1049.mp3",
+  "source_page_url": "https://app.notion.com/p/megment-4146f0fb43c64713ada2e2d82ec47e10",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mivel játszol?",
+    "Egy játékkal.",
+    "Jé, tényleg? Ki gondolta volna...",
+    "Bocsi, csak nagyon koncentrálok. Meg kell menteni a világot.",
+    "Az összes játékod ilyen. De nagyon szépek a házak. Jé, ez Prága?",
+    "Aham. Sok közép-európai város van ebben a játékban. Honnan ismerted meg?",
+    "Azért a nagy fekete katedrálist nehéz nem észrevenni.",
+    "Jé, tényleg, az elég jellegzetes. Érdekel a sztori?",
+    "Hááát…",
+    "Van egy gonosz tudós, aki mindenféle szörnyű dolgokat csinált, és aztán van még benne egy család is, de igazából az apa az nem az igazi apja a gyerekeknek…",
+    "Szerintem én inkább csak nézem a szép házakat, amíg te megmented a világot."
+  ],
+  "question_of_the_day": "Neked melyik a kedvenc filmed vagy videójátékod, ahol meg kell menteni a világot?",
+  "audio_duration_seconds": 52.592,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-09_megment_DIA-1049.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:46:11+00:00",
+    "source_sha256": "63fa6931394c4501015a9464e82000eeff5f3b00131d987d5986c9ebb6076bd7",
+    "audio_sha256": "06557db1096fe32bff103f6ed9095f6771c89816c758503b4da27fe7dc0a9385",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.978,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jóri,",
+        "start_seconds": 29.36,
+        "end_seconds": 29.521
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "megment",
+      "start_seconds": 0.46,
+      "end_seconds": 1.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mivel játszol?",
+      "start_seconds": 1.68,
+      "end_seconds": 2.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy játékkal.",
+      "start_seconds": 3.01,
+      "end_seconds": 4.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jé, tényleg? Ki gondolta volna...",
+      "start_seconds": 4.25,
+      "end_seconds": 6.65,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Ki | Written / recognized: gondolta / kigondolta",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocsi, csak nagyon koncentrálok. Meg kell menteni a világot.",
+      "start_seconds": 7.13,
+      "end_seconds": 10.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az összes játékod ilyen. De nagyon szépek a házak. Jé, ez Prága?",
+      "start_seconds": 10.9,
+      "end_seconds": 15.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aham. Sok közép-európai város van ebben a játékban. Honnan ismerted meg?",
+      "start_seconds": 16.13,
+      "end_seconds": 21.58,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: közép | Written / recognized: Aham / Aha.; európai / közép-európai",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azért a nagy fekete katedrálist nehéz nem észrevenni.",
+      "start_seconds": 22.29,
+      "end_seconds": 25.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: katedrálist / katedrális",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jé, tényleg, az elég jellegzetes. Érdekel a sztori?",
+      "start_seconds": 25.99,
+      "end_seconds": 29.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hááát…",
+      "start_seconds": 29.79,
+      "end_seconds": 30.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 275
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van egy gonosz tudós, aki mindenféle szörnyű dolgokat csinált, és aztán van még benne egy család is, de igazából az apa az nem az igazi apja a gyerekeknek…",
+      "start_seconds": 30.79,
+      "end_seconds": 41.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem én inkább csak nézem a szép házakat, amíg te megmented a világot.",
+      "start_seconds": 41.48,
+      "end_seconds": 45.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked melyik a kedvenc filmed vagy videójátékod, ahol meg kell menteni a világot?",
+      "start_seconds": 46.74,
+      "end_seconds": 51.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: videójátékod / videojátékod,",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1276",
+  "title": "együttes",
+  "audio_filename": "2025-08-04_együttes_DIA-1276.mp3",
+  "source_page_url": "https://app.notion.com/p/egy-ttes-a17b07b33fd14b10a8d064a900cd945d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a dal? Nagyon tetszik.",
+    "Sehol se talállak a címe.",
+    "Melyik együttes ez?",
+    "Quimby.",
+    "Quimby? Nem ismerem.",
+    "Nem ismered a Quimbyt?",
+    "Nem, kevés magyar együttest ismerek.",
+    "Pff… Milyen magyar vagy te?",
+    "Hát, tényleg ritkán hallgatok magyar zenét. Az amerikai dalokat jobban szeretem."
+  ],
+  "question_of_the_day": "Milyen magyar együtteseket szeretsz?",
+  "audio_duration_seconds": 27.201,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-04_együttes_DIA-1276.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:48:44+00:00",
+    "source_sha256": "abccd48946c7c470c2322a00db4eede3f40e6d452afd89dce34d2db437cc40b2",
+    "audio_sha256": "1d45e354da40556dbab4e574d1344cf1d82cdd474daa071cf489c769dad2d002",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.959,
+    "unmatched_recognized_words": [
+      {
+        "text": "Pah!",
+        "start_seconds": 16.182,
+        "end_seconds": 16.405
+      },
+      {
+        "text": "hallgatsz?",
+        "start_seconds": 25.714,
+        "end_seconds": 26.118
+      },
+      {
+        "text": "Kettő.",
+        "start_seconds": 27.04,
+        "end_seconds": 27.18
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "együttes",
+      "start_seconds": 0.56,
+      "end_seconds": 1.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a dal? Nagyon tetszik.",
+      "start_seconds": 1.72,
+      "end_seconds": 4.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sehol se talállak a címe.",
+      "start_seconds": 4.41,
+      "end_seconds": 6.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: talállak / találnak",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyik együttes ez?",
+      "start_seconds": 6.56,
+      "end_seconds": 7.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Quimby.",
+      "start_seconds": 8.26,
+      "end_seconds": 8.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Quimby? Nem ismerem.",
+      "start_seconds": 9.17,
+      "end_seconds": 11.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem ismered a Quimbyt?",
+      "start_seconds": 11.26,
+      "end_seconds": 12.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, kevés magyar együttest ismerek.",
+      "start_seconds": 13.11,
+      "end_seconds": 15.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff… Milyen magyar vagy te?",
+      "start_seconds": 16.77,
+      "end_seconds": 17.97,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Pff",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, tényleg ritkán hallgatok magyar zenét. Az amerikai dalokat jobban szeretem.",
+      "start_seconds": 18.36,
+      "end_seconds": 23.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen magyar együtteseket szeretsz?",
+      "start_seconds": 24.4,
+      "end_seconds": 26.29,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Milyen magyar együtteseket hallgatsz?",
+        "score": 0.831,
+        "previous_start": 24.37,
+        "previous_end": 26.12,
+        "method": "placed between neighbours"
+      }
+    }
+  ]
+}

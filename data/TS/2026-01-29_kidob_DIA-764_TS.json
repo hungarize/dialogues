@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-764",
+  "title": "kidob",
+  "audio_filename": "2026-01-29_kidob_DIA-764.mp3",
+  "source_page_url": "https://app.notion.com/p/kidob-2f78e65dfc588037a30fca55b1234559",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ne felejtsünk el müzlit venni!",
+    "Miért, elfogyott?",
+    "Igen, most eszem az utolsó adagot.",
+    "Jaj, a dobozt nehogy kidobd!",
+    "Ööö.. Miért ne dobjam ki az üres dobozt?",
+    "Olyan szép a doboza ennek a müzlinek!",
+    "És mit csinálsz vele?",
+    "Még nem tudom. Valami játékot a gyereknek.",
+    "Ez most komoly? Már a müzlis dobozt sem dobhatjuk ki?",
+    "Csak a szépeket nem."
+  ],
+  "question_of_the_day": "Van valami, amit soha nem dobsz ki?",
+  "audio_duration_seconds": 29.298,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_kidob_DIA-764.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:42:51+00:00",
+    "source_sha256": "0becd5380f1f529562a997b858e2444c598127b3e7a0eaae0d70d9c0005cfe98",
+    "audio_sha256": "d4429281bb66cb00ed371bf1d4736598ed6112b367007c88a2129bc38c527c2e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ki",
+        "start_seconds": 0.555,
+        "end_seconds": 0.657
+      },
+      {
+        "text": "ki",
+        "start_seconds": 8.416,
+        "end_seconds": 8.517
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kidob",
+      "start_seconds": 0.53,
+      "end_seconds": 0.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kidob / dob?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne felejtsünk el müzlit venni!",
+      "start_seconds": 1.85,
+      "end_seconds": 3.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: müzlit / műzlit",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, elfogyott?",
+      "start_seconds": 3.77,
+      "end_seconds": 4.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, most eszem az utolsó adagot.",
+      "start_seconds": 4.85,
+      "end_seconds": 6.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: eszem / teszem",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, a dobozt nehogy kidobd!",
+      "start_seconds": 7.38,
+      "end_seconds": 8.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: kidobd / dobd!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö.. Miért ne dobjam ki az üres dobozt?",
+      "start_seconds": 9.27,
+      "end_seconds": 11.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan szép a doboza ennek a müzlinek!",
+      "start_seconds": 12.36,
+      "end_seconds": 14.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: müzlinek / műzlinek.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mit csinálsz vele?",
+      "start_seconds": 15.05,
+      "end_seconds": 16.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem tudom. Valami játékot a gyereknek.",
+      "start_seconds": 17.19,
+      "end_seconds": 19.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez most komoly? Már a müzlis dobozt sem dobhatjuk ki?",
+      "start_seconds": 20.3,
+      "end_seconds": 23.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Már / mert; müzlis / műzlis",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak a szépeket nem.",
+      "start_seconds": 24.2,
+      "end_seconds": 25.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 263
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van valami, amit soha nem dobsz ki?",
+      "start_seconds": 26.54,
+      "end_seconds": 28.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 120
+    }
+  ]
+}

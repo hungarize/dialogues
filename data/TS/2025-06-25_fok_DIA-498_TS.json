@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-498",
+  "title": "fok",
+  "audio_filename": "2025-06-25_fok_DIA-498.mp3",
+  "source_page_url": "https://app.notion.com/p/fok-21c8e65dfc58802f8f83fe7937a09d79",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nagyon meleg van ma is.",
+    "Igen, szerintem melegebb van, mint tegnap.",
+    "Szerintem is. Tegnap 37 fok volt. Most hány fok van? 40?",
+    "Nem tudom. Megnézem. … Az internet szerint 39 fok van ma Budapesten.",
+    "Huh. Ma sem megyek futni, az biztos.",
+    "Én sem. Egész nap itthon maradok, a jó hideg lakásban.",
+    "Én is. Szerencse, hogy tudunk itthonról dolgozni."
+  ],
+  "question_of_the_day": "Hány fok van most a te városodban?",
+  "audio_duration_seconds": 35.346,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_fok_DIA-498.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:20:33+00:00",
+    "source_sha256": "157adda5100ba58519e177079c17efbfa9e1b7a81d782f5979d71eb418039f4b",
+    "audio_sha256": "d70bab33d941e0740f0e174bd6af3cd6c0bc4d4e816bf41209abe8a2cb2c9f98",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fok",
+      "start_seconds": 0.79,
+      "end_seconds": 1.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon meleg van ma is.",
+      "start_seconds": 3.55,
+      "end_seconds": 5.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, szerintem melegebb van, mint tegnap.",
+      "start_seconds": 5.37,
+      "end_seconds": 8.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is. Tegnap 37 fok volt. Most hány fok van? 40?",
+      "start_seconds": 8.4,
+      "end_seconds": 13.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Megnézem. … Az internet szerint 39 fok van ma Budapesten.",
+      "start_seconds": 13.7,
+      "end_seconds": 21.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh. Ma sem megyek futni, az biztos.",
+      "start_seconds": 21.32,
+      "end_seconds": 23.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én sem. Egész nap itthon maradok, a jó hideg lakásban.",
+      "start_seconds": 24.06,
+      "end_seconds": 28.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is. Szerencse, hogy tudunk itthonról dolgozni.",
+      "start_seconds": 28.47,
+      "end_seconds": 31.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "closing_question",
+      "text": "Hány fok van most a te városodban?",
+      "start_seconds": 32.75,
+      "end_seconds": 34.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

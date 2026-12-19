@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-775",
+  "title": "túrázik",
+  "audio_filename": "2026-02-19_túrázik_DIA-775.mp3",
+  "source_page_url": "https://app.notion.com/p/t-r-zik-2fb8e65dfc58806cb714e2caec877864",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Csabi! Hova mész ezzel a nagy hátizsákkal?",
+    "Túrázni.",
+    "Túrázni? Hova?",
+    "A pilisi parkerdőbe. Nem jössz te is valamikor túrázni?",
+    "Áhh, nem kösz.",
+    "Miért nem? Nagyon szép az erdő és a túra nagyon egészséges.",
+    "Tudom, de nem szeretek túrázni.",
+    "Túl fárasztó?",
+    "Télen hideg van, nyáron sok a szúnyog, tavasszal és ősszel pedig esik az eső.",
+    "Értem. Akkor te mit csinálsz ma?",
+    "Szerintem olvasok egy izgalmas könyvet."
+  ],
+  "question_of_the_day": "Te szeretsz túrázni?",
+  "audio_duration_seconds": 39.096,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-02-19_túrázik_DIA-775.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:57:43+00:00",
+    "source_sha256": "8dc1b817607821b5d8c44190e10465f00ef11e2fd3b6246b01b1c9522feef99b",
+    "audio_sha256": "86771acd193152a3fb372de373d87df0d44ec99a0b7129f94457cb89cd0c88e1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Há,",
+        "start_seconds": 28.526,
+        "end_seconds": 28.75
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "túrázik",
+      "start_seconds": 0.63,
+      "end_seconds": 1.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Csabi! Hova mész ezzel a nagy hátizsákkal?",
+      "start_seconds": 2.0,
+      "end_seconds": 4.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túrázni.",
+      "start_seconds": 5.28,
+      "end_seconds": 5.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túrázni? Hova?",
+      "start_seconds": 6.4,
+      "end_seconds": 7.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "A pilisi parkerdőbe. Nem jössz te is valamikor túrázni?",
+      "start_seconds": 8.01,
+      "end_seconds": 11.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áhh, nem kösz.",
+      "start_seconds": 12.01,
+      "end_seconds": 13.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Áhh / Á,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem? Nagyon szép az erdő és a túra nagyon egészséges.",
+      "start_seconds": 13.57,
+      "end_seconds": 17.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, de nem szeretek túrázni.",
+      "start_seconds": 18.25,
+      "end_seconds": 20.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túl fárasztó?",
+      "start_seconds": 21.23,
+      "end_seconds": 22.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Télen hideg van, nyáron sok a szúnyog, tavasszal és ősszel pedig esik az eső.",
+      "start_seconds": 22.69,
+      "end_seconds": 27.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Értem. Akkor te mit csinálsz ma?",
+      "start_seconds": 28.99,
+      "end_seconds": 31.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem olvasok egy izgalmas könyvet.",
+      "start_seconds": 32.2,
+      "end_seconds": 34.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz túrázni?",
+      "start_seconds": 35.87,
+      "end_seconds": 37.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 88
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1038",
+  "title": "elkezd",
+  "audio_filename": "2026-11-09_elkezd_DIA-1038.mp3",
+  "source_page_url": "https://app.notion.com/p/elkezd-4128e65dfc5880329f1ac0755a9d83cd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi van a lábadon?",
+    "A futócipőm.",
+    "Újra elkezdesz futni?",
+    "Igen. Ez a terv.",
+    "És most hány napig tervezel futni?",
+    "Haha. Most okosabb leszek.",
+    "Az mit jelent?",
+    "Először csak sétálok. És pár hét múlva elkezdek futni. Először csak pár percet. És később egyre többet.",
+    "Jó terv! Hajrá!"
+  ],
+  "question_of_the_day": "Te mit szeretnél elkezdeni?",
+  "audio_duration_seconds": 30.126,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_elkezd_DIA-1038.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:00:03+00:00",
+    "source_sha256": "90b41658c9b3079c5325262a0c0278f5b0e4ff08f831c4b6993d869acf6f1908",
+    "audio_sha256": "adafd98794957d2b1ddd432b50f8ea2a91aef49724f20c00ca25a2e5d15334d9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "el",
+        "start_seconds": 10.037,
+        "end_seconds": 10.178
+      },
+      {
+        "text": "A",
+        "start_seconds": 30.025,
+        "end_seconds": 30.05
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "elkezd",
+      "start_seconds": 0.41,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van a lábadon?",
+      "start_seconds": 1.82,
+      "end_seconds": 2.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "A futócipőm.",
+      "start_seconds": 3.27,
+      "end_seconds": 4.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Újra elkezdesz futni?",
+      "start_seconds": 4.74,
+      "end_seconds": 6.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Ez a terv.",
+      "start_seconds": 6.56,
+      "end_seconds": 7.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És most hány napig tervezel futni?",
+      "start_seconds": 8.26,
+      "end_seconds": 10.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: tervezel / tervez",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haha. Most okosabb leszek.",
+      "start_seconds": 10.82,
+      "end_seconds": 13.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az mit jelent?",
+      "start_seconds": 13.67,
+      "end_seconds": 14.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Először csak sétálok. És pár hét múlva elkezdek futni. Először csak pár percet. És később egyre többet.",
+      "start_seconds": 15.32,
+      "end_seconds": 22.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó terv! Hajrá!",
+      "start_seconds": 23.51,
+      "end_seconds": 25.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit szeretnél elkezdeni?",
+      "start_seconds": 27.57,
+      "end_seconds": 29.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Te / De",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-106",
+  "title": "Képzeld, …",
+  "audio_filename": "2024-10-16_képzeld_DIA-106.mp3",
+  "source_page_url": "https://app.notion.com/p/K-pzeld-10a8e65dfc5880c89d19e82746e94f50",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, a húgomnak kisbabája lesz!",
+    "De jó! És fiú lesz vagy lány?",
+    "Lány.",
+    "Azta, a te családodban csak lányok születnek?",
+    "Hát, úgy tűnik. A nővéremnek két lánya van, nekem egy, és most a húgomnak is egy…",
+    "Szegény apukád!",
+    "Haha. Hát, legalább a kutyájuk fiú."
+  ],
+  "question_of_the_day": "A te családodban is sok lány gyerek van?",
+  "audio_duration_seconds": 27.201,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-16_képzeld_DIA-106.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:23:03+00:00",
+    "source_sha256": "936504d9926a589783960c9a156fd127dd62fd09e4554f2ea4e136753e123846",
+    "audio_sha256": "d35f94579c32bdb86e743b48eccfd1cd2555c1b2470fd645d80723dcb1dc6ffa",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.968,
+    "unmatched_recognized_words": [
+      {
+        "text": "a!",
+        "start_seconds": 9.264,
+        "end_seconds": 9.405
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Képzeld, …",
+      "start_seconds": 0.7,
+      "end_seconds": 1.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, a húgomnak kisbabája lesz!",
+      "start_seconds": 2.26,
+      "end_seconds": 4.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: húgomnak / hugomnak",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "De jó! És fiú lesz vagy lány?",
+      "start_seconds": 5.09,
+      "end_seconds": 7.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lány.",
+      "start_seconds": 7.6,
+      "end_seconds": 8.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta, a te családodban csak lányok születnek?",
+      "start_seconds": 8.78,
+      "end_seconds": 11.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Azta / Azt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, úgy tűnik. A nővéremnek két lánya van, nekem egy, és most a húgomnak is egy…",
+      "start_seconds": 12.44,
+      "end_seconds": 18.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: húgomnak / hugomnak",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szegény apukád!",
+      "start_seconds": 18.58,
+      "end_seconds": 19.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haha. Hát, legalább a kutyájuk fiú.",
+      "start_seconds": 20.56,
+      "end_seconds": 22.62,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: Haha",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te családodban is sok lány gyerek van?",
+      "start_seconds": 23.65,
+      "end_seconds": 26.12,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: lány | Written / recognized: gyerek / lánygyerek",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

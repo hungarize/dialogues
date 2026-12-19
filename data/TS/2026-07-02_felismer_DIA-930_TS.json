@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-930",
+  "title": "felismer",
+  "audio_filename": "2026-07-02_felismer_DIA-930.mp3",
+  "source_page_url": "https://app.notion.com/p/felismer-3828e65dfc588083ab90de072915bf95",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tibi! Úristen, ezer éve nem láttalak!",
+    "Ööö… Ne haragudj, ismerjük egymást?",
+    "Luca vagyok!",
+    "Luca? Kovács Luca?",
+    "Igen!",
+    "Ne haragudj, nem ismertelek fel. Nagyon megváltoztál.",
+    "Hát, igen. Mióta nem találkoztunk? 10 éve?",
+    "Igen, legalább.",
+    "Én egyből felismertelek. Te semmit nem változtál.",
+    "Hát, egy kicsit több az ősz hajszálam, de az biztos, hogy nem változtam annyit, mint te. Csodásan nézel ki! Te csak fiatalodtál!",
+    "Ó, kösz a bókot."
+  ],
+  "question_of_the_day": "Neked jó az arcmemóriád? Előfordult már, hogy nem ismertél fel valakit?",
+  "audio_duration_seconds": 44.954,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-02_felismer_DIA-930.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:03:34+00:00",
+    "source_sha256": "a1de29979f5b818884930afdc6173bd1effcef8bdaa6effc2d1fd327535f3c4f",
+    "audio_sha256": "f9a91374ef9c8f7fc46491fbbfa0501b15c887d4be05ef37917ebd86b45a6d30",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 176,
+      "alternating_turns": true,
+      "turn_agreement": 0.818
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 12.315,
+        "end_seconds": 12.395
+      },
+      {
+        "text": "Ááá,",
+        "start_seconds": 14.882,
+        "end_seconds": 15.465
+      },
+      {
+        "text": "Ja",
+        "start_seconds": 23.145,
+        "end_seconds": 23.287
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "felismer",
+      "start_seconds": 0.23,
+      "end_seconds": 1.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tibi! Úristen, ezer éve nem láttalak!",
+      "start_seconds": 1.66,
+      "end_seconds": 4.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Tibi / Tíbi,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Ne haragudj, ismerjük egymást?",
+      "start_seconds": 4.8,
+      "end_seconds": 8.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Luca vagyok!",
+      "start_seconds": 8.38,
+      "end_seconds": 9.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Luca? Kovács Luca?",
+      "start_seconds": 10.07,
+      "end_seconds": 13.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 336
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen!",
+      "start_seconds": 13.65,
+      "end_seconds": 14.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 304
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne haragudj, nem ismertelek fel. Nagyon megváltoztál.",
+      "start_seconds": 15.51,
+      "end_seconds": 19.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, igen. Mióta nem találkoztunk? 10 éve?",
+      "start_seconds": 19.52,
+      "end_seconds": 22.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 10 / Tíz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 265
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, legalább.",
+      "start_seconds": 23.04,
+      "end_seconds": 24.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 299
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én egyből felismertelek. Te semmit nem változtál.",
+      "start_seconds": 24.67,
+      "end_seconds": 28.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, egy kicsit több az ősz hajszálam, de az biztos, hogy nem változtam annyit, mint te. Csodásan nézel ki! Te csak fiatalodtál!",
+      "start_seconds": 28.59,
+      "end_seconds": 36.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: hajszálam / hajszállam,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, kösz a bókot.",
+      "start_seconds": 37.08,
+      "end_seconds": 38.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked jó az arcmemóriád? Előfordult már, hogy nem ismertél fel valakit?",
+      "start_seconds": 39.26,
+      "end_seconds": 44.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

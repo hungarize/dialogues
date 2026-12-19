@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-699",
+  "title": "nyugiban van",
+  "audio_filename": "2025-12-04_nyugiban-van_DIA-699.mp3",
+  "source_page_url": "https://app.notion.com/p/nyugiban-van-2be8e65dfc5880469c22e415e794f3c4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Beszéltél a keresztanyádékkal?",
+    "Nem. Miről?",
+    "A karácsonyról. Hogy mikor találkozunk.",
+    "Az még olyan messze van!",
+    "Egyáltalán nincs messze. Két hét múlva itt a karácsony.",
+    "Jaj istenem… Miért kell ebből mindig ekkora ügyet csinálni? Majd valamikor találkozunk.",
+    "De mikor? Nagy a család, és az összes rokon vár minket…",
+    "De miért kell minden rokonnal két nap alatt találkozni? Lehetetlen.",
+    "Tudom. De ez a szokás. Karácsonykor találkozunk az összes rokonunkkal.",
+    "Akkor mostantól új szokásunk lesz. Karácsonykor nyugiban vagyunk a szűk családdal, és karácsony után találkozunk a távoli rokonokkal.",
+    "Hát, ezt te beszéled meg a keresztanyádékkal…",
+    "Jó."
+  ],
+  "question_of_the_day": "Te sok emberrel találkozol karácsonykor, vagy inkább nyugiban vagy otthon a szűk családdal?",
+  "audio_duration_seconds": 54.646,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-04_nyugiban-van_DIA-699.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:16:55+00:00",
+    "source_sha256": "efa41cb14a09e1e5b22ab902e93c42c3c85d1461fe9e7b6ddfc35e804305a88f",
+    "audio_sha256": "06efc87c4229b07fcdbc88e30be7c76a90604197a96679acc3e2ccc2ead81168",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "már",
+        "start_seconds": 2.328,
+        "end_seconds": 2.51
+      },
+      {
+        "text": "Ez",
+        "start_seconds": 27.164,
+        "end_seconds": 27.551
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nyugiban van",
+      "start_seconds": 0.26,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Beszéltél a keresztanyádékkal?",
+      "start_seconds": 1.69,
+      "end_seconds": 3.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Miről?",
+      "start_seconds": 3.99,
+      "end_seconds": 5.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "A karácsonyról. Hogy mikor találkozunk.",
+      "start_seconds": 5.55,
+      "end_seconds": 7.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az még olyan messze van!",
+      "start_seconds": 8.13,
+      "end_seconds": 9.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyáltalán nincs messze. Két hét múlva itt a karácsony.",
+      "start_seconds": 9.68,
+      "end_seconds": 13.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj istenem… Miért kell ebből mindig ekkora ügyet csinálni? Majd valamikor találkozunk.",
+      "start_seconds": 13.46,
+      "end_seconds": 19.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Jaj / Ja",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "De mikor? Nagy a család, és az összes rokon vár minket…",
+      "start_seconds": 19.59,
+      "end_seconds": 23.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért kell minden rokonnal két nap alatt találkozni? Lehetetlen.",
+      "start_seconds": 23.57,
+      "end_seconds": 28.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. De ez a szokás. Karácsonykor találkozunk az összes rokonunkkal.",
+      "start_seconds": 28.66,
+      "end_seconds": 33.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor mostantól új szokásunk lesz. Karácsonykor nyugiban vagyunk a szűk családdal, és karácsony után találkozunk a távoli rokonokkal.",
+      "start_seconds": 34.06,
+      "end_seconds": 42.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 156
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ezt te beszéled meg a keresztanyádékkal…",
+      "start_seconds": 43.03,
+      "end_seconds": 45.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó.",
+      "start_seconds": 46.57,
+      "end_seconds": 46.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 318
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te sok emberrel találkozol karácsonykor, vagy inkább nyugiban vagy otthon a szűk családdal?",
+      "start_seconds": 48.4,
+      "end_seconds": 53.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 243
+    }
+  ]
+}

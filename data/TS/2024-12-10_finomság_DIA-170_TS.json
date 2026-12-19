@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-170",
+  "title": "finomság",
+  "audio_filename": "2024-12-10_finomság_DIA-170.mp3",
+  "source_page_url": "https://app.notion.com/p/finoms-g-12f8e65dfc58800ba7e1ca00204f1cfb",
+  "language": "hu",
+  "dialogue_lines": [
+    "NŐ: Ó, jaj, elment az orrunk előtt a busz.",
+    "GYEREK: Sokat kell várni?",
+    "NŐ: Igen, 20 perc múlva jön a következő.",
+    "GYEREK: Az sok?",
+    "NŐ: Igen, az elég sok. Menjünk át a túloldalra! Nézzük meg, hátha találunk valami finomságot.",
+    "GYEREK: Jóóó!",
+    "NŐ: Itt egy kürtőskalácsos… Ó, de sajnos éppen most zár be a bácsi.",
+    "FÉRFI: Jó estét, hölgyeim! Elfogadnak egy kürtőskalácsot? Egy maradt.",
+    "NŐ: Ó, az nagyon jó lenne, köszönjük! Mennyivel tartozunk?",
+    "FÉRFI: Semmivel.",
+    "NŐ: Csak így nekünk adja?",
+    "FÉRFI: Igen. Ezt már úgyse vette volna meg senki.",
+    "NŐ: De én szívesen kifizetem.",
+    "FÉRFI: Nem kell. Ajándék.",
+    "NŐ: Nahát! Ez nagyon kedves Öntől. Köszönjünk szépen.",
+    "FÉRFI: Jöjjenek máskor is!",
+    "NŐ: Úgy lesz! Szép estét! Köszönj te is, kicsim!",
+    "GYEREK: Szia!"
+  ],
+  "question_of_the_day": "Veled előfordult már hasonló helyzet?",
+  "audio_duration_seconds": 54.982,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-10_finomság_DIA-170.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:06:29+00:00",
+    "source_sha256": "97eb9c61183f00c5076dd3cf6406beea1bec8eed5eee346d07a6ca1ee21eb4e7",
+    "audio_sha256": "0ce5177a4bc925a77ed3c8fa63c3703461c5bf70ec34b7b65e9b7d5df57251f5",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.954,
+    "unmatched_recognized_words": [
+      {
+        "text": "ha",
+        "start_seconds": 15.021,
+        "end_seconds": 15.102
+      },
+      {
+        "text": "kültős",
+        "start_seconds": 19.288,
+        "end_seconds": 19.653
+      },
+      {
+        "text": "kürtös",
+        "start_seconds": 26.2,
+        "end_seconds": 26.561
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "finomság",
+      "start_seconds": 0.41,
+      "end_seconds": 1.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Ó, jaj, elment az orrunk előtt a busz.",
+      "start_seconds": 1.98,
+      "end_seconds": 4.72,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: NŐ"
+    },
+    {
+      "kind": "dialogue",
+      "text": "GYEREK: Sokat kell várni?",
+      "start_seconds": 4.93,
+      "end_seconds": 6.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Igen, 20 perc múlva jön a következő.",
+      "start_seconds": 7.11,
+      "end_seconds": 9.21,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: NŐ"
+    },
+    {
+      "kind": "dialogue",
+      "text": "GYEREK: Az sok?",
+      "start_seconds": 9.86,
+      "end_seconds": 10.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Az / A"
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Igen, az elég sok. Menjünk át a túloldalra! Nézzük meg, hátha találunk valami finomságot.",
+      "start_seconds": 11.29,
+      "end_seconds": 16.49,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: NŐ | Written / recognized: hátha / hát"
+    },
+    {
+      "kind": "dialogue",
+      "text": "GYEREK: Jóóó!",
+      "start_seconds": 16.8,
+      "end_seconds": 16.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Jóóó / Jó!"
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Itt egy kürtőskalácsos… Ó, de sajnos éppen most zár be a bácsi.",
+      "start_seconds": 18.62,
+      "end_seconds": 23.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: NŐ / Ó,; kürtőskalácsos / kalácsos!"
+    },
+    {
+      "kind": "dialogue",
+      "text": "FÉRFI: Jó estét, hölgyeim! Elfogadnak egy kürtőskalácsot? Egy maradt.",
+      "start_seconds": 23.83,
+      "end_seconds": 28.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: kürtőskalácsot / kalácsot?"
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Ó, az nagyon jó lenne, köszönjük! Mennyivel tartozunk?",
+      "start_seconds": 28.5,
+      "end_seconds": 31.18,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: NŐ"
+    },
+    {
+      "kind": "dialogue",
+      "text": "FÉRFI: Semmivel.",
+      "start_seconds": 31.56,
+      "end_seconds": 32.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Csak így nekünk adja?",
+      "start_seconds": 32.74,
+      "end_seconds": 34.0,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: NŐ"
+    },
+    {
+      "kind": "dialogue",
+      "text": "FÉRFI: Igen. Ezt már úgyse vette volna meg senki.",
+      "start_seconds": 34.17,
+      "end_seconds": 37.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: De én szívesen kifizetem.",
+      "start_seconds": 37.25,
+      "end_seconds": 38.61,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: NŐ"
+    },
+    {
+      "kind": "dialogue",
+      "text": "FÉRFI: Nem kell. Ajándék.",
+      "start_seconds": 39.06,
+      "end_seconds": 40.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Nahát! Ez nagyon kedves Öntől. Köszönjünk szépen.",
+      "start_seconds": 40.51,
+      "end_seconds": 43.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: NŐ / Na; Nahát / hát,; Köszönjünk / Köszönjük"
+    },
+    {
+      "kind": "dialogue",
+      "text": "FÉRFI: Jöjjenek máskor is!",
+      "start_seconds": 43.61,
+      "end_seconds": 45.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15
+    },
+    {
+      "kind": "dialogue",
+      "text": "NŐ: Úgy lesz! Szép estét! Köszönj te is, kicsim!",
+      "start_seconds": 45.18,
+      "end_seconds": 47.96,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 16,
+      "recognition_notes": "Not recognized: NŐ | Written / recognized: Köszönj / Köszönjel"
+    },
+    {
+      "kind": "dialogue",
+      "text": "GYEREK: Szia!",
+      "start_seconds": 48.45,
+      "end_seconds": 49.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 17
+    },
+    {
+      "kind": "closing_question",
+      "text": "Veled előfordult már hasonló helyzet?",
+      "start_seconds": 50.72,
+      "end_seconds": 53.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

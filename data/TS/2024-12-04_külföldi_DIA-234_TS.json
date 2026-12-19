@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-234",
+  "title": "külföldi",
+  "audio_filename": "2024-12-04_külföldi_DIA-234.mp3",
+  "source_page_url": "https://app.notion.com/p/k-lf-ldi-1518e65dfc58800598caf5887ad8a1d9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, anya!",
+    "Szia. Hol vagy? Mi ez a nagy zaj?",
+    "Sörözőben vagyok Georggal.",
+    "Georg? Ki ő?",
+    "Egy kollégám.",
+    "Nagyon sok külföldi ismerősöd van.",
+    "Igen. Egy nemzetközi cégnél ez normális.",
+    "De ugye nem akarsz külföldre költözni?",
+    "Nem, anya, nem akarok külföldre költözni, csak vannak külföldi barátaim.",
+    "Akkor jó."
+  ],
+  "question_of_the_day": "Sok külföldi ismerősöd van?",
+  "audio_duration_seconds": 30.321,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-04_külföldi_DIA-234.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:03:06+00:00",
+    "source_sha256": "b148a5ca54ea52a2eb6844d484e15e2e65e88525bbe045a097a77765ba720573",
+    "audio_sha256": "aa6a40571fccd9da8a0374dd453afe98e3b106d897ee1df8a059d2d0bd9662f5",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 132,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "NAMASTE",
+        "start_seconds": 30.043,
+        "end_seconds": 30.3
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "külföldi",
+      "start_seconds": 0.47,
+      "end_seconds": 1.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, anya!",
+      "start_seconds": 1.87,
+      "end_seconds": 2.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia. Hol vagy? Mi ez a nagy zaj?",
+      "start_seconds": 2.95,
+      "end_seconds": 5.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 166
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sörözőben vagyok Georggal.",
+      "start_seconds": 6.09,
+      "end_seconds": 7.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Georggal / Georgal.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Georg? Ki ő?",
+      "start_seconds": 8.15,
+      "end_seconds": 9.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy kollégám.",
+      "start_seconds": 9.93,
+      "end_seconds": 10.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon sok külföldi ismerősöd van.",
+      "start_seconds": 11.62,
+      "end_seconds": 13.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Egy nemzetközi cégnél ez normális.",
+      "start_seconds": 14.04,
+      "end_seconds": 17.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ugye nem akarsz külföldre költözni?",
+      "start_seconds": 17.88,
+      "end_seconds": 20.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, anya, nem akarok külföldre költözni, csak vannak külföldi barátaim.",
+      "start_seconds": 20.34,
+      "end_seconds": 25.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor jó.",
+      "start_seconds": 26.22,
+      "end_seconds": 26.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Sok külföldi ismerősöd van?",
+      "start_seconds": 27.88,
+      "end_seconds": 29.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    }
+  ]
+}

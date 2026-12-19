@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-241",
+  "title": "éhen halok",
+  "audio_filename": "2024-06-13_éhen-halok_DIA-241.mp3",
+  "source_page_url": "https://app.notion.com/p/hen-halok-160b4dff147d49f2bbb6d7cc2d5e6893",
+  "language": "hu",
+  "dialogue_lines": [
+    "Éhen halok. Van itthon valami kaja?",
+    "Hát… Nem sok.",
+    "Van még pizza?",
+    "Nincs.",
+    "És leves?",
+    "Az sincs.",
+    "Hm. Tojás?",
+    "Az van egy pár.",
+    "Szuper. Kolbász is van, ugye?",
+    "Persze, kolbász mindig van itthon.",
+    "Akkor csinálok kolbászos rántottát. Te is kérsz?",
+    "Igen, köszi. De hagymát nem kérek bele!",
+    "Oké."
+  ],
+  "question_of_the_day": "Te éhes vagy most?",
+  "audio_duration_seconds": 30.711,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-13_éhen-halok_DIA-241.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:08:32+00:00",
+    "source_sha256": "279bc4aa1f8923ec699c33f65a62211b0b1a72e0dd2f84eccec39ee7e1da3b88",
+    "audio_sha256": "e8ce1f116fa892ad3d7def45e56158af544c8269dfeae33226539e2dcb778bff",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 30.021,
+        "end_seconds": 30.247
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 30.268,
+        "end_seconds": 30.35
+      },
+      {
+        "text": "megnézted!",
+        "start_seconds": 30.371,
+        "end_seconds": 30.68
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "éhen halok",
+      "start_seconds": 0.2,
+      "end_seconds": 1.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Éhen halok. Van itthon valami kaja?",
+      "start_seconds": 2.26,
+      "end_seconds": 4.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Nem sok.",
+      "start_seconds": 4.84,
+      "end_seconds": 6.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van még pizza?",
+      "start_seconds": 6.83,
+      "end_seconds": 7.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 317
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs.",
+      "start_seconds": 8.0,
+      "end_seconds": 8.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "És leves?",
+      "start_seconds": 9.11,
+      "end_seconds": 9.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az sincs.",
+      "start_seconds": 10.2,
+      "end_seconds": 11.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Tojás?",
+      "start_seconds": 11.28,
+      "end_seconds": 12.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Hm / Hmm...",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az van egy pár.",
+      "start_seconds": 13.32,
+      "end_seconds": 14.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper. Kolbász is van, ugye?",
+      "start_seconds": 14.95,
+      "end_seconds": 17.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, kolbász mindig van itthon.",
+      "start_seconds": 17.52,
+      "end_seconds": 19.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor csinálok kolbászos rántottát. Te is kérsz?",
+      "start_seconds": 19.93,
+      "end_seconds": 23.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, köszi. De hagymát nem kérek bele!",
+      "start_seconds": 24.09,
+      "end_seconds": 27.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: bele / vele.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 27.37,
+      "end_seconds": 27.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te éhes vagy most?",
+      "start_seconds": 28.73,
+      "end_seconds": 29.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    }
+  ]
+}

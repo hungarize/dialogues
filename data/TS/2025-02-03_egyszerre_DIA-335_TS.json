@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-335",
+  "title": "egyszerre",
+  "audio_filename": "2025-02-03_egyszerre_DIA-335.mp3",
+  "source_page_url": "https://app.notion.com/p/egyszerre-18e8e65dfc5880c5aecad2ff61985d9b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mindjárt itt vannak a vendégek. Rendet raksz légyszi a nappaliban?",
+    "Mindjárt, csak még meg kell hallgatnom a podcast végét.",
+    "És podcasthallgatás közben nem tudsz pakolni?",
+    "Nem. Tudod, hogy nem tudok egyszerre több dolgot csinálni.",
+    "Ezt nehezen hiszem el…",
+    "Kutatások is bizonyítják, hogy a férfiak egyszerre csak egy dologra tudnak koncentrálni.",
+    "Szóval a kutatásokat használod kifogásként?",
+    "Így van. Na, mindjárt rendet rakok, nyugi."
+  ],
+  "question_of_the_day": "Te tudsz egyszerre több dolgot csinálni?",
+  "audio_duration_seconds": 32.616,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-03_egyszerre_DIA-335.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:35:58+00:00",
+    "source_sha256": "9c3b5d7a90fe35ba9f0d97ae2bcd2166010b296ac014cb15198872e3e221983b",
+    "audio_sha256": "0c0d3d82322466da7ab0e4566733839367ef4aeb5c6d70c7c1e7444f781ffd40",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "ilyen",
+        "start_seconds": 4.517,
+        "end_seconds": 4.638
+      },
+      {
+        "text": "podcast",
+        "start_seconds": 9.465,
+        "end_seconds": 9.848
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "egyszerre",
+      "start_seconds": 0.7,
+      "end_seconds": 1.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindjárt itt vannak a vendégek. Rendet raksz légyszi a nappaliban?",
+      "start_seconds": 1.91,
+      "end_seconds": 5.31,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: a | Written / recognized: légyszi / létsz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindjárt, csak még meg kell hallgatnom a podcast végét.",
+      "start_seconds": 5.63,
+      "end_seconds": 8.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "És podcasthallgatás közben nem tudsz pakolni?",
+      "start_seconds": 9.26,
+      "end_seconds": 11.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: podcasthallgatás / hallgatás",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Tudod, hogy nem tudok egyszerre több dolgot csinálni.",
+      "start_seconds": 12.06,
+      "end_seconds": 15.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt nehezen hiszem el…",
+      "start_seconds": 15.5,
+      "end_seconds": 16.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 162
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kutatások is bizonyítják, hogy a férfiak egyszerre csak egy dologra tudnak koncentrálni.",
+      "start_seconds": 17.82,
+      "end_seconds": 23.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval a kutatásokat használod kifogásként?",
+      "start_seconds": 23.68,
+      "end_seconds": 26.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Így van. Na, mindjárt rendet rakok, nyugi.",
+      "start_seconds": 26.6,
+      "end_seconds": 29.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tudsz egyszerre több dolgot csinálni?",
+      "start_seconds": 29.94,
+      "end_seconds": 32.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 198
+    }
+  ]
+}

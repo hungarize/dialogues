@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-668",
+  "title": "hajlandó valamire",
+  "audio_filename": "2025-11-20_hajlandó-valamire_DIA-668.mp3",
+  "source_page_url": "https://app.notion.com/p/hajland-valamire-2ae8e65dfc5880e097adf848f4540f5c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te mit csinálsz?",
+    "Rendet.",
+    "A fűszerek között?",
+    "Igen. Nem bírom ezt a kupit.",
+    "Egyáltalán nincs kupi.",
+    "Dehogynem. De mostantól rend lesz. A fűszerek mostantól ábécé sorrendben lesznek.",
+    "Ábécé sorrendben? Ezt nem mondod komolyan.",
+    "De. Látod? Itt van a babérlevél, a bazsalikom, a borókabogyó, akármi is az…",
+    "Ugye tudod, hogy ez nem fog sokáig így maradni?",
+    "Miért?",
+    "Nem vagyok hajlandó mindennap ábécé sorrendbe rendezni a fűszereket főzés után.",
+    "Én meg nem akarok minden alkalommal idegbajt kapni, amikor keresek egy fűszert.",
+    "Évente egyszer főzöl. Maximum. Én minden áldott nap.",
+    "Legalább sok lehetőséged lesz gyakorolni az ábécét. Úgyis kevered a betűket."
+  ],
+  "question_of_the_day": "Fejezd be a mondatot: Nem vagyok hajlandó…",
+  "audio_duration_seconds": 55.28,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-11-20_hajlandó-valamire_DIA-668.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:58:18+00:00",
+    "source_sha256": "f8cd3fcc7df499a2a4743f3c3b7de7b6e4f09cce6ca9aaaf162fccf8b0a1ca90",
+    "audio_sha256": "5db1155593ab780a1fef4865eaead2bffd9bcb24d6c2e357ebbb2c9f9946a169",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "nem.",
+        "start_seconds": 9.818,
+        "end_seconds": 9.9
+      },
+      {
+        "text": "sokáig",
+        "start_seconds": 28.291,
+        "end_seconds": 28.714
+      },
+      {
+        "text": "nap",
+        "start_seconds": 32.648,
+        "end_seconds": 32.809
+      },
+      {
+        "text": "te",
+        "start_seconds": 42.203,
+        "end_seconds": 42.324
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hajlandó valamire",
+      "start_seconds": 0.4,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te mit csinálsz?",
+      "start_seconds": 1.99,
+      "end_seconds": 3.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendet.",
+      "start_seconds": 3.27,
+      "end_seconds": 4.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "A fűszerek között?",
+      "start_seconds": 4.29,
+      "end_seconds": 5.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nem bírom ezt a kupit.",
+      "start_seconds": 5.61,
+      "end_seconds": 7.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 142
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyáltalán nincs kupi.",
+      "start_seconds": 8.0,
+      "end_seconds": 9.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: kupi / kupit.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogynem. De mostantól rend lesz. A fűszerek mostantól ábécé sorrendben lesznek.",
+      "start_seconds": 9.28,
+      "end_seconds": 15.88,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: ábécé | Written / recognized: Dehogynem / Tehogy; sorrendben / ABC-sorrendben",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ábécé sorrendben? Ezt nem mondod komolyan.",
+      "start_seconds": 16.45,
+      "end_seconds": 19.14,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: Ábécé | Written / recognized: sorrendben / ABC-sorrendben.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "De. Látod? Itt van a babérlevél, a bazsalikom, a borókabogyó, akármi is az…",
+      "start_seconds": 19.39,
+      "end_seconds": 26.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye tudod, hogy ez nem fog sokáig így maradni?",
+      "start_seconds": 27.2,
+      "end_seconds": 29.51,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: sokáig",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 29.8,
+      "end_seconds": 30.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem vagyok hajlandó mindennap ábécé sorrendbe rendezni a fűszereket főzés után.",
+      "start_seconds": 30.84,
+      "end_seconds": 36.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: mindennap / minden; ábécé / ABC; sorrendbe / sorrendben",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én meg nem akarok minden alkalommal idegbajt kapni, amikor keresek egy fűszert.",
+      "start_seconds": 36.37,
+      "end_seconds": 41.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "Évente egyszer főzöl. Maximum. Én minden áldott nap.",
+      "start_seconds": 41.81,
+      "end_seconds": 45.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Évente / Éven",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Legalább sok lehetőséged lesz gyakorolni az ábécét. Úgyis kevered a betűket.",
+      "start_seconds": 45.62,
+      "end_seconds": 50.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: ábécét / ABC-t,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "closing_question",
+      "text": "Fejezd be a mondatot: Nem vagyok hajlandó…",
+      "start_seconds": 52.06,
+      "end_seconds": 54.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    }
+  ]
+}

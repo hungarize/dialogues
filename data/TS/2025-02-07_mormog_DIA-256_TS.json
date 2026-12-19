@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-256",
+  "title": "mormog",
+  "audio_filename": "2025-02-07_mormog_DIA-256.mp3",
+  "source_page_url": "https://app.notion.com/p/mormog-16e8e65dfc5880a58ef8fca98b2ddab6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Kati! Hogy vagytok? Jöttök velünk túrázni a hétvégén?",
+    "Szia, hát, nem tudom.",
+    "Nincs kedved?",
+    "De nekem nagyon is van, de Balázsnak nem hiszem, hogy sok.",
+    "Azt mondta, hogy nincs kedve?",
+    "Nem mondta, csak mormogott valamit.",
+    "Lehet, hogy csak rossz kedve volt.",
+    "Amikor ő mormog, akkor az általában nemet jelent.",
+    "Talán éhes volt. Adsz neki rendesen enni?",
+    "Ha éhes, akkor nem mormog, hanem inkább rendel egy pizzát."
+  ],
+  "question_of_the_day": "Te szoktál mormogni? Általában miért?",
+  "audio_duration_seconds": 34.674,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-07_mormog_DIA-256.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:43:51+00:00",
+    "source_sha256": "962e252355db54b959f30617fc6d39da913753bdd225c698fb509ac6c1ea8812",
+    "audio_sha256": "ea4c1b5d69064a31b73430aaa0be95acd50dd439718314af64ad7a512e58c8f1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 0.8
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "hét",
+        "start_seconds": 4.635,
+        "end_seconds": 4.857
+      },
+      {
+        "text": "Ac",
+        "start_seconds": 25.444,
+        "end_seconds": 25.647
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "mormog",
+      "start_seconds": 0.37,
+      "end_seconds": 0.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Kati! Hogy vagytok? Jöttök velünk túrázni a hétvégén?",
+      "start_seconds": 1.33,
+      "end_seconds": 5.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: hétvégén / végén?",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, hát, nem tudom.",
+      "start_seconds": 6.2,
+      "end_seconds": 8.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs kedved?",
+      "start_seconds": 8.53,
+      "end_seconds": 9.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "De nekem nagyon is van, de Balázsnak nem hiszem, hogy sok.",
+      "start_seconds": 9.98,
+      "end_seconds": 13.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt mondta, hogy nincs kedve?",
+      "start_seconds": 13.57,
+      "end_seconds": 14.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem mondta, csak mormogott valamit.",
+      "start_seconds": 15.39,
+      "end_seconds": 17.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, hogy csak rossz kedve volt.",
+      "start_seconds": 18.08,
+      "end_seconds": 19.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 85
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amikor ő mormog, akkor az általában nemet jelent.",
+      "start_seconds": 20.28,
+      "end_seconds": 23.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán éhes volt. Adsz neki rendesen enni?",
+      "start_seconds": 23.93,
+      "end_seconds": 26.66,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Adsz",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha éhes, akkor nem mormog, hanem inkább rendel egy pizzát.",
+      "start_seconds": 27.56,
+      "end_seconds": 30.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál mormogni? Általában miért?",
+      "start_seconds": 31.37,
+      "end_seconds": 34.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 120
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-611",
+  "title": "megél valamiből",
+  "audio_filename": "2025-09-25_megél-valamiből_DIA-611.mp3",
+  "source_page_url": "https://app.notion.com/p/meg-l-valamib-l-2788e65dfc5880eea2c4f6709dd6979b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jézusom!",
+    "Mi a baj?",
+    "Egy cikket olvasok. Egy pályakezdő tanár írta.",
+    "Miről ír?",
+    "Arról, hogy milyen nehéz megélni a kezdő tanári fizetéséből.",
+    "Jaj, elhiszem. A tanárok nagyon keveset keresnek.",
+    "De ennyire?",
+    "Miért, mennyit keres?",
+    "380 ezret.",
+    "Mennyit?? Uh. Az tényleg nagyon kevés.",
+    "Ja. 280 ezerért béreljük a lakásunkat.",
+    "Még jó, hogy te informatikus vagy. Így még kajára is marad pénzünk.",
+    "Pff."
+  ],
+  "question_of_the_day": "A te országodban is rosszul keresnek a tanárok?",
+  "audio_duration_seconds": 40.665,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_megél-valamiből_DIA-611.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:29:02+00:00",
+    "source_sha256": "6b698ce1841bcca8bf4672f455127bf5c03a0c82c08cbd051a21ceaa35dca493",
+    "audio_sha256": "4659ada7e316968d49569e04f124ac8f2e9d64f62323fcb63cc5589c486114e9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.933,
+    "unmatched_recognized_words": [
+      {
+        "text": "Pft,",
+        "start_seconds": 13.663,
+        "end_seconds": 14.108
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 30.742,
+        "end_seconds": 30.943
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "megél valamiből",
+      "start_seconds": 0.47,
+      "end_seconds": 1.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom!",
+      "start_seconds": 2.02,
+      "end_seconds": 3.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj?",
+      "start_seconds": 3.47,
+      "end_seconds": 4.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy cikket olvasok. Egy pályakezdő tanár írta.",
+      "start_seconds": 4.65,
+      "end_seconds": 7.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miről ír?",
+      "start_seconds": 8.35,
+      "end_seconds": 9.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Arról, hogy milyen nehéz megélni a kezdő tanári fizetéséből.",
+      "start_seconds": 9.69,
+      "end_seconds": 13.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, elhiszem. A tanárok nagyon keveset keresnek.",
+      "start_seconds": 14.02,
+      "end_seconds": 17.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ennyire?",
+      "start_seconds": 17.78,
+      "end_seconds": 18.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 288
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, mennyit keres?",
+      "start_seconds": 19.26,
+      "end_seconds": 20.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "380 ezret.",
+      "start_seconds": 20.8,
+      "end_seconds": 21.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "380 ezret",
+        "score": 1.0,
+        "previous_start": 20.8,
+        "previous_end": 21.45,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mennyit?? Uh. Az tényleg nagyon kevés.",
+      "start_seconds": 22.61,
+      "end_seconds": 26.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Uh / Ah,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja. 280 ezerért béreljük a lakásunkat.",
+      "start_seconds": 26.56,
+      "end_seconds": 30.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még jó, hogy te informatikus vagy. Így még kajára is marad pénzünk.",
+      "start_seconds": 30.97,
+      "end_seconds": 35.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff.",
+      "start_seconds": 35.15,
+      "end_seconds": 35.95,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te országodban is rosszul keresnek a tanárok?",
+      "start_seconds": 36.7,
+      "end_seconds": 39.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    }
+  ]
+}

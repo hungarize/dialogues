@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-79",
+  "title": "tárol",
+  "audio_filename": "2023-09-27_tárol_DIA-79.mp3",
+  "source_page_url": "https://app.notion.com/p/t-rol-072a32cdbbd641e79f704318b06a1e11",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem emlékszel, hogy hova tettük a téli gumikat? Lassan fel kell őket tenni az autóra.",
+    "Nem, sajnos nem emlékszem. Nem a padláson szoktuk tárolni az ilyen autós dolgokat?",
+    "Nem, a padlás már tele van mindenféle cuccal. Talán itt a garázsban kellene lenniük valahol.",
+    "Akkor segítek keresni. Nézted abban a régi szekrényben ott hátul?",
+    "Még nem, de megnézem… basszus, itt sincsenek. Hol lehetnek?",
+    "Nézd! Itt vannak!",
+    "Hol?",
+    "Ebben a régi dobozban.",
+    "Nem is értem, hogy jutott eszünkbe itt tárolni.",
+    "Én sem, de akkor most már a nyári gumikat tároljuk ebben a szekrényben itt, jó?",
+    "Rendben. Egy angyal vagy, hogy segítettél megkeresni.",
+    "Igazán nincs mit. De feltenni már neked kell!"
+  ],
+  "question_of_the_day": "Előfordult már, hogy elfelejtetted, hogy mit hol tárolsz a lakásodban?",
+  "audio_duration_seconds": 58.18,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-09-27_tárol_DIA-79.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:58:22+00:00",
+    "source_sha256": "d897fdd45b473a2cb1502aeb5cba4b3e8f41bc8e03f4fe5919803af37c21c2b7",
+    "audio_sha256": "d0ef632f7087c96c2b0becf4001fd9f482821960ff1001e7d32936f667b05bc9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nem?",
+        "start_seconds": 28.127,
+        "end_seconds": 28.5
+      },
+      {
+        "text": "Köszönöm.",
+        "start_seconds": 57.161,
+        "end_seconds": 57.88
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tárol",
+      "start_seconds": 0.68,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem emlékszel, hogy hova tettük a téli gumikat? Lassan fel kell őket tenni az autóra.",
+      "start_seconds": 2.76,
+      "end_seconds": 8.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: téli / télig",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, sajnos nem emlékszem. Nem a padláson szoktuk tárolni az ilyen autós dolgokat?",
+      "start_seconds": 8.85,
+      "end_seconds": 14.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: szoktuk / szoktok",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, a padlás már tele van mindenféle cuccal. Talán itt a garázsban kellene lenniük valahol.",
+      "start_seconds": 14.14,
+      "end_seconds": 20.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: garázsban / ganásban",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor segítek keresni. Nézted abban a régi szekrényben ott hátul?",
+      "start_seconds": 20.77,
+      "end_seconds": 25.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem, de megnézem… basszus, itt sincsenek. Hol lehetnek?",
+      "start_seconds": 25.62,
+      "end_seconds": 32.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd! Itt vannak!",
+      "start_seconds": 32.5,
+      "end_seconds": 33.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 325
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol?",
+      "start_seconds": 33.95,
+      "end_seconds": 34.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ebben a régi dobozban.",
+      "start_seconds": 34.66,
+      "end_seconds": 36.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is értem, hogy jutott eszünkbe itt tárolni.",
+      "start_seconds": 36.53,
+      "end_seconds": 39.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én sem, de akkor most már a nyári gumikat tároljuk ebben a szekrényben itt, jó?",
+      "start_seconds": 39.93,
+      "end_seconds": 44.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Egy angyal vagy, hogy segítettél megkeresni.",
+      "start_seconds": 45.04,
+      "end_seconds": 48.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igazán nincs mit. De feltenni már neked kell!",
+      "start_seconds": 48.91,
+      "end_seconds": 51.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "closing_question",
+      "text": "Előfordult már, hogy elfelejtetted, hogy mit hol tárolsz a lakásodban?",
+      "start_seconds": 52.56,
+      "end_seconds": 56.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

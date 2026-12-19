@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1280",
+  "title": "rosszul",
+  "audio_filename": "2024-05-31_rosszul_DIA-1280.mp3",
+  "source_page_url": "https://app.notion.com/p/rosszul-a1f0eefa963346e28c6de1b10857b846",
+  "language": "hu",
+  "dialogue_lines": [
+    "Kérsz nekem légyszi egy kávét?",
+    "Ööö… Persze. De miért?",
+    "Te sokkal jobban beszélsz angolul, mint én.",
+    "Mi van?",
+    "Nem szeretek angolul beszélni, rosszul beszélek.",
+    "Te hülye vagy! Egyáltalán nem beszélsz rosszul angolul.",
+    "De félek idegen nyelven beszélni. Na, kérsz nekem légyszi egy kávét?",
+    "Nem. Itt vagyok, és segítek neked, ha kell.",
+    "Jaj…"
+  ],
+  "question_of_the_day": "Te jól beszélsz angolul?",
+  "audio_duration_seconds": 29.736,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-31_rosszul_DIA-1280.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:58:11+00:00",
+    "source_sha256": "54f37025299a9841c8c2698fa4e8a5e844147c1d4c27c8520ff3f6248cf56638",
+    "audio_sha256": "0669ff291b1d6ce7a92d471a47e5aee766bba8285034589d5ee090b3132e0637",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szél",
+        "start_seconds": 2.833,
+        "end_seconds": 2.995
+      },
+      {
+        "text": "Ajj,",
+        "start_seconds": 17.223,
+        "end_seconds": 17.444
+      },
+      {
+        "text": "szél",
+        "start_seconds": 21.375,
+        "end_seconds": 21.476
+      },
+      {
+        "text": "Szóval...",
+        "start_seconds": 28.46,
+        "end_seconds": 28.66
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rosszul",
+      "start_seconds": 0.46,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kérsz nekem légyszi egy kávét?",
+      "start_seconds": 1.96,
+      "end_seconds": 3.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: légyszi / légy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Persze. De miért?",
+      "start_seconds": 3.76,
+      "end_seconds": 5.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Ööö / Őőő,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te sokkal jobban beszélsz angolul, mint én.",
+      "start_seconds": 6.34,
+      "end_seconds": 8.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van?",
+      "start_seconds": 8.89,
+      "end_seconds": 9.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szeretek angolul beszélni, rosszul beszélek.",
+      "start_seconds": 10.06,
+      "end_seconds": 13.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te hülye vagy! Egyáltalán nem beszélsz rosszul angolul.",
+      "start_seconds": 13.47,
+      "end_seconds": 16.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "De félek idegen nyelven beszélni. Na, kérsz nekem légyszi egy kávét?",
+      "start_seconds": 17.57,
+      "end_seconds": 22.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: légyszi / légy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Itt vagyok, és segítek neked, ha kell.",
+      "start_seconds": 22.66,
+      "end_seconds": 25.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj…",
+      "start_seconds": 25.98,
+      "end_seconds": 26.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Jaj / Ajj.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te jól beszélsz angolul?",
+      "start_seconds": 27.34,
+      "end_seconds": 28.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-178",
+  "title": "összekever",
+  "audio_filename": "2024-10-31_összekever_DIA-178.mp3",
+  "source_page_url": "https://app.notion.com/p/sszekever-12f8e65dfc58808f9f0eeabc92fb5b58",
+  "language": "hu",
+  "dialogue_lines": [
+    "Az a szőke hajú lány Marta, a lengyel informatikus kolléga, ugye?",
+    "Igen, ő Marta, de nem lengyel, hanem cseh.",
+    "Akkor ki lengyel? Tomek?",
+    "Igen, Tomek lengyel, de ő nem informatikus, hanem projektmenedzser.",
+    "Igen, azt tudom. És ki is az a magas, fekete hajú srác?",
+    "Frankre gondolsz?",
+    "Azt hiszem. Aki két méter magas, és mindig piros nyakkendőben jár.",
+    "Igen, az Frank. De nem piros a nyakkendője, hanem zöld.",
+    "Jó, tudod, hogy ezt a két színt keverem…",
+    "Hát, úgy tűnik, nem csak a színeket kevered.",
+    "Jó, néha a neveket is összekeverem. Ez van."
+  ],
+  "question_of_the_day": "Te is gyakran keversz össze dolgokat? Miket?",
+  "audio_duration_seconds": 46.16,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-31_összekever_DIA-178.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:41:48+00:00",
+    "source_sha256": "9d4054134cf62657eb62741803fe5fd52c18bbc53a678ce7b14fe4e22fd11af1",
+    "audio_sha256": "a92df77f5c5fa9b87c5ddd7b66637cfe42eb8b1ee5d2739e13497e499ee2172a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ah,",
+        "start_seconds": 10.823,
+        "end_seconds": 11.247
+      },
+      {
+        "text": "A",
+        "start_seconds": 12.376,
+        "end_seconds": 12.416
+      },
+      {
+        "text": "anyag",
+        "start_seconds": 30.253,
+        "end_seconds": 30.494
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "összekever",
+      "start_seconds": 0.39,
+      "end_seconds": 1.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az a szőke hajú lány Marta, a lengyel informatikus kolléga, ugye?",
+      "start_seconds": 2.49,
+      "end_seconds": 7.0,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: hajú | Written / recognized: szőke / szőkehajú; kolléga / kollega,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, ő Marta, de nem lengyel, hanem cseh.",
+      "start_seconds": 7.42,
+      "end_seconds": 10.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor ki lengyel? Tomek?",
+      "start_seconds": 11.27,
+      "end_seconds": 13.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Tomek lengyel, de ő nem informatikus, hanem projektmenedzser.",
+      "start_seconds": 13.48,
+      "end_seconds": 17.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, azt tudom. És ki is az a magas, fekete hajú srác?",
+      "start_seconds": 17.62,
+      "end_seconds": 21.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: az / ez",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Frankre gondolsz?",
+      "start_seconds": 21.76,
+      "end_seconds": 22.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt hiszem. Aki két méter magas, és mindig piros nyakkendőben jár.",
+      "start_seconds": 23.03,
+      "end_seconds": 27.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, az Frank. De nem piros a nyakkendője, hanem zöld.",
+      "start_seconds": 27.71,
+      "end_seconds": 31.7,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: a | Written / recognized: nyakkendője / kendője,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, tudod, hogy ezt a két színt keverem…",
+      "start_seconds": 32.2,
+      "end_seconds": 34.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, úgy tűnik, nem csak a színeket kevered.",
+      "start_seconds": 34.9,
+      "end_seconds": 37.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 245
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, néha a neveket is összekeverem. Ez van.",
+      "start_seconds": 38.1,
+      "end_seconds": 41.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is gyakran keversz össze dolgokat? Miket?",
+      "start_seconds": 42.51,
+      "end_seconds": 45.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 216
+    }
+  ]
+}

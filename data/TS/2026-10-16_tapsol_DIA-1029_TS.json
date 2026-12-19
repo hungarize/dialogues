@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1029",
+  "title": "tapsol",
+  "audio_filename": "2026-10-16_tapsol_DIA-1029.mp3",
+  "source_page_url": "https://app.notion.com/p/tapsol-3fb8e65dfc58806aa027e01c27d8d600",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szerinted nem volt jó a koncert?",
+    "De, szuper volt.",
+    "Akkor miért nem tapsolsz?",
+    "Fáj a kezem.",
+    "De ha hangosan tapsolunk, talán játszik még egy dalt!",
+    "Biztos játszik még egy dalt. Mindig játszik még egy dalt.",
+    "Persze, mert mindig hangosan tapsolunk.",
+    "Nélkülem is elég hangosak vagytok.",
+    "Szörnyű vagy. Vissza, vissza, vissza!"
+  ],
+  "question_of_the_day": "Te szoktál tapsolni a koncerteken?",
+  "audio_duration_seconds": 39.608,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-10-16_tapsol_DIA-1029.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:59:11+00:00",
+    "source_sha256": "c7fce1a5041c119803f5c2af05d4b93f57b44e5c1c6e0a905b97a446cec8d272",
+    "audio_sha256": "66535cd8dda759c388136311088a1f7cd8892beb75547dbebf1befbab141c726",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 170,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ah,",
+        "start_seconds": 27.32,
+        "end_seconds": 27.4
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tapsol",
+      "start_seconds": 0.72,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerinted nem volt jó a koncert?",
+      "start_seconds": 7.28,
+      "end_seconds": 8.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 283
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, szuper volt.",
+      "start_seconds": 9.83,
+      "end_seconds": 10.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor miért nem tapsolsz?",
+      "start_seconds": 11.53,
+      "end_seconds": 12.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 336
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fáj a kezem.",
+      "start_seconds": 13.19,
+      "end_seconds": 13.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ha hangosan tapsolunk, talán játszik még egy dalt!",
+      "start_seconds": 14.56,
+      "end_seconds": 17.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 255
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos játszik még egy dalt. Mindig játszik még egy dalt.",
+      "start_seconds": 18.14,
+      "end_seconds": 21.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, mert mindig hangosan tapsolunk.",
+      "start_seconds": 22.52,
+      "end_seconds": 24.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 287
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nélkülem is elég hangosak vagytok.",
+      "start_seconds": 25.32,
+      "end_seconds": 27.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szörnyű vagy. Vissza, vissza, vissza!",
+      "start_seconds": 28.06,
+      "end_seconds": 31.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál tapsolni a koncerteken?",
+      "start_seconds": 36.4,
+      "end_seconds": 38.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

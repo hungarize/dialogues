@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1073",
+  "title": "esztendő",
+  "audio_filename": "2026-12-18_esztendő_DIA-1073.mp3",
+  "source_page_url": "https://app.notion.com/p/esztend-4368e65dfc58803fa69ae7dc75de8fc7",
+  "language": "hu",
+  "dialogue_lines": [
+    "BÚÉK!",
+    "Köszönöm! Neked is Boldog Új Esztendőt Kívánok!",
+    "Óh, köszi. Esztendőt? Ezer éve nem hallottam ezt a szót.",
+    "Mármint úgy érted, hogy ezer esztendeje nem hallottad.",
+    "Haha, na de most komolyan, mi ez az új stílus?",
+    "Megfogadtam, hogy ebben az évben bővítem az aktív szókincsemet. Ezért gondoltam tüstént el is kezdem gyakorolni.",
+    "Tüstént?",
+    "Látod? Működik!",
+    "Na, kíváncsi leszek, meddig tartod ezt az előkelő stílust.",
+    "Jómagam is. Mindazonáltal elnézésedet kérem, de még rengeteg teendőm van ma."
+  ],
+  "question_of_the_day": "Te mit fogadsz meg ebben az esztendőben?",
+  "audio_duration_seconds": 45.031,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-12-18_esztendő_DIA-1073.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:15:40+00:00",
+    "source_sha256": "a787583bf840cb79304122364c2ce4f6f3d3f493aae6e29a5c7dc7d02e5b17f6",
+    "audio_sha256": "0ff214585e9de0f286a4cf0983ef8eb6873ec602f275567fc621077df8dd3cf6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 166,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jó,",
+        "start_seconds": 35.222,
+        "end_seconds": 35.422
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "esztendő",
+      "start_seconds": 0.66,
+      "end_seconds": 1.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "BÚÉK!",
+      "start_seconds": 1.77,
+      "end_seconds": 2.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: BÚÉK / Bujék!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm! Neked is Boldog Új Esztendőt Kívánok!",
+      "start_seconds": 2.88,
+      "end_seconds": 6.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Óh, köszi. Esztendőt? Ezer éve nem hallottam ezt a szót.",
+      "start_seconds": 6.29,
+      "end_seconds": 10.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Óh / Ó,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mármint úgy érted, hogy ezer esztendeje nem hallottad.",
+      "start_seconds": 11.12,
+      "end_seconds": 14.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haha, na de most komolyan, mi ez az új stílus?",
+      "start_seconds": 16.04,
+      "end_seconds": 18.7,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Haha",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megfogadtam, hogy ebben az évben bővítem az aktív szókincsemet. Ezért gondoltam tüstént el is kezdem gyakorolni.",
+      "start_seconds": 19.31,
+      "end_seconds": 27.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tüstént?",
+      "start_seconds": 27.6,
+      "end_seconds": 28.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 243
+    },
+    {
+      "kind": "dialogue",
+      "text": "Látod? Működik!",
+      "start_seconds": 28.67,
+      "end_seconds": 30.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, kíváncsi leszek, meddig tartod ezt az előkelő stílust.",
+      "start_seconds": 30.66,
+      "end_seconds": 34.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Na / Ön,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jómagam is. Mindazonáltal elnézésedet kérem, de még rengeteg teendőm van ma.",
+      "start_seconds": 35.48,
+      "end_seconds": 40.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Jómagam / magam; elnézésedet / elnézésület",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit fogadsz meg ebben az esztendőben?",
+      "start_seconds": 42.15,
+      "end_seconds": 44.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175
+    }
+  ]
+}

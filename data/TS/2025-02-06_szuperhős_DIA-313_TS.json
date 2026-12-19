@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-313",
+  "title": "szuperhős",
+  "audio_filename": "2025-02-06_szuperhős_DIA-313.mp3",
+  "source_page_url": "https://app.notion.com/p/szuperh-s-1868e65dfc58802e9e1ec728db5d8a2d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ki a kedvenc szuperhősöd?",
+    "Tessék?",
+    "Ki a kedvenc szuperhősöd?",
+    "Ööö… Nincs kedvenc szuperhősöm.",
+    "Nincs kedvenc szuperhősöd? Mindenkinek van kedvenc szuperhőse!",
+    "Hát, nekem nincs. Egyáltalán nem szeretem a szuperhősös filmeket.",
+    "Micsoda? Ne már! Én imádom a szuperhősös filmeket.",
+    "Szerintem nagyon unalmasak.",
+    "Unalmasak? Te bolond vagy! Ahh… Akkor nem nézed meg velem az új Amerika kapitányt?",
+    "Amerika kapitány? Én csak Supermant és Batmant ismerem. Ja, meg Pókembert.",
+    "Jesszusom…"
+  ],
+  "question_of_the_day": "Van kedvenc szuperhősöd? Szereted a szuperhősös filmeket?",
+  "audio_duration_seconds": 48.65,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-06_szuperhős_DIA-313.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:41:50+00:00",
+    "source_sha256": "e0de240e19a2a5164f9dbead9db3ef31be0c678f4a2a11401b384a60bb045210",
+    "audio_sha256": "b3ef80a2b4adb423edee2539e01ee38954080c68e72a1cbe708c4aee999ddced",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "De",
+        "start_seconds": 13.063,
+        "end_seconds": 13.204
+      },
+      {
+        "text": "Áh,",
+        "start_seconds": 28.325,
+        "end_seconds": 28.508
+      },
+      {
+        "text": "Vagy...",
+        "start_seconds": 29.32,
+        "end_seconds": 29.54
+      },
+      {
+        "text": "a",
+        "start_seconds": 39.968,
+        "end_seconds": 40.009
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szuperhős",
+      "start_seconds": 0.82,
+      "end_seconds": 1.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki a kedvenc szuperhősöd?",
+      "start_seconds": 2.36,
+      "end_seconds": 4.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék?",
+      "start_seconds": 4.47,
+      "end_seconds": 5.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki a kedvenc szuperhősöd?",
+      "start_seconds": 5.88,
+      "end_seconds": 7.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Nincs kedvenc szuperhősöm.",
+      "start_seconds": 7.96,
+      "end_seconds": 10.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Ööö / Őőő,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs kedvenc szuperhősöd? Mindenkinek van kedvenc szuperhőse!",
+      "start_seconds": 10.85,
+      "end_seconds": 15.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, nekem nincs. Egyáltalán nem szeretem a szuperhősös filmeket.",
+      "start_seconds": 15.98,
+      "end_seconds": 20.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Micsoda? Ne már! Én imádom a szuperhősös filmeket.",
+      "start_seconds": 20.48,
+      "end_seconds": 24.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nagyon unalmasak.",
+      "start_seconds": 24.99,
+      "end_seconds": 26.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Unalmasak? Te bolond vagy! Ahh… Akkor nem nézed meg velem az új Amerika kapitányt?",
+      "start_seconds": 26.88,
+      "end_seconds": 34.42,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Te, Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amerika kapitány? Én csak Supermant és Batmant ismerem. Ja, meg Pókembert.",
+      "start_seconds": 34.96,
+      "end_seconds": 40.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: kapitány / kapitányt?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszusom…",
+      "start_seconds": 41.03,
+      "end_seconds": 42.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van kedvenc szuperhősöd? Szereted a szuperhősös filmeket?",
+      "start_seconds": 43.58,
+      "end_seconds": 47.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 244
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-657",
+  "title": "szerencsére",
+  "audio_filename": "2026-01-29_szerencsére_DIA-657.mp3",
+  "source_page_url": "https://app.notion.com/p/szerencs-re-2a28e65dfc58807aaebbcefa614f1524",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz a hétvégén?",
+    "Kirándulni megyek a családommal.",
+    "Ó, de jó! Hova mentek?",
+    "Tatára.",
+    "Mit csináltok ott?",
+    "Sétálunk a tó körül és kirándulunk a közeli hegyekben.",
+    "És ha esik az eső?",
+    "Szerencsére szép idő lesz a hétvégén. Nem lesz eső.",
+    "Na, szuper! Akkor én is elmegyek biciklizni.",
+    "Hú, nincs hideg a biciklizéshez?",
+    "Ha a kiránduláshoz nincs hideg, a biciklizéshez sincs hideg.",
+    "Oké, az igaz."
+  ],
+  "question_of_the_day": "Te mész valahova a hétvégén?",
+  "audio_duration_seconds": 35.05,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_szerencsére_DIA-657.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:48:45+00:00",
+    "source_sha256": "8ce04461d705a6038e769e5bedd257d7290c8ca1cca2cbad5faf5b066c08668a",
+    "audio_sha256": "29baad9a7277b62c4d754152bfef96893c798c14c9eb79274bb4b0a818cc08df",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.986,
+    "unmatched_recognized_words": [
+      {
+        "text": "Á,",
+        "start_seconds": 16.741,
+        "end_seconds": 16.942
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szerencsére",
+      "start_seconds": 0.59,
+      "end_seconds": 1.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz a hétvégén?",
+      "start_seconds": 2.47,
+      "end_seconds": 3.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kirándulni megyek a családommal.",
+      "start_seconds": 4.18,
+      "end_seconds": 6.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, de jó! Hova mentek?",
+      "start_seconds": 6.57,
+      "end_seconds": 8.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tatára.",
+      "start_seconds": 8.59,
+      "end_seconds": 9.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csináltok ott?",
+      "start_seconds": 9.66,
+      "end_seconds": 10.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sétálunk a tó körül és kirándulunk a közeli hegyekben.",
+      "start_seconds": 11.38,
+      "end_seconds": 14.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ha esik az eső?",
+      "start_seconds": 15.23,
+      "end_seconds": 16.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerencsére szép idő lesz a hétvégén. Nem lesz eső.",
+      "start_seconds": 17.22,
+      "end_seconds": 20.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, szuper! Akkor én is elmegyek biciklizni.",
+      "start_seconds": 20.54,
+      "end_seconds": 23.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, nincs hideg a biciklizéshez?",
+      "start_seconds": 23.79,
+      "end_seconds": 25.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Hú / Ú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha a kiránduláshoz nincs hideg, a biciklizéshez sincs hideg.",
+      "start_seconds": 26.12,
+      "end_seconds": 29.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, az igaz.",
+      "start_seconds": 30.12,
+      "end_seconds": 31.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mész valahova a hétvégén?",
+      "start_seconds": 32.4,
+      "end_seconds": 34.24,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: a | Written / recognized: Te / De",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

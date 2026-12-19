@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1326",
+  "title": "összedob valamit",
+  "audio_filename": "2024-07-08_összedob-valamit_DIA-1326.mp3",
+  "source_page_url": "https://app.notion.com/p/sszedob-valamit-ba28c5340b4a43e6a3237bdf924ba26b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Este átugrik Patrik és Niki, jó?",
+    "Ma este??",
+    "Aha. Patrik kölcsön akar kérni egy pár szerszámot.",
+    "És vacsorára jönnek?",
+    "Hát valahogy 7 körül.",
+    "Te jó ég… Akkor gyorsan összedobok valamit.",
+    "Jaj, nem kell semmi extra! Nyugi.",
+    "Van itthon majonéz… tojás… tejföl… Jó, akkor egy tojássalátát tudok csinálni.",
+    "Oké.",
+    "Ó, meg van alma is. Akkor egy almás sütit is összedobok.",
+    "Nem kell túlzásba esni! Csak egy pár szerszámért jönnek át.",
+    "15 perc alatt megvan.",
+    "Úgyse tudlak lebeszélni róla, ugye?",
+    "Nem."
+  ],
+  "question_of_the_day": "Te milyen ételt szoktál összedobni?",
+  "audio_duration_seconds": 45.921,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_összedob-valamit_DIA-1326.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:24:00+00:00",
+    "source_sha256": "effa600eec586ffc951c2df89179756178462a5be7b0f140db0fcb4679c76448",
+    "audio_sha256": "e591c995a41d79451d4bc56a2b6f1af312dfb1b92b2f2c0cc3ad8fe7094769b0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.846
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.97,
+    "unmatched_recognized_words": [
+      {
+        "text": "tojás",
+        "start_seconds": 25.251,
+        "end_seconds": 25.593
+      },
+      {
+        "text": "el",
+        "start_seconds": 25.995,
+        "end_seconds": 26.036
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 36.841,
+        "end_seconds": 36.942
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "összedob valamit",
+      "start_seconds": 0.5,
+      "end_seconds": 1.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este átugrik Patrik és Niki, jó?",
+      "start_seconds": 2.54,
+      "end_seconds": 4.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Patrik / Patrick",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma este??",
+      "start_seconds": 5.36,
+      "end_seconds": 6.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 168
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Patrik kölcsön akar kérni egy pár szerszámot.",
+      "start_seconds": 6.62,
+      "end_seconds": 9.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Patrik / Patrick",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "És vacsorára jönnek?",
+      "start_seconds": 10.06,
+      "end_seconds": 11.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát valahogy 7 körül.",
+      "start_seconds": 11.96,
+      "end_seconds": 13.5,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: körül / hétkörül.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 259,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hát a... Na, hogy hétkörülj.",
+        "score": 0.895,
+        "previous_start": 11.96,
+        "previous_end": 13.5,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég… Akkor gyorsan összedobok valamit.",
+      "start_seconds": 13.77,
+      "end_seconds": 17.0,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Te",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nem kell semmi extra! Nyugi.",
+      "start_seconds": 17.25,
+      "end_seconds": 19.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van itthon majonéz… tojás… tejföl… Jó, akkor egy tojássalátát tudok csinálni.",
+      "start_seconds": 20.36,
+      "end_seconds": 26.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: tojássalátát / alatt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 27.16,
+      "end_seconds": 27.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, meg van alma is. Akkor egy almás sütit is összedobok.",
+      "start_seconds": 28.16,
+      "end_seconds": 31.47,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: almás | Written / recognized: sütit / almássütit",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kell túlzásba esni! Csak egy pár szerszámért jönnek át.",
+      "start_seconds": 32.46,
+      "end_seconds": 36.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: esni / estni,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "15 perc alatt megvan.",
+      "start_seconds": 36.73,
+      "end_seconds": 38.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgyse tudlak lebeszélni róla, ugye?",
+      "start_seconds": 39.11,
+      "end_seconds": 41.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 41.35,
+      "end_seconds": 42.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen ételt szoktál összedobni?",
+      "start_seconds": 43.3,
+      "end_seconds": 45.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    }
+  ]
+}

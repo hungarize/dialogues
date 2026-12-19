@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-570",
+  "title": "a fagyi visszanyal",
+  "audio_filename": "2025-09-11_a-fagyi-visszanyal_DIA-570.mp3",
+  "source_page_url": "https://app.notion.com/p/a-fagyi-visszanyal-2628e65dfc5880df94c8f437eb800cec",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hallottad, hogy kirúgták a Hegedűst?",
+    "Ne bazz! Hogy-hogy?",
+    "Tudod, ő mondta mindig, hogy a céges autót nem szabad bevásárlásra használni.",
+    "Igen, emlékszem. És?",
+    "A főni összetalálkozott vele a Tesco parkolóban. Pakolta tele a céges autót a bevásárlószatyrokkal. A baj csak az, hogy papíron aznap Győrben kellett volna lennie „üzleti ügyben\".",
+    "Azt a pofátlan mindenit! Hát igen, ez van, amikor a fagyi visszanyal.",
+    "Húú, de röhögtem! Majdnem leestem a székről.",
+    "Elhiszem."
+  ],
+  "question_of_the_day": "Neked rúgták már ki kollégádat? Miért?",
+  "audio_duration_seconds": 41.268,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-11_a-fagyi-visszanyal_DIA-570.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:11:08+00:00",
+    "source_sha256": "04d48a70b45608846fddc0ec08ea29ca00fbda504bc770ca1542e74a2c4d81d2",
+    "audio_sha256": "4ee09961d830fc76a737ae1069ea89f2aee5380e40b8cc87057fbed5c3c135de",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.967,
+    "unmatched_recognized_words": [
+      {
+        "text": "bevásárló",
+        "start_seconds": 18.712,
+        "end_seconds": 19.456
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "a fagyi visszanyal",
+      "start_seconds": 0.24,
+      "end_seconds": 1.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: fagyi / fogyi",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hallottad, hogy kirúgták a Hegedűst?",
+      "start_seconds": 1.99,
+      "end_seconds": 4.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Hegedűst / hegedüst?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne bazz! Hogy-hogy?",
+      "start_seconds": 4.38,
+      "end_seconds": 5.88,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: bazz / bazd,; hogy / hogy-hogy?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 178,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ne bázd! Hogy-hogy?",
+        "score": 0.929,
+        "previous_start": 4.38,
+        "previous_end": 5.88,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, ő mondta mindig, hogy a céges autót nem szabad bevásárlásra használni.",
+      "start_seconds": 6.66,
+      "end_seconds": 11.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: bevásárlásra / bebásárlásra",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, emlékszem. És?",
+      "start_seconds": 11.28,
+      "end_seconds": 12.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "A főni összetalálkozott vele a Tesco parkolóban. Pakolta tele a céges autót a bevásárlószatyrokkal. A baj csak az, hogy papíron aznap Győrben kellett volna lennie „üzleti ügyben\".",
+      "start_seconds": 12.89,
+      "end_seconds": 26.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: bevásárlószatyrokkal / szatyrokkal.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt a pofátlan mindenit! Hát igen, ez van, amikor a fagyi visszanyal.",
+      "start_seconds": 26.47,
+      "end_seconds": 31.25,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: van | Written / recognized: amikor / valamikor; visszanyal / visszanyár.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Húú, de röhögtem! Majdnem leestem a székről.",
+      "start_seconds": 31.72,
+      "end_seconds": 34.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Húú / Hú,",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elhiszem.",
+      "start_seconds": 35.11,
+      "end_seconds": 36.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked rúgták már ki kollégádat? Miért?",
+      "start_seconds": 37.57,
+      "end_seconds": 40.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 116
+    }
+  ]
+}

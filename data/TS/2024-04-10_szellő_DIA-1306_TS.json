@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1306",
+  "title": "szellő",
+  "audio_filename": "2024-04-10_szellő_DIA-1306.mp3",
+  "source_page_url": "https://app.notion.com/p/szell-b0405da2507f422986883255382aae84",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen szép idő van ma!",
+    "Jaj, nagyon! Imádom ezt a tavaszi időt. Ideális a hőmérséklet, nincs túl meleg, nincs túl hideg, süt a nap, fúj egy kis szellő…",
+    "Ki kellene használnunk, hogy ilyen szép idő van.",
+    "Mire gondolsz?",
+    "Felmehetnénk sétálni egyet a Normafára.",
+    "Ó, ez jó ötlet! Együnk egy lángost is!",
+    "Meg rétest. Ugye megvan még az a rétesező a Normafán?",
+    "Szerintem igen. Bár már ezer éve nem voltam.",
+    "Én sem. Akkor indulhatunk?",
+    "Most azonnal?",
+    "Hát persze. Mire várjunk?",
+    "Én még ki akartam takarítani a konyhát.",
+    "Takarítani máskor is lehet. Most élvezzük ki ezt a kellemes tavaszi napot."
+  ],
+  "question_of_the_day": "Nálatok milyen idő van ma?",
+  "audio_duration_seconds": 46.458,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-10_szellő_DIA-1306.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:18:07+00:00",
+    "source_sha256": "0e4877f73fa82d2339b0fbf7c23da4a24cd98a9afb41f04da7f7d183482de1c9",
+    "audio_sha256": "9d00aab352955d4eabdbb6b18d0794b44388af47000e9ae60565aca958c904cb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "ez",
+        "start_seconds": 25.273,
+        "end_seconds": 25.374
+      },
+      {
+        "text": "ő",
+        "start_seconds": 25.435,
+        "end_seconds": 25.515
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szellő",
+      "start_seconds": 0.49,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen szép idő van ma!",
+      "start_seconds": 1.78,
+      "end_seconds": 3.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nagyon! Imádom ezt a tavaszi időt. Ideális a hőmérséklet, nincs túl meleg, nincs túl hideg, süt a nap, fúj egy kis szellő…",
+      "start_seconds": 3.33,
+      "end_seconds": 12.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki kellene használnunk, hogy ilyen szép idő van.",
+      "start_seconds": 12.62,
+      "end_seconds": 15.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mire gondolsz?",
+      "start_seconds": 15.51,
+      "end_seconds": 16.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felmehetnénk sétálni egyet a Normafára.",
+      "start_seconds": 17.32,
+      "end_seconds": 19.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: egyet / együtt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, ez jó ötlet! Együnk egy lángost is!",
+      "start_seconds": 19.66,
+      "end_seconds": 21.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meg rétest. Ugye megvan még az a rétesező a Normafán?",
+      "start_seconds": 22.24,
+      "end_seconds": 26.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: rétesező / rétes",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem igen. Bár már ezer éve nem voltam.",
+      "start_seconds": 26.84,
+      "end_seconds": 29.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én sem. Akkor indulhatunk?",
+      "start_seconds": 29.85,
+      "end_seconds": 32.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most azonnal?",
+      "start_seconds": 32.38,
+      "end_seconds": 33.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát persze. Mire várjunk?",
+      "start_seconds": 33.54,
+      "end_seconds": 35.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én még ki akartam takarítani a konyhát.",
+      "start_seconds": 35.49,
+      "end_seconds": 38.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Takarítani máskor is lehet. Most élvezzük ki ezt a kellemes tavaszi napot.",
+      "start_seconds": 38.22,
+      "end_seconds": 42.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 151
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok milyen idő van ma?",
+      "start_seconds": 43.89,
+      "end_seconds": 45.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    }
+  ]
+}

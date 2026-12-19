@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-595",
+  "title": "bőrönd",
+  "audio_filename": "2025-09-25_bőrönd_DIA-595.mp3",
+  "source_page_url": "https://app.notion.com/p/b-r-nd-2788e65dfc588044aaf5ef981ffda83c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, kész vagy a pakolással?",
+    "Nem.",
+    "Nem?? 30 perc múlva jön a taxi!",
+    "Nyugi, kész leszek.",
+    "Miért nem tudod időben bepakolni a bőröndödet?",
+    "Tudod, hogy utálom bepakolni a bőröndöt.",
+    "Tudom. De nagyon stresszes így az indulás.",
+    "Nekem nem. Nyugi. Mindjárt megcsinálom.",
+    "Ahh…",
+    "Tessék, kész is vagyok.",
+    "Ez tényleg gyors volt. De miért ilyen könnyű ez a bőrönd? Benne van minden?",
+    "Persze.",
+    "A túracipőd is?",
+    "Ú, basszus, a túracipőm!",
+    "Na… Látod, ezért nem jó utolsó pillanatban pakolni."
+  ],
+  "question_of_the_day": "Te is utálod bepakolni a bőröndöt?",
+  "audio_duration_seconds": 46.042,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_bőrönd_DIA-595.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:24:32+00:00",
+    "source_sha256": "6a0987b96fa0caee7e149e225556985b08981aff120d5bb6f234b312c2999183",
+    "audio_sha256": "9e1a895671f20dc4c521647d8651e670ac1ac9c1f73e7c6f9e97ba194cb01ba1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aj,",
+        "start_seconds": 13.002,
+        "end_seconds": 13.243
+      },
+      {
+        "text": "is",
+        "start_seconds": 18.115,
+        "end_seconds": 18.216
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 24.266,
+        "end_seconds": 24.448
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 37.561,
+        "end_seconds": 37.822
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bőrönd",
+      "start_seconds": 0.46,
+      "end_seconds": 1.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, kész vagy a pakolással?",
+      "start_seconds": 1.96,
+      "end_seconds": 3.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 4.04,
+      "end_seconds": 4.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem?? 30 perc múlva jön a taxi!",
+      "start_seconds": 4.7,
+      "end_seconds": 7.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: 30 / Harminc",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, kész leszek.",
+      "start_seconds": 7.83,
+      "end_seconds": 9.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem tudod időben bepakolni a bőröndödet?",
+      "start_seconds": 9.6,
+      "end_seconds": 12.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, hogy utálom bepakolni a bőröndöt.",
+      "start_seconds": 13.43,
+      "end_seconds": 15.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. De nagyon stresszes így az indulás.",
+      "start_seconds": 16.01,
+      "end_seconds": 18.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem nem. Nyugi. Mindjárt megcsinálom.",
+      "start_seconds": 19.35,
+      "end_seconds": 22.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh…",
+      "start_seconds": 22.41,
+      "end_seconds": 23.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Ahh / Ah.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék, kész is vagyok.",
+      "start_seconds": 24.56,
+      "end_seconds": 25.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 260
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez tényleg gyors volt. De miért ilyen könnyű ez a bőrönd? Benne van minden?",
+      "start_seconds": 26.48,
+      "end_seconds": 32.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 32.76,
+      "end_seconds": 33.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "A túracipőd is?",
+      "start_seconds": 33.63,
+      "end_seconds": 35.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ú, basszus, a túracipőm!",
+      "start_seconds": 35.34,
+      "end_seconds": 37.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na… Látod, ezért nem jó utolsó pillanatban pakolni.",
+      "start_seconds": 38.54,
+      "end_seconds": 41.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is utálod bepakolni a bőröndöt?",
+      "start_seconds": 43.28,
+      "end_seconds": 45.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 222
+    }
+  ]
+}

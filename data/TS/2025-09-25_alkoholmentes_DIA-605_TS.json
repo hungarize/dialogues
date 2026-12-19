@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-605",
+  "title": "alkoholmentes",
+  "audio_filename": "2025-09-25_alkoholmentes_DIA-605.mp3",
+  "source_page_url": "https://app.notion.com/p/alkoholmentes-2788e65dfc5880b1bf36e96a01fe5e35",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem iszunk egy sört?",
+    "Sajnos nem tudok. Vezetek.",
+    "Ó, de kár! Pedig nagyon sok jó söröm van.",
+    "Igen?",
+    "Aha. Van egyébként alkoholmentes sör is itthon. Azt kérsz?",
+    "Utálom az alkoholmentes sört. Az nem is igazi sör.",
+    "Egyetértek. Én sem szeretem. Csak Móni miatt van.",
+    "Ő szereti?",
+    "Aha, tudod, azokat a gyümölcsös 0%-os söröket.",
+    "Juj, azok még rosszabbak, mint a sima alkoholmentes sörök.",
+    "Szerintem is."
+  ],
+  "question_of_the_day": "Te szereted az alkoholmentes söröket?",
+  "audio_duration_seconds": 38.243,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_alkoholmentes_DIA-605.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:22:25+00:00",
+    "source_sha256": "ced13227f99478bed112562694c3a6b12bad69a2b0d55ec1f1db0a70485487c9",
+    "audio_sha256": "bded43f8e9d505a9ed25f95fa803df6f178c3a72cada5ee4171cf07584cab835",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.982,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jó,",
+        "start_seconds": 4.323,
+        "end_seconds": 4.586
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 15.563,
+        "end_seconds": 15.744
+      },
+      {
+        "text": "Egyet",
+        "start_seconds": 19.643,
+        "end_seconds": 20.026
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 29.192,
+        "end_seconds": 29.233
+      },
+      {
+        "text": "jó,",
+        "start_seconds": 29.253,
+        "end_seconds": 29.598
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "alkoholmentes",
+      "start_seconds": 0.55,
+      "end_seconds": 1.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem iszunk egy sört?",
+      "start_seconds": 2.6,
+      "end_seconds": 4.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos nem tudok. Vezetek.",
+      "start_seconds": 4.63,
+      "end_seconds": 6.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, de kár! Pedig nagyon sok jó söröm van.",
+      "start_seconds": 6.5,
+      "end_seconds": 9.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 9.88,
+      "end_seconds": 10.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Van egyébként alkoholmentes sör is itthon. Azt kérsz?",
+      "start_seconds": 10.27,
+      "end_seconds": 15.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Utálom az alkoholmentes sört. Az nem is igazi sör.",
+      "start_seconds": 15.95,
+      "end_seconds": 19.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyetértek. Én sem szeretem. Csak Móni miatt van.",
+      "start_seconds": 20.07,
+      "end_seconds": 23.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Egyetértek / értek,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ő szereti?",
+      "start_seconds": 23.66,
+      "end_seconds": 24.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 243
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, tudod, azokat a gyümölcsös 0%-os söröket.",
+      "start_seconds": 24.57,
+      "end_seconds": 29.06,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: os | Written / recognized: 0 / nullaszázalékos",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juj, azok még rosszabbak, mint a sima alkoholmentes sörök.",
+      "start_seconds": 29.22,
+      "end_seconds": 33.01,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Juj",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is.",
+      "start_seconds": 33.09,
+      "end_seconds": 34.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted az alkoholmentes söröket?",
+      "start_seconds": 35.41,
+      "end_seconds": 37.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 208
+    }
+  ]
+}

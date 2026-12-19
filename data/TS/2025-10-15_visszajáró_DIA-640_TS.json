@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-640",
+  "title": "visszajáró",
+  "audio_filename": "2025-10-15_visszajáró_DIA-640.mp3",
+  "source_page_url": "https://app.notion.com/p/visszaj-r-28d8e65dfc5880758063e84161e7c2bb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó napot!",
+    "Jó napot!",
+    "Szatyrot kér?",
+    "Nem, köszönöm.",
+    "Pontgyűjtő-kártyája van?",
+    "Jaj, igen. Egy pillanat… Tessék.",
+    "2650 (kétezerhatszáz) forint lesz. Készpénz vagy kártya?",
+    "Készpénz.",
+    "Kisebb nincs?",
+    "Sajnos nincs.",
+    "7350 (hétezer-háromszázötven) forint a visszajáró. 5000… 7000… és 350.",
+    "Köszönöm szépen. További szép napot!",
+    "Önnek is!"
+  ],
+  "question_of_the_day": "Te gyakran fizetsz a boltban készpénzzel?",
+  "audio_duration_seconds": 46.16,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-10-15_visszajáró_DIA-640.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:44:16+00:00",
+    "source_sha256": "7b73a1b4e4b85824fa3f0144f43d640690e03c0d2e278dfe2757f1c566c76f93",
+    "audio_sha256": "7cf4f5e519bff80ad9191a8bfc91d32fd4a8e298a33650f7500f7b94a80611e4",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 168,
+      "alternating_turns": false,
+      "turn_agreement": 0.692
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hmm.",
+        "start_seconds": 26.838,
+        "end_seconds": 26.92
+      },
+      {
+        "text": "akkor",
+        "start_seconds": 29.224,
+        "end_seconds": 29.586
+      },
+      {
+        "text": "kész",
+        "start_seconds": 44.414,
+        "end_seconds": 44.677
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "visszajáró",
+      "start_seconds": 0.76,
+      "end_seconds": 1.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot!",
+      "start_seconds": 2.85,
+      "end_seconds": 3.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 261
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot!",
+      "start_seconds": 4.07,
+      "end_seconds": 4.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szatyrot kér?",
+      "start_seconds": 10.43,
+      "end_seconds": 11.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 257
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, köszönöm.",
+      "start_seconds": 11.7,
+      "end_seconds": 12.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pontgyűjtő-kártyája van?",
+      "start_seconds": 13.12,
+      "end_seconds": 14.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, igen. Egy pillanat… Tessék.",
+      "start_seconds": 15.07,
+      "end_seconds": 17.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "2650 (kétezerhatszáz) forint lesz. Készpénz vagy kártya?",
+      "start_seconds": 18.57,
+      "end_seconds": 22.12,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: kétezerhatszáz",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Készpénz.",
+      "start_seconds": 22.27,
+      "end_seconds": 22.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kisebb nincs?",
+      "start_seconds": 24.11,
+      "end_seconds": 25.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos nincs.",
+      "start_seconds": 25.23,
+      "end_seconds": 26.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "7350 (hétezer-háromszázötven) forint a visszajáró. 5000… 7000… és 350.",
+      "start_seconds": 29.3,
+      "end_seconds": 35.98,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: hétezer, háromszázötven",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm szépen. További szép napot!",
+      "start_seconds": 38.62,
+      "end_seconds": 40.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: napot / napod!",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Önnek is!",
+      "start_seconds": 40.76,
+      "end_seconds": 41.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran fizetsz a boltban készpénzzel?",
+      "start_seconds": 43.0,
+      "end_seconds": 45.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: készpénzzel / pénzzel?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 233
+    }
+  ]
+}

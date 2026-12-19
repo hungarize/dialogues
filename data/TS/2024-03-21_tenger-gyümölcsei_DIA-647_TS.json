@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-647",
+  "title": "tenger gyümölcsei",
+  "audio_filename": "2024-03-21_tenger-gyümölcsei_DIA-647.mp3",
+  "source_page_url": "https://app.notion.com/p/tenger-gy-m-lcsei-29db7bc2dde94626b55ae6cdfa0cca77",
+  "language": "hu",
+  "dialogue_lines": [
+    "Juj, mi az, amit eszel?",
+    "Tintahal.",
+    "Tintahal? Nem is tudtam, hogy szereted a tengeri herkentyűket.",
+    "Nem igazán szeretem őket, de tintahalat még nem ettem. Gondoltam megkóstolom, egyszer élünk…",
+    "És milyen?",
+    "Nem rossz. Megkóstolod?",
+    "Fuj, nem, ezt inkább kihagyom, kösz. Utálom a tenger gyümölcseit.",
+    "Honnan tudod, hogy mindet utálod? Meg sem kóstolod őket!",
+    "Egyszer ettem kagylót. Undorító volt. Ez bőven elég volt.",
+    "Ja, persze, tök igazad van. Ha a kagyló undorító, akkor biztos, hogy a halak, rákok, polipok is azok.",
+    "Igen.",
+    "Én mindent megkóstolok, és csak utána ítélek."
+  ],
+  "question_of_the_day": "Te szereted a tenger gyümölcseit? Milyen tengeri herkentyűt kóstoltál már?",
+  "audio_duration_seconds": 49.778,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-21_tenger-gyümölcsei_DIA-647.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:09:21+00:00",
+    "source_sha256": "25cc233b6eed097b33305b6cb31ff69453910a4d61980188eb6b365194e8d317",
+    "audio_sha256": "7c040bee487d6398be7a23dbe1c2707bb291b5f60a554b4974e67aca73a8cff9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.936,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jó,",
+        "start_seconds": 2.285,
+        "end_seconds": 2.67
+      },
+      {
+        "text": "De",
+        "start_seconds": 39.108,
+        "end_seconds": 39.149
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tenger gyümölcsei",
+      "start_seconds": 0.61,
+      "end_seconds": 1.91,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "review_reason": "Not recognized: tenger",
+      "recognition_notes": "Written / recognized: gyümölcsei / Tengergyümölcsei.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "tengergyümölcsei.",
+        "score": 1.0,
+        "previous_start": 0.61,
+        "previous_end": 1.91
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juj, mi az, amit eszel?",
+      "start_seconds": 2.17,
+      "end_seconds": 3.73,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: Juj | Written / recognized: amit / ami; eszel / teszel?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tintahal.",
+      "start_seconds": 3.98,
+      "end_seconds": 4.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 246
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tintahal? Nem is tudtam, hogy szereted a tengeri herkentyűket.",
+      "start_seconds": 5.04,
+      "end_seconds": 8.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem igazán szeretem őket, de tintahalat még nem ettem. Gondoltam megkóstolom, egyszer élünk…",
+      "start_seconds": 9.02,
+      "end_seconds": 14.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "És milyen?",
+      "start_seconds": 14.93,
+      "end_seconds": 15.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem rossz. Megkóstolod?",
+      "start_seconds": 16.3,
+      "end_seconds": 17.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fuj, nem, ezt inkább kihagyom, kösz. Utálom a tenger gyümölcseit.",
+      "start_seconds": 18.64,
+      "end_seconds": 22.56,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: tenger | Written / recognized: Fuj / Fúj,; gyümölcseit / tengergyümölcseit.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudod, hogy mindet utálod? Meg sem kóstolod őket!",
+      "start_seconds": 23.48,
+      "end_seconds": 27.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyszer ettem kagylót. Undorító volt. Ez bőven elég volt.",
+      "start_seconds": 27.46,
+      "end_seconds": 31.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Egyszer / Egy; ettem / szerettem",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, persze, tök igazad van. Ha a kagyló undorító, akkor biztos, hogy a halak, rákok, polipok is azok.",
+      "start_seconds": 32.39,
+      "end_seconds": 38.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 39.17,
+      "end_seconds": 39.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Igen / ilyen!",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én mindent megkóstolok, és csak utána ítélek.",
+      "start_seconds": 40.08,
+      "end_seconds": 43.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a tenger gyümölcseit? Milyen tengeri herkentyűt kóstoltál már?",
+      "start_seconds": 44.56,
+      "end_seconds": 49.11,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: tenger | Written / recognized: gyümölcseit / tengergyümölcseit?; herkentyűt / hálkentjűt",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    }
+  ]
+}

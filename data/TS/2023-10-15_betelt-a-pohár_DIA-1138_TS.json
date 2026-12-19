@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1138",
+  "title": "betelt a pohár",
+  "audio_filename": "2023-10-15_betelt-a-pohár_DIA-1138.mp3",
+  "source_page_url": "https://app.notion.com/p/betelt-a-poh-r-642e736bd8b64efcb3520f9c7a3184bb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a zaj?",
+    "Mi van?",
+    "Te nem hallod?",
+    "Én eddig aludtam, mint a bunda.",
+    "Ez egy mosógép.",
+    "Igen, tényleg az. Kinek jut eszébe éjjel 2-kor mosni?",
+    "A felső szomszédnak, hát kinek? Most már betelt a pohár. Felmegyek és beszélek velük.",
+    "Jaj, Miki, hagyd már! Inkább aludjunk!",
+    "Mit képzelnek ezek? Azt hiszik, hogy rajtuk kívül senki nem lakik az épületben?",
+    "Jól van, csinálj, amit akarsz, én most alszom. Jó éjt!"
+  ],
+  "question_of_the_day": "Volt már problémád a szomszédaiddal?",
+  "audio_duration_seconds": 39.681,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-10-15_betelt-a-pohár_DIA-1138.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:01:44+00:00",
+    "source_sha256": "fd9c6b9521d02b019a25554cbc6339af252314342d9916da698b1a92f3ee5389",
+    "audio_sha256": "477b97aa1d7c83d807602e18b45bd30f120c3b5d19dcf235e65b8a2a1498686b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 38.417,
+        "end_seconds": 38.477
+      },
+      {
+        "text": "iddál?",
+        "start_seconds": 38.518,
+        "end_seconds": 38.8
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "betelt a pohár",
+      "start_seconds": 0.78,
+      "end_seconds": 1.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a zaj?",
+      "start_seconds": 2.93,
+      "end_seconds": 3.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 84
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van?",
+      "start_seconds": 5.17,
+      "end_seconds": 5.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te nem hallod?",
+      "start_seconds": 6.09,
+      "end_seconds": 7.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én eddig aludtam, mint a bunda.",
+      "start_seconds": 7.94,
+      "end_seconds": 9.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy mosógép.",
+      "start_seconds": 10.51,
+      "end_seconds": 11.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: mosógép / mosógé?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tényleg az. Kinek jut eszébe éjjel 2-kor mosni?",
+      "start_seconds": 12.17,
+      "end_seconds": 16.63,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: 2 | Written / recognized: kor / kettőkor",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "A felső szomszédnak, hát kinek? Most már betelt a pohár. Felmegyek és beszélek velük.",
+      "start_seconds": 17.2,
+      "end_seconds": 23.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: felső / fejső",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, Miki, hagyd már! Inkább aludjunk!",
+      "start_seconds": 23.9,
+      "end_seconds": 26.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit képzelnek ezek? Azt hiszik, hogy rajtuk kívül senki nem lakik az épületben?",
+      "start_seconds": 26.52,
+      "end_seconds": 31.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, csinálj, amit akarsz, én most alszom. Jó éjt!",
+      "start_seconds": 32.13,
+      "end_seconds": 35.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: éjt / hét!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 256
+    },
+    {
+      "kind": "closing_question",
+      "text": "Volt már problémád a szomszédaiddal?",
+      "start_seconds": 36.74,
+      "end_seconds": 38.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szomszédaiddal / szomszéd",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

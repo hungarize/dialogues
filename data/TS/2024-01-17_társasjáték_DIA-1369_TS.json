@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1369",
+  "title": "társasjáték",
+  "audio_filename": "2024-01-17_társasjáték_DIA-1369.mp3",
+  "source_page_url": "https://app.notion.com/p/t-rsasj-t-k-ce43c8c3153e4f36a7511fb56fa33ee1",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nézd, mit kaptam az öcsémtől!",
+    "Mi ez? Egy új társasjáték?",
+    "Igen. Rohadt jónak tűnik. Holnap átjön Misi és Robi tesztelni.",
+    "Ú, én is csatlakozhatok? Imádok társasozni, de Máté nem szeret.",
+    "Mi van? Máté nem szeret társasozni?",
+    "Nem.",
+    "És még mindig együtt vagytok?",
+    "Ha-ha. Igen. Ezt leszámítva elég jó pasi.",
+    "Nem létezik, hogy nem szeret társasozni. Valószínűleg még nem játszott igazán jó játékkal.",
+    "Lehet.",
+    "Na meg nem jó társasággal játszott.",
+    "Az is lehet.",
+    "Hozd el őt is, hátha megszereti a társasjátékokat!"
+  ],
+  "question_of_the_day": "Te szeretsz társasjátékozni? Van kedvenc játékod?",
+  "audio_duration_seconds": 43.211,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-17_társasjáték_DIA-1369.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:33:08+00:00",
+    "source_sha256": "9e385dd5e0043cb048e4194c7d96ba46eae91bf59fd00db5dbed74b64f9743c9",
+    "audio_sha256": "4d7c6d83ebb1d7c0c53abc9184bdf3d9e062de50a555308345289d27779346e1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.925,
+    "unmatched_recognized_words": [
+      {
+        "text": "ha",
+        "start_seconds": 36.21,
+        "end_seconds": 36.27
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "társasjáték",
+      "start_seconds": 0.53,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd, mit kaptam az öcsémtől!",
+      "start_seconds": 2.0,
+      "end_seconds": 4.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez? Egy új társasjáték?",
+      "start_seconds": 4.1,
+      "end_seconds": 5.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Rohadt jónak tűnik. Holnap átjön Misi és Robi tesztelni.",
+      "start_seconds": 6.04,
+      "end_seconds": 10.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ú, én is csatlakozhatok? Imádok társasozni, de Máté nem szeret.",
+      "start_seconds": 10.94,
+      "end_seconds": 15.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Imádok / Imárok",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van? Máté nem szeret társasozni?",
+      "start_seconds": 15.7,
+      "end_seconds": 18.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 18.52,
+      "end_seconds": 19.17,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Nem.",
+        "score": 1.0,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "És még mindig együtt vagytok?",
+      "start_seconds": 19.53,
+      "end_seconds": 21.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha. Igen. Ezt leszámítva elég jó pasi.",
+      "start_seconds": 21.32,
+      "end_seconds": 24.44,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ha | Written / recognized: ha / Aha,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem létezik, hogy nem szeret társasozni. Valószínűleg még nem játszott igazán jó játékkal.",
+      "start_seconds": 24.55,
+      "end_seconds": 30.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet.",
+      "start_seconds": 30.53,
+      "end_seconds": 31.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na meg nem jó társasággal játszott.",
+      "start_seconds": 31.18,
+      "end_seconds": 33.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az is lehet.",
+      "start_seconds": 33.62,
+      "end_seconds": 34.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hozd el őt is, hátha megszereti a társasjátékokat!",
+      "start_seconds": 34.88,
+      "end_seconds": 38.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: hátha / hát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz társasjátékozni? Van kedvenc játékod?",
+      "start_seconds": 39.03,
+      "end_seconds": 42.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szeretsz / szeresz",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 234
+    }
+  ]
+}

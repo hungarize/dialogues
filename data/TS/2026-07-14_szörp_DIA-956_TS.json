@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-956",
+  "title": "szörp",
+  "audio_filename": "2026-07-14_szörp_DIA-956.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-rp-39d8e65dfc58807fae07cc61687ff893",
+  "language": "hu",
+  "dialogue_lines": [
+    "Meghalok, olyan melegem van.",
+    "Brutális ez a nyár. Nem iszunk valami hideget?",
+    "Benne vagyok. Mondjuk egy jó kis bodzaszörpöt sok jéggel.",
+    "Juj, kösz, nem. Nem szeretem a bodzát.",
+    "Hogy lehet nem szeretni a bodzaszörpöt? Gyerekkorunk ikonikus itala!",
+    "Sosem volt a kedvencem.",
+    "Emlékszem, anyukámnál mindig ott volt a konyhában a szörp és a szóda.",
+    "A szénsavas dolgokat sem szeretem.",
+    "Se bodza, se szénsav. Akkor gondolom, fröccsöt sem iszol soha.",
+    "Nem iszom alkoholt sem.",
+    "Reménytelen vagy."
+  ],
+  "question_of_the_day": "Te szereted a szörpöt?",
+  "audio_duration_seconds": 46.067,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-14_szörp_DIA-956.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:17:58+00:00",
+    "source_sha256": "d099a3155204749e2dbb1fb613c928f425d58f96404d3f099ffcf01b717a2c1a",
+    "audio_sha256": "d2913a46e05e32027157d285e3e9cf84ee20dfa1c4ba79e1d7fa36d6bebc353d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "Áh,",
+        "start_seconds": 1.724,
+        "end_seconds": 2.067
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 21.281,
+        "end_seconds": 21.645
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 24.243,
+        "end_seconds": 24.343
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szörp",
+      "start_seconds": 0.27,
+      "end_seconds": 0.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meghalok, olyan melegem van.",
+      "start_seconds": 2.13,
+      "end_seconds": 4.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: melegem / melegen",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Brutális ez a nyár. Nem iszunk valami hideget?",
+      "start_seconds": 4.18,
+      "end_seconds": 7.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Benne vagyok. Mondjuk egy jó kis bodzaszörpöt sok jéggel.",
+      "start_seconds": 7.6,
+      "end_seconds": 12.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juj, kösz, nem. Nem szeretem a bodzát.",
+      "start_seconds": 12.46,
+      "end_seconds": 15.45,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: nem | Written / recognized: kösz / köszönöm.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy lehet nem szeretni a bodzaszörpöt? Gyerekkorunk ikonikus itala!",
+      "start_seconds": 16.22,
+      "end_seconds": 21.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sosem volt a kedvencem.",
+      "start_seconds": 21.88,
+      "end_seconds": 23.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Emlékszem, anyukámnál mindig ott volt a konyhában a szörp és a szóda.",
+      "start_seconds": 24.44,
+      "end_seconds": 29.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "A szénsavas dolgokat sem szeretem.",
+      "start_seconds": 30.42,
+      "end_seconds": 32.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Se bodza, se szénsav. Akkor gondolom, fröccsöt sem iszol soha.",
+      "start_seconds": 32.77,
+      "end_seconds": 38.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem iszom alkoholt sem.",
+      "start_seconds": 40.01,
+      "end_seconds": 41.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Reménytelen vagy.",
+      "start_seconds": 41.47,
+      "end_seconds": 42.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a szörpöt?",
+      "start_seconds": 43.55,
+      "end_seconds": 45.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 223
+    }
+  ]
+}

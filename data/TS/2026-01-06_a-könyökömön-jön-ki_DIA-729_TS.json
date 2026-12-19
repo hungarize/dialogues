@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-729",
+  "title": "A könyökömön jön ki.",
+  "audio_filename": "2026-01-06_a-könyökömön-jön-ki_DIA-729.mp3",
+  "source_page_url": "https://app.notion.com/p/A-k-ny-k-m-n-j-n-ki-2df8e65dfc58803dbd88fcc17abfa7dc",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hhh…",
+    "Mi az?",
+    "Francia házit írok.",
+    "És?",
+    "A családomról kell írnom.",
+    "És?",
+    "A könyökömön jön ki ez a téma.",
+    "Minden nyelvkönyvben előkerül ez a téma.",
+    "Tudom, épp ez a baj. Nem tudnak a nyelvkönyvírók jobb témákat találni?",
+    "De ez fontos és hasznos téma.",
+    "Hát nekem nem. Mit írjak? Hogy a szüleim kiskoromban meghaltak? Hogy az alkoholista nagypapám és a depressziós nagymamám nevelt fel? Vagy esetleg hogy a testvérem börtönben van?",
+    "Jó, tényleg nem egyszerű a családod.",
+    "Hát nem. Inkább írok egy fiktív történetet.",
+    "Vagy esetleg írhatsz a kedves feleségedről és a cuki kiskutyádról.",
+    "Hhh… Jó."
+  ],
+  "question_of_the_day": "Neked milyen téma jön ki a könyöködön? 😁",
+  "audio_duration_seconds": 58.985,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-06_a-könyökömön-jön-ki_DIA-729.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:27:22+00:00",
+    "source_sha256": "ce6069626ead5995a8b6822d6cd025a5e712f524e9712ef05d89d5404956d2b1",
+    "audio_sha256": "f789d8d01b3367c25197410d30551cb9d8333a90597d306e38cf9dd5d977327a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.906,
+    "unmatched_recognized_words": [
+      {
+        "text": "egy",
+        "start_seconds": 24.826,
+        "end_seconds": 25.028
+      },
+      {
+        "text": "nem.",
+        "start_seconds": 28.399,
+        "end_seconds": 28.52
+      },
+      {
+        "text": "Öh,",
+        "start_seconds": 53.389,
+        "end_seconds": 53.592
+      },
+      {
+        "text": "A",
+        "start_seconds": 58.52,
+        "end_seconds": 58.542
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "A könyökömön jön ki.",
+      "start_seconds": 0.52,
+      "end_seconds": 1.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hhh…",
+      "start_seconds": 3.21,
+      "end_seconds": 4.06,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hmm...",
+        "score": 0.333,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az?",
+      "start_seconds": 4.42,
+      "end_seconds": 5.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Francia házit írok.",
+      "start_seconds": 5.78,
+      "end_seconds": 7.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 7.64,
+      "end_seconds": 8.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "A családomról kell írnom.",
+      "start_seconds": 8.64,
+      "end_seconds": 10.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 10.73,
+      "end_seconds": 10.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "A könyökömön jön ki ez a téma.",
+      "start_seconds": 12.88,
+      "end_seconds": 14.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minden nyelvkönyvben előkerül ez a téma.",
+      "start_seconds": 15.36,
+      "end_seconds": 17.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, épp ez a baj. Nem tudnak a nyelvkönyvírók jobb témákat találni?",
+      "start_seconds": 18.0,
+      "end_seconds": 23.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: nyelvkönyvírók / nyelvkönyvírok",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ez fontos és hasznos téma.",
+      "start_seconds": 24.52,
+      "end_seconds": 26.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát nekem nem. Mit írjak? Hogy a szüleim kiskoromban meghaltak? Hogy az alkoholista nagypapám és a depressziós nagymamám nevelt fel? Vagy esetleg hogy a testvérem börtönben van?",
+      "start_seconds": 26.98,
+      "end_seconds": 39.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: nagypapám / nagyapám",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, tényleg nem egyszerű a családod.",
+      "start_seconds": 40.0,
+      "end_seconds": 42.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát nem. Inkább írok egy fiktív történetet.",
+      "start_seconds": 42.94,
+      "end_seconds": 46.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vagy esetleg írhatsz a kedves feleségedről és a cuki kiskutyádról.",
+      "start_seconds": 47.26,
+      "end_seconds": 52.25,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: cuki | Written / recognized: kiskutyádról / cukikiskutyádról.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hhh… Jó.",
+      "start_seconds": 54.0,
+      "end_seconds": 54.57,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Jó.",
+        "score": 0.571,
+        "previous_start": 54.0,
+        "previous_end": 54.57,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked milyen téma jön ki a könyöködön? 😁",
+      "start_seconds": 55.95,
+      "end_seconds": 58.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    }
+  ]
+}

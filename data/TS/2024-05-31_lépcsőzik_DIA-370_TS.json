@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-370",
+  "title": "lépcsőzik",
+  "audio_filename": "2024-05-31_lépcsőzik_DIA-370.mp3",
+  "source_page_url": "https://app.notion.com/p/l-pcs-zik-1b04d0bfdc1740c88c10197bf9491b96",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hát te meg hova mész? Itt a lift.",
+    "Én lépcsőzöm.",
+    "Ne viccelj! Az ötödiken van az irodánk.",
+    "És? Ennyi testmozgás kell.",
+    "Aha… Ezt éppen te mondod? Aki a szomszéd utcából is autóval jön dolgozni?",
+    "Most mit mondjak… Változik az ember…",
+    "Szerintem itt valami másról van szó… Ki vele! Miért lépcsőzöl?",
+    "Hát jó… Elmondom. A múlt héten bent ragadtam a liftben 10 percre.",
+    "Itt az irodaházban?",
+    "Igen. Nagyon rémisztő volt.",
+    "Jesszus! Azt elhiszem.",
+    "Szóval eldöntöttem, hogy mostantól inkább lépcsőzöm. És tényleg kell a testmozgás is."
+  ],
+  "question_of_the_day": "Te általában lifttel mész, vagy inkább lépcsőzöl?",
+  "audio_duration_seconds": 47.286,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-31_lépcsőzik_DIA-370.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:57:19+00:00",
+    "source_sha256": "01851067e8b3394e7e93cd05dc80317396eaec889d7e4fb8c362fe769f89574c",
+    "audio_sha256": "f530dd229a266e7258023b9d5ddc08ed6f5d0a79593e09019d66bb32342090b3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.982,
+    "unmatched_recognized_words": [
+      {
+        "text": "egy",
+        "start_seconds": 40.615,
+        "end_seconds": 40.755
+      },
+      {
+        "text": "megkeletes",
+        "start_seconds": 40.796,
+        "end_seconds": 41.458
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lépcsőzik",
+      "start_seconds": 0.55,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát te meg hova mész? Itt a lift.",
+      "start_seconds": 1.77,
+      "end_seconds": 4.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én lépcsőzöm.",
+      "start_seconds": 4.23,
+      "end_seconds": 5.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne viccelj! Az ötödiken van az irodánk.",
+      "start_seconds": 5.58,
+      "end_seconds": 8.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "És? Ennyi testmozgás kell.",
+      "start_seconds": 8.44,
+      "end_seconds": 10.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 285
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha… Ezt éppen te mondod? Aki a szomszéd utcából is autóval jön dolgozni?",
+      "start_seconds": 10.95,
+      "end_seconds": 16.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mit mondjak… Változik az ember…",
+      "start_seconds": 16.37,
+      "end_seconds": 18.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem itt valami másról van szó… Ki vele! Miért lépcsőzöl?",
+      "start_seconds": 19.03,
+      "end_seconds": 24.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát jó… Elmondom. A múlt héten bent ragadtam a liftben 10 percre.",
+      "start_seconds": 24.64,
+      "end_seconds": 30.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Itt az irodaházban?",
+      "start_seconds": 30.41,
+      "end_seconds": 31.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nagyon rémisztő volt.",
+      "start_seconds": 32.08,
+      "end_seconds": 33.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszus! Azt elhiszem.",
+      "start_seconds": 34.18,
+      "end_seconds": 36.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval eldöntöttem, hogy mostantól inkább lépcsőzöm. És tényleg kell a testmozgás is.",
+      "start_seconds": 36.73,
+      "end_seconds": 42.17,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 11,
+      "review_reason": "Not recognized: tényleg, kell, a",
+      "recognition_notes": "Written / recognized: testmozgás / mozgás",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Szóval eldöntöttem, hogy mostantól inkább lépcsőzöm, és tényleg kellett ez mozgás is.",
+        "score": 0.958,
+        "previous_start": 36.73,
+        "previous_end": 42.17
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te általában lifttel mész, vagy inkább lépcsőzöl?",
+      "start_seconds": 43.42,
+      "end_seconds": 46.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: lifttel / liftel",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    }
+  ]
+}

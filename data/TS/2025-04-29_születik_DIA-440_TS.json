@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-440",
+  "title": "születik",
+  "audio_filename": "2025-04-29_születik_DIA-440.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-letik-1e38e65dfc5880eb85cad35835f12e32",
+  "language": "hu",
+  "dialogue_lines": [
+    "Panni, képzeld, nagy hírem van!",
+    "Na, mi az?",
+    "Apuka leszek!",
+    "Komolyan? Gratulálok!",
+    "Köszi.",
+    "Mikor születik a baba?",
+    "Szeptember 4-e (negyedike) körül.",
+    "Komolyan?? Én is szeptember 4-én (negyedikén) születtem!",
+    "Tényleg? Az vicces!",
+    "És fiú lesz vagy lány?",
+    "Kislány.",
+    "Ahh.. És Panni lesz a neve?",
+    "Nem. Fanni.",
+    "Panni - Fanni, az majdnem ugyanaz! Ah, remélem, tényleg szeptember 4-én születik!"
+  ],
+  "question_of_the_day": "Te mikor születtél?",
+  "audio_duration_seconds": 33.977,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_születik_DIA-440.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:44:04+00:00",
+    "source_sha256": "2303debd434995362aae1d818cdb0ad6e7ec64c9cb61647d1434488b48da9437",
+    "audio_sha256": "64f2b785a21f6ad2f79c6d9379e10d02da3fe9145893f5812f396c98eec29e2d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.944,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 21.504,
+        "end_seconds": 21.887
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "születik",
+      "start_seconds": 0.41,
+      "end_seconds": 1.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Panni, képzeld, nagy hírem van!",
+      "start_seconds": 1.58,
+      "end_seconds": 3.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mi az?",
+      "start_seconds": 4.04,
+      "end_seconds": 4.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Apuka leszek!",
+      "start_seconds": 5.24,
+      "end_seconds": 6.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Gratulálok!",
+      "start_seconds": 7.04,
+      "end_seconds": 8.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 8.65,
+      "end_seconds": 9.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor születik a baba?",
+      "start_seconds": 9.54,
+      "end_seconds": 10.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeptember 4-e (negyedike) körül.",
+      "start_seconds": 11.06,
+      "end_seconds": 12.15,
+      "word_match_coverage": 0.6,
+      "needs_review": false,
+      "line_index": 6,
+      "review_reason": "Not recognized: 4, negyedike",
+      "recognition_notes": "Written / recognized: e / 4-e",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Szeptember negyedike körül.",
+        "score": 0.906,
+        "previous_start": 11.06,
+        "previous_end": 12.15
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?? Én is szeptember 4-én (negyedikén) születtem!",
+      "start_seconds": 13.17,
+      "end_seconds": 16.16,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 7,
+      "review_reason": "Not recognized: 4, negyedikén",
+      "recognition_notes": "Written / recognized: én / 4-én",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Komolyan? Én is szeptemben egyedikén születtem?",
+        "score": 0.92,
+        "previous_start": 13.17,
+        "previous_end": 16.16
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Az vicces!",
+      "start_seconds": 16.27,
+      "end_seconds": 18.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "És fiú lesz vagy lány?",
+      "start_seconds": 18.3,
+      "end_seconds": 19.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 321
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kislány.",
+      "start_seconds": 20.45,
+      "end_seconds": 20.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh.. És Panni lesz a neve?",
+      "start_seconds": 22.22,
+      "end_seconds": 23.35,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Fanni.",
+      "start_seconds": 23.46,
+      "end_seconds": 24.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Panni - Fanni, az majdnem ugyanaz! Ah, remélem, tényleg szeptember 4-én születik!",
+      "start_seconds": 25.24,
+      "end_seconds": 31.03,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: 4 | Written / recognized: Ah / az; én / 4-én",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mikor születtél?",
+      "start_seconds": 31.73,
+      "end_seconds": 33.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

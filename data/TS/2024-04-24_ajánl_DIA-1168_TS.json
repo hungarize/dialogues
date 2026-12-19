@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1168",
+  "title": "ajánl",
+  "audio_filename": "2024-04-24_ajánl_DIA-1168.mp3",
+  "source_page_url": "https://app.notion.com/p/aj-nl-711107b22c12440ba4357ca4050723de",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tamás, te sok éttermet ismersz a városban, ugye?",
+    "Igen, szeretek új éttermeket kipróbálni. Miért?",
+    "Jövő héten lesz apukám 50. szülinapja, és szeretnénk elmenni egy étterembe megünnepelni. Tudsz ajánlani egy jó éttermet?",
+    "Hmm… Csak a szűk család lesz ott?",
+    "Nem, mindenki ott lesz, szerintem legalább 10-en leszünk.",
+    "Akkor én egy all-you-can-eat éttermet ajánlanék.",
+    "A Trófeát például? Én csak azt az egy all-you-can-eat éttermet ismerem.",
+    "Ó, a Trófeánál sokkal jobb all-you-can-eat éttermek is vannak! Például a Buda Gourmet. Az közel is van hozzátok.",
+    "Buda Gourmet? Soha nem hallottam róla.",
+    "A Kolosy tér közelében van. Finomabbak az ételek, mint a Trófeában, és kevesebben is vannak.",
+    "Tényleg? Ez szuper, köszi az ajánlást!"
+  ],
+  "question_of_the_day": "Te szeretsz all-you-can-eat étterembe járni? Melyik all-you-can-eat éttermet ajánlanád?",
+  "audio_duration_seconds": 59.57,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-24_ajánl_DIA-1168.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:24:24+00:00",
+    "source_sha256": "c9c08370e038d968c8b170ddc9f141b9d5bc0faf63ef59073eb0a4d4122da2a4",
+    "audio_sha256": "0d8dbd146365524d5443d6e82497a8c33a104c36f86b81b7ad1ac3a24ea5f54d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 2,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.934,
+    "unmatched_recognized_words": [
+      {
+        "text": "olyuken",
+        "start_seconds": 30.831,
+        "end_seconds": 31.336
+      },
+      {
+        "text": "Na",
+        "start_seconds": 51.027,
+        "end_seconds": 51.169
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 54.23,
+        "end_seconds": 54.391
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ajánl",
+      "start_seconds": 0.47,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tamás, te sok éttermet ismersz a városban, ugye?",
+      "start_seconds": 2.13,
+      "end_seconds": 4.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: ismersz / ismelsz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, szeretek új éttermeket kipróbálni. Miért?",
+      "start_seconds": 5.58,
+      "end_seconds": 8.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jövő héten lesz apukám 50. szülinapja, és szeretnénk elmenni egy étterembe megünnepelni. Tudsz ajánlani egy jó éttermet?",
+      "start_seconds": 9.09,
+      "end_seconds": 17.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: 50 / ötvenedik",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm… Csak a szűk család lesz ott?",
+      "start_seconds": 18.35,
+      "end_seconds": 20.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, mindenki ott lesz, szerintem legalább 10-en leszünk.",
+      "start_seconds": 20.85,
+      "end_seconds": 24.53,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: 10 | Written / recognized: en / tizen",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor én egy all-you-can-eat éttermet ajánlanék.",
+      "start_seconds": 25.2,
+      "end_seconds": 28.34,
+      "word_match_coverage": 0.778,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: you / Oyu; eat / Kenit",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Akkor én egy oly jó kenítettel meg ajánlanék.",
+        "score": 0.789,
+        "previous_start": 25.2,
+        "previous_end": 28.34,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Trófeát például? Én csak azt az egy all-you-can-eat éttermet ismerem.",
+      "start_seconds": 28.5,
+      "end_seconds": 32.31,
+      "word_match_coverage": 0.714,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "A trófeát például. Én csak azt az egy olyukenítét ismerem.",
+        "score": 0.835,
+        "previous_start": 28.5,
+        "previous_end": 32.31,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, a Trófeánál sokkal jobb all-you-can-eat éttermek is vannak! Például a Buda Gourmet. Az közel is van hozzátok.",
+      "start_seconds": 32.66,
+      "end_seconds": 40.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Ó / Óóó,; Trófeánál / Trofeánál; Buda / Buddha",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Buda Gourmet? Soha nem hallottam róla.",
+      "start_seconds": 40.47,
+      "end_seconds": 42.87,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Buda | Written / recognized: Gourmet / Budagurmé?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Kolosy tér közelében van. Finomabbak az ételek, mint a Trófeában, és kevesebben is vannak.",
+      "start_seconds": 43.1,
+      "end_seconds": 50.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Kolosy / Kolosi; Trófeában / Tófeában,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Ez szuper, köszi az ajánlást!",
+      "start_seconds": 50.26,
+      "end_seconds": 52.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz all-you-can-eat étterembe járni? Melyik all-you-can-eat éttermet ajánlanád?",
+      "start_seconds": 53.62,
+      "end_seconds": 58.95,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: all",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

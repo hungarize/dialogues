@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-352",
+  "title": "összehasonlítási alap",
+  "audio_filename": "2025-03-21_összehasonlítási-alap_DIA-352.mp3",
+  "source_page_url": "https://app.notion.com/p/sszehasonl-t-si-alap-1a68e65dfc588024befbf52cfc2bdc79",
+  "language": "hu",
+  "dialogue_lines": [
+    "Peti! Peti!",
+    "Jézusom, Juli! Szia. Micsoda meglepetés!",
+    "Úgy tűnik, mi mindig csak a vasútállomásokon futunk össze. A múltkor a Nyugatiban találkoztunk. Hú, jó nagy ez a bőrönd! Hova utazol?",
+    "Képzeld, Lyonba.",
+    "Azta, vonattal?",
+    "Aha. Gondoltam kipróbálom, milyen átvonatozni Európán.",
+    "Szerintem tetszeni fog. Lyon egy csendes kis város, nem olyan zsúfolt és zajos, mint Párizs.",
+    "Nem tudom, még sosem voltam Franciaországban, szóval nincs összehasonlítási alapom.",
+    "Azért Párizst is érdemes egyszer megnézni. Olyan romantikus az a város!",
+    "Az az igazság, hogy a nagyvárosok nem nekem valók. És te hova mész?",
+    "Én csak a nagymamámhoz Vácra. De rohanok is, mert 10 perc múlva megy a vonatom. Jó utat neked! Örülök, hogy láttalak! És írj majd, hogy tetszett!",
+    "Rendben! Jó utat!"
+  ],
+  "question_of_the_day": "Te a kis vagy a nagy városokat szereted jobban?",
+  "audio_duration_seconds": 64.25,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-03-21_összehasonlítási-alap_DIA-352.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:09:37+00:00",
+    "source_sha256": "01eff2ea53b7046d9b2ed2f9fec91aa115b3167971d94297d2f1c54da0c11e4c",
+    "audio_sha256": "1a6a3219144e4a18bf868a4daf4c17a7653bf15b3f4654977df189bb1ad9e2b0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 21.047,
+        "end_seconds": 21.108
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 43.061,
+        "end_seconds": 43.504
+      },
+      {
+        "text": "Ja,",
+        "start_seconds": 48.161,
+        "end_seconds": 48.342
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 56.877,
+        "end_seconds": 57.017
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "összehasonlítási alap",
+      "start_seconds": 1.22,
+      "end_seconds": 2.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Peti! Peti!",
+      "start_seconds": 2.75,
+      "end_seconds": 4.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 319
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, Juli! Szia. Micsoda meglepetés!",
+      "start_seconds": 4.73,
+      "end_seconds": 8.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy tűnik, mi mindig csak a vasútállomásokon futunk össze. A múltkor a Nyugatiban találkoztunk. Hú, jó nagy ez a bőrönd! Hova utazol?",
+      "start_seconds": 9.54,
+      "end_seconds": 18.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, Lyonba.",
+      "start_seconds": 18.97,
+      "end_seconds": 20.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta, vonattal?",
+      "start_seconds": 20.63,
+      "end_seconds": 21.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Azta / Azt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Gondoltam kipróbálom, milyen átvonatozni Európán.",
+      "start_seconds": 22.2,
+      "end_seconds": 25.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem tetszeni fog. Lyon egy csendes kis város, nem olyan zsúfolt és zajos, mint Párizs.",
+      "start_seconds": 26.4,
+      "end_seconds": 32.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, még sosem voltam Franciaországban, szóval nincs összehasonlítási alapom.",
+      "start_seconds": 32.89,
+      "end_seconds": 37.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azért Párizst is érdemes egyszer megnézni. Olyan romantikus az a város!",
+      "start_seconds": 38.41,
+      "end_seconds": 42.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az az igazság, hogy a nagyvárosok nem nekem valók. És te hova mész?",
+      "start_seconds": 43.54,
+      "end_seconds": 47.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én csak a nagymamámhoz Vácra. De rohanok is, mert 10 perc múlva megy a vonatom. Jó utat neked! Örülök, hogy láttalak! És írj majd, hogy tetszett!",
+      "start_seconds": 48.1,
+      "end_seconds": 57.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Vácra / válszra.; 10 / tíz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben! Jó utat!",
+      "start_seconds": 58.19,
+      "end_seconds": 59.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te a kis vagy a nagy városokat szereted jobban?",
+      "start_seconds": 61.05,
+      "end_seconds": 63.64,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: nagy | Written / recognized: városokat / nagyvárosokat",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 167
+    }
+  ]
+}

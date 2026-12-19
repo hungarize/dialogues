@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-827",
+  "title": "plakát",
+  "audio_filename": "2026-03-26_plakát_DIA-827.mp3",
+  "source_page_url": "https://app.notion.com/p/plak-t-32f8e65dfc5880eb996be0511bb84e89",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jézusom, mi ez a plakát?",
+    "Most látod először?",
+    "Igen.",
+    "Pedig tele van velük a város.",
+    "Komolyan?",
+    "Aha.",
+    "Mostanában ritkán jövök a belvárosba.",
+    "Miért, a külvárosban nincsenek plakátok?",
+    "Szerencsére nincsenek. Utálom őket.",
+    "Megértem. Tényleg nagyon rosszak."
+  ],
+  "question_of_the_day": "A te városodban sok plakát van?",
+  "audio_duration_seconds": 27.08,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-26_plakát_DIA-827.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:17:21+00:00",
+    "source_sha256": "00c1fbe23bca59f0a6f91eaab016b6c974a7b4177fc39914e41ca0c2027b6687",
+    "audio_sha256": "ec4cce2cceb9ffb253ae1110a74992ac5a6801e36cba61e98a3f9fdd2053adc3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 135,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 10.343,
+        "end_seconds": 10.605
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "plakát",
+      "start_seconds": 0.47,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, mi ez a plakát?",
+      "start_seconds": 1.71,
+      "end_seconds": 3.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most látod először?",
+      "start_seconds": 4.12,
+      "end_seconds": 5.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 5.62,
+      "end_seconds": 6.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pedig tele van velük a város.",
+      "start_seconds": 6.57,
+      "end_seconds": 8.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 8.47,
+      "end_seconds": 9.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 9.47,
+      "end_seconds": 9.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 158
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mostanában ritkán jövök a belvárosba.",
+      "start_seconds": 10.87,
+      "end_seconds": 13.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, a külvárosban nincsenek plakátok?",
+      "start_seconds": 13.56,
+      "end_seconds": 16.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerencsére nincsenek. Utálom őket.",
+      "start_seconds": 17.02,
+      "end_seconds": 19.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Utálom / Ótállom",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megértem. Tényleg nagyon rosszak.",
+      "start_seconds": 20.11,
+      "end_seconds": 22.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te városodban sok plakát van?",
+      "start_seconds": 23.99,
+      "end_seconds": 26.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 218
+    }
+  ]
+}

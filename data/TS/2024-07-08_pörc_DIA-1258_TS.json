@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1258",
+  "title": "pörc",
+  "audio_filename": "2024-07-08_pörc_DIA-1258.mp3",
+  "source_page_url": "https://app.notion.com/p/p-rc-989c592c3c654c81acccfda7b181bb06",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit eszel?",
+    "Pörcöt. Kérsz?",
+    "Mi az a pörc?",
+    "Nagyon finom.",
+    "Jó, de miből van?",
+    "Hát, a disznó bőre.",
+    "Fujj. Tényleg?",
+    "Aha. De ez miért baj? Vega vagy?",
+    "Eszem disznóhúst persze, de nem a bőrét!",
+    "Pedig nagyon finom. Biztos nem kóstolod meg?",
+    "Na jó, megkóstolom.",
+    "Na milyen?",
+    "Te, ez tényleg nem rossz!"
+  ],
+  "question_of_the_day": "Te szereted a pörcöt?",
+  "audio_duration_seconds": 34.611,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_pörc_DIA-1258.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:20:39+00:00",
+    "source_sha256": "1c37f8988ec5a3d4aa2569764282ebc9319008b0cbcd13ba5e8239b17fb03e81",
+    "audio_sha256": "04105dbd90b8f733921f5fd27a488f3e3b408ec596ceeb0bc3122ebe62f77772",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 168,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.917,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jó,",
+        "start_seconds": 8.406,
+        "end_seconds": 8.629
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "pörc",
+      "start_seconds": 0.44,
+      "end_seconds": 1.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit eszel?",
+      "start_seconds": 1.67,
+      "end_seconds": 2.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pörcöt. Kérsz?",
+      "start_seconds": 3.46,
+      "end_seconds": 4.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az a pörc?",
+      "start_seconds": 5.48,
+      "end_seconds": 6.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 322
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon finom.",
+      "start_seconds": 6.9,
+      "end_seconds": 7.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, de miből van?",
+      "start_seconds": 8.29,
+      "end_seconds": 9.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a disznó bőre.",
+      "start_seconds": 10.03,
+      "end_seconds": 11.96,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 5,
+      "review_reason": "Not recognized: bőre",
+      "recognition_notes": "Written / recognized: disznó / disznóbőre.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 167,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hattam a disznóbőre.",
+        "score": 0.903,
+        "previous_start": 10.03,
+        "previous_end": 11.96
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fujj. Tényleg?",
+      "start_seconds": 12.52,
+      "end_seconds": 14.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Fujj / Fúj,",
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds male; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. De ez miért baj? Vega vagy?",
+      "start_seconds": 14.41,
+      "end_seconds": 17.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Eszem disznóhúst persze, de nem a bőrét!",
+      "start_seconds": 18.32,
+      "end_seconds": 21.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pedig nagyon finom. Biztos nem kóstolod meg?",
+      "start_seconds": 21.31,
+      "end_seconds": 24.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Pedig / Még",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na jó, megkóstolom.",
+      "start_seconds": 24.89,
+      "end_seconds": 26.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na milyen?",
+      "start_seconds": 27.54,
+      "end_seconds": 28.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, ez tényleg nem rossz!",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 12,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: Te, ez, tényleg, nem, rossz",
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "doubtful",
+        "heard": "Miem,",
+        "score": 0.174,
+        "previous_start": null,
+        "previous_end": null
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a pörcöt?",
+      "start_seconds": 28.0,
+      "end_seconds": 30.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 358
+    }
+  ]
+}

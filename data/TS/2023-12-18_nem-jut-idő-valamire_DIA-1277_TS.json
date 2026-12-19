@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1277",
+  "title": "nem jut idő valamire",
+  "audio_filename": "2023-12-18_nem-jut-idő-valamire_DIA-1277.mp3",
+  "source_page_url": "https://app.notion.com/p/nem-jut-id-valamire-a1a9e64bc4284f048b3938ddd339d844",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hé, Pisti, hogy áll a fogadalmad?",
+    "Melyik?",
+    "Hát hogy ebben az évben elolvasol legalább 12 könyvet.",
+    "Ja, az? Áh, lehetetlen.",
+    "Hogyhogy lehetetlen?",
+    "Soha nem jut időm az olvasásra… Napközben egész nap rohanok, aztán hazaérkezem a munka után, játszom a gyerekekkel, vacsorázunk, tévézünk, és már vége is van a napnak.",
+    "És este az ágyban?",
+    "Egy oldal után elalszom.",
+    "Hány könyvet olvastál el idén?",
+    "Talán ötöt.",
+    "Hát… Még van egy hét az évből.",
+    "Kizárt, hogy elolvassak 7 könyvet egy hét alatt."
+  ],
+  "question_of_the_day": "Neked mire nem jutott elég időd idén?",
+  "audio_duration_seconds": 45.155,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-18_nem-jut-idő-valamire_DIA-1277.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:22:30+00:00",
+    "source_sha256": "9abd25ee28c79df80b7c48e7353d3b4610c8da0e376684f5b32c808f4a95758d",
+    "audio_sha256": "ba4ea0bd443b7d5b8630b72ce6db7a9a6be551a45e7a28f6b5f562e2a82a520a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hm.",
+        "start_seconds": 30.0,
+        "end_seconds": 30.242
+      },
+      {
+        "text": "Öt",
+        "start_seconds": 33.066,
+        "end_seconds": 33.248
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nem jut idő valamire",
+      "start_seconds": 0.43,
+      "end_seconds": 1.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hé, Pisti, hogy áll a fogadalmad?",
+      "start_seconds": 2.38,
+      "end_seconds": 4.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyik?",
+      "start_seconds": 4.65,
+      "end_seconds": 5.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát hogy ebben az évben elolvasol legalább 12 könyvet.",
+      "start_seconds": 5.8,
+      "end_seconds": 9.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: elolvasol / elolvasom; 12 / tizenkét",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, az? Áh, lehetetlen.",
+      "start_seconds": 9.87,
+      "end_seconds": 12.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy lehetetlen?",
+      "start_seconds": 12.51,
+      "end_seconds": 13.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "Soha nem jut időm az olvasásra… Napközben egész nap rohanok, aztán hazaérkezem a munka után, játszom a gyerekekkel, vacsorázunk, tévézünk, és már vége is van a napnak.",
+      "start_seconds": 14.07,
+      "end_seconds": 26.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: vacsorázunk / vacsolázunk,; már / mert",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "És este az ágyban?",
+      "start_seconds": 26.36,
+      "end_seconds": 27.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy oldal után elalszom.",
+      "start_seconds": 28.0,
+      "end_seconds": 29.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hány könyvet olvastál el idén?",
+      "start_seconds": 30.91,
+      "end_seconds": 32.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán ötöt.",
+      "start_seconds": 32.98,
+      "end_seconds": 34.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Még van egy hét az évből.",
+      "start_seconds": 35.54,
+      "end_seconds": 37.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 255
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kizárt, hogy elolvassak 7 könyvet egy hét alatt.",
+      "start_seconds": 38.14,
+      "end_seconds": 41.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: 7 / hét",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mire nem jutott elég időd idén?",
+      "start_seconds": 42.25,
+      "end_seconds": 44.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 172
+    }
+  ]
+}

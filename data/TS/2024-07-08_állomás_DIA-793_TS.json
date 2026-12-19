@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-793",
+  "title": "állomás",
+  "audio_filename": "2024-07-08_állomás_DIA-793.mp3",
+  "source_page_url": "https://app.notion.com/p/llom-s-31eed64dc6df475ba6886c27604c8117",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Lara!",
+    "Szia, Soma! Mi újság? Itt vagy?",
+    "Nem, ne haragudj, 10 percet késni fogok. Késik a vonatom.",
+    "A vonatod? Te vonattal jössz?",
+    "Aha. Mindig vonattal megyek a belvárosba.",
+    "Komolyan?",
+    "Igen. Sokkal gyorsabb, mint autóval menni.",
+    "Nahát! És közel laksz az állomáshoz?",
+    "Ó, igen, nagyon közel. Csak 5 perc biciklivel az állomás.",
+    "Nahát! Jól van, semmi baj, én itthon vagyok. Várlak szeretettel."
+  ],
+  "question_of_the_day": "Te közel laksz az állomáshoz?",
+  "audio_duration_seconds": 33.294,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_állomás_DIA-793.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:23:34+00:00",
+    "source_sha256": "e1795916aec9a959e4197ea6cd9f4210cc4881e7d7b9215430f877b46c106624",
+    "audio_sha256": "0ce2288a1052bd7be780c4e8c57ff57851a33db424e1adf57bec122e52f187c0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 18.001,
+        "end_seconds": 18.122
+      },
+      {
+        "text": "Na",
+        "start_seconds": 25.522,
+        "end_seconds": 25.622
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "állomás",
+      "start_seconds": 0.21,
+      "end_seconds": 0.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Lara!",
+      "start_seconds": 0.86,
+      "end_seconds": 2.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Soma! Mi újság? Itt vagy?",
+      "start_seconds": 2.63,
+      "end_seconds": 4.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, ne haragudj, 10 percet késni fogok. Késik a vonatom.",
+      "start_seconds": 5.1,
+      "end_seconds": 8.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "A vonatod? Te vonattal jössz?",
+      "start_seconds": 9.09,
+      "end_seconds": 11.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Mindig vonattal megyek a belvárosba.",
+      "start_seconds": 11.28,
+      "end_seconds": 13.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 14.09,
+      "end_seconds": 14.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 349
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Sokkal gyorsabb, mint autóval menni.",
+      "start_seconds": 15.08,
+      "end_seconds": 17.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! És közel laksz az állomáshoz?",
+      "start_seconds": 17.94,
+      "end_seconds": 20.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Nahát / hát.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, igen, nagyon közel. Csak 5 perc biciklivel az állomás.",
+      "start_seconds": 20.87,
+      "end_seconds": 25.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Ó / No,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! Jól van, semmi baj, én itthon vagyok. Várlak szeretettel.",
+      "start_seconds": 25.45,
+      "end_seconds": 29.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Nahát / hát.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te közel laksz az állomáshoz?",
+      "start_seconds": 30.61,
+      "end_seconds": 32.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

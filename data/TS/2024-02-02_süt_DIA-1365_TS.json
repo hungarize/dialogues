@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1365",
+  "title": "süt",
+  "audio_filename": "2024-02-02_süt_DIA-1365.mp3",
+  "source_page_url": "https://app.notion.com/p/s-t-cd39fed8ae5642a3a13fdd107a8a9afa",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hm, de jó illatok vannak!",
+    "Ugye? Csokis kalácsot sütök.",
+    "Valami fagyasztott kalácsot?",
+    "Nem, tényleg én sütöm.",
+    "Te? Sütsz? Soha nem sütsz!",
+    "De most elkezdek sütni.",
+    "Hogyhogy?",
+    "Nagyon sok jó süti recept van a Street Kitchen-ön. Szeretnék kipróbálni egy párat.",
+    "Óóó, ez nagyon jól hangzik! Tetszik az ötlet!",
+    "Nekem is.",
+    "És mikor lesz kész a kalács?",
+    "Kábé 10 perc.",
+    "Nyami!"
+  ],
+  "question_of_the_day": "Te tudsz sütni?",
+  "audio_duration_seconds": 34.031,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-02_süt_DIA-1365.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:44:10+00:00",
+    "source_sha256": "4ea4d51da60175b84cfb2a5e72ac5f81577af462e997f8bce28e62d7b61c44fe",
+    "audio_sha256": "f2551f1a17240824fed142c7ee2b26a5f909e9611f793ce800e1a8abfa5fd904",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 132,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "kis",
+        "start_seconds": 5.111,
+        "end_seconds": 5.212
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "süt",
+      "start_seconds": 0.41,
+      "end_seconds": 0.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm, de jó illatok vannak!",
+      "start_seconds": 2.53,
+      "end_seconds": 4.01,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: Hm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye? Csokis kalácsot sütök.",
+      "start_seconds": 4.14,
+      "end_seconds": 6.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Csokis / Csok",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami fagyasztott kalácsot?",
+      "start_seconds": 6.57,
+      "end_seconds": 8.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, tényleg én sütöm.",
+      "start_seconds": 8.72,
+      "end_seconds": 10.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te? Sütsz? Soha nem sütsz!",
+      "start_seconds": 10.38,
+      "end_seconds": 13.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "De most elkezdek sütni.",
+      "start_seconds": 14.26,
+      "end_seconds": 15.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 302
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 16.28,
+      "end_seconds": 17.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon sok jó süti recept van a Street Kitchen-ön. Szeretnék kipróbálni egy párat.",
+      "start_seconds": 17.8,
+      "end_seconds": 22.81,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: süti, ön | Written / recognized: recept / sütirecept; Kitchen / Kitchen-en.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Óóó, ez nagyon jól hangzik! Tetszik az ötlet!",
+      "start_seconds": 23.07,
+      "end_seconds": 25.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Óóó / Ó,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem is.",
+      "start_seconds": 26.49,
+      "end_seconds": 27.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mikor lesz kész a kalács?",
+      "start_seconds": 27.35,
+      "end_seconds": 28.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kábé 10 perc.",
+      "start_seconds": 29.06,
+      "end_seconds": 30.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Kábé / Kb.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyami!",
+      "start_seconds": 30.35,
+      "end_seconds": 31.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tudsz sütni?",
+      "start_seconds": 31.78,
+      "end_seconds": 32.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 353
+    }
+  ]
+}

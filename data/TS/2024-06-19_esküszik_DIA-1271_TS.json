@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1271",
+  "title": "esküszik",
+  "audio_filename": "2024-06-19_esküszik_DIA-1271.mp3",
+  "source_page_url": "https://app.notion.com/p/esk-szik-9f6467cad97e4ce1b62c1b8487335f57",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elmosogattál?",
+    "Ó, basszus, nem!",
+    "De megígérted, hogy elmosogatsz.",
+    "Ne haragudj, válaszolnom kellett egy nagyon fontos emailre.",
+    "Akkor most elmosogatsz?",
+    "Bocs, most rohannom kell edzésre. Ha hazajöttem, elmosogatok, jó? Esküszöm.",
+    "Reggel is ezt mondtad.",
+    "7:15-re itthon vagyok. 7:30-kor már egy darab mosatlan tányér sem lesz a mosogatóban.",
+    "Rendben. Ha nem így lesz, holnapra tökfőzeléket főzök ebédre.",
+    "Jaj, csak azt ne!",
+    "Miért, nem szereted a főztömet?",
+    "Ööö tessék? Nem hallottam, amit mondtál, de most rohanok edzésre. Majd jövök!"
+  ],
+  "question_of_the_day": "Fejezd be a mondatot: Esküszöm, (hogy) …",
+  "audio_duration_seconds": 48.066,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-19_esküszik_DIA-1271.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:09:34+00:00",
+    "source_sha256": "80ce936d834346a2b376f9ad17faa65917600b735f931bb1eabcfa20ea8609c0",
+    "audio_sha256": "cadbd48330cb928b3aaf50dc606e8a934a5f165b3d85ee16d2b4d2503c00f093",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "tök",
+        "start_seconds": 31.891,
+        "end_seconds": 32.072
+      },
+      {
+        "text": "Öhm,",
+        "start_seconds": 38.061,
+        "end_seconds": 38.423
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "esküszik",
+      "start_seconds": 0.59,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elmosogattál?",
+      "start_seconds": 2.03,
+      "end_seconds": 3.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, basszus, nem!",
+      "start_seconds": 3.58,
+      "end_seconds": 5.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "De megígérted, hogy elmosogatsz.",
+      "start_seconds": 5.92,
+      "end_seconds": 7.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne haragudj, válaszolnom kellett egy nagyon fontos emailre.",
+      "start_seconds": 8.08,
+      "end_seconds": 12.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: haragudj / horogúgy,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor most elmosogatsz?",
+      "start_seconds": 12.23,
+      "end_seconds": 13.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocs, most rohannom kell edzésre. Ha hazajöttem, elmosogatok, jó? Esküszöm.",
+      "start_seconds": 14.66,
+      "end_seconds": 20.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Reggel is ezt mondtad.",
+      "start_seconds": 20.74,
+      "end_seconds": 21.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "7:15-re itthon vagyok. 7:30-kor már egy darab mosatlan tányér sem lesz a mosogatóban.",
+      "start_seconds": 22.69,
+      "end_seconds": 29.0,
+      "word_match_coverage": 0.765,
+      "needs_review": false,
+      "line_index": 7,
+      "review_reason": "Not recognized: 7, 15, 7, 30",
+      "recognition_notes": "Written / recognized: re / 7.15-re; kor / 7.30-kor",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "7-15-re itthon vagyok, 7-30-kor már egy darab mosatlan tányér sem lesz a mosogató.",
+        "score": 0.981,
+        "previous_start": 22.69,
+        "previous_end": 29.0
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Ha nem így lesz, holnapra tökfőzeléket főzök ebédre.",
+      "start_seconds": 29.3,
+      "end_seconds": 33.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: tökfőzeléket / főzeléket",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, csak azt ne!",
+      "start_seconds": 33.78,
+      "end_seconds": 35.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, nem szereted a főztömet?",
+      "start_seconds": 35.54,
+      "end_seconds": 37.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö tessék? Nem hallottam, amit mondtál, de most rohanok edzésre. Majd jövök!",
+      "start_seconds": 37.96,
+      "end_seconds": 43.45,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: Ööö | Written / recognized: rohanok / rohadok",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "closing_question",
+      "text": "Fejezd be a mondatot: Esküszöm, (hogy) …",
+      "start_seconds": 44.6,
+      "end_seconds": 47.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 203
+    }
+  ]
+}

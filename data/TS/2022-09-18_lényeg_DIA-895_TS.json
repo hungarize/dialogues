@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-895",
+  "title": "lényeg",
+  "audio_filename": "2022-09-18_lényeg_DIA-895.mp3",
+  "source_page_url": "https://app.notion.com/p/l-nyeg-3688e65dfc588067a802ce2887df5033",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, nagy hírem van!",
+    "Nocsak. Micsoda?",
+    "Rékával külföldre utazunk a hétvégén!",
+    "Tényleg? Hova?",
+    "Az egész úgy kezdődött, hogy Rékának van egy unokatestvére. Tegnap egy kávézóba mentünk. Tudod, az a kis cuki kávézó az utca végén. Ott van az a nagyon finom túrótorta, ami …",
+    "A lényeget!",
+    "De ez a lényeg, mert a torta…",
+    "Figyu! Nagyon szeretlek, de két perc múlva indulnom kell az oviba a gyerekért. Nincs időm meghallgatni az egész életed történetét. Szóval mi a lényeg? Hova utaztok?",
+    "Svédországba.",
+    "Király. Majd küldj fotókat! Mennem kell, puszi!",
+    "Nahát … ez elég udvariatlan volt. A beszélgetésnek nem az a lényege, hogy meghallgatjuk a másikat?"
+  ],
+  "question_of_the_day": "Te is olyan elfoglalt vagy, hogy mindig csak a lényeg érdekel?",
+  "audio_duration_seconds": 53.658,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2022-09-18_lényeg_DIA-895.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:52:06+00:00",
+    "source_sha256": "87a6edaaa03564ac9a7a4a97c4ddc2366ac97f16262362ee0dfc16c3801e3e68",
+    "audio_sha256": "cc4f7bc773228753fecbdab13450adca8e7e827b1d86a87e3cb788945fec521c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 164,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.997,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na,",
+        "start_seconds": 3.744,
+        "end_seconds": 3.866
+      },
+      {
+        "text": "na",
+        "start_seconds": 3.907,
+        "end_seconds": 4.049
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 8.084,
+        "end_seconds": 8.206
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 12.156,
+        "end_seconds": 12.457
+      },
+      {
+        "text": "cuki",
+        "start_seconds": 16.065,
+        "end_seconds": 16.287
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lényeg",
+      "start_seconds": 0.51,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, nagy hírem van!",
+      "start_seconds": 1.56,
+      "end_seconds": 3.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nocsak. Micsoda?",
+      "start_seconds": 4.09,
+      "end_seconds": 4.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Nocsak / csak,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 303
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rékával külföldre utazunk a hétvégén!",
+      "start_seconds": 5.37,
+      "end_seconds": 7.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Hova?",
+      "start_seconds": 8.27,
+      "end_seconds": 9.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 253
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az egész úgy kezdődött, hogy Rékának van egy unokatestvére. Tegnap egy kávézóba mentünk. Tudod, az a kis cuki kávézó az utca végén. Ott van az a nagyon finom túrótorta, ami …",
+      "start_seconds": 9.65,
+      "end_seconds": 21.14,
+      "word_match_coverage": 0.967,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: cuki | Written / recognized: unokatestvére / testvére.; kávézóba / kávézóban",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "A lényeget!",
+      "start_seconds": 21.28,
+      "end_seconds": 22.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ez a lényeg, mert a torta…",
+      "start_seconds": 22.92,
+      "end_seconds": 24.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Figyu! Nagyon szeretlek, de két perc múlva indulnom kell az oviba a gyerekért. Nincs időm meghallgatni az egész életed történetét. Szóval mi a lényeg? Hova utaztok?",
+      "start_seconds": 25.04,
+      "end_seconds": 34.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Figyu / Figyelj,; Nincs / Tincs",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Svédországba.",
+      "start_seconds": 35.06,
+      "end_seconds": 36.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Király. Majd küldj fotókat! Mennem kell, puszi!",
+      "start_seconds": 36.31,
+      "end_seconds": 39.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát … ez elég udvariatlan volt. A beszélgetésnek nem az a lényege, hogy meghallgatjuk a másikat?",
+      "start_seconds": 40.9,
+      "end_seconds": 47.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is olyan elfoglalt vagy, hogy mindig csak a lényeg érdekel?",
+      "start_seconds": 49.84,
+      "end_seconds": 52.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 207
+    }
+  ]
+}

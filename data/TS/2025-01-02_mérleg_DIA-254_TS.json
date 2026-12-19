@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-254",
+  "title": "mérleg",
+  "audio_filename": "2025-01-02_mérleg_DIA-254.mp3",
+  "source_page_url": "https://app.notion.com/p/m-rleg-16e8e65dfc588083b5bedc25df0b1233",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit álldogálsz itt a fürdőszobában?",
+    "Szeretném megmérni, hány kiló vagyok.",
+    "És? Nem működik a mérleg?",
+    "De, működik, csak nem merek ráállni. Biztos rengeteget híztam karácsonykor.",
+    "Hát, jó sok bejglit ettél…",
+    "És zserbót… és szaloncukrot… Ú, mi volt az a finom süti, amit anyukád csinált?",
+    "Hókifli.",
+    "Igen. Szerintem legalább 3 kilót híztam másfél hét alatt.",
+    "Ha nem állsz rá a mérlegre, nem fogod megtudni.",
+    "Jó, jó, tudom… Na, menj ki! Nem akarom, hogy lásd!",
+    "Komolyan?",
+    "Igen. Sicc, sicc, kifelé innen!"
+  ],
+  "question_of_the_day": "Te mikor álltál utoljára rá a mérlegre? Örültél annak, amit mutatott?",
+  "audio_duration_seconds": 47.481,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-02_mérleg_DIA-254.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:15:42+00:00",
+    "source_sha256": "717b563f91371e00b3c179f6e39b737c33b6475cd664ed214e09a0f6d0df6582",
+    "audio_sha256": "fcee0df1969e349f423a889d1b94c9e5401ec83c26674fcb6acd8073a7799c21",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.818
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.914,
+    "unmatched_recognized_words": [
+      {
+        "text": "Pff,",
+        "start_seconds": 38.392,
+        "end_seconds": 38.534
+      },
+      {
+        "text": "kavajan?",
+        "start_seconds": 38.575,
+        "end_seconds": 38.879
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "mérleg",
+      "start_seconds": 0.98,
+      "end_seconds": 1.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit álldogálsz itt a fürdőszobában?",
+      "start_seconds": 2.5,
+      "end_seconds": 4.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: álldogálsz / áldogálsz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretném megmérni, hány kiló vagyok.",
+      "start_seconds": 5.94,
+      "end_seconds": 8.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "És? Nem működik a mérleg?",
+      "start_seconds": 8.93,
+      "end_seconds": 10.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, működik, csak nem merek ráállni. Biztos rengeteget híztam karácsonykor.",
+      "start_seconds": 11.04,
+      "end_seconds": 16.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, jó sok bejglit ettél…",
+      "start_seconds": 16.59,
+      "end_seconds": 19.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: bejglit / begli; ettél / tettél.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "És zserbót… és szaloncukrot… Ú, mi volt az a finom süti, amit anyukád csinált?",
+      "start_seconds": 19.39,
+      "end_seconds": 24.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: zserbót / zsárbót,; az / ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hókifli.",
+      "start_seconds": 25.14,
+      "end_seconds": 25.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Szerintem legalább 3 kilót híztam másfél hét alatt.",
+      "start_seconds": 25.8,
+      "end_seconds": 30.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha nem állsz rá a mérlegre, nem fogod megtudni.",
+      "start_seconds": 30.8,
+      "end_seconds": 33.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, tudom… Na, menj ki! Nem akarom, hogy lásd!",
+      "start_seconds": 33.78,
+      "end_seconds": 37.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 38.4,
+      "end_seconds": 39.2,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Kavalyán!",
+        "score": 0.625,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Sicc, sicc, kifelé innen!",
+      "start_seconds": 39.2,
+      "end_seconds": 40.95,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: Sicc | Written / recognized: sicc / sicsicsics,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 270
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mikor álltál utoljára rá a mérlegre? Örültél annak, amit mutatott?",
+      "start_seconds": 42.48,
+      "end_seconds": 46.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    }
+  ]
+}

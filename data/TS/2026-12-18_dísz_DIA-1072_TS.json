@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1072",
+  "title": "dísz",
+  "audio_filename": "2026-12-18_dísz_DIA-1072.mp3",
+  "source_page_url": "https://app.notion.com/p/d-sz-4368e65dfc58803bb978c6230c257fcd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen szép a nagyi karácsonyfája, ugye?",
+    "Hát…",
+    "Mi az? Neked nem tetszik?",
+    "Persze, szépek a díszek, szép a sok szaloncukor…",
+    "De?",
+    "De az a csúcsdísz! Most komolyan. Szerinted szép?",
+    "Hát… érdekes választás, az biztos.",
+    "Nagyon ronda!",
+    "Halkabban! Még a végén meghallja, aztán nem kapunk a töltött káposztából.",
+    "Jól van, na!"
+  ],
+  "question_of_the_day": "Gyakran látsz “érdekes” díszeket a karácsonyfán?",
+  "audio_duration_seconds": 37.829,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-12-18_dísz_DIA-1072.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:15:21+00:00",
+    "source_sha256": "3cbdebc62266c258ec80f5fb20d9f38b7348fc98a59324ed4dc00e9bde82d888",
+    "audio_sha256": "5ab203abe4c8dd2a70e4b485d395c161400957d003123c8463425bbe9bac9046",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 173,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.986,
+    "unmatched_recognized_words": [
+      {
+        "text": "fája,",
+        "start_seconds": 3.855,
+        "end_seconds": 4.238
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "dísz",
+      "start_seconds": 0.54,
+      "end_seconds": 1.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen szép a nagyi karácsonyfája, ugye?",
+      "start_seconds": 2.15,
+      "end_seconds": 5.0,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: karácsonyfája | Written / recognized: nagyi / nagyikarácsony",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát…",
+      "start_seconds": 5.79,
+      "end_seconds": 6.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Hát / Hááát!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az? Neked nem tetszik?",
+      "start_seconds": 6.89,
+      "end_seconds": 9.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, szépek a díszek, szép a sok szaloncukor…",
+      "start_seconds": 9.69,
+      "end_seconds": 13.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "De?",
+      "start_seconds": 14.54,
+      "end_seconds": 14.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "De az a csúcsdísz! Most komolyan. Szerinted szép?",
+      "start_seconds": 15.62,
+      "end_seconds": 19.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… érdekes választás, az biztos.",
+      "start_seconds": 19.67,
+      "end_seconds": 23.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 150
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon ronda!",
+      "start_seconds": 23.79,
+      "end_seconds": 24.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 373
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halkabban! Még a végén meghallja, aztán nem kapunk a töltött káposztából.",
+      "start_seconds": 25.68,
+      "end_seconds": 30.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Még / míg; meghallja / meghalja,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, na!",
+      "start_seconds": 31.2,
+      "end_seconds": 31.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran látsz “érdekes” díszeket a karácsonyfán?",
+      "start_seconds": 33.82,
+      "end_seconds": 36.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 131
+    }
+  ]
+}

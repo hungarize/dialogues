@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-878",
+  "title": "megálló",
+  "audio_filename": "2026-05-21_megálló_DIA-878.mp3",
+  "source_page_url": "https://app.notion.com/p/meg-ll-3668e65dfc5880cb81cdc146ba51c4d7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Még hány megállót megyünk?",
+    "Nem tudom. Hol vagyunk?",
+    "Azt hiszem a Klinikáknál.",
+    "📢 A Népliget következik. Az ajtók a jobb oldalon nyílnak. Átszállhatnak regionális és távolsági autóbuszokra.",
+    "Aha, szóval most jön a Népliget.",
+    "És mi meddig megyünk?",
+    "A Határ útig.",
+    "Akkor még négy megálló.",
+    "Igen. Miért?",
+    "Írok Norbinak, hogy mindjárt ott vagyunk.",
+    "Ja, jó."
+  ],
+  "question_of_the_day": "Szoktál metróval utazni?",
+  "audio_duration_seconds": 35.238,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-21_megálló_DIA-878.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:42:58+00:00",
+    "source_sha256": "1c7ae1fd56d0a83fe840195daade204803953de87090dd7518c05b35a151bf0a",
+    "audio_sha256": "9589b365da7883d589b98f1c38b748ac06c2135ac62b6f37256535f398eddd55",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": false,
+      "turn_agreement": 0.7
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "miért?",
+        "start_seconds": 27.495,
+        "end_seconds": 27.68
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "megálló",
+      "start_seconds": 0.6,
+      "end_seconds": 1.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még hány megállót megyünk?",
+      "start_seconds": 2.22,
+      "end_seconds": 3.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Hol vagyunk?",
+      "start_seconds": 4.47,
+      "end_seconds": 5.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt hiszem a Klinikáknál.",
+      "start_seconds": 6.02,
+      "end_seconds": 8.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "📢 A Népliget következik. Az ajtók a jobb oldalon nyílnak. Átszállhatnak regionális és távolsági autóbuszokra.",
+      "start_seconds": 9.38,
+      "end_seconds": 17.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: autóbuszokra / autobuszokra."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, szóval most jön a Népliget.",
+      "start_seconds": 18.72,
+      "end_seconds": 20.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 237
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mi meddig megyünk?",
+      "start_seconds": 21.09,
+      "end_seconds": 22.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Határ útig.",
+      "start_seconds": 22.97,
+      "end_seconds": 23.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor még négy megálló.",
+      "start_seconds": 24.32,
+      "end_seconds": 26.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Miért?",
+      "start_seconds": 27.02,
+      "end_seconds": 28.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Írok Norbinak, hogy mindjárt ott vagyunk.",
+      "start_seconds": 28.38,
+      "end_seconds": 30.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, jó.",
+      "start_seconds": 30.75,
+      "end_seconds": 31.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál metróval utazni?",
+      "start_seconds": 32.66,
+      "end_seconds": 34.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 111
+    }
+  ]
+}

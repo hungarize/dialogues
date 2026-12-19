@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1313",
+  "title": "a francokat",
+  "audio_filename": "2023-09-27_a-francokat_DIA-1313.mp3",
+  "source_page_url": "https://app.notion.com/p/a-francokat-b1ee522df3e14e47a2458e0305a940c9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Úgy hiányzik Buda…",
+    "Soha nem fogom megérteni, miért szereted annyira Budát.",
+    "Mert csodás. És mert budai lány vagyok.",
+    "A francokat vagy te budai lány! Pesten születtél, az életed 80 százalékát Pesten töltötted.",
+    "Akkor is budai lánynak érzem magam. Ott van minden, ami jó.",
+    "Dehogy! Minden Pesten van, ami jó. Itt vannak a legjobb múzeumok, a legjobb éttermek, a legjobb helyek…",
+    "A legjobb helyek?? Pesten van a Gellért hegy? A Várnegyed? A Normafa?",
+    "Nem, de itt van a Városliget, a Kossuth tér, a Bazilika… Soroljam még?",
+    "Jó, a Városliget tényleg jó hely. De a hegyek akkor is ezerszer jobbak."
+  ],
+  "question_of_the_day": "Te mit szeretsz jobban: Pestet vagy Budát?",
+  "audio_duration_seconds": 51.204,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-09-27_a-francokat_DIA-1313.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:55:39+00:00",
+    "source_sha256": "b746c1ce6d26b651625a2e5fe6abe5aec9264f415d4790c2939fcf5565c12235",
+    "audio_sha256": "d4574be161b0a19f5b0910252f27537b0848ec863cc793554c9ec58ca9f67bf6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "80%-át",
+        "start_seconds": 16.405,
+        "end_seconds": 17.432
+      },
+      {
+        "text": "jó.",
+        "start_seconds": 25.359,
+        "end_seconds": 25.44
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "a francokat",
+      "start_seconds": 1.13,
+      "end_seconds": 2.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy hiányzik Buda…",
+      "start_seconds": 4.21,
+      "end_seconds": 5.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Soha nem fogom megérteni, miért szereted annyira Budát.",
+      "start_seconds": 6.06,
+      "end_seconds": 9.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert csodás. És mert budai lány vagyok.",
+      "start_seconds": 9.5,
+      "end_seconds": 12.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 256
+    },
+    {
+      "kind": "dialogue",
+      "text": "A francokat vagy te budai lány! Pesten születtél, az életed 80 százalékát Pesten töltötted.",
+      "start_seconds": 12.26,
+      "end_seconds": 18.72,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: százalékát | Written / recognized: életed / élet; 80 / egy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor is budai lánynak érzem magam. Ott van minden, ami jó.",
+      "start_seconds": 19.06,
+      "end_seconds": 22.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy! Minden Pesten van, ami jó. Itt vannak a legjobb múzeumok, a legjobb éttermek, a legjobb helyek…",
+      "start_seconds": 22.81,
+      "end_seconds": 30.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "A legjobb helyek?? Pesten van a Gellért hegy? A Várnegyed? A Normafa?",
+      "start_seconds": 30.66,
+      "end_seconds": 35.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, de itt van a Városliget, a Kossuth tér, a Bazilika… Soroljam még?",
+      "start_seconds": 35.67,
+      "end_seconds": 41.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, a Városliget tényleg jó hely. De a hegyek akkor is ezerszer jobbak.",
+      "start_seconds": 41.96,
+      "end_seconds": 46.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit szeretsz jobban: Pestet vagy Budát?",
+      "start_seconds": 48.36,
+      "end_seconds": 51.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    }
+  ]
+}

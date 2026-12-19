@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-628",
+  "title": "megfordult a fejemben",
+  "audio_filename": "2025-10-15_megfordult-a-fejemben_DIA-628.mp3",
+  "source_page_url": "https://app.notion.com/p/megfordult-a-fejemben-28c8e65dfc588027944dff28f5a7b0e0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, milyen volt a tegnapi színház?",
+    "Hát… Nem mondom, hogy a kedvenc színházi élményem volt.",
+    "Hogyhogy? Nem tetszett a darab?",
+    "A darab maga nem volt rossz, de az előadás…",
+    "Nem volt jó az előadás? De hiszen tök híres színészek játszanak benne!",
+    "Hát… már elfelejtettem, hogy hívják a főszereplőt, de tegnap nagyon nem volt formában.",
+    "Ó, hát ha pont a főszereplő nem volt jó, akkor megértem, hogy nem tetszett az előadás.",
+    "Szörnyű volt. Megfordult a fejemben, hogy a szünetben eljövök.",
+    "És miért nem jöttél el?",
+    "Egyrészt nem akartam tiszteletlen lenni, másrészt reménykedtem, hogy a második felvonás jobb lesz.",
+    "És, nem lett jobb?",
+    "Nem. Sőt."
+  ],
+  "question_of_the_day": "Veled előfordult már, hogy annyira rossz volt az előadás, hogy el akartál jönni róla?",
+  "audio_duration_seconds": 54.817,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-10-15_megfordult-a-fejemben_DIA-628.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:40:32+00:00",
+    "source_sha256": "4ebeb95507fa23cfe56e186d06b7a1d551d67547f807d09b6063bfe46a46b5ed",
+    "audio_sha256": "470657567df2b24152ea22f69598b2f019075acc3f411342d7119d0326ac5328",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "Tényleg",
+        "start_seconds": 17.929,
+        "end_seconds": 18.31
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "megfordult a fejemben",
+      "start_seconds": 0.65,
+      "end_seconds": 2.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, milyen volt a tegnapi színház?",
+      "start_seconds": 3.14,
+      "end_seconds": 5.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Nem mondom, hogy a kedvenc színházi élményem volt.",
+      "start_seconds": 5.54,
+      "end_seconds": 9.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy? Nem tetszett a darab?",
+      "start_seconds": 9.71,
+      "end_seconds": 11.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "A darab maga nem volt rossz, de az előadás…",
+      "start_seconds": 12.78,
+      "end_seconds": 16.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 277
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem volt jó az előadás? De hiszen tök híres színészek játszanak benne!",
+      "start_seconds": 16.26,
+      "end_seconds": 20.53,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: De, hiszen",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… már elfelejtettem, hogy hívják a főszereplőt, de tegnap nagyon nem volt formában.",
+      "start_seconds": 20.9,
+      "end_seconds": 26.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, hát ha pont a főszereplő nem volt jó, akkor megértem, hogy nem tetszett az előadás.",
+      "start_seconds": 26.68,
+      "end_seconds": 31.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szörnyű volt. Megfordult a fejemben, hogy a szünetben eljövök.",
+      "start_seconds": 32.14,
+      "end_seconds": 35.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "És miért nem jöttél el?",
+      "start_seconds": 36.29,
+      "end_seconds": 37.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyrészt nem akartam tiszteletlen lenni, másrészt reménykedtem, hogy a második felvonás jobb lesz.",
+      "start_seconds": 38.38,
+      "end_seconds": 44.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "És, nem lett jobb?",
+      "start_seconds": 44.76,
+      "end_seconds": 45.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Sőt.",
+      "start_seconds": 45.99,
+      "end_seconds": 47.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "closing_question",
+      "text": "Veled előfordult már, hogy annyira rossz volt az előadás, hogy el akartál jönni róla?",
+      "start_seconds": 48.85,
+      "end_seconds": 53.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

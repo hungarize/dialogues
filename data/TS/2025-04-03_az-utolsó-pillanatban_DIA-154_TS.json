@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-154",
+  "title": "az utolsó pillanatban",
+  "audio_filename": "2025-04-03_az-utolsó-pillanatban_DIA-154.mp3",
+  "source_page_url": "https://app.notion.com/p/az-utols-pillanatban-1218e65dfc5880dc9f06c89feec18ad2",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz holnap a spanyolóra előtt?",
+    "Házi feladatot írok.",
+    "A spanyolóra előtt írod meg a házi feladatot?",
+    "Igen. Sajnos én mindent az utolsó pillanatban csinálok.",
+    "Én mindig az óra után csinálom meg, mert akkor még jobban emlékszem.",
+    "Nagyon szorgalmas vagy.",
+    "Szerintem inkább praktikus vagyok. És nem iszunk egy kávét az óra előtt?",
+    "De, ha segítesz a házi feladattal.",
+    "Hát, ha még emlékszem…"
+  ],
+  "question_of_the_day": "Te is az utolsó pillanatban csinálsz meg mindent?",
+  "audio_duration_seconds": 40.33,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-03_az-utolsó-pillanatban_DIA-154.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:14:34+00:00",
+    "source_sha256": "48f89253b6d2a5aa72dd2d50fceb4ac22e82ac2fe621a50cef7667b113673a96",
+    "audio_sha256": "35b8d120b59c2e868d7c61ae99f6c2d8ac446b7c4b10611d612f0b7920829438",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "óra",
+        "start_seconds": 5.095,
+        "end_seconds": 5.297
+      },
+      {
+        "text": "óra",
+        "start_seconds": 8.466,
+        "end_seconds": 8.708
+      },
+      {
+        "text": "Ha,",
+        "start_seconds": 15.08,
+        "end_seconds": 15.241
+      },
+      {
+        "text": "Fú,",
+        "start_seconds": 20.503,
+        "end_seconds": 20.948
+      },
+      {
+        "text": "ezt",
+        "start_seconds": 31.154,
+        "end_seconds": 31.374
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "az utolsó pillanatban",
+      "start_seconds": 1.24,
+      "end_seconds": 2.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz holnap a spanyolóra előtt?",
+      "start_seconds": 3.65,
+      "end_seconds": 5.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: spanyolóra / spanyol",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Házi feladatot írok.",
+      "start_seconds": 6.04,
+      "end_seconds": 7.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "A spanyolóra előtt írod meg a házi feladatot?",
+      "start_seconds": 7.86,
+      "end_seconds": 10.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: spanyolóra / spanyol",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Sajnos én mindent az utolsó pillanatban csinálok.",
+      "start_seconds": 11.11,
+      "end_seconds": 14.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én mindig az óra után csinálom meg, mert akkor még jobban emlékszem.",
+      "start_seconds": 16.02,
+      "end_seconds": 20.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szorgalmas vagy.",
+      "start_seconds": 20.93,
+      "end_seconds": 22.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem inkább praktikus vagyok. És nem iszunk egy kávét az óra előtt?",
+      "start_seconds": 22.75,
+      "end_seconds": 28.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 237
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, ha segítesz a házi feladattal.",
+      "start_seconds": 29.18,
+      "end_seconds": 32.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: segítesz / segít",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ha még emlékszem…",
+      "start_seconds": 33.19,
+      "end_seconds": 34.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 284
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is az utolsó pillanatban csinálsz meg mindent?",
+      "start_seconds": 36.28,
+      "end_seconds": 39.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

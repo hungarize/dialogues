@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1252",
+  "title": "fogkefe",
+  "audio_filename": "2024-02-09_fogkefe_DIA-1252.mp3",
+  "source_page_url": "https://app.notion.com/p/fogkefe-960c944b4ea546548dce7b0abaf3d1a4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Köszönöm a vendéglátást, nagyon finom volt minden.",
+    "Egészségedre!",
+    "Jézusom, nagyon késő van, szerintem megyek haza. Van még busz?",
+    "Szerintem nincs.",
+    "Akkor hívok egy taxit.",
+    "Miért nem alszol itt?",
+    "Nem gond?",
+    "Dehogy! Akkor iszunk még egy üveg bort!",
+    "De nincs fogkefém.",
+    "Adok neked fogkefét, nyugi! Na, hol az a bor?"
+  ],
+  "question_of_the_day": "Nálad általában van fogkefe?",
+  "audio_duration_seconds": 30.126,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-09_fogkefe_DIA-1252.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:45:42+00:00",
+    "source_sha256": "87a9729364a965fe4f67766cb7d927bb867cdc73c43b4527cd3085da79467bef",
+    "audio_sha256": "1cf2abe8a908ad2f3ed78a253d95a15a77b024d915c7d012126ed24cfaee6812",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "Áh,",
+        "start_seconds": 11.845,
+        "end_seconds": 12.209
+      },
+      {
+        "text": "A",
+        "start_seconds": 30.0,
+        "end_seconds": 30.025
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fogkefe",
+      "start_seconds": 0.46,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: fogkefe / Fokkefe."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm a vendéglátást, nagyon finom volt minden.",
+      "start_seconds": 1.68,
+      "end_seconds": 4.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egészségedre!",
+      "start_seconds": 4.64,
+      "end_seconds": 5.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, nagyon késő van, szerintem megyek haza. Van még busz?",
+      "start_seconds": 6.04,
+      "end_seconds": 11.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nincs.",
+      "start_seconds": 12.27,
+      "end_seconds": 13.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 272
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor hívok egy taxit.",
+      "start_seconds": 13.67,
+      "end_seconds": 15.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem alszol itt?",
+      "start_seconds": 15.71,
+      "end_seconds": 16.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 321
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem gond?",
+      "start_seconds": 17.69,
+      "end_seconds": 18.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy! Akkor iszunk még egy üveg bort!",
+      "start_seconds": 18.48,
+      "end_seconds": 20.97,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: üveg | Written / recognized: bort / üvegbort.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "De nincs fogkefém.",
+      "start_seconds": 21.36,
+      "end_seconds": 22.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: fogkefém / fokkefém.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Adok neked fogkefét, nyugi! Na, hol az a bor?",
+      "start_seconds": 23.06,
+      "end_seconds": 25.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: fogkefét / fokkefét,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálad általában van fogkefe?",
+      "start_seconds": 27.23,
+      "end_seconds": 29.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: fogkefe / fokkefe?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 117
+    }
+  ]
+}

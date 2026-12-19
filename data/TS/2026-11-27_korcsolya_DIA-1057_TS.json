@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1057",
+  "title": "korcsolya",
+  "audio_filename": "2026-11-27_korcsolya_DIA-1057.mp3",
+  "source_page_url": "https://app.notion.com/p/korcsolya-4238e65dfc5880228ba7cb965263250f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, megvagy? Mehetünk?",
+    "Várj egy kicsit! Valami nem stimmel ezzel a korcsolyával.",
+    "Mi a baj?",
+    "Nagyon nyomja a lábamat.",
+    "Nem húztad túl szorosra a fűzőt?",
+    "Már meglazítottam, de így sem kényelmes.",
+    "Hányasat kértél?",
+    "Negyvenegyeset. Akkora a lábam.",
+    "Jó, de két pár vastag zokni van rajtad!",
+    "Igaz. Lehet, hogy egy számmal nagyobbat kellett volna kérnem.",
+    "Menj vissza, és cseréltesd ki!",
+    "Szerinted kicserélik?",
+    "Persze!",
+    "Rendben. … Elnézést! Kicsit szorít ez a korcsolya. Kaphatnék egy számmal nagyobbat?"
+  ],
+  "question_of_the_day": "Te szoktál korcsolyázni? Van saját korcsolyád?",
+  "audio_duration_seconds": 45.409,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-27_korcsolya_DIA-1057.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:10:53+00:00",
+    "source_sha256": "c10eb34b8fb47dd4384951aba82cfe1a815981d2de7c0c3fddb4d0939ba9917c",
+    "audio_sha256": "93c81fb31bf8139efbae59bbb3419de79c86cc8fad7874c9b80a4edcb3c2c4bb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "eset,",
+        "start_seconds": 19.8,
+        "end_seconds": 20.063
+      },
+      {
+        "text": "a",
+        "start_seconds": 30.277,
+        "end_seconds": 30.297
+      },
+      {
+        "text": "test",
+        "start_seconds": 30.317,
+        "end_seconds": 30.519
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "korcsolya",
+      "start_seconds": 0.32,
+      "end_seconds": 1.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, megvagy? Mehetünk?",
+      "start_seconds": 1.43,
+      "end_seconds": 2.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj egy kicsit! Valami nem stimmel ezzel a korcsolyával.",
+      "start_seconds": 3.58,
+      "end_seconds": 7.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj?",
+      "start_seconds": 7.69,
+      "end_seconds": 8.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon nyomja a lábamat.",
+      "start_seconds": 8.65,
+      "end_seconds": 10.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem húztad túl szorosra a fűzőt?",
+      "start_seconds": 11.32,
+      "end_seconds": 13.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: húztad / hoztad",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már meglazítottam, de így sem kényelmes.",
+      "start_seconds": 13.62,
+      "end_seconds": 16.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hányasat kértél?",
+      "start_seconds": 17.63,
+      "end_seconds": 18.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Hányasat / Hányosat",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Negyvenegyeset. Akkora a lábam.",
+      "start_seconds": 19.03,
+      "end_seconds": 21.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Negyvenegyeset / 41; Akkora / akkor",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, de két pár vastag zokni van rajtad!",
+      "start_seconds": 21.37,
+      "end_seconds": 24.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igaz. Lehet, hogy egy számmal nagyobbat kellett volna kérnem.",
+      "start_seconds": 25.17,
+      "end_seconds": 28.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Menj vissza, és cseréltesd ki!",
+      "start_seconds": 28.48,
+      "end_seconds": 30.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: cseréltesd / cserélj",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerinted kicserélik?",
+      "start_seconds": 31.14,
+      "end_seconds": 32.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze!",
+      "start_seconds": 32.44,
+      "end_seconds": 32.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. … Elnézést! Kicsit szorít ez a korcsolya. Kaphatnék egy számmal nagyobbat?",
+      "start_seconds": 34.42,
+      "end_seconds": 39.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: ez / az",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál korcsolyázni? Van saját korcsolyád?",
+      "start_seconds": 41.64,
+      "end_seconds": 44.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 301
+    }
+  ]
+}

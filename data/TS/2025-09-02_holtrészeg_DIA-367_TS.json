@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-367",
+  "title": "holtrészeg",
+  "audio_filename": "2025-09-02_holtrészeg_DIA-367.mp3",
+  "source_page_url": "https://app.notion.com/p/holtr-szeg-1ae8e65dfc5880d1b446de12a1bfc32e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, szívem!",
+    "Na végre itthon vagy! Azt hittem, már haza se jössz. Jól sikerült a legénybúcsú?",
+    "Igen. Hopp! Mit keres itt ez az asztal?",
+    "10 éve ott van az asztal. Te részeg vagy?",
+    "Ugyan! Csak egy pár sört ittunk. Olyan szép vagy!",
+    "Jézusom, te holtrészeg vagy! Gyere, ülj le! Hozok neked egy pohár vizet.",
+    "Olyan szerencsés vagyok, hogy te vagy a feleségem!",
+    "Azt hiszem, a pohár víz kevés lesz.",
+    "Egy tündér vagy. Nem is, inkább egy angyal. Egy tündérangyal!",
+    "Össze-vissza beszélsz. Na jó, feküdj le, aludd ki magad!"
+  ],
+  "question_of_the_day": "Mikor voltál legutóbb részeg?",
+  "audio_duration_seconds": 53.932,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-02_holtrészeg_DIA-367.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:07:54+00:00",
+    "source_sha256": "777dc646bf7dd266423e180a75ee353dc399ab702fc2ac1a2a6f835fa8c3e645",
+    "audio_sha256": "4857485307a2d8fda02b97004b7a342ddc6adfbf99490d6e0dde3f78c9cff763",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 167,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.955,
+    "unmatched_recognized_words": [
+      {
+        "text": "Holt",
+        "start_seconds": 0.306,
+        "end_seconds": 0.612
+      },
+      {
+        "text": "búcsú?",
+        "start_seconds": 8.617,
+        "end_seconds": 8.84
+      },
+      {
+        "text": "az",
+        "start_seconds": 16.034,
+        "end_seconds": 16.114
+      },
+      {
+        "text": "Az",
+        "start_seconds": 18.623,
+        "end_seconds": 18.723
+      },
+      {
+        "text": "Az",
+        "start_seconds": 21.621,
+        "end_seconds": 21.843
+      },
+      {
+        "text": "holt",
+        "start_seconds": 25.13,
+        "end_seconds": 25.474
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 35.166,
+        "end_seconds": 35.368
+      },
+      {
+        "text": "és",
+        "start_seconds": 48.555,
+        "end_seconds": 48.817
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "holtrészeg",
+      "start_seconds": 0.3,
+      "end_seconds": 1.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: holtrészeg / részeg.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, szívem!",
+      "start_seconds": 2.08,
+      "end_seconds": 3.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 152
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na végre itthon vagy! Azt hittem, már haza se jössz. Jól sikerült a legénybúcsú?",
+      "start_seconds": 3.84,
+      "end_seconds": 9.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: legénybúcsú / legény",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Hopp! Mit keres itt ez az asztal?",
+      "start_seconds": 9.29,
+      "end_seconds": 14.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 157
+    },
+    {
+      "kind": "dialogue",
+      "text": "10 éve ott van az asztal. Te részeg vagy?",
+      "start_seconds": 15.08,
+      "end_seconds": 17.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 10 / Tíz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugyan! Csak egy pár sört ittunk. Olyan szép vagy!",
+      "start_seconds": 18.93,
+      "end_seconds": 23.66,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: egy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, te holtrészeg vagy! Gyere, ülj le! Hozok neked egy pohár vizet.",
+      "start_seconds": 24.36,
+      "end_seconds": 29.38,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: pohár | Written / recognized: holtrészeg / részeg; vizet / pohárviszet.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan szerencsés vagyok, hogy te vagy a feleségem!",
+      "start_seconds": 30.59,
+      "end_seconds": 34.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt hiszem, a pohár víz kevés lesz.",
+      "start_seconds": 35.47,
+      "end_seconds": 37.54,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: víz | Written / recognized: pohár / pohárvíz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy tündér vagy. Nem is, inkább egy angyal. Egy tündérangyal!",
+      "start_seconds": 37.72,
+      "end_seconds": 44.67,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Nem | Written / recognized: is / Zebis,; inkább / ikább; angyal / adgyal.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "Össze-vissza beszélsz. Na jó, feküdj le, aludd ki magad!",
+      "start_seconds": 45.49,
+      "end_seconds": 49.8,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Össze | Written / recognized: vissza / Össze-vissza; aludd / aludj",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mikor voltál legutóbb részeg?",
+      "start_seconds": 50.94,
+      "end_seconds": 52.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

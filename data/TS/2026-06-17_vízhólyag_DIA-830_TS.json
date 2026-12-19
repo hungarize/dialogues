@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-830",
+  "title": "vízhólyag",
+  "audio_filename": "2026-06-17_vízhólyag_DIA-830.mp3",
+  "source_page_url": "https://app.notion.com/p/v-zh-lyag-33b8e65dfc5880ce8a56de5154abf495",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mizu? Merre voltatok a hétvégén?",
+    "Túráztunk egy kicsit a Zemplénben.",
+    "Az király. Hány kilométert mentetek?",
+    "Harmincat, harmincötöt, kb. Nem igazán számoltam.",
+    "Ez neked a “kicsi” túra? És nem fáj a lábad?",
+    "Van néhány vízhólyag a lábfejemen, de nem vészes.",
+    "Néhány? Én már egytől megőrülnék. Adjak vízhólyag-tapaszt?",
+    "Nem kell, köszi. Majd elmúlik.",
+    "De nem fáj?",
+    "Egy picit, de ez normális.",
+    "És látom, le is égtél.",
+    "Ja, eléggé tűzött a nap a hegytetőn. Nem volt semmi árnyék.",
+    "És az ott a karodon egy szúnyogcsípés? Csoda, hogy még élsz!",
+    "Ugyan már! Ez semmiség."
+  ],
+  "question_of_the_day": "Te is sokat szoktál sétálni, amikor kirándulni mész?",
+  "audio_duration_seconds": 53.525,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-17_vízhólyag_DIA-830.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:00:37+00:00",
+    "source_sha256": "c2cde19d1ae4ec650b83405bb4a01778d19674de7f5aa756935ef0c451006eff",
+    "audio_sha256": "cb108d8704453e9cb712ffc3c25f51d1cf3c31690ff78a2d470a402bd6f71092",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 0.923
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 7.581,
+        "end_seconds": 7.803
+      },
+      {
+        "text": "Ú,",
+        "start_seconds": 34.164,
+        "end_seconds": 34.507
+      },
+      {
+        "text": "csípés?",
+        "start_seconds": 42.851,
+        "end_seconds": 43.414
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vízhólyag",
+      "start_seconds": 0.74,
+      "end_seconds": 1.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: vízhólyag / Vízhójag.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mizu? Merre voltatok a hétvégén?",
+      "start_seconds": 2.48,
+      "end_seconds": 4.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túráztunk egy kicsit a Zemplénben.",
+      "start_seconds": 5.34,
+      "end_seconds": 7.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: a / az; Zemplénben / emplémben.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az király. Hány kilométert mentetek?",
+      "start_seconds": 7.5,
+      "end_seconds": 10.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Harmincat, harmincötöt, kb. Nem igazán számoltam.",
+      "start_seconds": 10.96,
+      "end_seconds": 14.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez neked a “kicsi” túra? És nem fáj a lábad?",
+      "start_seconds": 15.84,
+      "end_seconds": 18.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van néhány vízhólyag a lábfejemen, de nem vészes.",
+      "start_seconds": 19.62,
+      "end_seconds": 22.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: vízhólyag / vízhójag",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Néhány? Én már egytől megőrülnék. Adjak vízhólyag-tapaszt?",
+      "start_seconds": 23.17,
+      "end_seconds": 27.7,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: vízhólyag | Written / recognized: tapaszt / vízhójagtapaszt?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 261
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kell, köszi. Majd elmúlik.",
+      "start_seconds": 28.01,
+      "end_seconds": 30.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "De nem fáj?",
+      "start_seconds": 30.37,
+      "end_seconds": 31.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy picit, de ez normális.",
+      "start_seconds": 31.77,
+      "end_seconds": 33.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "És látom, le is égtél.",
+      "start_seconds": 34.55,
+      "end_seconds": 35.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, eléggé tűzött a nap a hegytetőn. Nem volt semmi árnyék.",
+      "start_seconds": 36.25,
+      "end_seconds": 40.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "És az ott a karodon egy szúnyogcsípés? Csoda, hogy még élsz!",
+      "start_seconds": 40.91,
+      "end_seconds": 44.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: szúnyogcsípés / szúnyog",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 271
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugyan már! Ez semmiség.",
+      "start_seconds": 45.03,
+      "end_seconds": 47.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is sokat szoktál sétálni, amikor kirándulni mész?",
+      "start_seconds": 48.94,
+      "end_seconds": 51.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1378",
+  "title": "bal lábbal kel fel",
+  "audio_filename": "2023-10-15_bal-lábbal-kel-fel_DIA-1378.mp3",
+  "source_page_url": "https://app.notion.com/p/bal-l-bbal-kel-fel-d2fd89fffb8e42a4ad184d351f20a180",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hol van a szemüvegem?",
+    "Neked is jó reggelt, drágám.",
+    "Aha, jó reggelt. Szóval, nem láttad a szemüvegem valahol?",
+    "Nincs az éjjeliszekrényen?",
+    "Ha ott lenne, nem kérdezném.",
+    "Hú, de morgós kedvében van valaki. Csak nem bal lábbal keltél fel?",
+    "Nem, nem bal lábbal keltem fel, egyszerűen nem találom a szemüvegem.",
+    "Jól van. Ülj le ide, csinálok neked egy kávét, és amíg megiszod a kávét, megkeresem a szemüveged. Így jó lesz?",
+    "Jó, köszi. Ideadod addig a tabletedet?",
+    "Minek? Szemüveg nélkül úgyse látod.",
+    "Ó, bakker… Hagyd a kávét, inkább kezdd a szemüvegkereséssel!"
+  ],
+  "question_of_the_day": "Te gyakran kelsz fel bal lábbal? + Van a te nyelveden hasonló mondás?",
+  "audio_duration_seconds": 53.525,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-10-15_bal-lábbal-kel-fel_DIA-1378.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:01:29+00:00",
+    "source_sha256": "fcac34334fe5886ccbf1185bb9682dbac733469bafd80552fc1d64d7eb2b7172",
+    "audio_sha256": "5497170767c25e170eb1b5ccb5842064b041db19f2615c36455d511880ec5f13",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.955,
+    "unmatched_recognized_words": [
+      {
+        "text": "éjjeli",
+        "start_seconds": 13.35,
+        "end_seconds": 13.634
+      },
+      {
+        "text": "Őj",
+        "start_seconds": 28.664,
+        "end_seconds": 28.845
+      },
+      {
+        "text": "Ide",
+        "start_seconds": 37.145,
+        "end_seconds": 37.327
+      },
+      {
+        "text": "se",
+        "start_seconds": 40.677,
+        "end_seconds": 40.758
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 41.544,
+        "end_seconds": 41.707
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bal lábbal kel fel",
+      "start_seconds": 0.85,
+      "end_seconds": 2.22,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "review_reason": "Not recognized: bal",
+      "recognition_notes": "Written / recognized: lábbal / Ballábbal",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ballábbal kell fel.",
+        "score": 0.968,
+        "previous_start": 0.85,
+        "previous_end": 2.22
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol van a szemüvegem?",
+      "start_seconds": 4.64,
+      "end_seconds": 6.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Neked is jó reggelt, drágám.",
+      "start_seconds": 6.48,
+      "end_seconds": 8.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, jó reggelt. Szóval, nem láttad a szemüvegem valahol?",
+      "start_seconds": 8.65,
+      "end_seconds": 12.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs az éjjeliszekrényen?",
+      "start_seconds": 12.84,
+      "end_seconds": 14.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: éjjeliszekrényen / szekrényen?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha ott lenne, nem kérdezném.",
+      "start_seconds": 14.67,
+      "end_seconds": 17.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, de morgós kedvében van valaki. Csak nem bal lábbal keltél fel?",
+      "start_seconds": 17.58,
+      "end_seconds": 21.89,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: bal | Written / recognized: lábbal / ballábbal",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem bal lábbal keltem fel, egyszerűen nem találom a szemüvegem.",
+      "start_seconds": 22.03,
+      "end_seconds": 26.98,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: bal | Written / recognized: lábbal / ballábbal",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van. Ülj le ide, csinálok neked egy kávét, és amíg megiszod a kávét, megkeresem a szemüveged. Így jó lesz?",
+      "start_seconds": 27.52,
+      "end_seconds": 34.9,
+      "word_match_coverage": 0.95,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ülj",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, köszi. Ideadod addig a tabletedet?",
+      "start_seconds": 35.27,
+      "end_seconds": 38.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Ideadod / adod",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minek? Szemüveg nélkül úgyse látod.",
+      "start_seconds": 39.25,
+      "end_seconds": 41.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Szemüveg / Szemüvegnél; nélkül / kül; úgyse / úgy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 258
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, bakker… Hagyd a kávét, inkább kezdd a szemüvegkereséssel!",
+      "start_seconds": 41.49,
+      "end_seconds": 47.16,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Ó | Written / recognized: bakker / pakker.; kezdd / kezd",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran kelsz fel bal lábbal? + Van a te nyelveden hasonló mondás?",
+      "start_seconds": 48.2,
+      "end_seconds": 52.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 242
+    }
+  ]
+}

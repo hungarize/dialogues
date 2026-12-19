@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-706",
+  "title": "habkarika",
+  "audio_filename": "2025-12-04_habkarika_DIA-706.mp3",
+  "source_page_url": "https://app.notion.com/p/habkarika-2be8e65dfc5880ae9570de4c6ad99ff1",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit eszel?",
+    "Hmmammiat…",
+    "Mit?",
+    "Habkarikát. Csak tele volt a szám.",
+    "Fura vagy. A szaloncukrot nem szereted, de a habkarikát imádod.",
+    "A szaloncukorból csak a zseléset nem szeretem.",
+    "Az a legjobb.",
+    "Nem igaz, a kókuszos a legjobb.",
+    "Nincs ízlésed.",
+    "Szerintem nagyon jó ízlésem van, mert te vagy a barátnőm!",
+    "Awww…"
+  ],
+  "question_of_the_day": "Te mit szeretsz jobban: a habkarikát vagy a szaloncukrot?",
+  "audio_duration_seconds": 31.832,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-04_habkarika_DIA-706.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:07:35+00:00",
+    "source_sha256": "1e58958fc60ee8d05ab33aeab83f41d8a81c84ed01f71aaa2759bf31f3a2ca30",
+    "audio_sha256": "c49f1a4abb5f82127c1ca096f92d7f0572466a10f7c9289365c46da343681855",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.923,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hapka",
+        "start_seconds": 0.76,
+        "end_seconds": 1.15
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 9.404,
+        "end_seconds": 9.588
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 17.156,
+        "end_seconds": 17.339
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "habkarika",
+      "start_seconds": 1.19,
+      "end_seconds": 1.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: habkarika / rika."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit eszel?",
+      "start_seconds": 2.28,
+      "end_seconds": 3.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Mit / Mi; eszel / teszel?"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmmammiat…",
+      "start_seconds": 3.01,
+      "end_seconds": 3.3,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 1,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit?",
+      "start_seconds": 3.3,
+      "end_seconds": 4.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Mit / Maiπ"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Habkarikát. Csak tele volt a szám.",
+      "start_seconds": 6.4,
+      "end_seconds": 9.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fura vagy. A szaloncukrot nem szereted, de a habkarikát imádod.",
+      "start_seconds": 9.67,
+      "end_seconds": 13.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4
+    },
+    {
+      "kind": "dialogue",
+      "text": "A szaloncukorból csak a zseléset nem szeretem.",
+      "start_seconds": 14.61,
+      "end_seconds": 16.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az a legjobb.",
+      "start_seconds": 17.4,
+      "end_seconds": 18.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem igaz, a kókuszos a legjobb.",
+      "start_seconds": 18.16,
+      "end_seconds": 20.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs ízlésed.",
+      "start_seconds": 20.58,
+      "end_seconds": 21.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nagyon jó ízlésem van, mert te vagy a barátnőm!",
+      "start_seconds": 21.9,
+      "end_seconds": 25.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: ízlésem / ízlésen"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Awww…",
+      "start_seconds": 25.38,
+      "end_seconds": 25.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit szeretsz jobban: a habkarikát vagy a szaloncukrot?",
+      "start_seconds": 27.37,
+      "end_seconds": 30.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

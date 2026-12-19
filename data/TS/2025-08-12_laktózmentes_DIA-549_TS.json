@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-549",
+  "title": "laktózmentes",
+  "audio_filename": "2025-08-12_laktózmentes_DIA-549.mp3",
+  "source_page_url": "https://app.notion.com/p/lakt-zmentes-23e8e65dfc5880ed8316ec3b9581bb2d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia!",
+    "Szia! Mit adhatok?",
+    "Egy lattét kérek szépen laktózmentes tejjel.",
+    "Kicsit vagy nagyot?",
+    "Nagyot.",
+    "Hideget vagy meleget?",
+    "Ó, van hideg is?",
+    "Igen, egy gombóc vaníliafagyival.",
+    "Az nagyon jól hangzik! De laktózérzékeny vagyok. A fagyiban van laktóz?",
+    "Egy pillanat, megkérdezem. … na, van benne, de van laktózmentes fagyi is.",
+    "Szuper! Akkor laktózmentes kávét kérek laktózmentes fagyival.",
+    "Rendben. Más valamit?",
+    "Mást nem kérek, köszönöm.",
+    "2300 forint lesz."
+  ],
+  "question_of_the_day": "Te laktózérzékeny vagy?",
+  "audio_duration_seconds": 44.799,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_laktózmentes_DIA-549.mp3",
+    "best_candidate": "2025-08-12_laktózmentes_DIA-549.mp3",
+    "best_candidate_folder": "2025 - Start",
+    "best_candidate_score": 0.386,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:00:07+00:00",
+    "source_sha256": "6860ae6cb9b62e6804205ab8698975d8681fbd3cd4af7908a813eaf6f32fb81a",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "És",
+        "start_seconds": 10.523,
+        "end_seconds": 10.766
+      },
+      {
+        "text": "van",
+        "start_seconds": 14.985,
+        "end_seconds": 15.126
+      },
+      {
+        "text": "írja",
+        "start_seconds": 15.166,
+        "end_seconds": 15.368
+      },
+      {
+        "text": "a",
+        "start_seconds": 15.388,
+        "end_seconds": 15.428
+      },
+      {
+        "text": "Erre",
+        "start_seconds": 35.348,
+        "end_seconds": 35.452
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "laktózmentes",
+      "start_seconds": 0.6,
+      "end_seconds": 1.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia!",
+      "start_seconds": 2.74,
+      "end_seconds": 3.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia! Mit adhatok?",
+      "start_seconds": 3.61,
+      "end_seconds": 4.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy lattét kérek szépen laktózmentes tejjel.",
+      "start_seconds": 5.17,
+      "end_seconds": 7.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kicsit vagy nagyot?",
+      "start_seconds": 8.11,
+      "end_seconds": 9.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyot.",
+      "start_seconds": 9.38,
+      "end_seconds": 9.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hideget vagy meleget?",
+      "start_seconds": 10.46,
+      "end_seconds": 11.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 87
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, van hideg is?",
+      "start_seconds": 12.23,
+      "end_seconds": 13.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, egy gombóc vaníliafagyival.",
+      "start_seconds": 13.79,
+      "end_seconds": 16.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: vaníliafagyival / fagyiván.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nagyon jól hangzik! De laktózérzékeny vagyok. A fagyiban van laktóz?",
+      "start_seconds": 16.6,
+      "end_seconds": 22.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy pillanat, megkérdezem. … na, van benne, de van laktózmentes fagyi is.",
+      "start_seconds": 22.3,
+      "end_seconds": 30.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper! Akkor laktózmentes kávét kérek laktózmentes fagyival.",
+      "start_seconds": 30.8,
+      "end_seconds": 34.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Más valamit?",
+      "start_seconds": 35.26,
+      "end_seconds": 37.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Rendben / ennkben.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mást nem kérek, köszönöm.",
+      "start_seconds": 37.11,
+      "end_seconds": 38.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Mást / Más",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "2300 forint lesz.",
+      "start_seconds": 39.24,
+      "end_seconds": 39.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te laktózérzékeny vagy?",
+      "start_seconds": 42.58,
+      "end_seconds": 43.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 235
+    }
+  ]
+}

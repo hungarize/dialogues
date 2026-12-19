@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-588",
+  "title": "motyog",
+  "audio_filename": "2025-09-11_motyog_DIA-588.mp3",
+  "source_page_url": "https://app.notion.com/p/motyog-26b8e65dfc5880709daed5ef9c32e864",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz? Mostanában mindennap 5 óra körül motyogsz magadban.",
+    "Tanulok.",
+    "Tessék? Mit tanulsz?",
+    "Hát spanyolt, mi mást!?",
+    "Mindennap tanulsz spanyolul?",
+    "Aha, mindennap 10-15 percet.",
+    "Ez valami új mánia nálad?",
+    "Próbálok szokást csinálni a spanyoltanulásból.",
+    "Szokást csinálni? Mint a cigizésből?",
+    "Hát… Nem a legjobb példa, de igen.",
+    "Ha erre is úgy rászoksz, mint a cigire, jövőre már spanyol professzor leszel.",
+    "Köszönöm a támogatást.",
+    "Nincs mit. Rám mindig számíthatsz."
+  ],
+  "question_of_the_day": "Rendszeresen tanulsz magyarul? Mi a rutinod?",
+  "audio_duration_seconds": 41.363,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-11_motyog_DIA-588.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:19:10+00:00",
+    "source_sha256": "1adda486e18d26939755939b718bda16ec91f733750f65bab5099977512ce103",
+    "audio_sha256": "5aa2a8c09d0559db10d941949bc516b8c6186397d30e1d9cf1463ec745ba96ae",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "nap",
+        "start_seconds": 4.31,
+        "end_seconds": 4.47
+      },
+      {
+        "text": "nap",
+        "start_seconds": 12.329,
+        "end_seconds": 12.471
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 16.242,
+        "end_seconds": 16.626
+      },
+      {
+        "text": "spanyolt",
+        "start_seconds": 20.252,
+        "end_seconds": 20.755
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "motyog",
+      "start_seconds": 0.65,
+      "end_seconds": 1.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz? Mostanában mindennap 5 óra körül motyogsz magadban.",
+      "start_seconds": 2.32,
+      "end_seconds": 6.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: mindennap / minden",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tanulok.",
+      "start_seconds": 7.04,
+      "end_seconds": 7.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék? Mit tanulsz?",
+      "start_seconds": 8.28,
+      "end_seconds": 9.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát spanyolt, mi mást!?",
+      "start_seconds": 9.87,
+      "end_seconds": 11.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindennap tanulsz spanyolul?",
+      "start_seconds": 11.96,
+      "end_seconds": 13.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Mindennap / Minden; tanulsz / tanul,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, mindennap 10-15 percet.",
+      "start_seconds": 13.75,
+      "end_seconds": 15.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: mindennap / minden; 10 / nap; 15 / 10-15",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez valami új mánia nálad?",
+      "start_seconds": 16.69,
+      "end_seconds": 18.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Próbálok szokást csinálni a spanyoltanulásból.",
+      "start_seconds": 18.62,
+      "end_seconds": 21.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: szokást / szokás; spanyoltanulásból / tanulásból.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szokást csinálni? Mint a cigizésből?",
+      "start_seconds": 21.98,
+      "end_seconds": 24.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Szokást / Szokás",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Nem a legjobb példa, de igen.",
+      "start_seconds": 24.52,
+      "end_seconds": 27.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha erre is úgy rászoksz, mint a cigire, jövőre már spanyol professzor leszel.",
+      "start_seconds": 27.94,
+      "end_seconds": 32.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm a támogatást.",
+      "start_seconds": 32.94,
+      "end_seconds": 34.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs mit. Rám mindig számíthatsz.",
+      "start_seconds": 34.59,
+      "end_seconds": 36.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "closing_question",
+      "text": "Rendszeresen tanulsz magyarul? Mi a rutinod?",
+      "start_seconds": 37.62,
+      "end_seconds": 40.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

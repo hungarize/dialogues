@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-470",
+  "title": "éjjeliszekrény",
+  "audio_filename": "2025-06-25_éjjeliszekrény_DIA-470.mp3",
+  "source_page_url": "https://app.notion.com/p/jjeliszekr-ny-2018e65dfc5880fdb79ec2f91dfe9d94",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem tudod, hol van a szemüvegem?",
+    "Nem.",
+    "Segítesz légyszi megkeresni?",
+    "Persze.",
+    "Én keresem a nappaliban, te a hálószobában.",
+    "Rendben. … Tessék. Itt is van.",
+    "Ez gyors volt! Hol volt?",
+    "Az éjjeliszekrényen. A könyved alatt.",
+    "A könyvem alatt??",
+    "Igen.",
+    "Te jó ég! Biztos nagyon álmos voltam este, hogy ilyen hülye voltam.",
+    "Lehet."
+  ],
+  "question_of_the_day": "Mi van az éjjeliszekrényeden?",
+  "audio_duration_seconds": 31.15,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_éjjeliszekrény_DIA-470.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:30:41+00:00",
+    "source_sha256": "70ee16ab090e44815e8dd9c84dfaedd071082587f7546fca023fadc11bcfd114",
+    "audio_sha256": "aee275392d947e8103accaf87d665ce27e206518cefbff386871f02d2c01b974",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Éjjeli",
+        "start_seconds": 0.608,
+        "end_seconds": 1.013
+      },
+      {
+        "text": "Ú,",
+        "start_seconds": 15.243,
+        "end_seconds": 15.404
+      },
+      {
+        "text": "éjjeli",
+        "start_seconds": 17.805,
+        "end_seconds": 18.127
+      },
+      {
+        "text": "éjjeli",
+        "start_seconds": 29.231,
+        "end_seconds": 29.535
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "éjjeliszekrény",
+      "start_seconds": 1.07,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: éjjeliszekrény / szekrény.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudod, hol van a szemüvegem?",
+      "start_seconds": 2.25,
+      "end_seconds": 4.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 279
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 4.24,
+      "end_seconds": 4.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Segítesz légyszi megkeresni?",
+      "start_seconds": 5.22,
+      "end_seconds": 6.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: légyszi / Léci",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 246
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 7.38,
+      "end_seconds": 8.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én keresem a nappaliban, te a hálószobában.",
+      "start_seconds": 8.56,
+      "end_seconds": 11.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. … Tessék. Itt is van.",
+      "start_seconds": 11.48,
+      "end_seconds": 14.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez gyors volt! Hol volt?",
+      "start_seconds": 15.63,
+      "end_seconds": 17.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az éjjeliszekrényen. A könyved alatt.",
+      "start_seconds": 17.55,
+      "end_seconds": 19.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: éjjeliszekrényen / szekrényen,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "A könyvem alatt??",
+      "start_seconds": 19.97,
+      "end_seconds": 21.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 21.57,
+      "end_seconds": 22.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég! Biztos nagyon álmos voltam este, hogy ilyen hülye voltam.",
+      "start_seconds": 22.48,
+      "end_seconds": 26.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet.",
+      "start_seconds": 26.72,
+      "end_seconds": 27.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mi van az éjjeliszekrényeden?",
+      "start_seconds": 28.77,
+      "end_seconds": 30.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: éjjeliszekrényeden / szekrényeden?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 171
+    }
+  ]
+}

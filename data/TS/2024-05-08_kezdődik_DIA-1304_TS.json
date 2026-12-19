@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1304",
+  "title": "kezdődik",
+  "audio_filename": "2024-05-08_kezdődik_DIA-1304.mp3",
+  "source_page_url": "https://app.notion.com/p/kezd-dik-afb95f42551a46778db38725c530f135",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hova mész?",
+    "Angolórára.",
+    "Mikor kezdődik az óra?",
+    "20 perc múlva.",
+    "20 perc múlva?? Nem a Deák téren van a nyelviskola?",
+    "De igen.",
+    "El fogsz késni.",
+    "Igen, tudom. Na, megyek. Szia!",
+    "Várj! Elviszlek kocsival.",
+    "A belvárosba? 5 órakor? Szerintem ez nem jó ötlet.",
+    "Igen, igazad van. A metró gyorsabb.",
+    "Igen. Na, sietek. Majd este jövök. Szia!"
+  ],
+  "question_of_the_day": "Neked mikor kezdődik a következő magyarórád?",
+  "audio_duration_seconds": 35.64,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-08_kezdődik_DIA-1304.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:39:57+00:00",
+    "source_sha256": "a661ddd1e16e99560c77df57f3d3674bc96e43e2932268ecbbe29a655be0affe",
+    "audio_sha256": "43feebd2a17f6c8c218ace5a86804b7e62e56f828d8ad384b585b13632b2b02a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 162,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Angol",
+        "start_seconds": 2.647,
+        "end_seconds": 2.953
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 5.464,
+        "end_seconds": 5.95
+      },
+      {
+        "text": "Öt",
+        "start_seconds": 21.995,
+        "end_seconds": 22.177
+      },
+      {
+        "text": "órád?",
+        "start_seconds": 34.378,
+        "end_seconds": 34.68
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kezdődik",
+      "start_seconds": 0.4,
+      "end_seconds": 1.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész?",
+      "start_seconds": 1.59,
+      "end_seconds": 2.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Angolórára.",
+      "start_seconds": 3.02,
+      "end_seconds": 3.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Angolórára / órára.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor kezdődik az óra?",
+      "start_seconds": 3.76,
+      "end_seconds": 5.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "20 perc múlva.",
+      "start_seconds": 6.01,
+      "end_seconds": 7.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 20 / húsz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "20 perc múlva?? Nem a Deák téren van a nyelviskola?",
+      "start_seconds": 7.28,
+      "end_seconds": 11.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: 20 / Húsz",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "De igen.",
+      "start_seconds": 11.83,
+      "end_seconds": 12.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "El fogsz késni.",
+      "start_seconds": 13.14,
+      "end_seconds": 14.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom. Na, megyek. Szia!",
+      "start_seconds": 14.68,
+      "end_seconds": 17.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj! Elviszlek kocsival.",
+      "start_seconds": 18.24,
+      "end_seconds": 20.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "A belvárosba? 5 órakor? Szerintem ez nem jó ötlet.",
+      "start_seconds": 20.7,
+      "end_seconds": 24.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: belvárosba / belvárosban?; 5 / óra; órakor / akkor?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, igazad van. A metró gyorsabb.",
+      "start_seconds": 25.62,
+      "end_seconds": 27.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Na, sietek. Majd este jövök. Szia!",
+      "start_seconds": 28.28,
+      "end_seconds": 31.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mikor kezdődik a következő magyarórád?",
+      "start_seconds": 32.06,
+      "end_seconds": 34.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: magyarórád / magyar",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    }
+  ]
+}

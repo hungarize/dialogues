@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-921",
+  "title": "jajgat",
+  "audio_filename": "2026-06-17_jajgat_DIA-921.mp3",
+  "source_page_url": "https://app.notion.com/p/jajgat-3798e65dfc5880318c6ce992795ee880",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ajjajjaj, ajjajjaj…",
+    "Mi a baj?",
+    "Semmi. Miért lenne baj?",
+    "Akkor miért jajgatsz?",
+    "Jajgatok? Én nem jajgatok.",
+    "Dehogynem. Az előbb mondtad, hogy ajjajjaj.",
+    "Jaa! Csak énekeltem egy dalt.",
+    "Melyik dalban jajgatnak ennyit?",
+    "Egy Quimby dalban.",
+    "Ááá. Mindent értek. Még a tegnapi koncert hatása alatt vagy?",
+    "Igeeen! Annyira jó volt!",
+    "Ha te mondod…",
+    "Ajjajjaj, egy levelet felkapott a vihar, ajjajjaj… Nem ismered?",
+    "Nem. Tudod, hogy nem vagyok oda a Quimby-ért.",
+    "Ahh.. Pedig olyan jó volt a tegnapi koncert is! Egyszer eljöhetnél velem.",
+    "Ajjajjaj…"
+  ],
+  "question_of_the_day": "Mikor voltál legutóbb koncerten? Milyen volt?",
+  "audio_duration_seconds": 55.329,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-17_jajgat_DIA-921.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:56:25+00:00",
+    "source_sha256": "52e26098b73f26ed2f8e81bdec7a3a6a59a5c7787942068a779c3ba04f429876",
+    "audio_sha256": "3f1edb5ebec1910daecdee6034e3230d66b83c4b3e9de8e6c87704222f89d570",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 0.933
+    },
+    "stretches_retried_by_turn": 2,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.952,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hm?",
+        "start_seconds": 6.462,
+        "end_seconds": 6.967
+      },
+      {
+        "text": "nem.",
+        "start_seconds": 13.365,
+        "end_seconds": 13.666
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 21.54,
+        "end_seconds": 21.682
+      },
+      {
+        "text": "krimi",
+        "start_seconds": 22.251,
+        "end_seconds": 22.556
+      },
+      {
+        "text": "Queen",
+        "start_seconds": 40.936,
+        "end_seconds": 41.198
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "jajgat",
+      "start_seconds": 0.22,
+      "end_seconds": 1.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajjajjaj, ajjajjaj…",
+      "start_seconds": 3.47,
+      "end_seconds": 4.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj?",
+      "start_seconds": 5.33,
+      "end_seconds": 5.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi. Miért lenne baj?",
+      "start_seconds": 6.85,
+      "end_seconds": 8.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor miért jajgatsz?",
+      "start_seconds": 9.04,
+      "end_seconds": 10.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jajgatok? Én nem jajgatok.",
+      "start_seconds": 10.89,
+      "end_seconds": 12.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogynem. Az előbb mondtad, hogy ajjajjaj.",
+      "start_seconds": 12.84,
+      "end_seconds": 15.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Dehogynem / Tehogy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaa! Csak énekeltem egy dalt.",
+      "start_seconds": 16.7,
+      "end_seconds": 18.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Jaa / Ja,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyik dalban jajgatnak ennyit?",
+      "start_seconds": 19.45,
+      "end_seconds": 21.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy Quimby dalban.",
+      "start_seconds": 21.52,
+      "end_seconds": 23.05,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: dalban / dálban.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Egy krimi dalban.",
+        "score": 0.759,
+        "previous_start": 22.07,
+        "previous_end": 23.07,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ááá. Mindent értek. Még a tegnapi koncert hatása alatt vagy?",
+      "start_seconds": 23.29,
+      "end_seconds": 28.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igeeen! Annyira jó volt!",
+      "start_seconds": 28.75,
+      "end_seconds": 30.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Igeeen / Igen,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha te mondod…",
+      "start_seconds": 31.5,
+      "end_seconds": 32.36,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 154,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Tamondod!",
+        "score": 0.778,
+        "previous_start": 31.47,
+        "previous_end": 32.38,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajjajjaj, egy levelet felkapott a vihar, ajjajjaj… Nem ismered?",
+      "start_seconds": 32.79,
+      "end_seconds": 38.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Ajjajjaj / Ajajaj,; ajjajjaj / Ajajaj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Tudod, hogy nem vagyok oda a Quimby-ért.",
+      "start_seconds": 38.32,
+      "end_seconds": 41.57,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: Quimby | Written / recognized: ért / Bee-ért.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh.. Pedig olyan jó volt a tegnapi koncert is! Egyszer eljöhetnél velem.",
+      "start_seconds": 41.96,
+      "end_seconds": 46.77,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajjajjaj…",
+      "start_seconds": 47.78,
+      "end_seconds": 48.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "recognition_notes": "Written / recognized: Ajjajjaj / Ajjajjajj!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mikor voltál legutóbb koncerten? Milyen volt?",
+      "start_seconds": 51.43,
+      "end_seconds": 54.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    }
+  ]
+}

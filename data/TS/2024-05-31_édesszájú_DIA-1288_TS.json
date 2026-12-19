@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1288",
+  "title": "édesszájú",
+  "audio_filename": "2024-05-31_édesszájú_DIA-1288.mp3",
+  "source_page_url": "https://app.notion.com/p/dessz-j-a52b0f5d7dc1495dac39f972075e57f3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Uuu, egy cukrászda!",
+    "Éhes vagy?",
+    "Nem vagyok éhes, de sütit bármikor tudok enni.",
+    "Édesszájú vagy?",
+    "Nagyon!",
+    "Szeretnél enni egy sütit?",
+    "Van időnk?",
+    "Persze.",
+    "Hurrá! Hú, de sok süti van! Te mit eszel?",
+    "Én fagyit eszem.",
+    "Van fagyi is?",
+    "Aha, ott van.",
+    "De jó! Akkor eszem egy gombóc pisztáciafagyit, és egy Eszterházy tortát.",
+    "Fagyi ÉS süti? Te tényleg édesszájú vagy!"
+  ],
+  "question_of_the_day": "Te édesszájú vagy?",
+  "audio_duration_seconds": 38.121,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-31_édesszájú_DIA-1288.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:00:54+00:00",
+    "source_sha256": "efe01dad01922ac2944223e911aa2f801789bec1316e985f15a3da82b4341ebe",
+    "audio_sha256": "85aedc0d1e1b63dcbf83f00a73b8450fb39c015f3292f9a7880dec754d1267e3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 0.857
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Édes",
+        "start_seconds": 0.77,
+        "end_seconds": 1.155
+      },
+      {
+        "text": "Édes",
+        "start_seconds": 9.204,
+        "end_seconds": 9.591
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 10.606,
+        "end_seconds": 10.854
+      },
+      {
+        "text": "fagyit",
+        "start_seconds": 27.852,
+        "end_seconds": 28.254
+      },
+      {
+        "text": "édes",
+        "start_seconds": 33.716,
+        "end_seconds": 33.977
+      },
+      {
+        "text": "édes",
+        "start_seconds": 36.146,
+        "end_seconds": 36.37
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "édesszájú",
+      "start_seconds": 1.22,
+      "end_seconds": 1.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: édesszájú / szájú.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Uuu, egy cukrászda!",
+      "start_seconds": 2.11,
+      "end_seconds": 3.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Uuu / Úúú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Éhes vagy?",
+      "start_seconds": 4.19,
+      "end_seconds": 4.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem vagyok éhes, de sütit bármikor tudok enni.",
+      "start_seconds": 5.42,
+      "end_seconds": 8.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Édesszájú vagy?",
+      "start_seconds": 9.61,
+      "end_seconds": 10.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Édesszájú / szájú",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon!",
+      "start_seconds": 10.53,
+      "end_seconds": 11.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretnél enni egy sütit?",
+      "start_seconds": 11.66,
+      "end_seconds": 13.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van időnk?",
+      "start_seconds": 13.41,
+      "end_seconds": 13.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 14.14,
+      "end_seconds": 14.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 278
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hurrá! Hú, de sok süti van! Te mit eszel?",
+      "start_seconds": 15.15,
+      "end_seconds": 18.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Hú / Húú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én fagyit eszem.",
+      "start_seconds": 20.19,
+      "end_seconds": 20.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van fagyi is?",
+      "start_seconds": 21.67,
+      "end_seconds": 22.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: fagyi / fagy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, ott van.",
+      "start_seconds": 22.8,
+      "end_seconds": 23.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 255
+    },
+    {
+      "kind": "dialogue",
+      "text": "De jó! Akkor eszem egy gombóc pisztáciafagyit, és egy Eszterházy tortát.",
+      "start_seconds": 24.4,
+      "end_seconds": 30.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: pisztáciafagyit / pisztácia; Eszterházy / eszterházi",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fagyi ÉS süti? Te tényleg édesszájú vagy!",
+      "start_seconds": 30.76,
+      "end_seconds": 34.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: édesszájú / szájú",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te édesszájú vagy?",
+      "start_seconds": 35.96,
+      "end_seconds": 37.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: édesszájú / szájú",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    }
+  ]
+}

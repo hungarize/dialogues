@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-736",
+  "title": "lapít",
+  "audio_filename": "2026-01-29_lapít_DIA-736.mp3",
+  "source_page_url": "https://app.notion.com/p/lap-t-2f38e65dfc588021902fea14899d3d7b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hé, Feri! Hol voltál?",
+    "A főnöknél.",
+    "Veled ordibált? Itt is lehetett hallani.",
+    "Nem velem, de nagyon pipa.",
+    "Mi történt?",
+    "A legnagyobb ügyfelünk berágott a cégre és felbontotta a szerződést.",
+    "Ne bazz! Ki volt a kapcsolattartó?",
+    "Tamás.",
+    "Pff, neki lassan az arcát is elfelejtem, mert soha nem jön be az irodába. A múltkor állítólag meg nem ment be egy értekezletre és kiderült, hogy másnaposan feküdt otthon.",
+    "A kretén! Most persze lapít, mint szar a fűben.",
+    "Hát, ha miattam ment volna el a legjobban fizető ügyfelünk, én is lapítanék.",
+    "Nem tudom mi lesz ebből, de szerintem idén búcsút mondhatunk a fizuemelésnek.",
+    "A francba, pedig pont most akartam új telefont venni. Szép munka, Tamás!"
+  ],
+  "question_of_the_day": "Neked vannak megbízhatatlan kollégáid?",
+  "audio_duration_seconds": 57.084,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_lapít_DIA-736.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:44:19+00:00",
+    "source_sha256": "848e911259cfd53732be5c7735517416b28f05b54b1e6e4610ca0ada902975b1",
+    "audio_sha256": "ea0bc65b9e8119d6f735805b1d34a98843475cf3226ea8e7920299b07c31aa44",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.983,
+    "unmatched_recognized_words": [
+      {
+        "text": "bárt?",
+        "start_seconds": 6.688,
+        "end_seconds": 7.03
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 16.901,
+        "end_seconds": 17.043
+      },
+      {
+        "text": "fizu",
+        "start_seconds": 45.297,
+        "end_seconds": 45.538
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lapít",
+      "start_seconds": 0.36,
+      "end_seconds": 1.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: lapít / Lapit.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hé, Feri! Hol voltál?",
+      "start_seconds": 1.99,
+      "end_seconds": 3.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 292
+    },
+    {
+      "kind": "dialogue",
+      "text": "A főnöknél.",
+      "start_seconds": 4.33,
+      "end_seconds": 5.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Veled ordibált? Itt is lehetett hallani.",
+      "start_seconds": 5.99,
+      "end_seconds": 8.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: ordibált / Ódi,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem velem, de nagyon pipa.",
+      "start_seconds": 8.74,
+      "end_seconds": 11.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi történt?",
+      "start_seconds": 11.13,
+      "end_seconds": 12.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 275
+    },
+    {
+      "kind": "dialogue",
+      "text": "A legnagyobb ügyfelünk berágott a cégre és felbontotta a szerződést.",
+      "start_seconds": 12.63,
+      "end_seconds": 16.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne bazz! Ki volt a kapcsolattartó?",
+      "start_seconds": 17.08,
+      "end_seconds": 19.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: bazz / pasz,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tamás.",
+      "start_seconds": 19.65,
+      "end_seconds": 20.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff, neki lassan az arcát is elfelejtem, mert soha nem jön be az irodába. A múltkor állítólag meg nem ment be egy értekezletre és kiderült, hogy másnaposan feküdt otthon.",
+      "start_seconds": 21.36,
+      "end_seconds": 31.36,
+      "word_match_coverage": 0.966,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Pff",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kretén! Most persze lapít, mint szar a fűben.",
+      "start_seconds": 31.74,
+      "end_seconds": 35.48,
+      "word_match_coverage": 0.778,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: A / Ah,; fűben / szarafűben.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Akretén! Most persze lapít, mint szarafűben.",
+        "score": 1.0,
+        "previous_start": 31.74,
+        "previous_end": 35.48,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ha miattam ment volna el a legjobban fizető ügyfelünk, én is lapítanék.",
+      "start_seconds": 36.22,
+      "end_seconds": 40.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom mi lesz ebből, de szerintem idén búcsút mondhatunk a fizuemelésnek.",
+      "start_seconds": 41.7,
+      "end_seconds": 46.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: fizuemelésnek / emelésnek.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "A francba, pedig pont most akartam új telefont venni. Szép munka, Tamás!",
+      "start_seconds": 46.95,
+      "end_seconds": 52.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked vannak megbízhatatlan kollégáid?",
+      "start_seconds": 53.45,
+      "end_seconds": 56.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

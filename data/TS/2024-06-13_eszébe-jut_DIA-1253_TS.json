@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1253",
+  "title": "eszébe jut",
+  "audio_filename": "2024-06-13_eszébe-jut_DIA-1253.mp3",
+  "source_page_url": "https://app.notion.com/p/esz-be-jut-9689b0dff3104d8f94c590a690babe67",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hé, Lali, ébren vagy?",
+    "Mmm… Most már igen…",
+    "Hogy hívják Tibi barátnőjét?",
+    "Honnan tudjam? Egyszer találkoztunk.",
+    "De Tibi állandóan róla beszél… Valami fura neve van…",
+    "Miért olyan fontos ez? Éjjel 2-kor?",
+    "Nem jut eszembe… És nagyon bosszant, nem tudok elaludni.",
+    "És ezért felébresztesz engem?",
+    "Valami K… Nem jut eszedbe?",
+    "Nem, és nem is érdekel. Hagyj aludni…",
+    "… Eszembe jutott! Karina!",
+    "Már majdnem visszaaludtam. Köszi. De örülök, hogy eszedbe jutott. Nagyon fontos volt, tényleg."
+  ],
+  "question_of_the_day": "Téged is bosszant, ha nem jut eszedbe valami?",
+  "audio_duration_seconds": 52.391,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-13_eszébe-jut_DIA-1253.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:05:33+00:00",
+    "source_sha256": "caac5dbd21746fb726b97c383ffe2469955cd3ad2bf7f87739ba3aa91b633d74",
+    "audio_sha256": "cd8100bb3680bd12691c68a558e29ece6c3b5a079e49fb641b45383a25a6ef60",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.968,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nem?",
+        "start_seconds": 27.807,
+        "end_seconds": 27.9
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 37.386,
+        "end_seconds": 37.507
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "eszébe jut",
+      "start_seconds": 0.28,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hé, Lali, ébren vagy?",
+      "start_seconds": 1.75,
+      "end_seconds": 3.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mmm… Most már igen…",
+      "start_seconds": 3.76,
+      "end_seconds": 6.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Mmm / Mmmmm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy hívják Tibi barátnőjét?",
+      "start_seconds": 6.61,
+      "end_seconds": 8.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudjam? Egyszer találkoztunk.",
+      "start_seconds": 9.65,
+      "end_seconds": 13.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "De Tibi állandóan róla beszél… Valami fura neve van…",
+      "start_seconds": 13.56,
+      "end_seconds": 17.13,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: De",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért olyan fontos ez? Éjjel 2-kor?",
+      "start_seconds": 18.06,
+      "end_seconds": 21.34,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: 2 | Written / recognized: kor / kettőkor?",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem jut eszembe… És nagyon bosszant, nem tudok elaludni.",
+      "start_seconds": 21.55,
+      "end_seconds": 25.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ezért felébresztesz engem?",
+      "start_seconds": 25.6,
+      "end_seconds": 28.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami K… Nem jut eszedbe?",
+      "start_seconds": 28.66,
+      "end_seconds": 31.79,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: K | Written / recognized: Valami / Valamik...",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, és nem is érdekel. Hagyj aludni…",
+      "start_seconds": 32.58,
+      "end_seconds": 35.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Hagyj / Hagyja",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "… Eszembe jutott! Karina!",
+      "start_seconds": 37.63,
+      "end_seconds": 39.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már majdnem visszaaludtam. Köszi. De örülök, hogy eszedbe jutott. Nagyon fontos volt, tényleg.",
+      "start_seconds": 41.02,
+      "end_seconds": 47.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged is bosszant, ha nem jut eszedbe valami?",
+      "start_seconds": 49.24,
+      "end_seconds": 51.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-970",
+  "title": "ízlések és pofonok",
+  "audio_filename": "2026-08-14_ízlések-és-pofonok_DIA-970.mp3",
+  "source_page_url": "https://app.notion.com/p/zl-sek-s-pofonok-3ae8e65dfc588088ae28ed293fe1097a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szerinted mi a jobb: a magyar konyha vagy az olasz konyha?",
+    "Egyértelműen a magyar konyha a jobb.",
+    "Jaj, ne már! Miért?",
+    "A magyar kaják sokkal finomabbak.",
+    "Pff…",
+    "Miért, szerinted a carbonara jobb, mint a csirkepörkölt?",
+    "Igen. Sokkal jobb.",
+    "Hát, ebben nagyon nem értünk egyet. És a desszertek? Mi az a kávés süti?",
+    "Tiramisu. A legjobb desszert az egész világon.",
+    "Ezt nem gondolhatod komolyan. Jobb, mint a somlói galuska?",
+    "Ezerszer jobb.",
+    "Hát, ízlések és pofonok. Én maradok a magyar konyhánál."
+  ],
+  "question_of_the_day": "Szerinted mi a jobb: a magyar vagy az olasz konyha?",
+  "audio_duration_seconds": 43.98,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-08-14_ízlések-és-pofonok_DIA-970.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:35:24+00:00",
+    "source_sha256": "06de489ca6a2a3fb82a4e5b33625c4bbc8da0079e36804b219de7d5d612202cb",
+    "audio_sha256": "35791bb0772675071d259ac470a8df3623b077727a5af8c8d6cc5ce9647cef46",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "csirke",
+        "start_seconds": 16.115,
+        "end_seconds": 16.477
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 25.881,
+        "end_seconds": 26.102
+      },
+      {
+        "text": "a",
+        "start_seconds": 32.339,
+        "end_seconds": 32.359
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ízlések és pofonok",
+      "start_seconds": 0.42,
+      "end_seconds": 1.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerinted mi a jobb: a magyar konyha vagy az olasz konyha?",
+      "start_seconds": 2.52,
+      "end_seconds": 5.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 257
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyértelműen a magyar konyha a jobb.",
+      "start_seconds": 6.43,
+      "end_seconds": 8.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne már! Miért?",
+      "start_seconds": 8.9,
+      "end_seconds": 10.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "A magyar kaják sokkal finomabbak.",
+      "start_seconds": 10.89,
+      "end_seconds": 12.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff…",
+      "start_seconds": 12.93,
+      "end_seconds": 13.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Pff / Főf!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 333
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, szerinted a carbonara jobb, mint a csirkepörkölt?",
+      "start_seconds": 13.96,
+      "end_seconds": 17.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: carbonara / karbonára; csirkepörkölt / pörkölt?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Sokkal jobb.",
+      "start_seconds": 17.35,
+      "end_seconds": 18.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ebben nagyon nem értünk egyet. És a desszertek? Mi az a kávés süti?",
+      "start_seconds": 19.62,
+      "end_seconds": 26.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: kávés / kávés-süti?; süti / ti",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tiramisu. A legjobb desszert az egész világon.",
+      "start_seconds": 26.32,
+      "end_seconds": 29.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Tiramisu / Ramisú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt nem gondolhatod komolyan. Jobb, mint a somlói galuska?",
+      "start_seconds": 29.61,
+      "end_seconds": 32.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: somlói / somlóig,; galuska / luska?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezerszer jobb.",
+      "start_seconds": 33.14,
+      "end_seconds": 34.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ízlések és pofonok. Én maradok a magyar konyhánál.",
+      "start_seconds": 34.43,
+      "end_seconds": 38.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted mi a jobb: a magyar vagy az olasz konyha?",
+      "start_seconds": 40.18,
+      "end_seconds": 42.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    }
+  ]
+}

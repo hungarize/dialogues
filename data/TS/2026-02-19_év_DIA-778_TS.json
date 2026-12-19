@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-778",
+  "title": "év",
+  "audio_filename": "2026-02-19_év_DIA-778.mp3",
+  "source_page_url": "https://app.notion.com/p/v-2fb8e65dfc5880f2bd3fca7c338cd6ed",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Balázs! Ó, azta, jó barna vagy! Nyaralni voltál?",
+    "Szia. Igen, az olasz tengerparton voltam két hetet.",
+    "Az tök jó! Én ezer éve nem voltam Olaszországban.",
+    "Én minden évben oda megyek.",
+    "Minden évben?",
+    "Aha. Na jó, volt egy év, amikor Portugáliában voltam, talán tavalyelőtt.",
+    "A portugál tengerparton még soha nem voltam.",
+    "Szerintem nagyon kellemes. És nem olyan zsúfolt, mint a máltai.",
+    "Máltán is voltál a tengerparton?",
+    "Ezer éve.",
+    "Na, meg is mondom a férjemnek, hogy jövőre irány Portugália, Málta vagy Olaszország.",
+    "Te minden évben mész külföldre nyaralni?"
+  ],
+  "audio_duration_seconds": 48.309,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-02-19_év_DIA-778.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:58:44+00:00",
+    "source_sha256": "cd97f0cae0ae8e667751e24c5f9a1a7596486c0da075f9a7931e1b2f60db7f0c",
+    "audio_sha256": "daa597bd91f8d59a430447b2f19c18637c161a7e98e5eea9e0bfa4e511112153",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "a!",
+        "start_seconds": 3.87,
+        "end_seconds": 4.031
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 11.381,
+        "end_seconds": 11.622
+      },
+      {
+        "text": "előtt.",
+        "start_seconds": 24.739,
+        "end_seconds": 25.08
+      },
+      {
+        "text": "volt,",
+        "start_seconds": 32.096,
+        "end_seconds": 32.317
+      },
+      {
+        "text": "el",
+        "start_seconds": 34.652,
+        "end_seconds": 34.733
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 36.048,
+        "end_seconds": 36.13
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "év",
+      "start_seconds": 0.74,
+      "end_seconds": 1.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Balázs! Ó, azta, jó barna vagy! Nyaralni voltál?",
+      "start_seconds": 1.95,
+      "end_seconds": 6.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: azta / azt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia. Igen, az olasz tengerparton voltam két hetet.",
+      "start_seconds": 6.83,
+      "end_seconds": 10.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az tök jó! Én ezer éve nem voltam Olaszországban.",
+      "start_seconds": 11.27,
+      "end_seconds": 15.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én minden évben oda megyek.",
+      "start_seconds": 15.42,
+      "end_seconds": 17.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minden évben?",
+      "start_seconds": 17.26,
+      "end_seconds": 18.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Na jó, volt egy év, amikor Portugáliában voltam, talán tavalyelőtt.",
+      "start_seconds": 18.8,
+      "end_seconds": 24.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: tavalyelőtt / tavaly",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "A portugál tengerparton még soha nem voltam.",
+      "start_seconds": 25.94,
+      "end_seconds": 28.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nagyon kellemes. És nem olyan zsúfolt, mint a máltai.",
+      "start_seconds": 28.94,
+      "end_seconds": 33.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: zsúfolt / zsúf",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Máltán is voltál a tengerparton?",
+      "start_seconds": 33.72,
+      "end_seconds": 35.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: voltál / volt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezer éve.",
+      "start_seconds": 36.19,
+      "end_seconds": 36.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, meg is mondom a férjemnek, hogy jövőre irány Portugália, Málta vagy Olaszország.",
+      "start_seconds": 37.4,
+      "end_seconds": 43.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te minden évben mész külföldre nyaralni?",
+      "start_seconds": 44.65,
+      "end_seconds": 47.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    }
+  ]
+}

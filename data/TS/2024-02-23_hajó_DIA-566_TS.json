@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-566",
+  "title": "hajó",
+  "audio_filename": "2024-02-23_hajó_DIA-566.mp3",
+  "source_page_url": "https://app.notion.com/p/haj-2545f5347fce423788e20083244b05e5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit szeretnél csinálni a szülinapodon?",
+    "Hú, tudod, mit szeretnék már ezer éve csinálni?",
+    "Na mit?",
+    "Hajózni a Dunán!",
+    "Tényleg?",
+    "Igen! Még soha nem láttam hajóról a várost.",
+    "Miért, hajóról olyan más a város?",
+    "Persze! Egyszerre látnánk a Parlamentet és a Budai Várat, átmennénk a hidak alatt… Ah!",
+    "Rendben, akkor ha jó idő lesz, elmegyünk hajózni.",
+    "Ha rossz idő lesz, akkor pedig a VakVarjú étterembe szeretnék menni.",
+    "Ahogy óhajtja, hölgyem."
+  ],
+  "question_of_the_day": "Te hajóztál már Budapesten? Szeretnél menni?",
+  "audio_duration_seconds": 38.706,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-23_hajó_DIA-566.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:55:04+00:00",
+    "source_sha256": "78cc2159e8c02083d48a1491f3b80ab796930ebbcd632c8d5c5bc30b7a5ffd94",
+    "audio_sha256": "39ede7de65c7a8fd9387e2978549bf76c13fb36e9fb431e23e1e129e38bd2e98",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.995,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ha",
+        "start_seconds": 0.656,
+        "end_seconds": 0.717
+      },
+      {
+        "text": "szűrű",
+        "start_seconds": 2.935,
+        "end_seconds": 3.137
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hajó",
+      "start_seconds": 0.63,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hajó / jó.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szeretnél csinálni a szülinapodon?",
+      "start_seconds": 1.55,
+      "end_seconds": 3.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: szülinapodon / napodon?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, tudod, mit szeretnék már ezer éve csinálni?",
+      "start_seconds": 4.27,
+      "end_seconds": 7.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: éve / évet",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na mit?",
+      "start_seconds": 7.71,
+      "end_seconds": 8.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hajózni a Dunán!",
+      "start_seconds": 8.71,
+      "end_seconds": 9.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 272
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg?",
+      "start_seconds": 10.0,
+      "end_seconds": 10.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen! Még soha nem láttam hajóról a várost.",
+      "start_seconds": 11.03,
+      "end_seconds": 14.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, hajóról olyan más a város?",
+      "start_seconds": 14.26,
+      "end_seconds": 16.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Egyszerre látnánk a Parlamentet és a Budai Várat, átmennénk a hidak alatt… Ah!",
+      "start_seconds": 16.8,
+      "end_seconds": 22.99,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ah",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, akkor ha jó idő lesz, elmegyünk hajózni.",
+      "start_seconds": 23.67,
+      "end_seconds": 26.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha rossz idő lesz, akkor pedig a VakVarjú étterembe szeretnék menni.",
+      "start_seconds": 27.78,
+      "end_seconds": 31.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahogy óhajtja, hölgyem.",
+      "start_seconds": 32.13,
+      "end_seconds": 33.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hajóztál már Budapesten? Szeretnél menni?",
+      "start_seconds": 34.97,
+      "end_seconds": 37.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-590",
+  "title": "Fújd ki magad!",
+  "audio_filename": "2025-09-11_fújd-ki-magad_DIA-590.mp3",
+  "source_page_url": "https://app.notion.com/p/F-jd-ki-magad-26b8e65dfc5880bfb0ebcf1632a5b949",
+  "language": "hu",
+  "dialogue_lines": [
+    "Huh, itt vagyok.",
+    "Az jó, de miért lihegsz?",
+    "Futottam.",
+    "Miért? Mi történt?",
+    "Későn indultam el, ezért futnom kellett a buszmegállóhoz. Már bent állt egy busz, gyorsan felszálltam, de észrevettem, hogy rossz buszra szálltam fel. Már majdnem elindult, amikor leugrottam. Aztán futottam a jó buszhoz, és az már kis híján becsukta az ajtót, amikor felugrottam.",
+    "Kalandosan indult akkor a napod.",
+    "Igen. De a lényeg, hogy itt vagyok. Majdnem pontosan.",
+    "Gyere, üljünk le a parkban! Fújd ki magad egy kicsit!",
+    "Rendben. És aztán hova megyünk?",
+    "Az egyelőre maradjon az én titkom. Majd meglátod.",
+    "Húú, tényleg nagyon kalandosan indul a napom!"
+  ],
+  "question_of_the_day": "Szoktál futni a busz után?",
+  "audio_duration_seconds": 50.015,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-11_fújd-ki-magad_DIA-590.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:13:20+00:00",
+    "source_sha256": "b212f4e9ac48ab11d123f19c39468fdd5d1278aa32f7e68c106d5d92eca5acb3",
+    "audio_sha256": "dcda85fe101303a9d094704a3b39907aeee21dfadc16bd9c1841b8c20d0298b0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "egy",
+        "start_seconds": 40.844,
+        "end_seconds": 40.965
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Fújd ki magad!",
+      "start_seconds": 0.68,
+      "end_seconds": 1.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh, itt vagyok.",
+      "start_seconds": 2.95,
+      "end_seconds": 4.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az jó, de miért lihegsz?",
+      "start_seconds": 4.85,
+      "end_seconds": 6.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: lihegsz / liheksz?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "Futottam.",
+      "start_seconds": 7.08,
+      "end_seconds": 7.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Mi történt?",
+      "start_seconds": 8.3,
+      "end_seconds": 9.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Későn indultam el, ezért futnom kellett a buszmegállóhoz. Már bent állt egy busz, gyorsan felszálltam, de észrevettem, hogy rossz buszra szálltam fel. Már majdnem elindult, amikor leugrottam. Aztán futottam a jó buszhoz, és az már kis híján becsukta az ajtót, amikor felugrottam.",
+      "start_seconds": 10.12,
+      "end_seconds": 27.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kalandosan indult akkor a napod.",
+      "start_seconds": 27.88,
+      "end_seconds": 29.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. De a lényeg, hogy itt vagyok. Majdnem pontosan.",
+      "start_seconds": 30.08,
+      "end_seconds": 33.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gyere, üljünk le a parkban! Fújd ki magad egy kicsit!",
+      "start_seconds": 33.98,
+      "end_seconds": 37.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. És aztán hova megyünk?",
+      "start_seconds": 37.85,
+      "end_seconds": 40.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az egyelőre maradjon az én titkom. Majd meglátod.",
+      "start_seconds": 40.7,
+      "end_seconds": 43.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: egyelőre / előre",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Húú, tényleg nagyon kalandosan indul a napom!",
+      "start_seconds": 44.0,
+      "end_seconds": 46.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Húú / Úúú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál futni a busz után?",
+      "start_seconds": 47.56,
+      "end_seconds": 49.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-672",
+  "title": "fakanál",
+  "audio_filename": "2025-11-20_fakanál_DIA-672.mp3",
+  "source_page_url": "https://app.notion.com/p/fakan-l-2b08e65dfc5880f4bec7e2c3aade7074",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi van a kezedben?",
+    "Fakanál.",
+    "De… mit csinálsz a fakanállal?",
+    "Dobolok.",
+    "Tessék? Dobolsz?",
+    "Jaj, istenem, dehogy dobolok! Szerinted mit csinál az ember a fakanállal?",
+    "Főz.",
+    "Pontosan. Én is ezt csinálom.",
+    "De… Te soha nem főzöl. Maximum rántottát.",
+    "Hát, most főzök.",
+    "De miért?",
+    "Nem lehet mindennap rendelni. Az nem környezetbarát. És drága is.",
+    "Á. Értem. Oké."
+  ],
+  "question_of_the_day": "Gyakran van a kezedben fakanál?",
+  "audio_duration_seconds": 41.871,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-11-20_fakanál_DIA-672.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:57:59+00:00",
+    "source_sha256": "df7bcfec8fdc2372bdb492372c9d5299fb806ea1a8ac47749c3a193e63d82c18",
+    "audio_sha256": "af4f72543c5f18f67af6eaa3acd6e04f2af8e5469dd035714b4c3e37f520339b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ööö,",
+        "start_seconds": 15.662,
+        "end_seconds": 16.372
+      },
+      {
+        "text": "nap",
+        "start_seconds": 29.487,
+        "end_seconds": 29.668
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fakanál",
+      "start_seconds": 0.5,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van a kezedben?",
+      "start_seconds": 1.76,
+      "end_seconds": 2.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fakanál.",
+      "start_seconds": 3.62,
+      "end_seconds": 4.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "De… mit csinálsz a fakanállal?",
+      "start_seconds": 4.76,
+      "end_seconds": 6.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dobolok.",
+      "start_seconds": 6.84,
+      "end_seconds": 7.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék? Dobolsz?",
+      "start_seconds": 8.32,
+      "end_seconds": 10.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, istenem, dehogy dobolok! Szerinted mit csinál az ember a fakanállal?",
+      "start_seconds": 10.58,
+      "end_seconds": 15.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Jaj / Ja",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Főz.",
+      "start_seconds": 16.65,
+      "end_seconds": 17.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pontosan. Én is ezt csinálom.",
+      "start_seconds": 17.62,
+      "end_seconds": 19.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "De… Te soha nem főzöl. Maximum rántottát.",
+      "start_seconds": 20.47,
+      "end_seconds": 25.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, most főzök.",
+      "start_seconds": 25.18,
+      "end_seconds": 26.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért?",
+      "start_seconds": 27.06,
+      "end_seconds": 27.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 243
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem lehet mindennap rendelni. Az nem környezetbarát. És drága is.",
+      "start_seconds": 28.49,
+      "end_seconds": 33.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: mindennap / minden",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Á. Értem. Oké.",
+      "start_seconds": 35.06,
+      "end_seconds": 36.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: Á / Áh...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "értem. Oké,",
+        "score": 0.941,
+        "previous_start": 33.56,
+        "previous_end": 37.4
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran van a kezedben fakanál?",
+      "start_seconds": 38.93,
+      "end_seconds": 40.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: fakanál / fakkanál?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 229
+    }
+  ]
+}

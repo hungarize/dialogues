@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-473",
+  "title": "semmirekellő",
+  "audio_filename": "2025-05-30_semmirekellő_DIA-473.mp3",
+  "source_page_url": "https://app.notion.com/p/semmirekell-2028e65dfc58801fb238c22f030e1924",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi újság, Edit? Hogy vannak a gyerekek?",
+    "Jól vannak, köszi. A kisebbik lányom most megy iskolába, a nagy fiam meg épp kamaszodik.",
+    "Az nem lehet könnyű. Hogy bírjátok?",
+    "Szerencsére a férjemre hallgat… még. És nálad mi a helyzet?",
+    "Az én semmirekellő fiam egész nap csak a számítógép előtt ül.",
+    "Jaj, ne is mondd! Nem is értem, mit lehet ott egész nap csinálni. És néha olyan csúnyán beszélnek, hogy rá kellett szólnom.",
+    "A következő lépés az lesz, hogy kikapcsolom a WiFit otthon.",
+    "Ó, azt én már próbáltam.",
+    "És? Mi volt?",
+    "Elkezdett hisztizni, hogy ha nem kapcsolom vissza, akkor ő kiugrik az ablakon.",
+    "Pff, az szép. De várj! Ti nem a földszinten laktok?",
+    "De! A férjemmel halálra röhögtük magunkat."
+  ],
+  "question_of_the_day": "Veled is nehezen bírtak a szüleid, amikor kamasz voltál?",
+  "audio_duration_seconds": 54.11,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_semmirekellő_DIA-473.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:00:43+00:00",
+    "source_sha256": "06abe34f77a719052eb17d09ca34abe7540e3b398df081992b38940fcd636102",
+    "audio_sha256": "a092639c89ec003e902df576bc72efeb334f5ee71f3f9480744382f1e6add222",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.995,
+    "unmatched_recognized_words": [
+      {
+        "text": "kellő.",
+        "start_seconds": 0.874,
+        "end_seconds": 1.22
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 13.562,
+        "end_seconds": 13.883
+      },
+      {
+        "text": "kellő",
+        "start_seconds": 19.627,
+        "end_seconds": 19.968
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "semmirekellő",
+      "start_seconds": 0.26,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: semmirekellő / Semmire",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi újság, Edit? Hogy vannak a gyerekek?",
+      "start_seconds": 2.06,
+      "end_seconds": 4.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Edit / Edith?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól vannak, köszi. A kisebbik lányom most megy iskolába, a nagy fiam meg épp kamaszodik.",
+      "start_seconds": 4.71,
+      "end_seconds": 10.36,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: nagy | Written / recognized: Jól / Jó; fiam / nagyfiam",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nem lehet könnyű. Hogy bírjátok?",
+      "start_seconds": 10.55,
+      "end_seconds": 13.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerencsére a férjemre hallgat… még. És nálad mi a helyzet?",
+      "start_seconds": 13.55,
+      "end_seconds": 18.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az én semmirekellő fiam egész nap csak a számítógép előtt ül.",
+      "start_seconds": 18.56,
+      "end_seconds": 22.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: semmirekellő / semmire",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne is mondd! Nem is értem, mit lehet ott egész nap csinálni. És néha olyan csúnyán beszélnek, hogy rá kellett szólnom.",
+      "start_seconds": 22.59,
+      "end_seconds": 30.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "A következő lépés az lesz, hogy kikapcsolom a WiFit otthon.",
+      "start_seconds": 30.35,
+      "end_seconds": 33.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, azt én már próbáltam.",
+      "start_seconds": 33.77,
+      "end_seconds": 35.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "És? Mi volt?",
+      "start_seconds": 35.64,
+      "end_seconds": 36.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elkezdett hisztizni, hogy ha nem kapcsolom vissza, akkor ő kiugrik az ablakon.",
+      "start_seconds": 36.99,
+      "end_seconds": 41.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: hisztizni / hisztízni,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff, az szép. De várj! Ti nem a földszinten laktok?",
+      "start_seconds": 41.93,
+      "end_seconds": 45.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "De! A férjemmel halálra röhögtük magunkat.",
+      "start_seconds": 45.84,
+      "end_seconds": 48.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: halálra / halára",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "closing_question",
+      "text": "Veled is nehezen bírtak a szüleid, amikor kamasz voltál?",
+      "start_seconds": 49.94,
+      "end_seconds": 53.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    }
+  ]
+}

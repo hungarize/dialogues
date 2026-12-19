@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-862",
+  "title": "hátrafelé",
+  "audio_filename": "2026-05-21_hátrafelé_DIA-862.mp3",
+  "source_page_url": "https://app.notion.com/p/h-trafel-3668e65dfc588006817edb55beabcca8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ez a mi helyünk?",
+    "Aha. 65-66-os ülés.",
+    "Az ablak mellett?",
+    "Igen.",
+    "Merre megyünk?",
+    "Nyugatra.",
+    "Jaj, nem úgy értem… Mi a menetirány?",
+    "Arra van a mozdony, szóval gondolom arra.",
+    "Akkor helyet cserélünk légyszi?",
+    "Miért?",
+    "Nem bírok hátrafelé utazni. Felfordul a gyomrom.",
+    "Jesszus! Nehogy rosszul legyél!!!",
+    "Ha előrefele megyek, nem lesz baj, nyugi.",
+    "Nagyon remélem!"
+  ],
+  "question_of_the_day": "Te tudsz hátrafelé utazni?",
+  "audio_duration_seconds": 37.122,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-21_hátrafelé_DIA-862.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:38:52+00:00",
+    "source_sha256": "cd5464d39d2ec80be93a648d7eaf6d787f77a390f0175948c50f5f5340cc6726",
+    "audio_sha256": "315b51738128a5b91753f2b1e1d680898b23cd0e07990b474f6ab137d64565ab",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.923
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.975,
+    "unmatched_recognized_words": [
+      {
+        "text": "És",
+        "start_seconds": 9.971,
+        "end_seconds": 10.093
+      },
+      {
+        "text": "szíj.",
+        "start_seconds": 21.759,
+        "end_seconds": 21.86
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hátrafelé",
+      "start_seconds": 0.65,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez a mi helyünk?",
+      "start_seconds": 2.45,
+      "end_seconds": 3.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. 65-66-os ülés.",
+      "start_seconds": 4.16,
+      "end_seconds": 5.55,
+      "word_match_coverage": 0.6,
+      "needs_review": false,
+      "line_index": 1,
+      "review_reason": "Not recognized: 65, 66",
+      "recognition_notes": "Written / recognized: os / 65-66-os",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 212,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "aha, 65, 65, hatosülés,",
+        "score": 0.963,
+        "previous_start": 4.16,
+        "previous_end": 5.55
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az ablak mellett?",
+      "start_seconds": 7.17,
+      "end_seconds": 7.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 8.68,
+      "end_seconds": 9.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Merre megyünk?",
+      "start_seconds": 10.13,
+      "end_seconds": 10.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugatra.",
+      "start_seconds": 10.93,
+      "end_seconds": 11.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nem úgy értem… Mi a menetirány?",
+      "start_seconds": 12.02,
+      "end_seconds": 14.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Arra van a mozdony, szóval gondolom arra.",
+      "start_seconds": 16.72,
+      "end_seconds": 19.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor helyet cserélünk légyszi?",
+      "start_seconds": 20.2,
+      "end_seconds": 22.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: légyszi / légy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 22.51,
+      "end_seconds": 23.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem bírok hátrafelé utazni. Felfordul a gyomrom.",
+      "start_seconds": 23.63,
+      "end_seconds": 26.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszus! Nehogy rosszul legyél!!!",
+      "start_seconds": 27.0,
+      "end_seconds": 29.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha előrefele megyek, nem lesz baj, nyugi.",
+      "start_seconds": 29.5,
+      "end_seconds": 31.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon remélem!",
+      "start_seconds": 32.05,
+      "end_seconds": 33.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tudsz hátrafelé utazni?",
+      "start_seconds": 34.8,
+      "end_seconds": 36.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 228
+    }
+  ]
+}

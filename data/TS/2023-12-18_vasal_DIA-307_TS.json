@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-307",
+  "title": "vasal",
+  "audio_filename": "2023-12-18_vasal_DIA-307.mp3",
+  "source_page_url": "https://app.notion.com/p/vasal-17f0b686b89f426194a30cd76065332b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Semmit, csak tévét nézek. Miért?",
+    "Nagyon jó, akkor segítesz nekem a házimunkában!",
+    "Mi? Jaj, mit kell csinálni?",
+    "Mit szeretnél, mosogatni vagy vasalni?",
+    "Egyik rosszabb, mint a másik. Ezt a két házimunkát utálom a legjobban.",
+    "Én sem szeretem egyiket sem, de mindkettőt muszáj megcsinálni…",
+    "Ahh… Talán a mosogatás egy kicsit jobb.",
+    "Akkor mosogatsz?",
+    "A tévénézés nem opció?",
+    "Hát, vasalás közben tudsz tévét nézni.",
+    "Ahhh…."
+  ],
+  "question_of_the_day": "Szerinted mi a rosszabb: a vasalás vagy a mosogatás?",
+  "audio_duration_seconds": 41.871,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-18_vasal_DIA-307.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:24:11+00:00",
+    "source_sha256": "ecf84ed76cd433d103004dec79533dd579dedc4f11dc1b31fdbbf08035531742",
+    "audio_sha256": "91f1e6405a532a4f73bae6d9a436da3c9a4407c0354776516219f02a0860718d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 162,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "házi",
+        "start_seconds": 8.255,
+        "end_seconds": 8.577
+      },
+      {
+        "text": "házi",
+        "start_seconds": 18.087,
+        "end_seconds": 18.329
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vasal",
+      "start_seconds": 0.67,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 2.06,
+      "end_seconds": 2.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 423
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmit, csak tévét nézek. Miért?",
+      "start_seconds": 3.15,
+      "end_seconds": 5.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon jó, akkor segítesz nekem a házimunkában!",
+      "start_seconds": 6.0,
+      "end_seconds": 9.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: házimunkában / munkában.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Jaj, mit kell csinálni?",
+      "start_seconds": 9.46,
+      "end_seconds": 12.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szeretnél, mosogatni vagy vasalni?",
+      "start_seconds": 12.76,
+      "end_seconds": 14.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyik rosszabb, mint a másik. Ezt a két házimunkát utálom a legjobban.",
+      "start_seconds": 15.4,
+      "end_seconds": 19.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: házimunkát / munkát",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én sem szeretem egyiket sem, de mindkettőt muszáj megcsinálni…",
+      "start_seconds": 20.4,
+      "end_seconds": 24.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Talán a mosogatás egy kicsit jobb.",
+      "start_seconds": 26.45,
+      "end_seconds": 28.25,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor mosogatsz?",
+      "start_seconds": 28.59,
+      "end_seconds": 29.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "A tévénézés nem opció?",
+      "start_seconds": 30.28,
+      "end_seconds": 32.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, vasalás közben tudsz tévét nézni.",
+      "start_seconds": 32.72,
+      "end_seconds": 35.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahhh….",
+      "start_seconds": 36.08,
+      "end_seconds": 36.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Ahhh / Áh...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted mi a rosszabb: a vasalás vagy a mosogatás?",
+      "start_seconds": 38.14,
+      "end_seconds": 41.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 293
+    }
+  ]
+}

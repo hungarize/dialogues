@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1438",
+  "title": "műanyag",
+  "audio_filename": "2025-06-09_műanyag_DIA-1438.mp3",
+  "source_page_url": "https://app.notion.com/p/m-anyag-f0dea086fcfc42449b5c4951157ce671",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Körbenézek a lakásban.",
+    "Azt látom, de mit keresel?",
+    "Csak megnézem, mennyi műanyag cuccunk van.",
+    "Miért?",
+    "Hallgattam egy nagyon érdekes podcastot. Arról volt szó, hogy a háztartásokban mennyi felesleges műanyag dolog van.",
+    "Hát, ez biztos így van. És mi hogy állunk?",
+    "Sajnos rosszul. Tele vagyunk műanyag szarokkal. Ki kéne dobnunk ezt-azt.",
+    "Ez hülyeség. Azzal nem mentjük meg a bolygót, ha kidobjuk azt, amit már megvettünk. Inkább mostantól figyeljünk jobban oda, hogy mit veszünk.",
+    "Rendben, legyen így."
+  ],
+  "question_of_the_day": "Sok műanyagot vásárolsz?",
+  "audio_duration_seconds": 44.519,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-09_műanyag_DIA-1438.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:05:33+00:00",
+    "source_sha256": "6e158b9d06d1cf1ca396788f696a7b0836ab371cccbbcb3c1615c96dbdcedc92",
+    "audio_sha256": "e1748ee3b88185dea7e05db5063e62636d4c4929520fc4b70c91afc2ede6cd9b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "itt.",
+        "start_seconds": 11.799,
+        "end_seconds": 11.9
+      },
+      {
+        "text": "Na",
+        "start_seconds": 23.925,
+        "end_seconds": 24.148
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "műanyag",
+      "start_seconds": 0.65,
+      "end_seconds": 1.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 3.29,
+      "end_seconds": 4.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Körbenézek a lakásban.",
+      "start_seconds": 4.81,
+      "end_seconds": 6.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt látom, de mit keresel?",
+      "start_seconds": 7.08,
+      "end_seconds": 8.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak megnézem, mennyi műanyag cuccunk van.",
+      "start_seconds": 9.34,
+      "end_seconds": 11.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 12.47,
+      "end_seconds": 13.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hallgattam egy nagyon érdekes podcastot. Arról volt szó, hogy a háztartásokban mennyi felesleges műanyag dolog van.",
+      "start_seconds": 13.93,
+      "end_seconds": 22.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ez biztos így van. És mi hogy állunk?",
+      "start_seconds": 22.33,
+      "end_seconds": 25.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos rosszul. Tele vagyunk műanyag szarokkal. Ki kéne dobnunk ezt-azt.",
+      "start_seconds": 25.45,
+      "end_seconds": 31.09,
+      "word_match_coverage": 0.818,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ki, azt | Written / recognized: kéne / kikéne; ezt / ezt-aszt.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez hülyeség. Azzal nem mentjük meg a bolygót, ha kidobjuk azt, amit már megvettünk. Inkább mostantól figyeljünk jobban oda, hogy mit veszünk.",
+      "start_seconds": 31.27,
+      "end_seconds": 39.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, legyen így.",
+      "start_seconds": 39.73,
+      "end_seconds": 41.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "closing_question",
+      "text": "Sok műanyagot vásárolsz?",
+      "start_seconds": 42.08,
+      "end_seconds": 43.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 224
+    }
+  ]
+}

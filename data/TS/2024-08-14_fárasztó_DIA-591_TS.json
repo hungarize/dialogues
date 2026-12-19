@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-591",
+  "title": "fárasztó",
+  "audio_filename": "2024-08-14_fárasztó_DIA-591.mp3",
+  "source_page_url": "https://app.notion.com/p/f-raszt-271c6a160d7b4937bc1761a4ae6144b4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hú, nagyon fárasztó napom volt.",
+    "Nekem is. Iszunk egy pohár bort?",
+    "Inkább egy üveg bort!",
+    "Ha-ha, oké. És utána sétálunk egyet?",
+    "Ah, nem. Nincs kedvem sétálni. Túl fáradt vagyok.",
+    "Oké. Akkor mit szeretnél csinálni?",
+    "Nem tudom… Nincs kedvem semmit csinálni.",
+    "Nem nézünk egy filmet?",
+    "De, az jó ötlet. Valami nagyon béna vígjátékot.",
+    "Oké."
+  ],
+  "question_of_the_day": "Te mit szeretsz csinálni egy fárasztó nap után?",
+  "audio_duration_seconds": 33.696,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-08-14_fárasztó_DIA-591.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:43:19+00:00",
+    "source_sha256": "d7496b0a7bbfdb13b7d0f07a918ca44214735428771d6f19be1edbc4dfd878d5",
+    "audio_sha256": "b2fc1bedf57a9aefcb5d039fa989954ce6ab9079cd7c321e2733515d4316633d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.914,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 2.281,
+        "end_seconds": 2.524
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 12.761,
+        "end_seconds": 13.002
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fárasztó",
+      "start_seconds": 0.56,
+      "end_seconds": 1.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, nagyon fárasztó napom volt.",
+      "start_seconds": 2.19,
+      "end_seconds": 3.92,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: Hú",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem is. Iszunk egy pohár bort?",
+      "start_seconds": 4.52,
+      "end_seconds": 6.87,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: bort | Written / recognized: pohár / pohárbort?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Inkább egy üveg bort!",
+      "start_seconds": 7.12,
+      "end_seconds": 9.1,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: bort / üvegbort.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Inkább egy üvegport.",
+        "score": 0.941,
+        "previous_start": 7.09,
+        "previous_end": 8.65,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha, oké. És utána sétálunk egyet?",
+      "start_seconds": 9.1,
+      "end_seconds": 12.55,
+      "word_match_coverage": 0.714,
+      "needs_review": false,
+      "line_index": 3,
+      "review_reason": "Not recognized: Ha, ha",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "oké. És utána sétálunk egyet.",
+        "score": 0.92,
+        "previous_start": 9.1,
+        "previous_end": 12.55
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ah, nem. Nincs kedvem sétálni. Túl fáradt vagyok.",
+      "start_seconds": 12.62,
+      "end_seconds": 16.36,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ah",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Akkor mit szeretnél csinálni?",
+      "start_seconds": 16.63,
+      "end_seconds": 18.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom… Nincs kedvem semmit csinálni.",
+      "start_seconds": 19.28,
+      "end_seconds": 22.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem nézünk egy filmet?",
+      "start_seconds": 22.34,
+      "end_seconds": 23.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 154
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, az jó ötlet. Valami nagyon béna vígjátékot.",
+      "start_seconds": 23.8,
+      "end_seconds": 27.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 27.7,
+      "end_seconds": 28.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit szeretsz csinálni egy fárasztó nap után?",
+      "start_seconds": 29.61,
+      "end_seconds": 32.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 177
+    }
+  ]
+}

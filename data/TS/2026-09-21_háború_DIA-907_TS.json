@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-907",
+  "title": "háború",
+  "audio_filename": "2026-09-21_háború_DIA-907.mp3",
+  "source_page_url": "https://app.notion.com/p/h-bor-3688e65dfc5880fc9c51cd9397561683",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te jó ég!",
+    "Mi az?",
+    "Mi van az éjjeliszekrényeden?",
+    "Egy könyv.",
+    "Azt látom, de milyen könyv?",
+    "Hát, ez igazából egy kis enciklopédia. “A világtörténelem legérdekesebb háborúi”.",
+    "És te ezt olvasod este lefekvés előtt?",
+    "Ezt. Miért?",
+    "Könnyű esti olvasmány… Hány oldal? 800?",
+    "Nem, 1200. De nagyon érdekes háborúkról olvasok benne.",
+    "Engem is érdekelnek a háborús történetek, de nem este, alvás előtt…"
+  ],
+  "question_of_the_day": "Téged érdekelnek a háborús történetek? Szoktál háborúkról olvasni?",
+  "audio_duration_seconds": 41.331,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-09-21_háború_DIA-907.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:42:12+00:00",
+    "source_sha256": "e81f15212e60b369309f749f9935cd949c0e6d924a532e026dfc4e62278d0f98",
+    "audio_sha256": "ff00472d5238ec43f3fb5748443a69939a12dbd009a56a022b2fa025d350ce93",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "éjjeli",
+        "start_seconds": 4.831,
+        "end_seconds": 5.215
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "háború",
+      "start_seconds": 0.55,
+      "end_seconds": 1.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég!",
+      "start_seconds": 1.47,
+      "end_seconds": 2.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az?",
+      "start_seconds": 2.94,
+      "end_seconds": 3.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van az éjjeliszekrényeden?",
+      "start_seconds": 3.99,
+      "end_seconds": 5.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: éjjeliszekrényeden / szekrényeden?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy könyv.",
+      "start_seconds": 6.61,
+      "end_seconds": 7.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt látom, de milyen könyv?",
+      "start_seconds": 7.52,
+      "end_seconds": 10.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ez igazából egy kis enciklopédia. “A világtörténelem legérdekesebb háborúi”.",
+      "start_seconds": 10.49,
+      "end_seconds": 16.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "És te ezt olvasod este lefekvés előtt?",
+      "start_seconds": 16.56,
+      "end_seconds": 20.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt. Miért?",
+      "start_seconds": 20.26,
+      "end_seconds": 21.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Könnyű esti olvasmány… Hány oldal? 800?",
+      "start_seconds": 22.08,
+      "end_seconds": 25.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, 1200. De nagyon érdekes háborúkról olvasok benne.",
+      "start_seconds": 26.05,
+      "end_seconds": 30.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Engem is érdekelnek a háborús történetek, de nem este, alvás előtt…",
+      "start_seconds": 30.72,
+      "end_seconds": 35.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged érdekelnek a háborús történetek? Szoktál háborúkról olvasni?",
+      "start_seconds": 36.53,
+      "end_seconds": 40.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 255
+    }
+  ]
+}

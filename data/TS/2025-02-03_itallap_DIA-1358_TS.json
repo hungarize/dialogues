@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1358",
+  "title": "itallap",
+  "audio_filename": "2025-02-03_itallap_DIA-1358.mp3",
+  "source_page_url": "https://app.notion.com/p/itallap-ca26261cdd0a4952a1cf5b209c4913bb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó estét kívánok!",
+    "Jó estét! Van egy asztalfoglalásunk Szabó névre.",
+    "Máris nézem… Igen… látom. Máris mutatom az asztalukat.",
+    "Köszönöm.",
+    "Ez az asztal megfelel?",
+    "Tökéletes. A férjem sajnos késik 15 percet.",
+    "Egy italt hozhatok, amíg vár?",
+    "Igen. Köszönöm.",
+    "Kér egy itallapot?",
+    "Van limonádé?",
+    "Igen, van.",
+    "Akkor nem kérek itallapot. Egy limonádét kérek szépen.",
+    "Milyen limonádét kér? Van natúr, epres, málnás, bodzás, levendulás…",
+    "Levendulásat kérek szépen.",
+    "3 decit vagy fél litert?",
+    "Fél litert.",
+    "Máris hozom."
+  ],
+  "question_of_the_day": "Te mit iszol általában az étteremben?",
+  "audio_duration_seconds": 50.761,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-03_itallap_DIA-1358.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:36:25+00:00",
+    "source_sha256": "0bc7ecab2d749e47965140ccbf61a4ea206661b309fd4beeee1cf672b10ca475",
+    "audio_sha256": "965496d37e26d745ef007a8fbce303187215dae97311866bf6a5e09b65d25cde",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.941
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "is",
+        "start_seconds": 9.625,
+        "end_seconds": 9.789
+      },
+      {
+        "text": "is",
+        "start_seconds": 14.142,
+        "end_seconds": 14.243
+      },
+      {
+        "text": "van.",
+        "start_seconds": 29.937,
+        "end_seconds": 30.019
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 41.382,
+        "end_seconds": 41.483
+      },
+      {
+        "text": "is",
+        "start_seconds": 46.589,
+        "end_seconds": 46.733
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "itallap",
+      "start_seconds": 0.95,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó estét kívánok!",
+      "start_seconds": 3.81,
+      "end_seconds": 5.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó estét! Van egy asztalfoglalásunk Szabó névre.",
+      "start_seconds": 5.41,
+      "end_seconds": 8.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Máris nézem… Igen… látom. Máris mutatom az asztalukat.",
+      "start_seconds": 9.24,
+      "end_seconds": 15.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Máris / Már; Máris / Már",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm.",
+      "start_seconds": 15.85,
+      "end_seconds": 16.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez az asztal megfelel?",
+      "start_seconds": 17.12,
+      "end_seconds": 18.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tökéletes. A férjem sajnos késik 15 percet.",
+      "start_seconds": 18.68,
+      "end_seconds": 21.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy italt hozhatok, amíg vár?",
+      "start_seconds": 22.93,
+      "end_seconds": 24.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Köszönöm.",
+      "start_seconds": 25.03,
+      "end_seconds": 25.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kér egy itallapot?",
+      "start_seconds": 26.32,
+      "end_seconds": 27.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 151
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van limonádé?",
+      "start_seconds": 28.39,
+      "end_seconds": 29.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 300
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, van.",
+      "start_seconds": 29.52,
+      "end_seconds": 30.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor nem kérek itallapot. Egy limonádét kérek szépen.",
+      "start_seconds": 30.59,
+      "end_seconds": 34.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: itallapot / italapot.; limonádét / limonádért",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen limonádét kér? Van natúr, epres, málnás, bodzás, levendulás…",
+      "start_seconds": 34.45,
+      "end_seconds": 40.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: limonádét / limonádért; natúr / natur,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Levendulásat kérek szépen.",
+      "start_seconds": 41.56,
+      "end_seconds": 43.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "3 decit vagy fél litert?",
+      "start_seconds": 43.45,
+      "end_seconds": 45.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: 3 / Három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fél litert.",
+      "start_seconds": 45.45,
+      "end_seconds": 46.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Máris hozom.",
+      "start_seconds": 46.32,
+      "end_seconds": 47.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "recognition_notes": "Written / recognized: Máris / Már",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit iszol általában az étteremben?",
+      "start_seconds": 47.98,
+      "end_seconds": 50.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    }
+  ]
+}

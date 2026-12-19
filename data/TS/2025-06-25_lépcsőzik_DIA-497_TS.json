@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-497",
+  "title": "lépcsőzik",
+  "audio_filename": "2025-06-25_lépcsőzik_DIA-497.mp3",
+  "source_page_url": "https://app.notion.com/p/l-pcs-zik-21c8e65dfc588004827af376f9199e92",
+  "language": "hu",
+  "dialogue_lines": [
+    "Halló?",
+    "Szia, Joci! Itt vagyok!",
+    "Á, szuper! Máris nyitom.",
+    "Hányadik emeleten laksz?",
+    "A hatodikon.",
+    "Oké, köszi, máris megyek!",
+    "…",
+    "Andi!",
+    "Á, szia! Itt vagyok!",
+    "Nem működik a lift?",
+    "Ja, de, biztos működik, de én jobban szeretek lépcsőzni.",
+    "Komolyan? Hogyhogy?",
+    "Jó testmozgás. És… félek a liftektől.",
+    "Ó. Szerencse, hogy nem a tizediken lakom."
+  ],
+  "question_of_the_day": "Te liftezel, vagy inkább lépcsőzöl?",
+  "audio_duration_seconds": 37.268,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_lépcsőzik_DIA-497.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:26:10+00:00",
+    "source_sha256": "019fddf75fae0b08c6631ec56b8bdf08017973f79e06d48425d4af3e875df281",
+    "audio_sha256": "e2164402a9ccedb6bde15fa35cbc4969d5ec24336e91b5200d7f6b4204cdf343",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.938,
+    "unmatched_recognized_words": [
+      {
+        "text": "is",
+        "start_seconds": 6.175,
+        "end_seconds": 6.297
+      },
+      {
+        "text": "is",
+        "start_seconds": 11.476,
+        "end_seconds": 11.597
+      },
+      {
+        "text": "hát",
+        "start_seconds": 31.047,
+        "end_seconds": 31.288
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lépcsőzik",
+      "start_seconds": 0.47,
+      "end_seconds": 1.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halló?",
+      "start_seconds": 1.99,
+      "end_seconds": 2.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Joci! Itt vagyok!",
+      "start_seconds": 3.22,
+      "end_seconds": 4.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Joci / Jóci!",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 279
+    },
+    {
+      "kind": "dialogue",
+      "text": "Á, szuper! Máris nyitom.",
+      "start_seconds": 5.05,
+      "end_seconds": 6.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Máris / Már",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hányadik emeleten laksz?",
+      "start_seconds": 7.17,
+      "end_seconds": 8.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Hányadik / Hanyadik",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "A hatodikon.",
+      "start_seconds": 9.23,
+      "end_seconds": 10.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: hatodikon / hatodikom.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, köszi, máris megyek!",
+      "start_seconds": 10.35,
+      "end_seconds": 12.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: máris / Már",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 12.02,
+      "end_seconds": 12.82,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 6,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Andi!",
+      "start_seconds": 15.12,
+      "end_seconds": 15.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Á, szia! Itt vagyok!",
+      "start_seconds": 16.0,
+      "end_seconds": 17.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem működik a lift?",
+      "start_seconds": 18.31,
+      "end_seconds": 19.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, de, biztos működik, de én jobban szeretek lépcsőzni.",
+      "start_seconds": 19.98,
+      "end_seconds": 23.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Hogyhogy?",
+      "start_seconds": 24.42,
+      "end_seconds": 25.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó testmozgás. És… félek a liftektől.",
+      "start_seconds": 26.17,
+      "end_seconds": 29.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Szerencse, hogy nem a tizediken lakom.",
+      "start_seconds": 29.98,
+      "end_seconds": 33.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te liftezel, vagy inkább lépcsőzöl?",
+      "start_seconds": 34.62,
+      "end_seconds": 36.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 280
+    }
+  ]
+}

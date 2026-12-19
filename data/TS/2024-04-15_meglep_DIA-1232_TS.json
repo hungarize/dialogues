@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1232",
+  "title": "meglep",
+  "audio_filename": "2024-04-15_meglep_DIA-1232.mp3",
+  "source_page_url": "https://app.notion.com/p/meglep-8adcb3108ec246d78bcca7b3e8f06ffb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te vagy ezen a képen?",
+    "Aha. Kábé 16 éves vagyok itt.",
+    "Nahát! Nem is tudtam, hogy basszusgitároztál.",
+    "Bizony-bizony, kábé 6 évig tanultam basszusgitározni.",
+    "Azta! Nem is gondoltam volna.",
+    "Ezen mindenki meglepődik.",
+    "Hát nem csodálom!",
+    "Azzal is mindenkit meglepek, hogy nem szeretem a parfétortát.",
+    "Mi az a parfétorta?",
+    "Fagylaltból készült torta.",
+    "Nem szereted a fagyitortát???",
+    "Na látod, mondtam, hogy ezzel is mindenkit meglepek!"
+  ],
+  "question_of_the_day": "Te mivel szoktad meglepni az embereket?",
+  "audio_duration_seconds": 36.992,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-15_meglep_DIA-1232.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:21:17+00:00",
+    "source_sha256": "eba2b9f230e753786ee00b679f85fa0f5dc2d67624bb0503082a3fa8b854d27f",
+    "audio_sha256": "0040e2c9f77af03edd890252d60bbc80428cc1877e9c8ad6db9bebee1d937318",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 5.761,
+        "end_seconds": 5.902
+      },
+      {
+        "text": "a,",
+        "start_seconds": 13.586,
+        "end_seconds": 13.727
+      },
+      {
+        "text": "fagyi",
+        "start_seconds": 28.672,
+        "end_seconds": 28.955
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "meglep",
+      "start_seconds": 0.43,
+      "end_seconds": 0.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te vagy ezen a képen?",
+      "start_seconds": 1.87,
+      "end_seconds": 3.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Kábé 16 éves vagyok itt.",
+      "start_seconds": 3.28,
+      "end_seconds": 5.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Kábé / kb.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! Nem is tudtam, hogy basszusgitároztál.",
+      "start_seconds": 5.98,
+      "end_seconds": 9.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Nahát / hát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bizony-bizony, kábé 6 évig tanultam basszusgitározni.",
+      "start_seconds": 9.4,
+      "end_seconds": 12.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: kábé / kb.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta! Nem is gondoltam volna.",
+      "start_seconds": 13.09,
+      "end_seconds": 15.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Azta / Azt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezen mindenki meglepődik.",
+      "start_seconds": 15.59,
+      "end_seconds": 17.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát nem csodálom!",
+      "start_seconds": 17.42,
+      "end_seconds": 18.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azzal is mindenkit meglepek, hogy nem szeretem a parfétortát.",
+      "start_seconds": 19.26,
+      "end_seconds": 22.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az a parfétorta?",
+      "start_seconds": 23.49,
+      "end_seconds": 25.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fagylaltból készült torta.",
+      "start_seconds": 25.66,
+      "end_seconds": 27.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Fagylaltból / Fagyladból",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted a fagyitortát???",
+      "start_seconds": 27.85,
+      "end_seconds": 29.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: fagyitortát / tortát?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na látod, mondtam, hogy ezzel is mindenkit meglepek!",
+      "start_seconds": 29.48,
+      "end_seconds": 32.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mivel szoktad meglepni az embereket?",
+      "start_seconds": 33.88,
+      "end_seconds": 36.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    }
+  ]
+}

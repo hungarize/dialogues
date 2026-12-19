@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-260",
+  "title": "megkéri valakinek a kezét",
+  "audio_filename": "2025-01-02_megkéri-valakinek-a-kezét_DIA-260.mp3",
+  "source_page_url": "https://app.notion.com/p/megk-ri-valakinek-a-kez-t-16e8e65dfc5880d0a887dfaf55fafd30",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Egy közös fotót. Mosolyogj!",
+    "Ne már, Milán! Nem akarok itt szelfizni!",
+    "Ne viccelj! Lehet, hogy ez lesz életünk egyik meghatározó pillanata!",
+    "Ummm … nem gondolnám, hogy egy gyors vacsi a McDonald’s-ben túl emlékezetes lehet.",
+    "Nem tudhatod. Lehet, hogy itt kérem meg a kezed.",
+    "Ha így lesz, akkor az a kapcsolatunk végének lesz a meghatározó pillanata.",
+    "Szóval nem elég jó neked a Meki?",
+    "Választhatnál romantikusabb helyet az eljegyzéshez.",
+    "A Blaha Lujza téri metróaluljáró romantikusabb?",
+    "Őszintén remélem, hogy csak viccelsz."
+  ],
+  "question_of_the_day": "Ha házas vagy: hol történt az eljegyzés? Ha nem vagy házas: mi egy jó helyszín az eljegyzéshez?",
+  "audio_duration_seconds": 49.625,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-02_megkéri-valakinek-a-kezét_DIA-260.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:14:57+00:00",
+    "source_sha256": "2df0c4a537ae9ee79216ee0333d55ad9e3df7b1dccdf9da6d4f694bf2f7551c9",
+    "audio_sha256": "e181caea400a66af49c52dbdf9a953ed56afcdb69c49a6f263dc50435cab61b9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 30.981,
+        "end_seconds": 31.444
+      },
+      {
+        "text": "metró",
+        "start_seconds": 36.368,
+        "end_seconds": 36.791
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "megkéri valakinek a kezét",
+      "start_seconds": 0.47,
+      "end_seconds": 2.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 2.66,
+      "end_seconds": 3.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy közös fotót. Mosolyogj!",
+      "start_seconds": 3.79,
+      "end_seconds": 5.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már, Milán! Nem akarok itt szelfizni!",
+      "start_seconds": 6.24,
+      "end_seconds": 8.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne viccelj! Lehet, hogy ez lesz életünk egyik meghatározó pillanata!",
+      "start_seconds": 9.35,
+      "end_seconds": 13.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ummm … nem gondolnám, hogy egy gyors vacsi a McDonald’s-ben túl emlékezetes lehet.",
+      "start_seconds": 14.04,
+      "end_seconds": 19.34,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: s, ben | Written / recognized: Ummm / Mmm!; McDonald / McDonald's-ben",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudhatod. Lehet, hogy itt kérem meg a kezed.",
+      "start_seconds": 19.58,
+      "end_seconds": 23.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha így lesz, akkor az a kapcsolatunk végének lesz a meghatározó pillanata.",
+      "start_seconds": 23.84,
+      "end_seconds": 27.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval nem elég jó neked a Meki?",
+      "start_seconds": 28.92,
+      "end_seconds": 31.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Választhatnál romantikusabb helyet az eljegyzéshez.",
+      "start_seconds": 31.17,
+      "end_seconds": 34.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Blaha Lujza téri metróaluljáró romantikusabb?",
+      "start_seconds": 34.98,
+      "end_seconds": 38.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Lujza / Luisa; metróaluljáró / aluljáról",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Őszintén remélem, hogy csak viccelsz.",
+      "start_seconds": 39.01,
+      "end_seconds": 40.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: viccelsz / viccesz.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "closing_question",
+      "text": "Ha házas vagy: hol történt az eljegyzés? Ha nem vagy házas: mi egy jó helyszín az eljegyzéshez?",
+      "start_seconds": 42.1,
+      "end_seconds": 49.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    }
+  ]
+}

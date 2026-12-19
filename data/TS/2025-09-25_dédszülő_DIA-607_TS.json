@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-607",
+  "title": "dédszülő",
+  "audio_filename": "2025-09-25_dédszülő_DIA-607.mp3",
+  "source_page_url": "https://app.notion.com/p/d-dsz-l-2788e65dfc5880c284b0ef6e57db061d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Bálint, zavarhatlak egy percre?",
+    "Persze. Gyere csak be!",
+    "Köszi.",
+    "Mondjad csak, mi a baj?",
+    "Az van, hogy pénteken szabadnapot szeretnék kivenni.",
+    "Hú… Éppen most? Tudod, hogy nagyon sok a munkánk.",
+    "Igen, tudom. Csak hát az a helyzet, hogy temetésre kell mennem. Meghalt a dédnagymamám.",
+    "Jaj, istenem, nagyon sajnálom! Részvétem.",
+    "Köszönöm.",
+    "Hány éves volt?",
+    "Kilencvennyolc.",
+    "Azta!",
+    "Bizony.",
+    "Nagyon szerencsés vagy, hogy ismerted a dédanyádat. Én egyik dédszülőmet sem ismertem.",
+    "Igen, tényleg szerencsés vagyok. Nagyon különleges nő volt. Nem szeretném kihagyni a temetését.",
+    "Persze, persze, ez érthető. Menj csak, majd megoldjuk valahogy a munkát.",
+    "Köszönöm szépen a megértést!"
+  ],
+  "question_of_the_day": "Te ismerted a dédszüleidet?",
+  "audio_duration_seconds": 52.623,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_dédszülő_DIA-607.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:25:13+00:00",
+    "source_sha256": "cafd385bc2a3b0fceb63f76e00ff2ebe2ba16ce093de84e09fec7229472727de",
+    "audio_sha256": "855df62c1bd6cc6db97aca9c0b5c81a3777b8df7b63f53f9730d6dc3291936b0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "Déd",
+        "start_seconds": 0.993,
+        "end_seconds": 1.256
+      },
+      {
+        "text": "Fúúú,",
+        "start_seconds": 13.683,
+        "end_seconds": 14.29
+      },
+      {
+        "text": "a?",
+        "start_seconds": 30.338,
+        "end_seconds": 30.38
+      },
+      {
+        "text": "idét",
+        "start_seconds": 35.245,
+        "end_seconds": 35.528
+      },
+      {
+        "text": "déd",
+        "start_seconds": 51.092,
+        "end_seconds": 51.275
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "dédszülő",
+      "start_seconds": 1.32,
+      "end_seconds": 1.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: dédszülő / szülő",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bálint, zavarhatlak egy percre?",
+      "start_seconds": 2.76,
+      "end_seconds": 4.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Gyere csak be!",
+      "start_seconds": 5.24,
+      "end_seconds": 6.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 6.67,
+      "end_seconds": 7.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mondjad csak, mi a baj?",
+      "start_seconds": 7.72,
+      "end_seconds": 8.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az van, hogy pénteken szabadnapot szeretnék kivenni.",
+      "start_seconds": 9.67,
+      "end_seconds": 13.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú… Éppen most? Tudod, hogy nagyon sok a munkánk.",
+      "start_seconds": 14.41,
+      "end_seconds": 17.35,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Hú",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom. Csak hát az a helyzet, hogy temetésre kell mennem. Meghalt a dédnagymamám.",
+      "start_seconds": 17.65,
+      "end_seconds": 23.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, istenem, nagyon sajnálom! Részvétem.",
+      "start_seconds": 23.31,
+      "end_seconds": 26.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Jaj / Ja; Részvétem / Részvétel.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm.",
+      "start_seconds": 26.48,
+      "end_seconds": 27.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hány éves volt?",
+      "start_seconds": 27.27,
+      "end_seconds": 28.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kilencvennyolc.",
+      "start_seconds": 28.58,
+      "end_seconds": 29.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Kilencvennyolc / 98",
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "kinencvennyolc,",
+        "score": 0.929,
+        "previous_start": 28.16,
+        "previous_end": 28.22
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta!",
+      "start_seconds": 29.86,
+      "end_seconds": 30.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Azta / Azt",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bizony.",
+      "start_seconds": 30.65,
+      "end_seconds": 31.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szerencsés vagy, hogy ismerted a dédanyádat. Én egyik dédszülőmet sem ismertem.",
+      "start_seconds": 31.71,
+      "end_seconds": 36.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: egyik / egy; dédszülőmet / szülőmet",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tényleg szerencsés vagyok. Nagyon különleges nő volt. Nem szeretném kihagyni a temetését.",
+      "start_seconds": 37.06,
+      "end_seconds": 42.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: nő / nőm",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, persze, ez érthető. Menj csak, majd megoldjuk valahogy a munkát.",
+      "start_seconds": 42.99,
+      "end_seconds": 47.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm szépen a megértést!",
+      "start_seconds": 47.63,
+      "end_seconds": 49.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te ismerted a dédszüleidet?",
+      "start_seconds": 50.25,
+      "end_seconds": 51.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: dédszüleidet / szüleidet?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

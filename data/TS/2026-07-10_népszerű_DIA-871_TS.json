@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-871",
+  "title": "népszerű",
+  "audio_filename": "2026-07-10_népszerű_DIA-871.mp3",
+  "source_page_url": "https://app.notion.com/p/n-pszer-3668e65dfc58807c87f7ff33b1c5b326",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hova megyünk nyaralni?",
+    "Nem tudom. Balaton?",
+    "Jaj, nem, a Balaton nagyon népszerű most.",
+    "És az miért baj, ha népszerű?",
+    "Mert biztosan nagyon sok ember lesz ott.",
+    "Értem, akkor mit szólnál Bükfürdőhöz?",
+    "Kicsit messze van, de oké. Van ott valami érdekes a környéken?",
+    "Hát … nincs. Azt mondtad, ne legyen népszerű!",
+    "Hát oké, de azért nem akarok egy hétig csak fürdeni. Van valami népszerű kirándulóhely ott?",
+    "Nincs túl messze a sárvári Nádasdy kastély, és van ott egy szép arborétum is. De Kőszeg is közel van, ott jókat lehet túrázni.",
+    "Jó, benne vagyok! Mikor indulunk?"
+  ],
+  "question_of_the_day": "A te országodban vannak népszerű nyaralóhelyek?",
+  "audio_duration_seconds": 46.198,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-10_népszerű_DIA-871.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:05:47+00:00",
+    "source_sha256": "42ac5d8aba54f87ff1a9194116b3a12eedcd8f673ec2e2b8126230b539eddbcb",
+    "audio_sha256": "64b9f959489cc20813a334233d7ab55a3b4b68c6fdece7a1d3b3ebc706ca6134",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "hely",
+        "start_seconds": 31.597,
+        "end_seconds": 31.739
+      },
+      {
+        "text": "Oké,",
+        "start_seconds": 40.483,
+        "end_seconds": 40.746
+      },
+      {
+        "text": "helyek.",
+        "start_seconds": 45.119,
+        "end_seconds": 45.32
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "népszerű",
+      "start_seconds": 0.45,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova megyünk nyaralni?",
+      "start_seconds": 1.71,
+      "end_seconds": 2.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Balaton?",
+      "start_seconds": 2.95,
+      "end_seconds": 4.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nem, a Balaton nagyon népszerű most.",
+      "start_seconds": 5.24,
+      "end_seconds": 7.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Jaj / Aj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "És az miért baj, ha népszerű?",
+      "start_seconds": 8.12,
+      "end_seconds": 9.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert biztosan nagyon sok ember lesz ott.",
+      "start_seconds": 10.12,
+      "end_seconds": 12.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Értem, akkor mit szólnál Bükfürdőhöz?",
+      "start_seconds": 12.79,
+      "end_seconds": 16.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Bükfürdőhöz / bükkfürdőhöz?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kicsit messze van, de oké. Van ott valami érdekes a környéken?",
+      "start_seconds": 17.48,
+      "end_seconds": 21.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát … nincs. Azt mondtad, ne legyen népszerű!",
+      "start_seconds": 21.69,
+      "end_seconds": 25.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát oké, de azért nem akarok egy hétig csak fürdeni. Van valami népszerű kirándulóhely ott?",
+      "start_seconds": 25.76,
+      "end_seconds": 32.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: kirándulóhely / kiránduló",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs túl messze a sárvári Nádasdy kastély, és van ott egy szép arborétum is. De Kőszeg is közel van, ott jókat lehet túrázni.",
+      "start_seconds": 32.68,
+      "end_seconds": 40.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Nádasdy / Nádasdi",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, benne vagyok! Mikor indulunk?",
+      "start_seconds": 40.26,
+      "end_seconds": 42.23,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Jó",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te országodban vannak népszerű nyaralóhelyek?",
+      "start_seconds": 42.71,
+      "end_seconds": 45.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nyaralóhelyek / nyaraló",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    }
+  ]
+}

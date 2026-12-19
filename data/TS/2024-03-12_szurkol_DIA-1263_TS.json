@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1263",
+  "title": "szurkol",
+  "audio_filename": "2024-03-12_szurkol_DIA-1263.mp3",
+  "source_page_url": "https://app.notion.com/p/szurkol-9a4f6899f0c94d81893ff6666d197f71",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálunk este? Nem nézünk egy filmet?",
+    "Ma este? Szó sem lehet róla!",
+    "Miért?",
+    "Ma van a Bajnokok Ligája döntője!",
+    "Jaj, ne… Ma este is focit nézel?",
+    "Persze! Szuper meccs lesz!",
+    "Ahh… Ki játszik?",
+    "Manchester City a Barcelona ellen.",
+    "És kinek szurkolsz?",
+    "Ez most komoly kérdés???",
+    "Öhm… Igen…",
+    "Természetesen a Barcelonának szurkolok! Jézusom! 7 éve vagyunk házasok, és ezt nem tudod…",
+    "Hm.. Drágám, mondd, milyen színű a szemem?",
+    "Ööö… Barna?",
+    "Zöld. És 9 éve vagyunk házasok."
+  ],
+  "question_of_the_day": "Szoktál focimeccset nézni? Ha igen, melyik csapatnak szurkolsz?",
+  "audio_duration_seconds": 48.304,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-12_szurkol_DIA-1263.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:03:25+00:00",
+    "source_sha256": "e4aee74a440e2c04d8a643f348aa52c01a05fd19f208ce43bf1d68015099b2b1",
+    "audio_sha256": "89ec166e8b5d9954556fb0ad0a2f8c1137573217400d423ab09670aa30257312",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.933
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.964,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 3.212,
+        "end_seconds": 3.333
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 16.363,
+        "end_seconds": 16.567
+      },
+      {
+        "text": "Pár",
+        "start_seconds": 38.871,
+        "end_seconds": 39.036
+      },
+      {
+        "text": "foci",
+        "start_seconds": 44.224,
+        "end_seconds": 44.486
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szurkol",
+      "start_seconds": 0.42,
+      "end_seconds": 1.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálunk este? Nem nézünk egy filmet?",
+      "start_seconds": 1.86,
+      "end_seconds": 4.35,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: Nem | Written / recognized: nézünk / nézzünk",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma este? Szó sem lehet róla!",
+      "start_seconds": 4.69,
+      "end_seconds": 7.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 7.46,
+      "end_seconds": 8.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma van a Bajnokok Ligája döntője!",
+      "start_seconds": 8.38,
+      "end_seconds": 10.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne… Ma este is focit nézel?",
+      "start_seconds": 11.08,
+      "end_seconds": 13.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Jaj / Ajj",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Szuper meccs lesz!",
+      "start_seconds": 13.82,
+      "end_seconds": 16.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Ki játszik?",
+      "start_seconds": 16.77,
+      "end_seconds": 17.45,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 6,
+      "review_reason": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ki játszik?",
+        "score": 0.857,
+        "previous_start": 16.77,
+        "previous_end": 17.45
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Manchester City a Barcelona ellen.",
+      "start_seconds": 17.97,
+      "end_seconds": 20.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "És kinek szurkolsz?",
+      "start_seconds": 20.45,
+      "end_seconds": 21.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez most komoly kérdés???",
+      "start_seconds": 22.56,
+      "end_seconds": 24.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Öhm… Igen…",
+      "start_seconds": 24.5,
+      "end_seconds": 25.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Természetesen a Barcelonának szurkolok! Jézusom! 7 éve vagyunk házasok, és ezt nem tudod…",
+      "start_seconds": 26.15,
+      "end_seconds": 33.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: 7 / Hét",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm.. Drágám, mondd, milyen színű a szemem?",
+      "start_seconds": 34.04,
+      "end_seconds": 37.34,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: Hm | Written / recognized: Drágám / Drága?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Barna?",
+      "start_seconds": 37.78,
+      "end_seconds": 39.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: Ööö / Ööööm...; Barna / nap.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Zöld. És 9 éve vagyunk házasok.",
+      "start_seconds": 39.91,
+      "end_seconds": 42.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: 9 / kilenc",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál focimeccset nézni? Ha igen, melyik csapatnak szurkolsz?",
+      "start_seconds": 43.67,
+      "end_seconds": 47.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: focimeccset / meccset",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 136
+    }
+  ]
+}

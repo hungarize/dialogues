@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-507",
+  "title": "képeslap",
+  "audio_filename": "2025-06-25_képeslap_DIA-507.mp3",
+  "source_page_url": "https://app.notion.com/p/k-peslap-21c8e65dfc5880ebbc0dcf4fe3e4a0b2",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nééééézd, megérkezett a képeslapom!",
+    "Milyen képeslapod?",
+    "Amit Izlandról küldtem magamnak.",
+    "Küldtél magadnak Izlandról egy képeslapot?",
+    "Aha. Nem tudtad, hogy mindig küldök magamnak egyet, amikor utazom valahova?",
+    "Nem. De olyan sok fura dolgot csinálsz, hogy ezen már meg sem lepődöm.",
+    "Köszi. Ja, szóval gyűjtöm a képeslapokat.",
+    "De miért küldöd el postán? Miért nem veszed meg, és hozod haza?",
+    "Mert így van rajta bélyeg is, és írok rá egy pár sort is. Nagyon szép emlék!",
+    "És hány képeslapod van már?",
+    "Nem tudom. Körülbelül 50."
+  ],
+  "question_of_the_day": "Te szoktál képeslapot küldeni? Mikor küldtél legutóbb képeslapot?",
+  "audio_duration_seconds": 48.969,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_képeslap_DIA-507.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:24:41+00:00",
+    "source_sha256": "01c736afcf246f11cdcf34e7463b078143fb67d9832acca809a196075e3cbf0d",
+    "audio_sha256": "ddc3a381b8405e7873bf918570a57873a0563c250c7b11ad9cba5a37b11e5e91",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "el",
+        "start_seconds": 28.079,
+        "end_seconds": 28.14
+      },
+      {
+        "text": "képes",
+        "start_seconds": 39.07,
+        "end_seconds": 39.413
+      },
+      {
+        "text": "képes",
+        "start_seconds": 44.428,
+        "end_seconds": 44.772
+      },
+      {
+        "text": "képes",
+        "start_seconds": 47.534,
+        "end_seconds": 47.918
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "képeslap",
+      "start_seconds": 0.59,
+      "end_seconds": 1.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nééééézd, megérkezett a képeslapom!",
+      "start_seconds": 1.83,
+      "end_seconds": 4.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Nééééézd / Nézd,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen képeslapod?",
+      "start_seconds": 4.41,
+      "end_seconds": 5.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amit Izlandról küldtem magamnak.",
+      "start_seconds": 6.09,
+      "end_seconds": 8.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Küldtél magadnak Izlandról egy képeslapot?",
+      "start_seconds": 8.85,
+      "end_seconds": 12.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: képeslapot / képeslapod?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Nem tudtad, hogy mindig küldök magamnak egyet, amikor utazom valahova?",
+      "start_seconds": 12.32,
+      "end_seconds": 16.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 237
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. De olyan sok fura dolgot csinálsz, hogy ezen már meg sem lepődöm.",
+      "start_seconds": 17.13,
+      "end_seconds": 23.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 142
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi. Ja, szóval gyűjtöm a képeslapokat.",
+      "start_seconds": 23.37,
+      "end_seconds": 26.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 256
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért küldöd el postán? Miért nem veszed meg, és hozod haza?",
+      "start_seconds": 26.88,
+      "end_seconds": 31.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert így van rajta bélyeg is, és írok rá egy pár sort is. Nagyon szép emlék!",
+      "start_seconds": 31.99,
+      "end_seconds": 37.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hány képeslapod van már?",
+      "start_seconds": 38.14,
+      "end_seconds": 40.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: képeslapod / lapod",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Körülbelül 50.",
+      "start_seconds": 40.91,
+      "end_seconds": 42.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: 50 / ötven.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál képeslapot küldeni? Mikor küldtél legutóbb képeslapot?",
+      "start_seconds": 43.82,
+      "end_seconds": 48.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: képeslapot / lapot; képeslapot / lapot?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-433",
+  "title": "belföld",
+  "audio_filename": "2025-04-29_belföld_DIA-433.mp3",
+  "source_page_url": "https://app.notion.com/p/belf-ld-1e38e65dfc5880a3917be4fc507a66e3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem megyünk Lillafüredre nyaralni idén? Régóta szeretnék már oda menni.",
+    "Nem megyünk inkább valahova külföldre? Tavaly is csak belföldön voltunk. És tavalyelőtt is.",
+    "De olyan drága a repülőjegy…",
+    "Biztos tudunk találni valami olcsó repülőjegyet.",
+    "Ahh.. Nem tudom.. Spórolni kell a lakásra.",
+    "Igen, ez igaz, de tényleg nagyon rég voltunk már külföldön. Szeretnék már egy igazi utazást! Új helyeket látni, új ételeket kóstolni, új kultúrával találkozni…",
+    "Jó, jó, jó, értem. Megnézzük este a repülőjegyeket.",
+    "Juppi!"
+  ],
+  "question_of_the_day": "Te külföldön vagy belföldön szeretsz jobban utazni?",
+  "audio_duration_seconds": 46.335,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_belföld_DIA-433.mp3",
+    "best_candidate": "2025-04-29_belföld_DIA-433.mp3",
+    "best_candidate_folder": "2025 - Start",
+    "best_candidate_score": 0.449,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:34:03+00:00",
+    "source_sha256": "5e1c8c214b2ce76784f5f0ca2285f673474066116d4211f05f739216ecee7b57",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.986,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 9.051,
+        "end_seconds": 9.071
+      },
+      {
+        "text": "előtt",
+        "start_seconds": 13.635,
+        "end_seconds": 14.022
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "belföld",
+      "start_seconds": 0.53,
+      "end_seconds": 1.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem megyünk Lillafüredre nyaralni idén? Régóta szeretnék már oda menni.",
+      "start_seconds": 2.52,
+      "end_seconds": 7.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Lillafüredre / lilafüredre",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem megyünk inkább valahova külföldre? Tavaly is csak belföldön voltunk. És tavalyelőtt is.",
+      "start_seconds": 7.56,
+      "end_seconds": 14.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: valahova / valahog; tavalyelőtt / tavaly",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "De olyan drága a repülőjegy…",
+      "start_seconds": 14.65,
+      "end_seconds": 16.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos tudunk találni valami olcsó repülőjegyet.",
+      "start_seconds": 17.0,
+      "end_seconds": 19.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh.. Nem tudom.. Spórolni kell a lakásra.",
+      "start_seconds": 20.07,
+      "end_seconds": 23.76,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, ez igaz, de tényleg nagyon rég voltunk már külföldön. Szeretnék már egy igazi utazást! Új helyeket látni, új ételeket kóstolni, új kultúrával találkozni…",
+      "start_seconds": 24.31,
+      "end_seconds": 36.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, jó, értem. Megnézzük este a repülőjegyeket.",
+      "start_seconds": 36.31,
+      "end_seconds": 40.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: repülőjegyeket / repülőjéteket!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juppi!",
+      "start_seconds": 40.6,
+      "end_seconds": 41.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 260
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te külföldön vagy belföldön szeretsz jobban utazni?",
+      "start_seconds": 42.74,
+      "end_seconds": 45.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 212
+    }
+  ]
+}

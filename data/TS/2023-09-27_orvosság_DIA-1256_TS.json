@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1256",
+  "title": "orvosság",
+  "audio_filename": "2023-09-27_orvosság_DIA-1256.mp3",
+  "source_page_url": "https://app.notion.com/p/orvoss-g-97928b5acdde464da7082f860b53b1a6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, hogy vagy?",
+    "Szarul.",
+    "Szeded az orvosságot?",
+    "Nem.",
+    "Akkor nem csoda, hogy nem javulsz. Miért nem szeded?",
+    "Nem jó az íze.",
+    "Ennek? Én ezt imádom. Finom édes íze van.",
+    "Finom? Olyan mintha egy citromot nyalogatnék.",
+    "Mert van benne sok C-vitamin, amitől erősebb lesz az immunrendszered.",
+    "Akkor is undorító.",
+    "Ha beszedted volna, már rég meggyógyultál volna.",
+    "Lehet. Na sipirc. Aludni akarok."
+  ],
+  "question_of_the_day": "Van olyan orvosság, aminek nem szereted az ízét?",
+  "audio_duration_seconds": 36.507,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-09-27_orvosság_DIA-1256.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:57:29+00:00",
+    "source_sha256": "80110653b6fe063479105f34f3942f0433b837df4f2000d76b019a61af04f819",
+    "audio_sha256": "e069198f0922f35027b1537f92e692ac9222a79df55fb073607ac80f627d3daa",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.934,
+    "unmatched_recognized_words": [
+      {
+        "text": "si",
+        "start_seconds": 31.03,
+        "end_seconds": 31.151
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "orvosság",
+      "start_seconds": 0.76,
+      "end_seconds": 1.75,
+      "word_match_coverage": 0.167,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Orvosság",
+        "score": 0.225,
+        "previous_start": 0.76,
+        "previous_end": 1.75,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, hogy vagy?",
+      "start_seconds": 3.32,
+      "end_seconds": 4.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 265
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szarul.",
+      "start_seconds": 4.51,
+      "end_seconds": 5.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeded az orvosságot?",
+      "start_seconds": 5.45,
+      "end_seconds": 6.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 7.0,
+      "end_seconds": 7.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor nem csoda, hogy nem javulsz. Miért nem szeded?",
+      "start_seconds": 7.97,
+      "end_seconds": 10.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem jó az íze.",
+      "start_seconds": 10.83,
+      "end_seconds": 12.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ennek? Én ezt imádom. Finom édes íze van.",
+      "start_seconds": 12.42,
+      "end_seconds": 15.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Finom? Olyan mintha egy citromot nyalogatnék.",
+      "start_seconds": 16.16,
+      "end_seconds": 19.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert van benne sok C-vitamin, amitől erősebb lesz az immunrendszered.",
+      "start_seconds": 19.92,
+      "end_seconds": 24.34,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: C | Written / recognized: vitamin / C-vitamin,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor is undorító.",
+      "start_seconds": 24.64,
+      "end_seconds": 26.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha beszedted volna, már rég meggyógyultál volna.",
+      "start_seconds": 26.76,
+      "end_seconds": 29.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet. Na sipirc. Aludni akarok.",
+      "start_seconds": 29.91,
+      "end_seconds": 32.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: sipirc / pírtsz,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van olyan orvosság, aminek nem szereted az ízét?",
+      "start_seconds": 33.54,
+      "end_seconds": 36.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 222
+    }
+  ]
+}

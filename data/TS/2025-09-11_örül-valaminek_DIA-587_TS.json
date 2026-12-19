@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-587",
+  "title": "örül valaminek",
+  "audio_filename": "2025-09-11_örül-valaminek_DIA-587.mp3",
+  "source_page_url": "https://app.notion.com/p/r-l-valaminek-26b8e65dfc588056b9e5f56864620a80",
+  "language": "hu",
+  "dialogue_lines": [
+    "Lilla, tudsz egy kicsit segíteni?",
+    "Persze. Mi a baj?",
+    "Hát… Holnap lesz az első évfordulóm a barátnőmmel.",
+    "Komolyan? Gratulálok!",
+    "Köszi. Szerinted milyen ajándéknak örül egy lány?",
+    "Tomi… Nem ismerem a barátnődet. Nem tudom, hogy ő minek örül.",
+    "Egy csokor rózsa és egy szép nyaklánc?",
+    "Hord nyakláncokat?",
+    "Hát… Nem is tudom. Talán igen.",
+    "Ha hord nyakláncokat, akkor ez egy nagyon szép ajándék. De ha nem szereti az ékszereket, akkor nem a legjobb.",
+    "Hm… Oké, még gondolkodom."
+  ],
+  "question_of_the_day": "Te milyen ajándéknak örülsz?",
+  "audio_duration_seconds": 44.726,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-11_örül-valaminek_DIA-587.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:21:32+00:00",
+    "source_sha256": "843455b2bb49efec9554811423960c16cf6281489fc1cb38a193948fd9c3d78a",
+    "audio_sha256": "08632ae73b82d93af5f6abed8ff0545a03a55212330548f3affab41caa11cc24",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aj,",
+        "start_seconds": 16.961,
+        "end_seconds": 17.162
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "örül valaminek",
+      "start_seconds": 0.46,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lilla, tudsz egy kicsit segíteni?",
+      "start_seconds": 2.3,
+      "end_seconds": 4.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Mi a baj?",
+      "start_seconds": 4.84,
+      "end_seconds": 5.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Holnap lesz az első évfordulóm a barátnőmmel.",
+      "start_seconds": 6.22,
+      "end_seconds": 10.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: évfordulóm / évfordulom",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Gratulálok!",
+      "start_seconds": 10.59,
+      "end_seconds": 12.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi. Szerinted milyen ajándéknak örül egy lány?",
+      "start_seconds": 12.85,
+      "end_seconds": 16.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tomi… Nem ismerem a barátnődet. Nem tudom, hogy ő minek örül.",
+      "start_seconds": 17.26,
+      "end_seconds": 21.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy csokor rózsa és egy szép nyaklánc?",
+      "start_seconds": 22.0,
+      "end_seconds": 24.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 151
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hord nyakláncokat?",
+      "start_seconds": 25.03,
+      "end_seconds": 26.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: nyakláncokat / nyakláncot?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Nem is tudom. Talán igen.",
+      "start_seconds": 26.47,
+      "end_seconds": 30.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha hord nyakláncokat, akkor ez egy nagyon szép ajándék. De ha nem szereti az ékszereket, akkor nem a legjobb.",
+      "start_seconds": 31.1,
+      "end_seconds": 37.27,
+      "word_match_coverage": 0.947,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: hord | Written / recognized: nyakláncokat / hornyakláncot,; ékszereket / égszereket,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 280
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm… Oké, még gondolkodom.",
+      "start_seconds": 38.53,
+      "end_seconds": 40.66,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 10,
+      "review_reason": "Not recognized: Hm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "oké, még gondolkodom.",
+        "score": 0.944,
+        "previous_start": 38.53,
+        "previous_end": 40.66
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen ajándéknak örülsz?",
+      "start_seconds": 42.26,
+      "end_seconds": 43.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Te / De",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    }
+  ]
+}

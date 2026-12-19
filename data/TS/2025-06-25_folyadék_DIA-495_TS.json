@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-495",
+  "title": "folyadék",
+  "audio_filename": "2025-06-25_folyadék_DIA-495.mp3",
+  "source_page_url": "https://app.notion.com/p/folyad-k-21b8e65dfc588086990beba7ceecc668",
+  "language": "hu",
+  "dialogue_lines": [
+    "Úristen, pokoli ez a hőség. Pedig még csak 11 óra van!",
+    "Ne is mondd! Már két pohár folyadékot megittam ma, de már megint szomjas vagyok.",
+    "Még csak két pohár folyadékot ittál ma??",
+    "Az tök sok! Általában csak reggeli után iszom egy bögre teát, és kész. Most meg még vizet is ittam!",
+    "Jesszusom! Én már legalább egy liter vizet megittam.",
+    "Ha ennyit innék, non-stop pisilnem kéne.",
+    "És az miért baj? Az a normális.",
+    "Áhh…",
+    "Most jut eszembe: folyton panaszkodsz, hogy fáj a fejed. Nem lehet, hogy ez a probléma?",
+    "Mi? Hogy keveset pisilek?",
+    "Jaj, nem… Hanem hogy keveset iszol.",
+    "Mit tudom én? Miért, mennyit kellene inni egy nap?",
+    "Minimum 2 litert. De ilyen melegben a 3-4 liter sem árt.",
+    "Pff. Az lehetetlen."
+  ],
+  "question_of_the_day": "Te elég folyadékot iszol?",
+  "audio_duration_seconds": 55.742,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_folyadék_DIA-495.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:21:01+00:00",
+    "source_sha256": "5f9c1677a5a3c219ffcd7ee7055c7f20f171ac24e68e80f80eb011921469e965",
+    "audio_sha256": "3e387126d7e16469ec31d4cd3f231894a78c0cbc9f951c8a8bd3fcbd28c53895",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.86,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hú,",
+        "start_seconds": 26.021,
+        "end_seconds": 26.384
+      },
+      {
+        "text": "nagy",
+        "start_seconds": 27.21,
+        "end_seconds": 27.411
+      },
+      {
+        "text": "sokkis",
+        "start_seconds": 27.432,
+        "end_seconds": 27.774
+      },
+      {
+        "text": "jönnem",
+        "start_seconds": 27.814,
+        "end_seconds": 28.137
+      },
+      {
+        "text": "Ja.",
+        "start_seconds": 31.307,
+        "end_seconds": 31.467
+      },
+      {
+        "text": "is",
+        "start_seconds": 38.542,
+        "end_seconds": 38.624
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "folyadék",
+      "start_seconds": 0.59,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úristen, pokoli ez a hőség. Pedig még csak 11 óra van!",
+      "start_seconds": 2.78,
+      "end_seconds": 6.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Úristen / Fúristen,; pokoli / pakoli"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne is mondd! Már két pohár folyadékot megittam ma, de már megint szomjas vagyok.",
+      "start_seconds": 7.24,
+      "end_seconds": 12.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: megittam / megittem; szomjas / comjas"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még csak két pohár folyadékot ittál ma??",
+      "start_seconds": 12.79,
+      "end_seconds": 15.11,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: pohár | Written / recognized: folyadékot / pahárfajadékot; ittál / ittem"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az tök sok! Általában csak reggeli után iszom egy bögre teát, és kész. Most meg még vizet is ittam!",
+      "start_seconds": 15.58,
+      "end_seconds": 22.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Az / A; tök / stök"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszusom! Én már legalább egy liter vizet megittam.",
+      "start_seconds": 22.89,
+      "end_seconds": 25.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha ennyit innék, non-stop pisilnem kéne.",
+      "start_seconds": 25.91,
+      "end_seconds": 28.5,
+      "word_match_coverage": 0.571,
+      "needs_review": false,
+      "line_index": 5,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "placed between neighbours",
+        "score": 0.687,
+        "heard": "Hú, ha ennyit innék, nagy sokkis jönnem kéne."
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "És az miért baj? Az a normális.",
+      "start_seconds": 29.2,
+      "end_seconds": 31.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áhh…",
+      "start_seconds": 31.71,
+      "end_seconds": 32.51,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 7,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most jut eszembe: folyton panaszkodsz, hogy fáj a fejed. Nem lehet, hogy ez a probléma?",
+      "start_seconds": 32.62,
+      "end_seconds": 37.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Hogy keveset pisilek?",
+      "start_seconds": 37.96,
+      "end_seconds": 39.45,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: pisilek / hileg?",
+      "auto_review": {
+        "result": "confirmed",
+        "method": "placed between neighbours",
+        "score": 0.842,
+        "heard": "Hogy keveset is hileg?"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nem… Hanem hogy keveset iszol.",
+      "start_seconds": 39.45,
+      "end_seconds": 41.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit tudom én? Miért, mennyit kellene inni egy nap?",
+      "start_seconds": 42.31,
+      "end_seconds": 45.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Miért / Milyet,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minimum 2 litert. De ilyen melegben a 3-4 liter sem árt.",
+      "start_seconds": 45.94,
+      "end_seconds": 50.54,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: 3 | Written / recognized: 4 / 3-4"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pff. Az lehetetlen.",
+      "start_seconds": 50.89,
+      "end_seconds": 52.19,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: Pff / Uff,; lehetetlen / fölzlehetetlen.",
+      "auto_review": {
+        "result": "confirmed",
+        "method": "placed between neighbours",
+        "score": 0.765,
+        "heard": "Uff, fölzlehetetlen. Te"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te elég folyadékot iszol?",
+      "start_seconds": 53.48,
+      "end_seconds": 55.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

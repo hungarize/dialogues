@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-238",
+  "title": "torlódás",
+  "audio_filename": "2025-10-15_torlódás_DIA-238.mp3",
+  "source_page_url": "https://app.notion.com/p/torl-d-s-1578e65dfc58805f80f1e7fc56c02607",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, kicsim! Mizu?",
+    "Szia! Csak gondoltam, felhívlak, hogy merre jársz. Már sül a vacsi.",
+    "Hát, szerintem ne várj meg a vacsival, mert egy órával később érek csak haza.",
+    "Jaj, ne! Hogyhogy?",
+    "Valami baleset volt itt Eger mellett, és brutális torlódás van az autópályán. Tíz perce egy helyben állok.",
+    "Basszus. Nincs másik útvonal, ami jobb?",
+    "Biztos van, de most 8 kilométerig nincs lehajtó, szóval itt kell szopnom, ha tetszik, ha nem.",
+    "Sajnálom. Akkor kitartás! Még úgysem vagyok éhes, szóval megvárlak a vacsival.",
+    "Drága vagy! Írok, ha már Pesten vagyok."
+  ],
+  "question_of_the_day": "Te késtél már el valahonnan torlódás miatt?",
+  "audio_duration_seconds": 46.896,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-10-15_torlódás_DIA-238.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:44:00+00:00",
+    "source_sha256": "6ca370086538d4e0ba3c99d198773f0757201f8d131620cc9e867c2ded163599",
+    "audio_sha256": "e248b96499ee2b24b0a3090206b97917f9741c308aded9e81834965093d44664",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "fel,",
+        "start_seconds": 5.948,
+        "end_seconds": 6.21
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 26.602,
+        "end_seconds": 26.884
+      },
+      {
+        "text": "Jaj,",
+        "start_seconds": 32.625,
+        "end_seconds": 32.849
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "torlódás",
+      "start_seconds": 0.58,
+      "end_seconds": 1.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 385
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, kicsim! Mizu?",
+      "start_seconds": 2.45,
+      "end_seconds": 3.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia! Csak gondoltam, felhívlak, hogy merre jársz. Már sül a vacsi.",
+      "start_seconds": 4.47,
+      "end_seconds": 8.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: felhívlak / hívlak,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, szerintem ne várj meg a vacsival, mert egy órával később érek csak haza.",
+      "start_seconds": 9.02,
+      "end_seconds": 14.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne! Hogyhogy?",
+      "start_seconds": 14.21,
+      "end_seconds": 15.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami baleset volt itt Eger mellett, és brutális torlódás van az autópályán. Tíz perce egy helyben állok.",
+      "start_seconds": 15.78,
+      "end_seconds": 23.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Basszus. Nincs másik útvonal, ami jobb?",
+      "start_seconds": 23.52,
+      "end_seconds": 25.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos van, de most 8 kilométerig nincs lehajtó, szóval itt kell szopnom, ha tetszik, ha nem.",
+      "start_seconds": 26.85,
+      "end_seconds": 32.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 8 / nyolc",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnálom. Akkor kitartás! Még úgysem vagyok éhes, szóval megvárlak a vacsival.",
+      "start_seconds": 32.53,
+      "end_seconds": 38.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Drága vagy! Írok, ha már Pesten vagyok.",
+      "start_seconds": 38.91,
+      "end_seconds": 41.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te késtél már el valahonnan torlódás miatt?",
+      "start_seconds": 43.26,
+      "end_seconds": 45.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 231
+    }
+  ]
+}

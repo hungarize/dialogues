@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1397",
+  "title": "kipróbál",
+  "audio_filename": "2024-05-09_kipróbál_DIA-1397.mp3",
+  "source_page_url": "https://app.notion.com/p/kipr-b-l-de821376b9b84b9fbc75969c4b97b8b5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit eszünk ma vacsorára?",
+    "Nem tudom. Nincs itthon semmi kaja.",
+    "Hm. Nincs kedved étteremben enni?",
+    "Ó, de, az jó ötlet! Nagyon szeretnék kipróbálni egy új pizzériát.",
+    "Melyiket?",
+    "Az Astoria közelében van. Az a neve, hogy Manu+.",
+    "Ó, az egyáltalán nem új pizzéria!",
+    "De nekem új.",
+    "Oké. Akkor ma este kipróbáljuk a Manu+-t."
+  ],
+  "question_of_the_day": "Te melyik éttermet szeretnéd kipróbálni?",
+  "audio_duration_seconds": 30.321,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-09_kipróbál_DIA-1397.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:40:13+00:00",
+    "source_sha256": "e41323ffcb42e8490b8f99ff7d8142d82e7a98f2e5072f41c79b51f25d7678c4",
+    "audio_sha256": "7b6e183d3c52e3bb653ffe180352728ad1110240029c80783a10f486a8d87c09",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": false,
+      "turn_agreement": 0.778
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.97,
+    "unmatched_recognized_words": [
+      {
+        "text": "Plusz.",
+        "start_seconds": 18.376,
+        "end_seconds": 18.68
+      },
+      {
+        "text": "egyen",
+        "start_seconds": 19.607,
+        "end_seconds": 19.87
+      },
+      {
+        "text": "Pluszt.",
+        "start_seconds": 25.618,
+        "end_seconds": 25.92
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kipróbál",
+      "start_seconds": 0.23,
+      "end_seconds": 0.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit eszünk ma vacsorára?",
+      "start_seconds": 1.51,
+      "end_seconds": 2.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: eszünk / teszünk; vacsorára / vacsolára?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Nincs itthon semmi kaja.",
+      "start_seconds": 2.95,
+      "end_seconds": 5.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Nincs kedved étteremben enni?",
+      "start_seconds": 6.93,
+      "end_seconds": 8.7,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Hm",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, de, az jó ötlet! Nagyon szeretnék kipróbálni egy új pizzériát.",
+      "start_seconds": 9.04,
+      "end_seconds": 13.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: pizzériát / pizzeriát.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyiket?",
+      "start_seconds": 13.88,
+      "end_seconds": 14.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az Astoria közelében van. Az a neve, hogy Manu+.",
+      "start_seconds": 15.06,
+      "end_seconds": 18.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, az egyáltalán nem új pizzéria!",
+      "start_seconds": 18.91,
+      "end_seconds": 21.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: egyáltalán / talán; pizzéria / pizzeria.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "De nekem új.",
+      "start_seconds": 21.55,
+      "end_seconds": 22.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Akkor ma este kipróbáljuk a Manu+-t.",
+      "start_seconds": 22.58,
+      "end_seconds": 26.04,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: t",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te melyik éttermet szeretnéd kipróbálni?",
+      "start_seconds": 27.28,
+      "end_seconds": 29.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-361",
+  "title": "ezer éve",
+  "audio_filename": "2025-03-06_ezer-éve_DIA-361.mp3",
+  "source_page_url": "https://app.notion.com/p/ezer-ve-1ad8e65dfc5880cbaf04cea95d2c90b7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ezer éve nem voltunk már moziban. Nem nézünk meg valamit a hétvégén?",
+    "Kb. 3 héttel ezelőtt voltunk moziban. Tudod, valójában hol voltunk ezer éve?",
+    "A keresztanyádnál?",
+    "Ott is. De az nem baj. Én most a színházra gondoltam. Szerintem idén még nem is voltunk színházban.",
+    "Nem is baj, tavaly túl sokszor voltunk. Most kell egy kis szünet.",
+    "Mi bajod van a színházzal?",
+    "Ki kell öltözni, nem lehet eljönni, ha rossz a darab, a szünetben mindenki megrohamozza a büfét és a vécét… Ja, és nincs popcorn!",
+    "De hát a színháznak varázsa van! A mozinak nincs.",
+    "Ha szeretnéd a popcornt, másként gondolnád."
+  ],
+  "question_of_the_day": "Te mit szeretsz jobban: a színházat vagy a mozit? Mikor voltál legutóbb színházban vagy moziban?",
+  "audio_duration_seconds": 52.994,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-03-06_ezer-éve_DIA-361.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:53:10+00:00",
+    "source_sha256": "0b1dd9c91908580112087b395b482268840a57b68760a952c09c0582391b245c",
+    "audio_sha256": "12632c54e89a196d73764b5c53ff31514d1d63bff4330b8f6e9c6c305d25b330",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "hét",
+        "start_seconds": 5.574,
+        "end_seconds": 5.816
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ezer éve",
+      "start_seconds": 0.39,
+      "end_seconds": 1.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezer éve nem voltunk már moziban. Nem nézünk meg valamit a hétvégén?",
+      "start_seconds": 1.8,
+      "end_seconds": 6.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: hétvégén / végén?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kb. 3 héttel ezelőtt voltunk moziban. Tudod, valójában hol voltunk ezer éve?",
+      "start_seconds": 6.98,
+      "end_seconds": 12.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "A keresztanyádnál?",
+      "start_seconds": 12.8,
+      "end_seconds": 14.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ott is. De az nem baj. Én most a színházra gondoltam. Szerintem idén még nem is voltunk színházban.",
+      "start_seconds": 14.14,
+      "end_seconds": 21.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is baj, tavaly túl sokszor voltunk. Most kell egy kis szünet.",
+      "start_seconds": 22.11,
+      "end_seconds": 26.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi bajod van a színházzal?",
+      "start_seconds": 27.1,
+      "end_seconds": 28.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki kell öltözni, nem lehet eljönni, ha rossz a darab, a szünetben mindenki megrohamozza a büfét és a vécét… Ja, és nincs popcorn!",
+      "start_seconds": 29.08,
+      "end_seconds": 38.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát a színháznak varázsa van! A mozinak nincs.",
+      "start_seconds": 39.03,
+      "end_seconds": 42.32,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: A",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha szeretnéd a popcornt, másként gondolnád.",
+      "start_seconds": 42.64,
+      "end_seconds": 45.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: popcornt / popcont,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit szeretsz jobban: a színházat vagy a mozit? Mikor voltál legutóbb színházban vagy moziban?",
+      "start_seconds": 46.67,
+      "end_seconds": 52.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    }
+  ]
+}

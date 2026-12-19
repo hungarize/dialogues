@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-621",
+  "title": "szívesen",
+  "audio_filename": "2026-02-18_szívesen_DIA-621.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-vesen-2872f335a94b4d1e848b5f6deb89579d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Holnap jönnek a szüleid.",
+    "Jaj, tényleg? Nem vasárnap jönnek?",
+    "Nem. Szombaton jönnek. Szóval reggel takarítunk.",
+    "TakarítUNK? Én is takarítok?",
+    "Persze. Mit segítesz?",
+    "Hát… nem is tudom…",
+    "Porszívózol? Felmosol? Rendet raksz?",
+    "Szívesen porszívózok. Az könnyű.",
+    "Oké. Akkor először együtt rendet rakunk, utána te porszívózol és én felmosok."
+  ],
+  "question_of_the_day": "Te milyen házimunkát csinálsz szívesen?",
+  "audio_duration_seconds": 34.72,
+  "alignment_metadata": {
+    "status": "audio_not_confirmed",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-02-18_szívesen_DIA-621.mp3",
+    "best_candidate": "2026-02-18_szívesen_DIA-621.mp3",
+    "best_candidate_folder": "03. Március - Magyar ételek (Classic)",
+    "best_candidate_score": 0.439,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:50:57+00:00",
+    "source_sha256": "92f21ce987b8f9cbdac46ea3fbe2bad69a9ef2b8fb3e8c639e2d8513c5114c87",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": null,
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.439,
+    "unmatched_recognized_words": [
+      {
+        "text": "Köszönöm",
+        "start_seconds": 1.871,
+        "end_seconds": 2.315
+      },
+      {
+        "text": "vacsalat,",
+        "start_seconds": 2.436,
+        "end_seconds": 2.96
+      },
+      {
+        "text": "minden",
+        "start_seconds": 3.061,
+        "end_seconds": 3.383
+      },
+      {
+        "text": "nagyon",
+        "start_seconds": 3.424,
+        "end_seconds": 3.666
+      },
+      {
+        "text": "volt.",
+        "start_seconds": 4.049,
+        "end_seconds": 4.17
+      },
+      {
+        "text": "Örülök,",
+        "start_seconds": 4.594,
+        "end_seconds": 4.963
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 4.983,
+        "end_seconds": 5.106
+      },
+      {
+        "text": "ízlett!",
+        "start_seconds": 5.127,
+        "end_seconds": 5.27
+      },
+      {
+        "text": "Segítsek",
+        "start_seconds": 5.841,
+        "end_seconds": 6.388
+      },
+      {
+        "text": "elmosogatni!",
+        "start_seconds": 6.429,
+        "end_seconds": 7.118
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 7.548,
+        "end_seconds": 7.628
+      },
+      {
+        "text": "nagyon",
+        "start_seconds": 7.669,
+        "end_seconds": 7.93
+      },
+      {
+        "text": "kedves",
+        "start_seconds": 7.991,
+        "end_seconds": 8.353
+      },
+      {
+        "text": "vagy,",
+        "start_seconds": 8.393,
+        "end_seconds": 8.514
+      },
+      {
+        "text": "de",
+        "start_seconds": 8.534,
+        "end_seconds": 8.655
+      },
+      {
+        "text": "kell",
+        "start_seconds": 8.896,
+        "end_seconds": 9.057
+      },
+      {
+        "text": "köszi,",
+        "start_seconds": 9.118,
+        "end_seconds": 9.46
+      },
+      {
+        "text": "majd",
+        "start_seconds": 9.48,
+        "end_seconds": 9.701
+      },
+      {
+        "text": "elmosogatok.",
+        "start_seconds": 10.083,
+        "end_seconds": 10.647
+      },
+      {
+        "text": "tényleg",
+        "start_seconds": 11.275,
+        "end_seconds": 11.658
+      },
+      {
+        "text": "szívesen",
+        "start_seconds": 11.698,
+        "end_seconds": 12.141
+      },
+      {
+        "text": "imádok",
+        "start_seconds": 12.806,
+        "end_seconds": 13.249
+      },
+      {
+        "text": "musogatni.",
+        "start_seconds": 13.289,
+        "end_seconds": 13.833
+      },
+      {
+        "text": "Komolyan.",
+        "start_seconds": 14.241,
+        "end_seconds": 14.672
+      },
+      {
+        "text": "Igen,",
+        "start_seconds": 15.285,
+        "end_seconds": 15.769
+      },
+      {
+        "text": "ezt",
+        "start_seconds": 16.232,
+        "end_seconds": 16.373
+      },
+      {
+        "text": "mindenki",
+        "start_seconds": 16.413,
+        "end_seconds": 16.736
+      },
+      {
+        "text": "furcsának",
+        "start_seconds": 16.796,
+        "end_seconds": 17.28
+      },
+      {
+        "text": "találja.",
+        "start_seconds": 17.34,
+        "end_seconds": 17.703
+      },
+      {
+        "text": "igen,",
+        "start_seconds": 18.809,
+        "end_seconds": 19.271
+      },
+      {
+        "text": "én",
+        "start_seconds": 19.412,
+        "end_seconds": 19.532
+      },
+      {
+        "text": "senkit",
+        "start_seconds": 19.653,
+        "end_seconds": 20.055
+      },
+      {
+        "text": "ismerek,",
+        "start_seconds": 20.256,
+        "end_seconds": 20.598
+      },
+      {
+        "text": "aki",
+        "start_seconds": 20.618,
+        "end_seconds": 20.799
+      },
+      {
+        "text": "szívesen",
+        "start_seconds": 20.879,
+        "end_seconds": 21.362
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 22.269,
+        "end_seconds": 22.53
+      },
+      {
+        "text": "most",
+        "start_seconds": 22.57,
+        "end_seconds": 22.751
+      },
+      {
+        "text": "már",
+        "start_seconds": 22.791,
+        "end_seconds": 22.932
+      },
+      {
+        "text": "valakit,",
+        "start_seconds": 23.394,
+        "end_seconds": 23.896
+      },
+      {
+        "text": "sőt,",
+        "start_seconds": 24.057,
+        "end_seconds": 24.418
+      },
+      {
+        "text": "még",
+        "start_seconds": 24.499,
+        "end_seconds": 24.639
+      },
+      {
+        "text": "a",
+        "start_seconds": 24.679,
+        "end_seconds": 24.72
+      },
+      {
+        "text": "vasalást",
+        "start_seconds": 24.78,
+        "end_seconds": 25.403
+      },
+      {
+        "text": "is",
+        "start_seconds": 25.483,
+        "end_seconds": 25.603
+      },
+      {
+        "text": "csinálom.",
+        "start_seconds": 26.226,
+        "end_seconds": 26.648
+      },
+      {
+        "text": "ez",
+        "start_seconds": 27.153,
+        "end_seconds": 27.294
+      },
+      {
+        "text": "tényleg",
+        "start_seconds": 27.538,
+        "end_seconds": 27.862
+      },
+      {
+        "text": "nem",
+        "start_seconds": 27.902,
+        "end_seconds": 28.003
+      },
+      {
+        "text": "hiszem",
+        "start_seconds": 28.023,
+        "end_seconds": 28.266
+      },
+      {
+        "text": "Pedig",
+        "start_seconds": 28.689,
+        "end_seconds": 28.972
+      },
+      {
+        "text": "tényleg,",
+        "start_seconds": 29.053,
+        "end_seconds": 29.537
+      },
+      {
+        "text": "nagyon",
+        "start_seconds": 29.719,
+        "end_seconds": 29.981
+      },
+      {
+        "text": "megnyugtató.",
+        "start_seconds": 30.022,
+        "end_seconds": 30.688
+      },
+      {
+        "text": "házi",
+        "start_seconds": 32.299,
+        "end_seconds": 32.562
+      },
+      {
+        "text": "végzel",
+        "start_seconds": 32.986,
+        "end_seconds": 33.329
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szívesen",
+      "start_seconds": 0.62,
+      "end_seconds": 1.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Holnap jönnek a szüleid.",
+      "start_seconds": 1.85,
+      "end_seconds": 2.4,
+      "word_match_coverage": 0.25,
+      "needs_review": true,
+      "line_index": 0,
+      "review_reason": "Not recognized: Holnap, jönnek, szüleid"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, tényleg? Nem vasárnap jönnek?",
+      "start_seconds": 3.75,
+      "end_seconds": 4.03,
+      "word_match_coverage": 0.2,
+      "needs_review": true,
+      "line_index": 1,
+      "review_reason": "Not recognized: Jaj, tényleg, vasárnap, jönnek",
+      "recognition_notes": "Written / recognized: Nem / finom"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Szombaton jönnek. Szóval reggel takarítunk.",
+      "start_seconds": 8.68,
+      "end_seconds": 10.76,
+      "word_match_coverage": 0.333,
+      "needs_review": true,
+      "line_index": 2,
+      "review_reason": "Not recognized: Szombaton, jönnek, Szóval, takarítunk"
+    },
+    {
+      "kind": "dialogue",
+      "text": "TakarítUNK? Én is takarítok?",
+      "start_seconds": 11.07,
+      "end_seconds": 11.23,
+      "word_match_coverage": 0.25,
+      "needs_review": true,
+      "line_index": 3,
+      "review_reason": "Not recognized: TakarítUNK, is, takarítok",
+      "recognition_notes": "Written / recognized: Én / De"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Mit segítesz?",
+      "start_seconds": 12.2,
+      "end_seconds": 12.72,
+      "word_match_coverage": 0.333,
+      "needs_review": true,
+      "line_index": 4,
+      "review_reason": "Not recognized: Persze, Mit",
+      "recognition_notes": "Written / recognized: segítesz / segítek,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… nem is tudom…",
+      "start_seconds": 18.05,
+      "end_seconds": 20.22,
+      "word_match_coverage": 0.5,
+      "needs_review": true,
+      "line_index": 5,
+      "review_reason": "Not recognized: is, tudom"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Porszívózol? Felmosol? Rendet raksz?",
+      "start_seconds": 21.4,
+      "end_seconds": 23.37,
+      "word_match_coverage": 0.5,
+      "needs_review": true,
+      "line_index": 6,
+      "review_reason": "Not recognized: Porszívózol, Rendet",
+      "recognition_notes": "Written / recognized: Felmosol / mosogat.; raksz / ismersz"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szívesen porszívózok. Az könnyű.",
+      "start_seconds": 25.66,
+      "end_seconds": 27.05,
+      "word_match_coverage": 0.5,
+      "needs_review": true,
+      "line_index": 7,
+      "review_reason": "Not recognized: porszívózok, könnyű",
+      "recognition_notes": "Written / recognized: Az / Na,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Akkor először együtt rendet rakunk, utána te porszívózol és én felmosok.",
+      "start_seconds": 27.34,
+      "end_seconds": 28.54,
+      "word_match_coverage": 0.167,
+      "needs_review": true,
+      "line_index": 8,
+      "review_reason": "Not recognized: Oké, először, együtt, rendet, rakunk, utána, porszívózol, és, én, felmosok",
+      "recognition_notes": "Written / recognized: Akkor / már; te / el."
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen házimunkát csinálsz szívesen?",
+      "start_seconds": 31.55,
+      "end_seconds": 33.97,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: csinálsz | Written / recognized: házimunkát / munkát"
+    }
+  ]
+}

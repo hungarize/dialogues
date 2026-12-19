@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1019",
+  "title": "nemigen",
+  "audio_filename": "2026-10-16_nemigen_DIA-1019.mp3",
+  "source_page_url": "https://app.notion.com/p/nemigen-3fa8e65dfc58808181c4e5dd38bb5c7d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, hogy megy az új életmód?",
+    "Milyen új életmód?",
+    "Hát, múlt héten még azt mondtad, hogy mostantól hetente ötször futni fogsz.",
+    "Ja, az…",
+    "Szóval? Hányszor voltál futni a héten?",
+    "Hát… nemigen voltam futni.",
+    "Egyszer sem?",
+    "De! Hétfőn felvettem a futócipőmet.",
+    "És?",
+    "Elfutottam a sarokig. Aztán elkezdett esni az eső.",
+    "Kedden?",
+    "Akkor túl hideg volt.",
+    "Szerdán? Szerdán tökéletes idő volt.",
+    "Akkor nagyon fáradt voltam. De sétáltam 15 percet.",
+    "Á. Értem. És ma?",
+    "A csütörtök a pihenőnapom.",
+    "Kipihened a tegnapi 15 perc sétát?",
+    "Jól van, gúnyolódj csak!"
+  ],
+  "question_of_the_day": "Te mikor voltál legutóbb futni? Mennyit futottál?",
+  "audio_duration_seconds": 53.013,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-10-16_nemigen_DIA-1019.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:54:47+00:00",
+    "source_sha256": "d52b68b85a27c1afcb58a4bb50d2f792ace5f09c35a1c294450df94bea23c3c0",
+    "audio_sha256": "b8f2aef57f71028b80488b225b29c43841281e614ae5cb9990ecd4640e22757a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nem",
+        "start_seconds": 0.392,
+        "end_seconds": 0.516
+      },
+      {
+        "text": "a",
+        "start_seconds": 6.162,
+        "end_seconds": 6.202
+      },
+      {
+        "text": "Őőő,",
+        "start_seconds": 15.061,
+        "end_seconds": 15.504
+      },
+      {
+        "text": "nem",
+        "start_seconds": 16.25,
+        "end_seconds": 16.391
+      },
+      {
+        "text": "Ú,",
+        "start_seconds": 27.822,
+        "end_seconds": 27.985
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nemigen",
+      "start_seconds": 0.3,
+      "end_seconds": 0.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nemigen / igen.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, hogy megy az új életmód?",
+      "start_seconds": 1.81,
+      "end_seconds": 3.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen új életmód?",
+      "start_seconds": 4.49,
+      "end_seconds": 5.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, múlt héten még azt mondtad, hogy mostantól hetente ötször futni fogsz.",
+      "start_seconds": 5.9,
+      "end_seconds": 10.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, az…",
+      "start_seconds": 10.45,
+      "end_seconds": 11.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval? Hányszor voltál futni a héten?",
+      "start_seconds": 11.93,
+      "end_seconds": 14.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… nemigen voltam futni.",
+      "start_seconds": 15.54,
+      "end_seconds": 17.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: nemigen / igen",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyszer sem?",
+      "start_seconds": 18.05,
+      "end_seconds": 19.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "De! Hétfőn felvettem a futócipőmet.",
+      "start_seconds": 19.12,
+      "end_seconds": 22.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 22.84,
+      "end_seconds": 23.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elfutottam a sarokig. Aztán elkezdett esni az eső.",
+      "start_seconds": 23.6,
+      "end_seconds": 26.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kedden?",
+      "start_seconds": 26.95,
+      "end_seconds": 27.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor túl hideg volt.",
+      "start_seconds": 27.81,
+      "end_seconds": 29.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerdán? Szerdán tökéletes idő volt.",
+      "start_seconds": 29.49,
+      "end_seconds": 31.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor nagyon fáradt voltam. De sétáltam 15 percet.",
+      "start_seconds": 32.28,
+      "end_seconds": 35.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Á. Értem. És ma?",
+      "start_seconds": 36.34,
+      "end_seconds": 38.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Á, értem. És ma?",
+        "score": 1.0,
+        "previous_start": 36.34,
+        "previous_end": 39.36
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "A csütörtök a pihenőnapom.",
+      "start_seconds": 39.77,
+      "end_seconds": 41.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kipihened a tegnapi 15 perc sétát?",
+      "start_seconds": 42.3,
+      "end_seconds": 44.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, gúnyolódj csak!",
+      "start_seconds": 45.24,
+      "end_seconds": 47.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 17,
+      "recognition_notes": "Written / recognized: Jól / Jó,; gúnyolódj / gúnyolod",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mikor voltál legutóbb futni? Mennyit futottál?",
+      "start_seconds": 48.34,
+      "end_seconds": 51.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

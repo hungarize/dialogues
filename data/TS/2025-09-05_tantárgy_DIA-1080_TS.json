@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1080",
+  "title": "tantárgy",
+  "audio_filename": "2025-09-05_tantárgy_DIA-1080.mp3",
+  "source_page_url": "https://app.notion.com/p/tant-rgy-45d56dc2b03f45a2804cfe7c8f8133d7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit nézel?",
+    "Kriszti órarendjét. Szegény!",
+    "Miért mondod ezt?",
+    "Mindennap van tornaórája.",
+    "Komolyan? Ez nagyon jó! A tornaóra volt a kedvenc tantárgyam.",
+    "Pf. Nekem nem.",
+    "Neked biztos a matek volt a kedvenced.",
+    "Igen. És a biológia.",
+    "A biológia? Komolyan?",
+    "Igen, szerintem az nagyon érdekes tantárgy."
+  ],
+  "question_of_the_day": "Mi volt a kedvenc tantárgyad az iskolában?",
+  "audio_duration_seconds": 28.742,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-05_tantárgy_DIA-1080.mp3",
+    "best_candidate": "2025-09-05_tantárgy_DIA-1080.mp3",
+    "best_candidate_folder": "09. Szeptember - ALL IN NOTION",
+    "best_candidate_score": 0.097,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:09:22+00:00",
+    "source_sha256": "6ea29032573e5393ba507976f071fa51a0d0464f7fe52eef7c663d041675e035",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.917,
+    "unmatched_recognized_words": [
+      {
+        "text": "Tovább!",
+        "start_seconds": 1.015,
+        "end_seconds": 1.206
+      },
+      {
+        "text": "óra",
+        "start_seconds": 5.214,
+        "end_seconds": 5.415
+      },
+      {
+        "text": "nap",
+        "start_seconds": 9.13,
+        "end_seconds": 9.292
+      },
+      {
+        "text": "torna",
+        "start_seconds": 9.635,
+        "end_seconds": 10.04
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tantárgy",
+      "start_seconds": 1.02,
+      "end_seconds": 1.63,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "placed between neighbours",
+        "score": 0.286,
+        "heard": "Tovább!"
+      },
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit nézel?",
+      "start_seconds": 3.45,
+      "end_seconds": 4.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kriszti órarendjét. Szegény!",
+      "start_seconds": 4.69,
+      "end_seconds": 6.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: órarendjét / rendjét,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért mondod ezt?",
+      "start_seconds": 7.32,
+      "end_seconds": 8.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindennap van tornaórája.",
+      "start_seconds": 8.62,
+      "end_seconds": 10.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Mindennap / Minden; tornaórája / órája.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Ez nagyon jó! A tornaóra volt a kedvenc tantárgyam.",
+      "start_seconds": 11.03,
+      "end_seconds": 15.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: tantárgyam / tartárgyam.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pf. Nekem nem.",
+      "start_seconds": 15.48,
+      "end_seconds": 16.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Pf / Pff,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Neked biztos a matek volt a kedvenced.",
+      "start_seconds": 16.73,
+      "end_seconds": 18.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. És a biológia.",
+      "start_seconds": 19.1,
+      "end_seconds": 20.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 270
+    },
+    {
+      "kind": "dialogue",
+      "text": "A biológia? Komolyan?",
+      "start_seconds": 20.85,
+      "end_seconds": 22.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, szerintem az nagyon érdekes tantárgy.",
+      "start_seconds": 23.07,
+      "end_seconds": 25.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 321
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mi volt a kedvenc tantárgyad az iskolában?",
+      "start_seconds": 26.22,
+      "end_seconds": 28.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

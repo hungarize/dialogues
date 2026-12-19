@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1200",
+  "title": "szétrobban a feje",
+  "audio_filename": "2023-10-15_szétrobban-a-feje_DIA-1200.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-trobban-a-feje-8062c457cc0f46aebe39810763bee516",
+  "language": "hu",
+  "dialogue_lines": [
+    "Megjöttem.",
+    "Szia, drágám! Milyen napod volt?",
+    "Ah, ne is beszéljünk róla! Szétrobban a fejem.",
+    "Megint fáj a fejed?",
+    "Nagyon.",
+    "Nem vettél be fájdalomcsillapítót?",
+    "De, de nem segített.",
+    "Feküdj le, hozok valami hideget a fagyasztóból a fejedre. Hátha az segít.",
+    "Kedves vagy, de ha a legerősebb fájdalomcsillapító nem segített, nem hiszem, hogy egy kiló fagyasztott borsó segít majd.",
+    "Ki tudja? Egy próbát megér. És most már tényleg el kell mennünk orvoshoz az állandó fejfájásoddal.",
+    "Jó, jó… Holnap felhívom azt a fejfájás klinikát."
+  ],
+  "question_of_the_day": "Gyakran fáj a fejed? Mit szoktál csinálni, ha fáj a fejed?",
+  "audio_duration_seconds": 44.753,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-10-15_szétrobban-a-feje_DIA-1200.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:02:34+00:00",
+    "source_sha256": "3b173413c369142a04130741ec3e926bc75bca82bf2a95f78ba16dea3697312c",
+    "audio_sha256": "dddda2db37b7c6e345c073cdb114f7f516a31a42c8a9b2b6ff63897b1c1e812d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "ha",
+        "start_seconds": 19.197,
+        "end_seconds": 19.298
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szétrobban a feje",
+      "start_seconds": 0.38,
+      "end_seconds": 1.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megjöttem.",
+      "start_seconds": 2.16,
+      "end_seconds": 3.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, drágám! Milyen napod volt?",
+      "start_seconds": 3.5,
+      "end_seconds": 5.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ah, ne is beszéljünk róla! Szétrobban a fejem.",
+      "start_seconds": 5.62,
+      "end_seconds": 8.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Ah / Na,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megint fáj a fejed?",
+      "start_seconds": 8.67,
+      "end_seconds": 9.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon.",
+      "start_seconds": 10.03,
+      "end_seconds": 10.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem vettél be fájdalomcsillapítót?",
+      "start_seconds": 11.01,
+      "end_seconds": 13.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, de nem segített.",
+      "start_seconds": 13.32,
+      "end_seconds": 14.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Feküdj le, hozok valami hideget a fagyasztóból a fejedre. Hátha az segít.",
+      "start_seconds": 15.17,
+      "end_seconds": 20.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Hátha / Hát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kedves vagy, de ha a legerősebb fájdalomcsillapító nem segített, nem hiszem, hogy egy kiló fagyasztott borsó segít majd.",
+      "start_seconds": 20.2,
+      "end_seconds": 27.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki tudja? Egy próbát megér. És most már tényleg el kell mennünk orvoshoz az állandó fejfájásoddal.",
+      "start_seconds": 27.97,
+      "end_seconds": 35.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó… Holnap felhívom azt a fejfájás klinikát.",
+      "start_seconds": 35.78,
+      "end_seconds": 39.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran fáj a fejed? Mit szoktál csinálni, ha fáj a fejed?",
+      "start_seconds": 40.36,
+      "end_seconds": 44.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-205",
+  "title": "soha az életben",
+  "audio_filename": "2024-11-14_soha-az-életben_DIA-205.mp3",
+  "source_page_url": "https://app.notion.com/p/soha-az-letben-13d8e65dfc5880a18afee6af114e5966",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ezt nem fogod elhinni! Tudod, milyen fesztivál lesz a hétvégén?",
+    "Hmm, nagyon lelkesnek tűnsz. Kutya fesztivál? Nutella fesztivál? Kürtőskalács fesztivál? Quimby fesztivál?",
+    "Ez mind nagyon jól hangzik, de nem. Blues fesztivál! Na és ki lesz a sztárvendég?",
+    "Joe Bonamassa?",
+    "Áh, csak álmaimban. Tátrai Tibor lesz a sztárvendég.",
+    "Soha az életben nem hallottam még róla.",
+    "Ne már! Ő egy igazi magyar blues-rock legenda.",
+    "Ha te mondod…",
+    "Azt hiszem, nem veled fogok menni erre a fesztiválra.",
+    "Hát nem. De szólj, ha lesz megint kürtőskalács fesztivál! Arra szívesen megyek veled.",
+    "Te csak a hasadra tudsz gondolni…"
+  ],
+  "question_of_the_day": "Te szoktál fesztiválokra járni?",
+  "audio_duration_seconds": 55.34,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-11-14_soha-az-életben_DIA-205.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:51:57+00:00",
+    "source_sha256": "83ffa5f1ecfdbad7a72f3fe382cc34952ecd067b95ca450fa6781862e517f115",
+    "audio_sha256": "b0d2764c5baba4de97b72f57cd91ea83b188e627e3ed64a0709a879aaee12012",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.986,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 4.081,
+        "end_seconds": 4.404
+      },
+      {
+        "text": "Kültős",
+        "start_seconds": 12.659,
+        "end_seconds": 13.081
+      },
+      {
+        "text": "lesz.",
+        "start_seconds": 20.117,
+        "end_seconds": 20.34
+      },
+      {
+        "text": "sztár",
+        "start_seconds": 21.733,
+        "end_seconds": 22.036
+      },
+      {
+        "text": "sztár",
+        "start_seconds": 27.894,
+        "end_seconds": 28.217
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "soha az életben",
+      "start_seconds": 0.32,
+      "end_seconds": 1.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt nem fogod elhinni! Tudod, milyen fesztivál lesz a hétvégén?",
+      "start_seconds": 2.0,
+      "end_seconds": 6.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm, nagyon lelkesnek tűnsz. Kutya fesztivál? Nutella fesztivál? Kürtőskalács fesztivál? Quimby fesztivál?",
+      "start_seconds": 6.82,
+      "end_seconds": 15.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Kürtőskalács / kalács",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez mind nagyon jól hangzik, de nem. Blues fesztivál! Na és ki lesz a sztárvendég?",
+      "start_seconds": 16.25,
+      "end_seconds": 22.55,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Blues | Written / recognized: fesztivál / Blues-fesztivál; sztárvendég / vendég?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Joe Bonamassa?",
+      "start_seconds": 23.12,
+      "end_seconds": 24.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áh, csak álmaimban. Tátrai Tibor lesz a sztárvendég.",
+      "start_seconds": 24.48,
+      "end_seconds": 28.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Áh / Á,; sztárvendég / vendég.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Soha az életben nem hallottam még róla.",
+      "start_seconds": 29.15,
+      "end_seconds": 32.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Ő egy igazi magyar blues-rock legenda.",
+      "start_seconds": 32.71,
+      "end_seconds": 36.31,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: rock | Written / recognized: blues / blues-rock",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha te mondod…",
+      "start_seconds": 36.79,
+      "end_seconds": 37.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt hiszem, nem veled fogok menni erre a fesztiválra.",
+      "start_seconds": 39.99,
+      "end_seconds": 43.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát nem. De szólj, ha lesz megint kürtőskalács fesztivál! Arra szívesen megyek veled.",
+      "start_seconds": 43.31,
+      "end_seconds": 48.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te csak a hasadra tudsz gondolni…",
+      "start_seconds": 49.1,
+      "end_seconds": 51.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál fesztiválokra járni?",
+      "start_seconds": 52.36,
+      "end_seconds": 54.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-91",
+  "title": "szűk",
+  "audio_filename": "2024-04-10_szűk_DIA-91.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-k-0be5dcb7cb8d4b75ad73ee9422d693f2",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elnézést, tud segíteni?",
+    "Persze.",
+    "Ebből a cipőből keresek 41-es méretet.",
+    "Ebből szerintem sajnos nincs 41-es.",
+    "Az nagy baj, mert a 40-es túl szűk, a 42-es meg túl nagy.",
+    "Van egy hasonló cipőnk. Ez itt. És van 41-es.",
+    "Ez tényleg nagyon hasonlít. Sőt, ez még talán jobban is tetszik.",
+    "Na, örülök. Fel szeretné próbálni?",
+    "Mindenképp. Köszönöm szépen a segítséget!",
+    "Igazán nincs mit."
+  ],
+  "question_of_the_day": "Neked mi a cipőméreted? Van problémád amikor cipőt vásárolsz?",
+  "audio_duration_seconds": 40.33,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-10_szűk_DIA-91.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:18:49+00:00",
+    "source_sha256": "3b270099cd0b298ad106ccacef90c8aa12e3ae1dfbd92f87391896c94d708cfd",
+    "audio_sha256": "ffe4f2e102e282585064ef3849d9758a84c6768835a1fb0ea436df21c6abb587",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.938,
+    "unmatched_recognized_words": [
+      {
+        "text": "cipő",
+        "start_seconds": 35.364,
+        "end_seconds": 35.686
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szűk",
+      "start_seconds": 0.76,
+      "end_seconds": 1.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést, tud segíteni?",
+      "start_seconds": 1.93,
+      "end_seconds": 3.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 4.13,
+      "end_seconds": 4.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ebből a cipőből keresek 41-es méretet.",
+      "start_seconds": 4.94,
+      "end_seconds": 7.22,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: 41 | Written / recognized: es / 41-es; méretet / véretet.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ebből szerintem sajnos nincs 41-es.",
+      "start_seconds": 9.06,
+      "end_seconds": 10.86,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: 41 | Written / recognized: es / 41-es.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nagy baj, mert a 40-es túl szűk, a 42-es meg túl nagy.",
+      "start_seconds": 11.81,
+      "end_seconds": 16.76,
+      "word_match_coverage": 0.867,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: 40, 42 | Written / recognized: es / 40-es; es / 42-es",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van egy hasonló cipőnk. Ez itt. És van 41-es.",
+      "start_seconds": 17.14,
+      "end_seconds": 20.16,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: 41 | Written / recognized: es / 41-es.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez tényleg nagyon hasonlít. Sőt, ez még talán jobban is tetszik.",
+      "start_seconds": 21.45,
+      "end_seconds": 26.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, örülök. Fel szeretné próbálni?",
+      "start_seconds": 26.73,
+      "end_seconds": 29.32,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Fel | Written / recognized: szeretné / Felszeretné",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindenképp. Köszönöm szépen a segítséget!",
+      "start_seconds": 29.49,
+      "end_seconds": 32.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igazán nincs mit.",
+      "start_seconds": 32.7,
+      "end_seconds": 33.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mi a cipőméreted? Van problémád amikor cipőt vásárolsz?",
+      "start_seconds": 34.64,
+      "end_seconds": 39.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: cipőméreted / méreted?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

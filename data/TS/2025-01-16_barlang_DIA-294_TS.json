@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-294",
+  "title": "barlang",
+  "audio_filename": "2025-01-16_barlang_DIA-294.mp3",
+  "source_page_url": "https://app.notion.com/p/barlang-17c8e65dfc5880739b52ecfaeb952407",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hogy telt a szülinapod?",
+    "Fú, szuper volt. A világ legjobb ajándékát kaptam.",
+    "Na, micsodát? Bonamassa koncertjegyet?",
+    "Hú, az is nagyon jó lett volna. De nem.",
+    "Na, akkor mit kaptál?",
+    "Egy barlangtúrát.",
+    "Elmentetek az Aggteleki-barlangba?",
+    "Nem, itt voltunk, Budapesten, a Pálvölgyi-barlangban.",
+    "De az nagyon picike, nem?",
+    "Nem, dehogy! Csak a kiépített rész kicsi. Egyébként hatalmas a barlang. És mi a nem kiépített részen mentünk. 2 órán keresztül fejlámpával, overálban másztunk a koromsötét barlangban, síri csendben.",
+    "Juj. És ez jó volt?",
+    "Nagyoooooon! De most fáj mindenem. Nagyon izomlázam van."
+  ],
+  "question_of_the_day": "Szereted a barlangokat? Voltál már barlangtúrán? Szeretnél menni?",
+  "audio_duration_seconds": 55.474,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-16_barlang_DIA-294.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:25:21+00:00",
+    "source_sha256": "398622b999ccbc8187d2dfdbfa4ec2420283741f437761fba0f451bededc9233",
+    "audio_sha256": "db4ba6d3f3903fd373aca192b20ae311e23b4b45da975aa2dc9759197f5171f5",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.991,
+    "unmatched_recognized_words": [
+      {
+        "text": "túrát.",
+        "start_seconds": 16.256,
+        "end_seconds": 16.54
+      },
+      {
+        "text": "Jaj,",
+        "start_seconds": 19.22,
+        "end_seconds": 19.422
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 43.701,
+        "end_seconds": 44.103
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 44.665,
+        "end_seconds": 45.108
+      },
+      {
+        "text": "túrán?",
+        "start_seconds": 52.473,
+        "end_seconds": 52.914
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "barlang",
+      "start_seconds": 0.34,
+      "end_seconds": 0.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy telt a szülinapod?",
+      "start_seconds": 1.75,
+      "end_seconds": 3.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: szülinapod / szülőnapod?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fú, szuper volt. A világ legjobb ajándékát kaptam.",
+      "start_seconds": 3.14,
+      "end_seconds": 7.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Fú / Ú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, micsodát? Bonamassa koncertjegyet?",
+      "start_seconds": 7.48,
+      "end_seconds": 10.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, az is nagyon jó lett volna. De nem.",
+      "start_seconds": 10.53,
+      "end_seconds": 13.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, akkor mit kaptál?",
+      "start_seconds": 13.56,
+      "end_seconds": 15.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy barlangtúrát.",
+      "start_seconds": 15.32,
+      "end_seconds": 16.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: barlangtúrát / barlang",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elmentetek az Aggteleki-barlangba?",
+      "start_seconds": 17.09,
+      "end_seconds": 18.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Aggteleki / Akteleki",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, itt voltunk, Budapesten, a Pálvölgyi-barlangban.",
+      "start_seconds": 19.44,
+      "end_seconds": 22.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Pálvölgyi / Pávölgyi",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "De az nagyon picike, nem?",
+      "start_seconds": 22.95,
+      "end_seconds": 24.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, dehogy! Csak a kiépített rész kicsi. Egyébként hatalmas a barlang. És mi a nem kiépített részen mentünk. 2 órán keresztül fejlámpával, overálban másztunk a koromsötét barlangban, síri csendben.",
+      "start_seconds": 24.66,
+      "end_seconds": 40.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: 2 / Két; overálban / overában",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juj. És ez jó volt?",
+      "start_seconds": 41.34,
+      "end_seconds": 43.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyoooooon! De most fáj mindenem. Nagyon izomlázam van.",
+      "start_seconds": 44.22,
+      "end_seconds": 47.68,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: van | Written / recognized: Nagyoooooon / nagyon.; izomlázam / izomlázamban.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szereted a barlangokat? Voltál már barlangtúrán? Szeretnél menni?",
+      "start_seconds": 49.25,
+      "end_seconds": 54.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: barlangtúrán / barlang",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 146
+    }
+  ]
+}

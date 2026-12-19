@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1370",
+  "title": "romantikus",
+  "audio_filename": "2024-08-12_romantikus_DIA-1370.mp3",
+  "source_page_url": "https://app.notion.com/p/romantikus-ce4438a98ad4419b928a58782dae40ba",
+  "language": "hu",
+  "dialogue_lines": [
+    "Augusztusban nyaralunk egy hetet. Csak te és én. Jó?",
+    "Persze. Jól hangzik. Hol nyaralunk?",
+    "Olaszországban? Ott nagyon szép, romantikus városok vannak: Róma, Firenze, Verona, Velence….",
+    "Ehh… Nekem nem nagyon tetszenek a romantikus városok.",
+    "Nem? Velence a kedvenc városom.",
+    "Miért?",
+    "Azok a kicsi utcák és a csatornák nagyon hangulatosak. És gyönyörűek az épületek is. És jó éttermek vannak.",
+    "Az olasz ételek tényleg isteni finomak. De Velencében túl sok turista van.",
+    "Az igaz."
+  ],
+  "question_of_the_day": "Szerinted melyik város romantikus?",
+  "audio_duration_seconds": 45.336,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-08-12_romantikus_DIA-1370.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:42:36+00:00",
+    "source_sha256": "8b096f95f2488c5858492be6212fd8e3404f6a8c758a38e771984e1cd8a4e8c1",
+    "audio_sha256": "761d43ce9bcc11a8bf38db3d49dcebfc21152ddc9f418ac3307c75eb2ef04e05",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ah,",
+        "start_seconds": 32.704,
+        "end_seconds": 32.906
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "romantikus",
+      "start_seconds": 0.5,
+      "end_seconds": 1.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Augusztusban nyaralunk egy hetet. Csak te és én. Jó?",
+      "start_seconds": 2.08,
+      "end_seconds": 6.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Augusztusban / Augustusban",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Jól hangzik. Hol nyaralunk?",
+      "start_seconds": 6.45,
+      "end_seconds": 8.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olaszországban? Ott nagyon szép, romantikus városok vannak: Róma, Firenze, Verona, Velence….",
+      "start_seconds": 9.09,
+      "end_seconds": 16.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ehh… Nekem nem nagyon tetszenek a romantikus városok.",
+      "start_seconds": 18.45,
+      "end_seconds": 21.94,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Ehh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem? Velence a kedvenc városom.",
+      "start_seconds": 22.37,
+      "end_seconds": 24.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 361
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 25.49,
+      "end_seconds": 26.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azok a kicsi utcák és a csatornák nagyon hangulatosak. És gyönyörűek az épületek is. És jó éttermek vannak.",
+      "start_seconds": 26.7,
+      "end_seconds": 34.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az olasz ételek tényleg isteni finomak. De Velencében túl sok turista van.",
+      "start_seconds": 34.89,
+      "end_seconds": 40.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: olasz / orosz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az igaz.",
+      "start_seconds": 40.52,
+      "end_seconds": 41.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted melyik város romantikus?",
+      "start_seconds": 42.29,
+      "end_seconds": 44.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    }
+  ]
+}

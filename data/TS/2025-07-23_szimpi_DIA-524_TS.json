@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-524",
+  "title": "szimpi",
+  "audio_filename": "2025-07-23_szimpi_DIA-524.mp3",
+  "source_page_url": "https://app.notion.com/p/szimpi-2378e65dfc58804ea487ee8c87450262",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, milyen volt az első hét az új munkahelyen?",
+    "Hát… nem is tudom. Nem rossz, de azért nem ez volt életem legjobb hete.",
+    "Nem tetszik a munka?",
+    "De, a munka maga nem rossz… A kollégáim is szimpik… De a főnökeim…",
+    "A főnökeid? Miért, több is van?",
+    "Aha, persze, van a “kisfőnök”, ő a közvetlen főnököm, és a “nagyfőnök”. A kisfőnök még elmegy, de a nagyfőnök… Egy igazi seggfej.",
+    "Hoppá! Ritkán hallok ilyet tőled. Tényleg nagy gáz lehet, ha te ilyet mondasz...",
+    "Igen. Remélem, nem kell sokat találkoznom vele. Ha igen, akkor biztos, hogy nem maradok itt sokáig."
+  ],
+  "question_of_the_day": "Milyenek a főnökeid és a kollégáid?",
+  "audio_duration_seconds": 51.166,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_szimpi_DIA-524.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:46:29+00:00",
+    "source_sha256": "fd151f9252cc2343a2d2341124b84de73a03298f0da5315a1f728dd5e0304802",
+    "audio_sha256": "b8be0753ed3085fa2f6e48390d638e330ca8348bffa53af2ad1d4b995b275dfa",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "id?",
+        "start_seconds": 20.729,
+        "end_seconds": 21.011
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szimpi",
+      "start_seconds": 0.69,
+      "end_seconds": 1.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, milyen volt az első hét az új munkahelyen?",
+      "start_seconds": 2.32,
+      "end_seconds": 5.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… nem is tudom. Nem rossz, de azért nem ez volt életem legjobb hete.",
+      "start_seconds": 5.62,
+      "end_seconds": 10.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tetszik a munka?",
+      "start_seconds": 11.07,
+      "end_seconds": 12.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, a munka maga nem rossz… A kollégáim is szimpik… De a főnökeim…",
+      "start_seconds": 13.01,
+      "end_seconds": 19.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 237
+    },
+    {
+      "kind": "dialogue",
+      "text": "A főnökeid? Miért, több is van?",
+      "start_seconds": 19.5,
+      "end_seconds": 22.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: főnökeid / főnöke",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, persze, van a “kisfőnök”, ő a közvetlen főnököm, és a “nagyfőnök”. A kisfőnök még elmegy, de a nagyfőnök… Egy igazi seggfej.",
+      "start_seconds": 22.78,
+      "end_seconds": 32.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: seggfej / segfej.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hoppá! Ritkán hallok ilyet tőled. Tényleg nagy gáz lehet, ha te ilyet mondasz...",
+      "start_seconds": 33.38,
+      "end_seconds": 39.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Remélem, nem kell sokat találkoznom vele. Ha igen, akkor biztos, hogy nem maradok itt sokáig.",
+      "start_seconds": 40.16,
+      "end_seconds": 46.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyenek a főnökeid és a kollégáid?",
+      "start_seconds": 48.22,
+      "end_seconds": 50.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Milyenek / Milyennek",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

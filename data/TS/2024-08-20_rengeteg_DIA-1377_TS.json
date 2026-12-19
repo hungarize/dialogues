@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1377",
+  "title": "rengeteg",
+  "audio_filename": "2024-08-20_rengeteg_DIA-1377.mp3",
+  "source_page_url": "https://app.notion.com/p/rengeteg-d2a86442253741c687f90e7341974d20",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szeretsz Budapesten lakni, Adam?",
+    "Óóó nem szeretek; imádok!",
+    "Tényleg?",
+    "Igen. Imádom az épületeket, a parkokat, a Dunát, a romkocsmákat… De talán a legjobban a rengeteg kulturális program és fesztivál miatt imádom ezt a várost. Minden hétvégén van valami, soha nem lehet itt unatkozni… Most hétvégén például Kürtőskalács Fesztiválra megyünk Tomival.",
+    "Igen? Hú, az biztos jó lesz! És mi a kedvenc helyed Budapesten?",
+    "Hú, ez nehéz kérdés. Hát… Sok kedvencem van… A Várnegyedet például nagyon szeretem a hangulatos utcák miatt."
+  ],
+  "question_of_the_day": "Szereted Budapestet? Mi a kedvenc helyed Budapesten?",
+  "audio_duration_seconds": 48.907,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-08-20_rengeteg_DIA-1377.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:46:09+00:00",
+    "source_sha256": "8f6df48678cf7861ab764703045ef8a84313088e6868b278cbfe138ea913775f",
+    "audio_sha256": "356a33c9fc0d144090d5fe700560c8b5def33c35c37c58af2ff1a5d3ff0707e2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 168,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "karács",
+        "start_seconds": 27.913,
+        "end_seconds": 28.314
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rengeteg",
+      "start_seconds": 0.73,
+      "end_seconds": 1.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretsz Budapesten lakni, Adam?",
+      "start_seconds": 2.2,
+      "end_seconds": 3.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 322
+    },
+    {
+      "kind": "dialogue",
+      "text": "Óóó nem szeretek; imádok!",
+      "start_seconds": 4.09,
+      "end_seconds": 6.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Óóó / Ó,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg?",
+      "start_seconds": 6.7,
+      "end_seconds": 7.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Imádom az épületeket, a parkokat, a Dunát, a romkocsmákat… De talán a legjobban a rengeteg kulturális program és fesztivál miatt imádom ezt a várost. Minden hétvégén van valami, soha nem lehet itt unatkozni… Most hétvégén például Kürtőskalács Fesztiválra megyünk Tomival.",
+      "start_seconds": 7.53,
+      "end_seconds": 30.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Kürtőskalács / kürtős",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Hú, az biztos jó lesz! És mi a kedvenc helyed Budapesten?",
+      "start_seconds": 30.31,
+      "end_seconds": 34.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, ez nehéz kérdés. Hát… Sok kedvencem van… A Várnegyedet például nagyon szeretem a hangulatos utcák miatt.",
+      "start_seconds": 34.93,
+      "end_seconds": 43.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szereted Budapestet? Mi a kedvenc helyed Budapesten?",
+      "start_seconds": 44.32,
+      "end_seconds": 47.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    }
+  ]
+}

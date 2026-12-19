@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-343",
+  "title": "vers",
+  "audio_filename": "2025-04-23_vers_DIA-343.mp3",
+  "source_page_url": "https://app.notion.com/p/vers-1988e65dfc588099aa86deef8fc01d35",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit olvasol?",
+    "Szabó T. Anna új könyvét.",
+    "Őt nem ismerem.",
+    "Nem? Pedig ő egy híres kortárs magyar költő.",
+    "Ó, verseket ír?",
+    "Igen.",
+    "Nahát! Te szeretsz verseket olvasni?",
+    "Jaj, nagyon! Te nem?",
+    "Nem igazán. Vagyis… Nem tudom. Nem igazán olvasok verseket.",
+    "Pedig nagyon jó versek vannak.",
+    "Küldesz nekem egy párat?",
+    "Persze."
+  ],
+  "question_of_the_day": "Te szeretsz verseket olvasni?",
+  "audio_duration_seconds": 31.296,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-23_vers_DIA-343.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:32:49+00:00",
+    "source_sha256": "b5cb0ac2281b9fd9723cc2716a30e50ad6692bb37f2a50e014dea4026bce9b50",
+    "audio_sha256": "68066a81459140998ca3bf3bb73bde4d82b99aa87d8acd2f489c13d2fd486536",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 136,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 13.122,
+        "end_seconds": 13.263
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 23.264,
+        "end_seconds": 23.405
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vers",
+      "start_seconds": 0.53,
+      "end_seconds": 1.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit olvasol?",
+      "start_seconds": 1.63,
+      "end_seconds": 2.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szabó T. Anna új könyvét.",
+      "start_seconds": 3.12,
+      "end_seconds": 4.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Őt nem ismerem.",
+      "start_seconds": 5.39,
+      "end_seconds": 6.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem? Pedig ő egy híres kortárs magyar költő.",
+      "start_seconds": 6.6,
+      "end_seconds": 10.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: kortárs / kortás",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 283
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, verseket ír?",
+      "start_seconds": 10.46,
+      "end_seconds": 12.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 12.25,
+      "end_seconds": 12.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! Te szeretsz verseket olvasni?",
+      "start_seconds": 13.08,
+      "end_seconds": 15.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Nahát / hát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nagyon! Te nem?",
+      "start_seconds": 15.66,
+      "end_seconds": 17.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Jaj / Aj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem igazán. Vagyis… Nem tudom. Nem igazán olvasok verseket.",
+      "start_seconds": 17.85,
+      "end_seconds": 22.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pedig nagyon jó versek vannak.",
+      "start_seconds": 23.17,
+      "end_seconds": 25.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Küldesz nekem egy párat?",
+      "start_seconds": 25.62,
+      "end_seconds": 27.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 158
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 27.23,
+      "end_seconds": 27.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz verseket olvasni?",
+      "start_seconds": 28.96,
+      "end_seconds": 30.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-541",
+  "title": "táp",
+  "audio_filename": "2025-08-12_táp_DIA-541.mp3",
+  "source_page_url": "https://app.notion.com/p/t-p-23a8e65dfc58808e9bccc2ae8222dbde",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó napot!",
+    "Jó napot! Tudok segíteni valamiben?",
+    "Igen. Szeretnék új tápot venni a kutyámnak.",
+    "Rendben. Hány éves a kutyus?",
+    "Tizenhárom.",
+    "Akkor valami senior tápot keresünk neki. Hány kiló a kutyi?",
+    "Hú, nem tudom.",
+    "Milyen fajta?",
+    "Beagle.",
+    "Jó. Ez itt az egyik legjobb minőségű táp. Hipoallergén, nincs benne csirke, glutén, szója.",
+    "Ez jól hangzik. Mennyibe kerül?",
+    "18 ezer forint a 12 kilogramos csomag.",
+    "Hú, az elég drága. Ez hány adag?",
+    "Attól függ, hány kiló a kutyus. Körülbelül negyven-ötven adag.",
+    "Jó, kipróbálom."
+  ],
+  "question_of_the_day": "Van háziállatod? Sok pénzt költesz tápra?",
+  "audio_duration_seconds": 54.086,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-08-12_táp_DIA-541.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:03:05+00:00",
+    "source_sha256": "abb6cc895e784135f3afe6ecc1833d5cc9f8f0c636940a311f451dae96e057d5",
+    "audio_sha256": "f14e671a07cdfb068301689c6089980b967fb0e181b13298ab37768b8c69a8a0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "És",
+        "start_seconds": 19.807,
+        "end_seconds": 20.01
+      },
+      {
+        "text": "Hááá,",
+        "start_seconds": 26.14,
+        "end_seconds": 26.301
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 40.142,
+        "end_seconds": 40.403
+      },
+      {
+        "text": "házi",
+        "start_seconds": 50.242,
+        "end_seconds": 50.584
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "táp",
+      "start_seconds": 0.66,
+      "end_seconds": 1.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot!",
+      "start_seconds": 1.6,
+      "end_seconds": 2.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot! Tudok segíteni valamiben?",
+      "start_seconds": 2.64,
+      "end_seconds": 4.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Szeretnék új tápot venni a kutyámnak.",
+      "start_seconds": 5.29,
+      "end_seconds": 8.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Hány éves a kutyus?",
+      "start_seconds": 8.62,
+      "end_seconds": 10.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tizenhárom.",
+      "start_seconds": 10.93,
+      "end_seconds": 11.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor valami senior tápot keresünk neki. Hány kiló a kutyi?",
+      "start_seconds": 12.33,
+      "end_seconds": 17.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: senior / szenior",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, nem tudom.",
+      "start_seconds": 18.41,
+      "end_seconds": 19.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen fajta?",
+      "start_seconds": 19.72,
+      "end_seconds": 20.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Beagle.",
+      "start_seconds": 21.08,
+      "end_seconds": 21.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó. Ez itt az egyik legjobb minőségű táp. Hipoallergén, nincs benne csirke, glutén, szója.",
+      "start_seconds": 23.18,
+      "end_seconds": 29.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez jól hangzik. Mennyibe kerül?",
+      "start_seconds": 30.14,
+      "end_seconds": 32.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "18 ezer forint a 12 kilogramos csomag.",
+      "start_seconds": 32.59,
+      "end_seconds": 36.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: kilogramos / kilogrammos",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, az elég drága. Ez hány adag?",
+      "start_seconds": 36.28,
+      "end_seconds": 39.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Attól függ, hány kiló a kutyus. Körülbelül negyven-ötven adag.",
+      "start_seconds": 40.82,
+      "end_seconds": 44.12,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: negyven | Written / recognized: ötven / 40-50",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, kipróbálom.",
+      "start_seconds": 47.13,
+      "end_seconds": 48.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van háziállatod? Sok pénzt költesz tápra?",
+      "start_seconds": 50.02,
+      "end_seconds": 53.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: háziállatod / állatod?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

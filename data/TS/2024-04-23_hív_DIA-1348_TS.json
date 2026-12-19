@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1348",
+  "title": "hív",
+  "audio_filename": "2024-04-23_hív_DIA-1348.mp3",
+  "source_page_url": "https://app.notion.com/p/h-v-c5d021db8eb140d8bfd7ca978e4e86fd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nóri! Csörög a telefonod!",
+    "Igen? Ki hív?",
+    "A főnököd.",
+    "Már megint?",
+    "Igen.",
+    "Ah… Most mit akar?",
+    "Én nem tudom. Nem veszed fel?",
+    "Nem. Este 8 van. Majd visszahívom holnap.",
+    "Ez nagyon jó ötlet. Nem normális, hogy este is, hétvégén is hív.",
+    "Tudom. Majd beszélek vele.",
+    "Rendben."
+  ],
+  "question_of_the_day": "Te sokat telefonálsz? Ki hív gyakran?",
+  "audio_duration_seconds": 30.547,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-23_hív_DIA-1348.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:23:14+00:00",
+    "source_sha256": "19deb264024877bd7039a6aea5fc646ad5b65e55cdd906460805a0dc5061e797",
+    "audio_sha256": "17ca5fe510cc757e1af592adc6820f16f7db19eb36c7ad3522ffa840e7f7db76",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 30.064,
+        "end_seconds": 30.086
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hív",
+      "start_seconds": 0.56,
+      "end_seconds": 0.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nóri! Csörög a telefonod!",
+      "start_seconds": 1.46,
+      "end_seconds": 3.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Ki hív?",
+      "start_seconds": 4.15,
+      "end_seconds": 5.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "A főnököd.",
+      "start_seconds": 5.67,
+      "end_seconds": 6.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már megint?",
+      "start_seconds": 7.09,
+      "end_seconds": 7.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 7.99,
+      "end_seconds": 8.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ah… Most mit akar?",
+      "start_seconds": 9.33,
+      "end_seconds": 10.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Ah / Aj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én nem tudom. Nem veszed fel?",
+      "start_seconds": 10.92,
+      "end_seconds": 13.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Este 8 van. Majd visszahívom holnap.",
+      "start_seconds": 13.64,
+      "end_seconds": 17.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 8 / nyolc",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nagyon jó ötlet. Nem normális, hogy este is, hétvégén is hív.",
+      "start_seconds": 17.3,
+      "end_seconds": 22.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. Majd beszélek vele.",
+      "start_seconds": 22.38,
+      "end_seconds": 24.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben.",
+      "start_seconds": 24.67,
+      "end_seconds": 25.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te sokat telefonálsz? Ki hív gyakran?",
+      "start_seconds": 26.48,
+      "end_seconds": 29.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 201
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-785",
+  "title": "pisil",
+  "audio_filename": "2026-02-19_pisil_DIA-785.mp3",
+  "source_page_url": "https://app.notion.com/p/pisil-3098e65dfc5880ff9140cc5171f6fe1b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem megyünk el a kávézóba a parlament mellett?",
+    "Már megint kávézni akarsz?",
+    "Igazából nem kávézni akarok, hanem pisilni.",
+    "A plázában is tudsz pisilni, az itt van két percre. A parlament nagyon messze van.",
+    "De a plázában utálok pisilni, mert nagyon koszos.",
+    "Nekem nem volt még bajom vele.",
+    "Mert te pasi vagy és nem ülsz, ha pisilsz.",
+    "És csak a parlament melletti kávézóban tiszta a vécé?",
+    "Ott biztosan tudom, hogy tiszta.",
+    "Rendben. … Ott van süti is, ugye?"
+  ],
+  "question_of_the_day": "A lakóhelyeden tiszták a nyilvános vécék?",
+  "audio_duration_seconds": 41.875,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-02-19_pisil_DIA-785.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:57:09+00:00",
+    "source_sha256": "bee2e4882629a6471135b8ece757f1983eabbfaa782db74841911b5a18ace1aa",
+    "audio_sha256": "2a919565c7af1820e84119d77b0028b6fa24e901aeeb557aa1bb4dc9602e52f9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 170,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 20.423,
+        "end_seconds": 20.685
+      },
+      {
+        "text": "WC?",
+        "start_seconds": 29.719,
+        "end_seconds": 29.88
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "pisil",
+      "start_seconds": 0.59,
+      "end_seconds": 1.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: pisil / Pisille.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem megyünk el a kávézóba a parlament mellett?",
+      "start_seconds": 2.34,
+      "end_seconds": 4.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már megint kávézni akarsz?",
+      "start_seconds": 5.54,
+      "end_seconds": 7.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: megint / mennyit",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igazából nem kávézni akarok, hanem pisilni.",
+      "start_seconds": 8.14,
+      "end_seconds": 10.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: pisilni / pisillni.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "A plázában is tudsz pisilni, az itt van két percre. A parlament nagyon messze van.",
+      "start_seconds": 11.32,
+      "end_seconds": 16.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: pisilni / pisillni,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a plázában utálok pisilni, mert nagyon koszos.",
+      "start_seconds": 17.05,
+      "end_seconds": 19.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: pisilni / pisillni,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem nem volt még bajom vele.",
+      "start_seconds": 20.62,
+      "end_seconds": 22.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 271
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert te pasi vagy és nem ülsz, ha pisilsz.",
+      "start_seconds": 22.91,
+      "end_seconds": 25.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: pisilsz / pisillsz.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "És csak a parlament melletti kávézóban tiszta a vécé?",
+      "start_seconds": 26.69,
+      "end_seconds": 30.21,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: vécé",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ott biztosan tudom, hogy tiszta.",
+      "start_seconds": 30.56,
+      "end_seconds": 32.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. … Ott van süti is, ugye?",
+      "start_seconds": 33.08,
+      "end_seconds": 36.36,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: is | Written / recognized: süti / sütés,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "closing_question",
+      "text": "A lakóhelyeden tiszták a nyilvános vécék?",
+      "start_seconds": 38.04,
+      "end_seconds": 40.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: vécék / WC-k.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 220
+    }
+  ]
+}

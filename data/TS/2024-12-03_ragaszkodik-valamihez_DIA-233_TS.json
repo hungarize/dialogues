@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-233",
+  "title": "ragaszkodik valamihez",
+  "audio_filename": "2024-12-03_ragaszkodik-valamihez_DIA-233.mp3",
+  "source_page_url": "https://app.notion.com/p/ragaszkodik-valamihez-1508e65dfc5880eea6aee8b8a7ca99fb",
+  "language": "hu",
+  "dialogue_lines": [
+    "No, mit gondolsz?",
+    "Amikor először említetted ezt a helyet, szkeptikus voltam, de be kell látnom, hogy tényleg ez a város legjobb étterme.",
+    "És a kacsa? Ugye, hogy mennyei?",
+    "Az volt, de igazából minden nagyon finom volt. Tényleg jó ötlet volt idejönni!",
+    "Na ugye, mondtam én!",
+    "Akkor kérem a számlát, jó?",
+    "Ezt most én fizetem. Ragaszkodom hozzá!",
+    "De miért? A legutóbb is te fizettél.",
+    "Mert eleve én ragaszkodtam ehhez az étteremhez és tudom, hogy ez egy drága hely.",
+    "Na jó, de legközelebb már tényleg én szeretnélek meghívni téged.",
+    "Rendben, megbeszéltük."
+  ],
+  "question_of_the_day": "Az étteremben nálatok ki ragaszkodik a fizetéshez?",
+  "audio_duration_seconds": 45.557,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-03_ragaszkodik-valamihez_DIA-233.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:00:17+00:00",
+    "source_sha256": "745ee7a4cc9cd03744f09e1582ee485f3aa5dc8d4f959a3bedb63be3ace73f95",
+    "audio_sha256": "0dd818613bd60b97b96d2f1ed9fb5bf87bcb5644dbf746a78857d7487540e2cf",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "ide",
+        "start_seconds": 19.575,
+        "end_seconds": 19.737
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ragaszkodik valamihez",
+      "start_seconds": 0.62,
+      "end_seconds": 1.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "No, mit gondolsz?",
+      "start_seconds": 2.8,
+      "end_seconds": 4.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amikor először említetted ezt a helyet, szkeptikus voltam, de be kell látnom, hogy tényleg ez a város legjobb étterme.",
+      "start_seconds": 4.65,
+      "end_seconds": 12.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "És a kacsa? Ugye, hogy mennyei?",
+      "start_seconds": 12.42,
+      "end_seconds": 14.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az volt, de igazából minden nagyon finom volt. Tényleg jó ötlet volt idejönni!",
+      "start_seconds": 15.21,
+      "end_seconds": 20.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: idejönni / jönni.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na ugye, mondtam én!",
+      "start_seconds": 20.56,
+      "end_seconds": 22.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor kérem a számlát, jó?",
+      "start_seconds": 22.53,
+      "end_seconds": 24.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt most én fizetem. Ragaszkodom hozzá!",
+      "start_seconds": 24.34,
+      "end_seconds": 26.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért? A legutóbb is te fizettél.",
+      "start_seconds": 27.18,
+      "end_seconds": 29.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert eleve én ragaszkodtam ehhez az étteremhez és tudom, hogy ez egy drága hely.",
+      "start_seconds": 29.76,
+      "end_seconds": 34.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na jó, de legközelebb már tényleg én szeretnélek meghívni téged.",
+      "start_seconds": 35.18,
+      "end_seconds": 39.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, megbeszéltük.",
+      "start_seconds": 39.21,
+      "end_seconds": 40.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "closing_question",
+      "text": "Az étteremben nálatok ki ragaszkodik a fizetéshez?",
+      "start_seconds": 41.85,
+      "end_seconds": 44.65,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: ki | Written / recognized: ragaszkodik / kiragaszkodik",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 263
+    }
+  ]
+}

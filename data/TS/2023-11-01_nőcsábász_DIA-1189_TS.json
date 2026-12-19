@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1189",
+  "title": "nőcsábász",
+  "audio_filename": "2023-11-01_nőcsábász_DIA-1189.mp3",
+  "source_page_url": "https://app.notion.com/p/n-cs-b-sz-79ed073965c64d49a6c188f81dec7640",
+  "language": "hu",
+  "dialogue_lines": [
+    "Pénteken Halott pénz koncert lesz a Budapest Parkban. Ott leszel?",
+    "Aha.",
+    "És most egyedül jössz, vagy megint Emesével?",
+    "Emese?",
+    "Nem Emesének hívták a csajt, akivel a múltkor jöttél koncertre?",
+    "Ja, de. Azóta nem is beszéltem vele.",
+    "Ó. Sajnálom.",
+    "Semmi baj. Most mással találkozgatok.",
+    "Hoppá, 3 hét alatt két csaj?",
+    "Hát… Igazából három. Emese után is volt pár randim valakivel.",
+    "Nocsak, nocsak. Nem is tudtam, hogy ilyen nagy nőcsábász vagy!"
+  ],
+  "question_of_the_day": "Ismersz valakit, aki nagy nőcsábász?",
+  "audio_duration_seconds": 38.731,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-11-01_nőcsábász_DIA-1189.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:05:03+00:00",
+    "source_sha256": "23a30a505ce6c6b94e8c72c0585fb904ae345e9aa8c47a99fd7b99484bf12894",
+    "audio_sha256": "1428cb859b3bff62c8b745693395ef200bfde735cf5103c3bff5d43204f96fc4",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nő",
+        "start_seconds": 0.427,
+        "end_seconds": 0.61
+      },
+      {
+        "text": "Na",
+        "start_seconds": 31.027,
+        "end_seconds": 31.23
+      },
+      {
+        "text": "na",
+        "start_seconds": 31.576,
+        "end_seconds": 31.678
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nőcsábász",
+      "start_seconds": 0.31,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nőcsábász / csábász.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pénteken Halott pénz koncert lesz a Budapest Parkban. Ott leszel?",
+      "start_seconds": 2.57,
+      "end_seconds": 6.25,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: pénz | Written / recognized: koncert / pénzkoncert",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 6.44,
+      "end_seconds": 6.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És most egyedül jössz, vagy megint Emesével?",
+      "start_seconds": 7.47,
+      "end_seconds": 10.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Emese?",
+      "start_seconds": 10.72,
+      "end_seconds": 11.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem Emesének hívták a csajt, akivel a múltkor jöttél koncertre?",
+      "start_seconds": 11.93,
+      "end_seconds": 15.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, de. Azóta nem is beszéltem vele.",
+      "start_seconds": 15.88,
+      "end_seconds": 18.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Sajnálom.",
+      "start_seconds": 19.03,
+      "end_seconds": 20.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi baj. Most mással találkozgatok.",
+      "start_seconds": 20.92,
+      "end_seconds": 23.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hoppá, 3 hét alatt két csaj?",
+      "start_seconds": 23.53,
+      "end_seconds": 25.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: 3 / Három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Igazából három. Emese után is volt pár randim valakivel.",
+      "start_seconds": 26.1,
+      "end_seconds": 30.61,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: pár | Written / recognized: randim / párrandin",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nocsak, nocsak. Nem is tudtam, hogy ilyen nagy nőcsábász vagy!",
+      "start_seconds": 31.27,
+      "end_seconds": 34.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Nocsak / csak,; nocsak / csak.; nagy / nagynő; nőcsábász / csábász",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "closing_question",
+      "text": "Ismersz valakit, aki nagy nőcsábász?",
+      "start_seconds": 36.21,
+      "end_seconds": 38.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nagy / nagynő; nőcsábász / csábász?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

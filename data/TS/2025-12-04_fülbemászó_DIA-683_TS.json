@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-683",
+  "title": "fülbemászó",
+  "audio_filename": "2025-12-04_fülbemászó_DIA-683.mp3",
+  "source_page_url": "https://app.notion.com/p/f-lbem-sz-2bd8e65dfc58803dab37db6c48287816",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ezt nem hiszem el!",
+    "Mi az?",
+    "Gyűlölöm ezt a dalt! Egyszerűen gyűlölöm!",
+    "Ja? Mariah Carey?",
+    "Igen. Miért kell minden karácsonykor állandóan ezt játszani?",
+    "Ez az egyik leghíresebb karácsonyi dal.",
+    "De miért? Miért? Miért?",
+    "Nagyon fülbemászó.",
+    "Ez nem fülbemászó. Maximum fülsiketítő.",
+    "Jaj, ugyan!",
+    "…",
+    "I don’t want a lot for Christmas…",
+    "Na ne! Már te is kezded?",
+    "Mondom én, hogy fülbemászó! All I want for Christmas is you….",
+    "Szállj ki!",
+    "Micsoda?",
+    "Ha ezt akarod énekelni, szállj ki a kocsimból!",
+    "De hát én vezetek!"
+  ],
+  "question_of_the_day": "Te mit gondolsz erről a dalról?",
+  "audio_duration_seconds": 49.406,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-04_fülbemászó_DIA-683.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:06:57+00:00",
+    "source_sha256": "b4bbbc1ba2317b5ff809a69a2b2de9c68dca38bff9f86950ac9b4a0db5c1ecfe",
+    "audio_sha256": "954515aaf76200ce85ba594d199f04016806f7fc55a67f78d5e4c37b488262b5",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 168,
+      "alternating_turns": true,
+      "turn_agreement": 0.8
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.881,
+    "unmatched_recognized_words": [
+      {
+        "text": "mert",
+        "start_seconds": 8.253,
+        "end_seconds": 8.354
+      },
+      {
+        "text": "rájökkeri.",
+        "start_seconds": 8.375,
+        "end_seconds": 8.88
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 18.623,
+        "end_seconds": 19.247
+      },
+      {
+        "text": "mert",
+        "start_seconds": 19.328,
+        "end_seconds": 19.932
+      },
+      {
+        "text": "Úgy",
+        "start_seconds": 25.376,
+        "end_seconds": 25.582
+      },
+      {
+        "text": "állna!",
+        "start_seconds": 25.644,
+        "end_seconds": 25.87
+      },
+      {
+        "text": "meg,",
+        "start_seconds": 32.366,
+        "end_seconds": 32.548
+      },
+      {
+        "text": "mászol!",
+        "start_seconds": 33.236,
+        "end_seconds": 33.64
+      },
+      {
+        "text": "Szállj",
+        "start_seconds": 38.68,
+        "end_seconds": 38.843
+      },
+      {
+        "text": "ki!",
+        "start_seconds": 38.884,
+        "end_seconds": 39.109
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fülbemászó",
+      "start_seconds": 0.61,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt nem hiszem el!",
+      "start_seconds": 2.07,
+      "end_seconds": 3.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az?",
+      "start_seconds": 3.44,
+      "end_seconds": 3.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gyűlölöm ezt a dalt! Egyszerűen gyűlölöm!",
+      "start_seconds": 4.38,
+      "end_seconds": 6.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja? Mariah Carey?",
+      "start_seconds": 7.51,
+      "end_seconds": 7.87,
+      "word_match_coverage": 0.333,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ja, ja,",
+        "score": 0.353,
+        "previous_start": 7.51,
+        "previous_end": 7.87,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Miért kell minden karácsonykor állandóan ezt játszani?",
+      "start_seconds": 9.31,
+      "end_seconds": 13.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez az egyik leghíresebb karácsonyi dal.",
+      "start_seconds": 14.21,
+      "end_seconds": 16.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért? Miért? Miért?",
+      "start_seconds": 16.7,
+      "end_seconds": 18.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 260
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon fülbemászó.",
+      "start_seconds": 19.62,
+      "end_seconds": 21.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 327
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nem fülbemászó. Maximum fülsiketítő.",
+      "start_seconds": 21.19,
+      "end_seconds": 23.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ugyan!",
+      "start_seconds": 24.16,
+      "end_seconds": 25.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 25.17,
+      "end_seconds": 25.95,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "checked by Claude"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "I don’t want a lot for Christmas…",
+      "start_seconds": 28.42,
+      "end_seconds": 29.39,
+      "word_match_coverage": 0.375,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: don / don't; want / wanna...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 154,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "I don't wanna lie",
+        "score": 0.579,
+        "previous_start": 28.42,
+        "previous_end": 29.39,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na ne! Már te is kezded?",
+      "start_seconds": 29.73,
+      "end_seconds": 31.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mondom én, hogy fülbemászó! All I want for Christmas is you….",
+      "start_seconds": 31.95,
+      "end_seconds": 38.68,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Not recognized: én | Written / recognized: Mondom / Mondd; fülbemászó / fülbe",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szállj ki!",
+      "start_seconds": 39.33,
+      "end_seconds": 40.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds male; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Micsoda?",
+      "start_seconds": 40.36,
+      "end_seconds": 40.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha ezt akarod énekelni, szállj ki a kocsimból!",
+      "start_seconds": 40.99,
+      "end_seconds": 43.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát én vezetek!",
+      "start_seconds": 44.23,
+      "end_seconds": 45.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 17,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit gondolsz erről a dalról?",
+      "start_seconds": 47.03,
+      "end_seconds": 48.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 173
+    }
+  ]
+}

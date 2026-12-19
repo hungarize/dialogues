@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-365",
+  "title": "belezúg valakibe",
+  "audio_filename": "2025-03-18_bele-van-zúgva-valakibe_DIA-365.mp3",
+  "source_page_url": "https://app.notion.com/p/bele-van-z-gva-valakibe-1ae8e65dfc58804db55ad070d6ca1fd3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem ma mész vigyázni az unokaöcsédre?",
+    "Nem, ma nem ér rá. Képzeld, randija lesz!",
+    "Hogy mi van? Tomikának randija lesz? Hány éves?",
+    "Most februárban lett 6 éves.",
+    "És már szerelmes?",
+    "Úgy tűnik. Miért, neked nem volt szerelmed az óvodában?",
+    "Engem 6 éves koromban még csak a legóim és a kisautóim érdekeltek.",
+    "És hány éves voltál, amikor először szerelmes lettél?",
+    "Nem is tudom… Talán gimi elején.",
+    "Belezúgtál az egyik osztálytársadba?",
+    "Dehogy! Az angoltanáromba.",
+    "Okééé…"
+  ],
+  "question_of_the_day": "Te hány évesen voltál először szerelmes? Kibe voltál szerelmes?",
+  "audio_duration_seconds": 47.676,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-03-18_bele-van-zúgva-valakibe_DIA-365.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:07:04+00:00",
+    "source_sha256": "8b0e5c48abd606788444eb4838f6a227b2b6278fb966cd5d04215d46984f5a7e",
+    "audio_sha256": "e2a63c3a7e176ad415a3349bd07227f8240e2f5ecc6fe890238174369b63aa5d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "unoka",
+        "start_seconds": 4.174,
+        "end_seconds": 4.476
+      },
+      {
+        "text": "kis",
+        "start_seconds": 25.014,
+        "end_seconds": 25.195
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 34.702,
+        "end_seconds": 35.085
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "belezúg valakibe",
+      "start_seconds": 0.5,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem ma mész vigyázni az unokaöcsédre?",
+      "start_seconds": 2.77,
+      "end_seconds": 5.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: vigyázni / figyelzni; unokaöcsédre / öcsédre?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, ma nem ér rá. Képzeld, randija lesz!",
+      "start_seconds": 5.66,
+      "end_seconds": 9.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: ér / én; randija / Randia",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mi van? Tomikának randija lesz? Hány éves?",
+      "start_seconds": 9.26,
+      "end_seconds": 13.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: randija / Randia",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most februárban lett 6 éves.",
+      "start_seconds": 14.42,
+      "end_seconds": 16.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 6 / hat",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "És már szerelmes?",
+      "start_seconds": 16.37,
+      "end_seconds": 17.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy tűnik. Miért, neked nem volt szerelmed az óvodában?",
+      "start_seconds": 17.8,
+      "end_seconds": 21.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Engem 6 éves koromban még csak a legóim és a kisautóim érdekeltek.",
+      "start_seconds": 21.97,
+      "end_seconds": 26.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 6 / hat; kisautóim / autóim",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hány éves voltál, amikor először szerelmes lettél?",
+      "start_seconds": 27.17,
+      "end_seconds": 30.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudom… Talán gimi elején.",
+      "start_seconds": 31.75,
+      "end_seconds": 34.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Belezúgtál az egyik osztálytársadba?",
+      "start_seconds": 35.15,
+      "end_seconds": 37.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy! Az angoltanáromba.",
+      "start_seconds": 37.38,
+      "end_seconds": 39.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Okééé…",
+      "start_seconds": 40.49,
+      "end_seconds": 41.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Okééé / Oké.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hány évesen voltál először szerelmes? Kibe voltál szerelmes?",
+      "start_seconds": 42.68,
+      "end_seconds": 46.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Kibe / Kiben",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    }
+  ]
+}

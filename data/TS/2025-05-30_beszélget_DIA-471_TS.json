@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-471",
+  "title": "beszélget",
+  "audio_filename": "2025-05-30_beszélget_DIA-471.mp3",
+  "source_page_url": "https://app.notion.com/p/besz-lget-2028e65dfc588007b15ae866f7c44f9f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Holnap elmegyünk moziba? Most van az új szuperhősös film!",
+    "Ummm, holnap nem jó, mert … az exemmel találkozom holnap.",
+    "Az exeddel?! Miért?",
+    "Csak beszélgetünk.",
+    "Miről?",
+    "Hát, a munkáról, a sportról … a politikáról…",
+    "Tessék? Gabi, te utálod a politikát!",
+    "Ahh, oké, nem találkozom az exemmel holnap. Hazudtam.",
+    "De miért?",
+    "Mert utálom a szuperhősös filmeket. Sajnálom.",
+    "Semmi baj. Holnap elmegyünk kávézni és sokat beszélgetünk, jó?",
+    "Jó! De ugye nem a politikáról?"
+  ],
+  "question_of_the_day": "Milyen témákról szeretsz beszélgetni másokkal?",
+  "audio_duration_seconds": 48.479,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_beszélget_DIA-471.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:54:57+00:00",
+    "source_sha256": "4a972cb34c50a7165fd4c255376cff8717cac26706c61b358a2bb4dc28bce3f5",
+    "audio_sha256": "0942914d2a4b40696e6992a84b1d887b03cb56d5cbdee882153cf17b8650869d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Te",
+        "start_seconds": 21.181,
+        "end_seconds": 21.342
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "beszélget",
+      "start_seconds": 0.53,
+      "end_seconds": 1.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Holnap elmegyünk moziba? Most van az új szuperhősös film!",
+      "start_seconds": 2.05,
+      "end_seconds": 6.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ummm, holnap nem jó, mert … az exemmel találkozom holnap.",
+      "start_seconds": 6.35,
+      "end_seconds": 11.48,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: Ummm",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az exeddel?! Miért?",
+      "start_seconds": 11.75,
+      "end_seconds": 14.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak beszélgetünk.",
+      "start_seconds": 14.15,
+      "end_seconds": 15.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miről?",
+      "start_seconds": 15.82,
+      "end_seconds": 16.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a munkáról, a sportról … a politikáról…",
+      "start_seconds": 16.9,
+      "end_seconds": 20.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék? Gabi, te utálod a politikát!",
+      "start_seconds": 21.54,
+      "end_seconds": 25.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Tessék / sék!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh, oké, nem találkozom az exemmel holnap. Hazudtam.",
+      "start_seconds": 25.8,
+      "end_seconds": 30.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Ahh / Ah,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért?",
+      "start_seconds": 30.59,
+      "end_seconds": 31.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert utálom a szuperhősös filmeket. Sajnálom.",
+      "start_seconds": 31.64,
+      "end_seconds": 35.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi baj. Holnap elmegyünk kávézni és sokat beszélgetünk, jó?",
+      "start_seconds": 36.4,
+      "end_seconds": 41.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó! De ugye nem a politikáról?",
+      "start_seconds": 41.49,
+      "end_seconds": 43.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen témákról szeretsz beszélgetni másokkal?",
+      "start_seconds": 44.89,
+      "end_seconds": 47.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 91
+    }
+  ]
+}

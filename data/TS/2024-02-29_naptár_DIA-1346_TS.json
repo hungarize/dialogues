@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1346",
+  "title": "naptár",
+  "audio_filename": "2024-02-29_naptár_DIA-1346.mp3",
+  "source_page_url": "https://app.notion.com/p/napt-r-c5067050e4204df78fd7d3eb4c0c06ac",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem iszunk egy kávét a jövő héten?",
+    "Ahh, nagyon jó lenne, de nagyon sok dolgom van a jövő héten. Tele van a naptáram.",
+    "Egyik nap sem érsz rá?",
+    "Mindjárt megnézem. … Hát, szerdán 2 és 3 között van egy szabad órám.",
+    "Az nekem sajnos nem jó. Pont akkor megyek fodrászhoz.",
+    "Ó… Esetleg pénteken 3 órától? Ott is van egy szabad órám két megbeszélés között.",
+    "Kettőtől nekem is van egy megbeszélésem, de szerintem az nem lesz hosszabb egy óránál.",
+    "Akkor legyen péntek 3 óra!",
+    "A Freiben a sarkon?",
+    "Persze. Messzebb nem tudok menni.",
+    "Oké, akkor pénteken találkozunk végre!"
+  ],
+  "question_of_the_day": "Neked is tele van a naptárad?",
+  "audio_duration_seconds": 50.247,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-29_naptár_DIA-1346.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:59:33+00:00",
+    "source_sha256": "46eaa9d6cf21c376eab64faf630af25967cb8f3ab3d1853b102101de0963a96f",
+    "audio_sha256": "bbb67580ade0db1341b954fa31cc9931e93ee5895e6eda4c82455ee068473c8c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Mhm.",
+        "start_seconds": 39.042,
+        "end_seconds": 39.871
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "naptár",
+      "start_seconds": 0.71,
+      "end_seconds": 1.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem iszunk egy kávét a jövő héten?",
+      "start_seconds": 1.89,
+      "end_seconds": 3.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh, nagyon jó lenne, de nagyon sok dolgom van a jövő héten. Tele van a naptáram.",
+      "start_seconds": 4.2,
+      "end_seconds": 9.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Ahh / Á,; naptáram / naptárom.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyik nap sem érsz rá?",
+      "start_seconds": 10.06,
+      "end_seconds": 11.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 249
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindjárt megnézem. … Hát, szerdán 2 és 3 között van egy szabad órám.",
+      "start_seconds": 12.04,
+      "end_seconds": 18.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 2 / kettő; 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nekem sajnos nem jó. Pont akkor megyek fodrászhoz.",
+      "start_seconds": 19.6,
+      "end_seconds": 22.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó… Esetleg pénteken 3 órától? Ott is van egy szabad órám két megbeszélés között.",
+      "start_seconds": 22.8,
+      "end_seconds": 30.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kettőtől nekem is van egy megbeszélésem, de szerintem az nem lesz hosszabb egy óránál.",
+      "start_seconds": 30.42,
+      "end_seconds": 35.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor legyen péntek 3 óra!",
+      "start_seconds": 36.5,
+      "end_seconds": 38.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Freiben a sarkon?",
+      "start_seconds": 39.79,
+      "end_seconds": 40.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Freiben / Frejben",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 295
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Messzebb nem tudok menni.",
+      "start_seconds": 41.18,
+      "end_seconds": 43.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, akkor pénteken találkozunk végre!",
+      "start_seconds": 43.38,
+      "end_seconds": 46.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked is tele van a naptárad?",
+      "start_seconds": 47.03,
+      "end_seconds": 48.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

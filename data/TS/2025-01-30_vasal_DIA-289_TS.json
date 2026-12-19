@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-289",
+  "title": "vasal",
+  "audio_filename": "2025-01-30_vasal_DIA-289.mp3",
+  "source_page_url": "https://app.notion.com/p/vasal-17c8e65dfc588010bce5cd240c7eddc2",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te már megint vasalsz?",
+    "Igen.",
+    "Jól látom, a zoknikat vasalod???",
+    "Igen.",
+    "Miért vasalod a zoknikat?",
+    "Stresszes napom volt az irodában.",
+    "És ezért zoknikat vasalsz?",
+    "Igen. A vasalás nagyon megnyugtató.",
+    "És esetleg a takarítás nem megnyugtató?",
+    "Nem, az egyáltalán nem megnyugtató.",
+    "Kár. Elég nagy kosz van.",
+    "Hát, tudod, hol van a porszívó…"
+  ],
+  "question_of_the_day": "Te szeretsz vasalni? Szerinted megnyugtató a vasalás?",
+  "audio_duration_seconds": 36.377,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-30_vasal_DIA-289.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:34:57+00:00",
+    "source_sha256": "ee4b0fb0c23ac781189081cf3c107c7d2bcddaddbcc21ed31d922895c809b7fc",
+    "audio_sha256": "35c6fabd10c3d667b43d363c579aed900d7c2b2970be8f3901b1ed81c5ae579f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 164,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 10.702,
+        "end_seconds": 10.823
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vasal",
+      "start_seconds": 0.39,
+      "end_seconds": 1.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te már megint vasalsz?",
+      "start_seconds": 1.83,
+      "end_seconds": 3.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 3.4,
+      "end_seconds": 3.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól látom, a zoknikat vasalod???",
+      "start_seconds": 5.31,
+      "end_seconds": 7.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 7.89,
+      "end_seconds": 8.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért vasalod a zoknikat?",
+      "start_seconds": 8.78,
+      "end_seconds": 10.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Stresszes napom volt az irodában.",
+      "start_seconds": 11.01,
+      "end_seconds": 13.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ezért zoknikat vasalsz?",
+      "start_seconds": 13.53,
+      "end_seconds": 15.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. A vasalás nagyon megnyugtató.",
+      "start_seconds": 15.87,
+      "end_seconds": 18.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "És esetleg a takarítás nem megnyugtató?",
+      "start_seconds": 19.09,
+      "end_seconds": 22.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, az egyáltalán nem megnyugtató.",
+      "start_seconds": 23.2,
+      "end_seconds": 25.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 264
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kár. Elég nagy kosz van.",
+      "start_seconds": 26.18,
+      "end_seconds": 28.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, tudod, hol van a porszívó…",
+      "start_seconds": 28.44,
+      "end_seconds": 30.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: porszívó / porzívó.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz vasalni? Szerinted megnyugtató a vasalás?",
+      "start_seconds": 32.03,
+      "end_seconds": 35.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    }
+  ]
+}

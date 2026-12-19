@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-420",
+  "title": "köret",
+  "audio_filename": "2025-04-29_köret_DIA-420.mp3",
+  "source_page_url": "https://app.notion.com/p/k-ret-1e38e65dfc58801daafdd4c4e50c4351",
+  "language": "hu",
+  "dialogue_lines": [
+    "Sikerült választani?",
+    "Igen. Egy sajttal, sonkával, gombával töltött rántott húst kérnék.",
+    "Rendben.",
+    "A sült krumpli helyett lehet más köretet kérni?",
+    "Természetesen. Milyen köretet kér?",
+    "Krumplipürét.",
+    "Rendben. Salátát, savanyúságot kér?",
+    "Igen, egy uborkasalátát kérek szépen.",
+    "Tejföllel vagy tejföl nélkül?",
+    "Tejföllel.",
+    "Rendben. Máris hozom.",
+    "Köszönöm szépen."
+  ],
+  "question_of_the_day": "Te milyen köreteket szeretsz?",
+  "audio_duration_seconds": 33.49,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_köret_DIA-420.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:38:26+00:00",
+    "source_sha256": "ed014f6c3187989be52a8149d4f56f5e54bf60a7e1c27439c031a2b8440ad618",
+    "audio_sha256": "d694e878f4d34b4d856dfb870c67ecb282bac8411b81b06ffd89ccc8a4fdd550",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 174,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "uborka",
+        "start_seconds": 23.268,
+        "end_seconds": 23.691
+      },
+      {
+        "text": "is",
+        "start_seconds": 28.694,
+        "end_seconds": 28.836
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "köret",
+      "start_seconds": 0.52,
+      "end_seconds": 1.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sikerült választani?",
+      "start_seconds": 1.59,
+      "end_seconds": 2.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 246
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Egy sajttal, sonkával, gombával töltött rántott húst kérnék.",
+      "start_seconds": 3.37,
+      "end_seconds": 9.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: sajttal / sajtal,; rántott / rámtott",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben.",
+      "start_seconds": 9.51,
+      "end_seconds": 10.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "A sült krumpli helyett lehet más köretet kérni?",
+      "start_seconds": 12.25,
+      "end_seconds": 14.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 143
+    },
+    {
+      "kind": "dialogue",
+      "text": "Természetesen. Milyen köretet kér?",
+      "start_seconds": 15.07,
+      "end_seconds": 17.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Krumplipürét.",
+      "start_seconds": 18.07,
+      "end_seconds": 18.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Salátát, savanyúságot kér?",
+      "start_seconds": 18.97,
+      "end_seconds": 21.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, egy uborkasalátát kérek szépen.",
+      "start_seconds": 22.89,
+      "end_seconds": 24.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: uborkasalátát / salátát",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tejföllel vagy tejföl nélkül?",
+      "start_seconds": 24.94,
+      "end_seconds": 26.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: tejföl / tejföll",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tejföllel.",
+      "start_seconds": 27.06,
+      "end_seconds": 27.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Máris hozom.",
+      "start_seconds": 27.79,
+      "end_seconds": 29.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Máris / már",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm szépen.",
+      "start_seconds": 29.3,
+      "end_seconds": 30.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen köreteket szeretsz?",
+      "start_seconds": 31.13,
+      "end_seconds": 32.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    }
+  ]
+}

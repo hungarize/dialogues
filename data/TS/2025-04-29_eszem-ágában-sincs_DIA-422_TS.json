@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-422",
+  "title": "eszem ágában sincs",
+  "audio_filename": "2025-04-29_eszem-ágában-sincs_DIA-422.mp3",
+  "source_page_url": "https://app.notion.com/p/eszem-g-ban-sincs-1e38e65dfc58803ebea4ca87a3fead54",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit nézel?",
+    "Egy dokumentumfilmet az ókori Egyiptomról.",
+    "Az érdekes lehet.",
+    "Tényleg az. Épp a piramisok építéséről mesélnek.",
+    "Jaj, úgy imádom a piramisokat!",
+    "Igen, tényleg eszméletlenül érdekesek.",
+    "Jó lenne egyszer élőben is látni őket. Nem megyünk el a nyáron Egyiptomba?",
+    "Megőrültél? Eszem ágában sincs nyáron Afrikába utazni. A magyar nyarat sem bírom, nem akarok még melegebb helyre menni.",
+    "Akkor ősszel vagy télen?",
+    "Oké, abban benne vagyok. Ha nem túl drága a repülőjegy…",
+    "Már nézem is."
+  ],
+  "question_of_the_day": "Voltál már Egyiptomban? Szeretnél menni?",
+  "audio_duration_seconds": 44.604,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_eszem-ágában-sincs_DIA-422.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:35:43+00:00",
+    "source_sha256": "9784d3f22a06c13ed651f60e78eb59982ada61bd636067229752738bee2965fb",
+    "audio_sha256": "a2eb5b8f590768d5796bcdeef89c8392b070d18aba9f5425ba77be1c031e512c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.996,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hm,",
+        "start_seconds": 8.483,
+        "end_seconds": 8.708
+      },
+      {
+        "text": "Hm,",
+        "start_seconds": 15.332,
+        "end_seconds": 15.436
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "eszem ágában sincs",
+      "start_seconds": 0.71,
+      "end_seconds": 2.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit nézel?",
+      "start_seconds": 2.75,
+      "end_seconds": 3.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy dokumentumfilmet az ókori Egyiptomról.",
+      "start_seconds": 3.98,
+      "end_seconds": 5.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az érdekes lehet.",
+      "start_seconds": 7.16,
+      "end_seconds": 8.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg az. Épp a piramisok építéséről mesélnek.",
+      "start_seconds": 8.42,
+      "end_seconds": 12.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, úgy imádom a piramisokat!",
+      "start_seconds": 12.53,
+      "end_seconds": 14.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tényleg eszméletlenül érdekesek.",
+      "start_seconds": 15.46,
+      "end_seconds": 17.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó lenne egyszer élőben is látni őket. Nem megyünk el a nyáron Egyiptomba?",
+      "start_seconds": 18.35,
+      "end_seconds": 23.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megőrültél? Eszem ágában sincs nyáron Afrikába utazni. A magyar nyarat sem bírom, nem akarok még melegebb helyre menni.",
+      "start_seconds": 24.83,
+      "end_seconds": 31.7,
+      "word_match_coverage": 0.944,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Megőrültél",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor ősszel vagy télen?",
+      "start_seconds": 32.15,
+      "end_seconds": 33.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, abban benne vagyok. Ha nem túl drága a repülőjegy…",
+      "start_seconds": 34.24,
+      "end_seconds": 38.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már nézem is.",
+      "start_seconds": 38.17,
+      "end_seconds": 39.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "closing_question",
+      "text": "Voltál már Egyiptomban? Szeretnél menni?",
+      "start_seconds": 40.99,
+      "end_seconds": 43.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 291
+    }
+  ]
+}

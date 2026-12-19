@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-710",
+  "title": "koccint",
+  "audio_filename": "2025-12-04_koccint_DIA-710.mp3",
+  "source_page_url": "https://app.notion.com/p/koccint-2be8e65dfc5880fda235ee8ef85cfa72",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hova mész?",
+    "A boltba. Nincs itthon pezsgő a koccintáshoz.",
+    "Mi? Hogyhogy nincs itthon pezsgő? Vettem 3 üveggel még december elején!",
+    "Tényleg? Hol van?",
+    "A szekrényben.",
+    "Én a szekrényben csak 3 üveg alkoholmentes pezsgőt találtam.",
+    "Alkoholmenteset? Fehér üvegben volt?",
+    "Aha.",
+    "Basszus, az alkoholmentes? Akkor azért volt ilyen olcsó! Én meg gondoltam akciós…",
+    "Hát, mindegy, megisszuk azt is. De azért veszek normális pezsgőt… Ne gyerekpezsgővel koccintsunk már!",
+    "Persze. Köszi. Ha már a boltba mész, hozol légyszi pogácsát is?",
+    "Egy hadseregnek elég kaja van itthon. Minek kell még pogácsa is?",
+    "Azt is szokás enni újévkor.",
+    "Jesszus… Oké."
+  ],
+  "question_of_the_day": "Szoktál pezsgővel koccintani újévkor?",
+  "audio_duration_seconds": 55.256,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-04_koccint_DIA-710.mp3",
+    "best_candidate": "2025-12-04_koccint_DIA-710.mp3",
+    "best_candidate_folder": "2025 - Classic",
+    "best_candidate_score": 0.446,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:10:07+00:00",
+    "source_sha256": "1d1675ed6eb1b3871696c1ac4a8effc4b26f91ee38494ac143066f0bd915da69",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "van",
+        "start_seconds": 2.899,
+        "end_seconds": 3.002
+      },
+      {
+        "text": "mi",
+        "start_seconds": 3.064,
+        "end_seconds": 3.147
+      },
+      {
+        "text": "De",
+        "start_seconds": 12.408,
+        "end_seconds": 12.449
+      },
+      {
+        "text": "én",
+        "start_seconds": 12.49,
+        "end_seconds": 12.655
+      },
+      {
+        "text": "Az",
+        "start_seconds": 14.459,
+        "end_seconds": 14.562
+      },
+      {
+        "text": "A",
+        "start_seconds": 19.83,
+        "end_seconds": 19.851
+      },
+      {
+        "text": "mentes.",
+        "start_seconds": 25.209,
+        "end_seconds": 25.555
+      },
+      {
+        "text": "Öm,",
+        "start_seconds": 38.281,
+        "end_seconds": 38.482
+      },
+      {
+        "text": "Ja,",
+        "start_seconds": 46.01,
+        "end_seconds": 46.07
+      },
+      {
+        "text": "új",
+        "start_seconds": 47.163,
+        "end_seconds": 47.264
+      },
+      {
+        "text": "jó",
+        "start_seconds": 53.497,
+        "end_seconds": 53.578
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "koccint",
+      "start_seconds": 1.29,
+      "end_seconds": 2.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: koccint / Kocsint!",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész?",
+      "start_seconds": 2.77,
+      "end_seconds": 3.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Hova / Hol; mész / ez?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 277
+    },
+    {
+      "kind": "dialogue",
+      "text": "A boltba. Nincs itthon pezsgő a koccintáshoz.",
+      "start_seconds": 3.95,
+      "end_seconds": 7.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: boltba / boldoba.; pezsgő / pesgő; koccintáshoz / kocintáshoz.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Hogyhogy nincs itthon pezsgő? Vettem 3 üveggel még december elején!",
+      "start_seconds": 7.49,
+      "end_seconds": 11.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: pezsgő / pesgő?; 3 / három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Hol van?",
+      "start_seconds": 12.38,
+      "end_seconds": 14.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Tényleg / leg...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "A szekrényben.",
+      "start_seconds": 14.37,
+      "end_seconds": 15.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: szekrényben / krémben.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 161
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én a szekrényben csak 3 üveg alkoholmentes pezsgőt találtam.",
+      "start_seconds": 15.71,
+      "end_seconds": 19.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: 3 / három; pezsgőt / pesgőt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Alkoholmenteset? Fehér üvegben volt?",
+      "start_seconds": 19.81,
+      "end_seconds": 22.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Alkoholmenteset / Halkoholmenteset",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 22.82,
+      "end_seconds": 23.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 252
+    },
+    {
+      "kind": "dialogue",
+      "text": "Basszus, az alkoholmentes? Akkor azért volt ilyen olcsó! Én meg gondoltam akciós…",
+      "start_seconds": 23.87,
+      "end_seconds": 29.46,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: meg | Written / recognized: Basszus / Batszus!; alkoholmentes / alkohol; gondoltam / megondoltam; akciós / akcióst.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, mindegy, megisszuk azt is. De azért veszek normális pezsgőt… Ne gyerekpezsgővel koccintsunk már!",
+      "start_seconds": 29.69,
+      "end_seconds": 36.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: megisszuk / megiszuk; pezsgőt / pesgőt.; gyerekpezsgővel / gyerekpesgővel; koccintsunk / kocsincsunk",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Köszi. Ha már a boltba mész, hozol légyszi pogácsát is?",
+      "start_seconds": 36.5,
+      "end_seconds": 41.25,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: légyszi | Written / recognized: pogácsát / lécipogácsát",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy hadseregnek elég kaja van itthon. Minek kell még pogácsa is?",
+      "start_seconds": 41.8,
+      "end_seconds": 45.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt is szokás enni újévkor.",
+      "start_seconds": 46.11,
+      "end_seconds": 47.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: újévkor / évkor.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszus… Oké.",
+      "start_seconds": 48.03,
+      "end_seconds": 50.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: Jesszus / Jézus!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál pezsgővel koccintani újévkor?",
+      "start_seconds": 51.74,
+      "end_seconds": 54.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: pezsgővel / peskővel; koccintani / kocsintani; újévkor / évkor?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 275
+    }
+  ]
+}

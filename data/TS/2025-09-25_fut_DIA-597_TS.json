@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-597",
+  "title": "fut",
+  "audio_filename": "2025-09-25_fut_DIA-597.mp3",
+  "source_page_url": "https://app.notion.com/p/fut-2788e65dfc5880659559fc1d6657f7eb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hova mész?",
+    "Futni.",
+    "Fúj.",
+    "Tessék?",
+    "Utálok futni. Majd futok, ha kergetnek a zombik.",
+    "Hát, remélem nem jönnek zombik, de én szeretek futni.",
+    "Miért?",
+    "Nem tudom. Friss levegő, zöld park, és futás után mindig eszem egy fagyit.",
+    "Fagyit?",
+    "Igen.",
+    "A kedvenc fagyizónkban?",
+    "Iiiiigen.",
+    "Várj! Én is megyek.",
+    "Komolyan? Jössz futni?",
+    "Dehogy is! Veszek egy fagyit."
+  ],
+  "question_of_the_day": "Milyen sportot csinálsz szívesen?",
+  "audio_duration_seconds": 36.293,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_fut_DIA-597.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:25:53+00:00",
+    "source_sha256": "44503c5657a41234ec42c46f7782c5a0f709b6d7b04356f73b6a0943b21103eb",
+    "audio_sha256": "d04d4aa985750f56069e55bb8d813779e85d3d991febd8e242a997b74e77b961",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ah,",
+        "start_seconds": 3.851,
+        "end_seconds": 3.995
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 6.022,
+        "end_seconds": 6.243
+      },
+      {
+        "text": "a",
+        "start_seconds": 11.69,
+        "end_seconds": 11.71
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fut",
+      "start_seconds": 0.71,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész?",
+      "start_seconds": 1.84,
+      "end_seconds": 2.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 257
+    },
+    {
+      "kind": "dialogue",
+      "text": "Futni.",
+      "start_seconds": 3.04,
+      "end_seconds": 3.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fúj.",
+      "start_seconds": 3.74,
+      "end_seconds": 4.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Fúj / fut.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék?",
+      "start_seconds": 5.03,
+      "end_seconds": 5.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Utálok futni. Majd futok, ha kergetnek a zombik.",
+      "start_seconds": 6.35,
+      "end_seconds": 9.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, remélem nem jönnek zombik, de én szeretek futni.",
+      "start_seconds": 10.24,
+      "end_seconds": 13.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 14.16,
+      "end_seconds": 15.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Friss levegő, zöld park, és futás után mindig eszem egy fagyit.",
+      "start_seconds": 15.47,
+      "end_seconds": 21.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fagyit?",
+      "start_seconds": 21.74,
+      "end_seconds": 22.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 23.15,
+      "end_seconds": 23.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kedvenc fagyizónkban?",
+      "start_seconds": 24.03,
+      "end_seconds": 25.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: fagyizónkban / fagyizomban?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Iiiiigen.",
+      "start_seconds": 25.63,
+      "end_seconds": 26.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Iiiiigen / Igen.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj! Én is megyek.",
+      "start_seconds": 26.93,
+      "end_seconds": 28.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Jössz futni?",
+      "start_seconds": 28.43,
+      "end_seconds": 29.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy is! Veszek egy fagyit.",
+      "start_seconds": 29.85,
+      "end_seconds": 31.3,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Not recognized: is | Written / recognized: Dehogy / Dehogyis,",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen sportot csinálsz szívesen?",
+      "start_seconds": 32.44,
+      "end_seconds": 34.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

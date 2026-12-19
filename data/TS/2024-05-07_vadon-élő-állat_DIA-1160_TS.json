@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1160",
+  "title": "vadon élő állat",
+  "audio_filename": "2024-05-07_vadon-élő-állat_DIA-1160.mp3",
+  "source_page_url": "https://app.notion.com/p/vadon-l-llat-6dce59f29bc04ff8825112683a65a5e4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elefánt!",
+    "Na, ez nagyon sértő. Hogy mondhatsz ilyet egy emberre?",
+    "Nem, nem, nézd, ott egy igazi elefánt!",
+    "Mi? Hol?",
+    "Ott sétál a múzeum előtt!",
+    "Jézusom, mit keres egy vadon élő állat a belváros közepén?? Megnézem a neten...",
+    "Ne a neten nézd, itt van előttünk! Menjünk közelebb, szeretnék csinálni egy képet!",
+    "Nézd, ez a főhír minden portálon: “Szabadon sétál egy elefánt a körúton.”",
+    "És azt nem írják, honnan jött?",
+    "Valami reklámforgatásról szökött el.",
+    "Nahát! Úgy tűnik, nem akar filmsztár lenni.",
+    "Hát, így még nagyobb sztár lett. Mindenhol írnak róla."
+  ],
+  "question_of_the_day": "Láttál már valami meglepő helyen állatot?",
+  "audio_duration_seconds": 48.776,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-07_vadon-élő-állat_DIA-1160.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:39:37+00:00",
+    "source_sha256": "185b7f4c6d2860cc9dfe453cc2c0b04ad9810037dc72cce436331d214e4c9428",
+    "audio_sha256": "bad6e8bcd9ad38785b20855e8bceae305e7c3ad5b9560c65d0b4a6309e23af4b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.971,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 37.822,
+        "end_seconds": 38.003
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vadon élő állat",
+      "start_seconds": 0.62,
+      "end_seconds": 1.9,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "review_reason": "Not recognized: élő",
+      "recognition_notes": "Written / recognized: vadon / VADONÉLŐ",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 209,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "VADONÉLŐ ÁLLAT",
+        "score": 1.0,
+        "previous_start": 0.62,
+        "previous_end": 1.9
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elefánt!",
+      "start_seconds": 2.72,
+      "end_seconds": 3.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, ez nagyon sértő. Hogy mondhatsz ilyet egy emberre?",
+      "start_seconds": 4.31,
+      "end_seconds": 7.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem, nézd, ott egy igazi elefánt!",
+      "start_seconds": 7.9,
+      "end_seconds": 11.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Hol?",
+      "start_seconds": 11.75,
+      "end_seconds": 12.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 312
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ott sétál a múzeum előtt!",
+      "start_seconds": 13.12,
+      "end_seconds": 15.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, mit keres egy vadon élő állat a belváros közepén?? Megnézem a neten...",
+      "start_seconds": 15.29,
+      "end_seconds": 20.31,
+      "word_match_coverage": 0.923,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: élő | Written / recognized: vadon / vadonélő",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne a neten nézd, itt van előttünk! Menjünk közelebb, szeretnék csinálni egy képet!",
+      "start_seconds": 20.39,
+      "end_seconds": 25.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd, ez a főhír minden portálon: “Szabadon sétál egy elefánt a körúton.”",
+      "start_seconds": 26.18,
+      "end_seconds": 31.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "És azt nem írják, honnan jött?",
+      "start_seconds": 32.39,
+      "end_seconds": 34.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami reklámforgatásról szökött el.",
+      "start_seconds": 34.89,
+      "end_seconds": 37.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát! Úgy tűnik, nem akar filmsztár lenni.",
+      "start_seconds": 38.08,
+      "end_seconds": 41.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Nahát / hát,; filmsztár / filmztár",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 253
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, így még nagyobb sztár lett. Mindenhol írnak róla.",
+      "start_seconds": 41.3,
+      "end_seconds": 44.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "closing_question",
+      "text": "Láttál már valami meglepő helyen állatot?",
+      "start_seconds": 45.49,
+      "end_seconds": 48.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

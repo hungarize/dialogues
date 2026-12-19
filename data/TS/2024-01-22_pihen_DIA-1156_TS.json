@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1156",
+  "title": "pihen",
+  "audio_filename": "2024-01-22_pihen_DIA-1156.mp3",
+  "source_page_url": "https://app.notion.com/p/pihen-6c7cd89a4e934d2a9a326d6969b319be",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mész valahova a hétvégén?",
+    "Nem hiszem. Nagyon fárasztó volt ez a hét… Szerintem egész hétvégén otthon maradok és pihenek. És te mit csinálsz?",
+    "Vasárnap én sem megyek sehova, csak persze Pulival sétálni, de holnap este megyek egy koncertre a Budapest Parkba. Nincs kedved jönni?",
+    "Ne haragudj, de most tényleg nagyon szeretnék pihenni. Talán majd legközelebb, jó?",
+    "Persze! Akkor jó hétvégét, és jó pihenést!",
+    "Köszi, neked is!"
+  ],
+  "question_of_the_day": "Te mész valahova a hétvégén, vagy csak otthon maradsz és pihensz?",
+  "audio_duration_seconds": 37.731,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-22_pihen_DIA-1156.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:36:25+00:00",
+    "source_sha256": "7e9dac6926e132c6ca48020ffec94af9ec2f4723b121ea4d5c9a87e43ad6a92e",
+    "audio_sha256": "b72d6957f9b09e6255e1b3af9c439aa7e26dd192f5c564fe73a97310140b1e7f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "jó?",
+        "start_seconds": 26.239,
+        "end_seconds": 26.3
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "pihen",
+      "start_seconds": 0.54,
+      "end_seconds": 1.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mész valahova a hétvégén?",
+      "start_seconds": 1.8,
+      "end_seconds": 3.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 302
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem hiszem. Nagyon fárasztó volt ez a hét… Szerintem egész hétvégén otthon maradok és pihenek. És te mit csinálsz?",
+      "start_seconds": 4.01,
+      "end_seconds": 12.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vasárnap én sem megyek sehova, csak persze Pulival sétálni, de holnap este megyek egy koncertre a Budapest Parkba. Nincs kedved jönni?",
+      "start_seconds": 12.74,
+      "end_seconds": 20.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne haragudj, de most tényleg nagyon szeretnék pihenni. Talán majd legközelebb, jó?",
+      "start_seconds": 21.8,
+      "end_seconds": 26.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Akkor jó hétvégét, és jó pihenést!",
+      "start_seconds": 26.92,
+      "end_seconds": 30.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi, neked is!",
+      "start_seconds": 30.5,
+      "end_seconds": 32.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mész valahova a hétvégén, vagy csak otthon maradsz és pihensz?",
+      "start_seconds": 33.16,
+      "end_seconds": 36.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 258
+    }
+  ]
+}

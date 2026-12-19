@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-788",
+  "title": "vállalkozás",
+  "audio_filename": "2026-02-19_vállalkozás_DIA-788.mp3",
+  "source_page_url": "https://app.notion.com/p/v-llalkoz-s-30c8e65dfc5880c8a129f710afbde36d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nagy hírem van.",
+    "Igen?",
+    "Saját vállalkozásom lesz.",
+    "Komolyan??",
+    "Igen. Nem szeretek a nyelviskolában dolgozni.",
+    "És…. Mit szeretnél csinálni?",
+    "Hát egy saját nyelviskolát szeretnék nyitni! Egy igazán jót! Ahol én vagyok a főnök!",
+    "Ó, wow! Az nagy munka lesz.",
+    "Tudom. De szerintem jó lesz.",
+    "Szerintem is. Hajrá, hajrá!",
+    "Köszi."
+  ],
+  "question_of_the_day": "Te szeretnél saját vállalkozást?",
+  "audio_duration_seconds": 34.952,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-02-19_vállalkozás_DIA-788.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:58:06+00:00",
+    "source_sha256": "d08bf608293bca5bb265e105a5a109f860ee4c07750aa6e5e3f3c7f9f68d8fdb",
+    "audio_sha256": "3b9b846fd9ef202a696bc86f70a3c12e9012005237f906bf716592def0775c84",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hú,",
+        "start_seconds": 7.344,
+        "end_seconds": 7.508
+      },
+      {
+        "text": "váó!",
+        "start_seconds": 22.163,
+        "end_seconds": 22.647
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vállalkozás",
+      "start_seconds": 0.46,
+      "end_seconds": 1.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagy hírem van.",
+      "start_seconds": 2.54,
+      "end_seconds": 3.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 4.04,
+      "end_seconds": 4.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Saját vállalkozásom lesz.",
+      "start_seconds": 5.38,
+      "end_seconds": 7.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 83
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan??",
+      "start_seconds": 7.59,
+      "end_seconds": 8.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nem szeretek a nyelviskolában dolgozni.",
+      "start_seconds": 8.51,
+      "end_seconds": 12.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "És…. Mit szeretnél csinálni?",
+      "start_seconds": 12.63,
+      "end_seconds": 14.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát egy saját nyelviskolát szeretnék nyitni! Egy igazán jót! Ahol én vagyok a főnök!",
+      "start_seconds": 14.7,
+      "end_seconds": 21.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, wow! Az nagy munka lesz.",
+      "start_seconds": 21.84,
+      "end_seconds": 24.52,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: wow",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. De szerintem jó lesz.",
+      "start_seconds": 24.84,
+      "end_seconds": 26.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is. Hajrá, hajrá!",
+      "start_seconds": 27.41,
+      "end_seconds": 29.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 29.61,
+      "end_seconds": 30.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Köszi / Köszönöm!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretnél saját vállalkozást?",
+      "start_seconds": 31.58,
+      "end_seconds": 33.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 231
+    }
+  ]
+}

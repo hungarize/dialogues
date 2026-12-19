@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-476",
+  "title": "ad valamit valakinek",
+  "audio_filename": "2025-05-30_ad_DIA-476.mp3",
+  "source_page_url": "https://app.notion.com/p/ad-2028e65dfc58805ebfd6f71261877d59",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ugye emlékszel, hogy jövő héten lesz apa születésnapja?",
+    "Igen tudom, de nincs ajándékötletem. Te mit adsz neki?",
+    "Egy új tévét.",
+    "Ne már! Egy tévét?! Akkor én bármit adok, az szar lesz.",
+    "Jaj dehogy. Adsz egy bort és kész.",
+    "Te hülye vagy. Én egy üveg bort adok te meg egy dárga új tévét. Utálni fog.",
+    "Nem fog. Te vagy a kedvenc fia.",
+    "Én vagyok az egyetlen fia!",
+    "Na látod! Nincs itt probléma."
+  ],
+  "question_of_the_day": "Te mit adsz általában születésnapra?",
+  "audio_duration_seconds": 38.186,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_ad_DIA-476.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:54:17+00:00",
+    "source_sha256": "b00f8c941b7a833b046b836dcdbf33e4dabfdd3572c6f53f52e36b57535ef7d9",
+    "audio_sha256": "a46f93ebe63204ebcfe824b1cc718abffd2d2797a86d3251c1923d3c5bb583bf",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "napja?",
+        "start_seconds": 5.719,
+        "end_seconds": 5.92
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ad valamit valakinek",
+      "start_seconds": 0.52,
+      "end_seconds": 2.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye emlékszel, hogy jövő héten lesz apa születésnapja?",
+      "start_seconds": 2.74,
+      "end_seconds": 5.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: születésnapja / születés",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen tudom, de nincs ajándékötletem. Te mit adsz neki?",
+      "start_seconds": 6.32,
+      "end_seconds": 10.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy új tévét.",
+      "start_seconds": 11.08,
+      "end_seconds": 12.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Egy tévét?! Akkor én bármit adok, az szar lesz.",
+      "start_seconds": 12.4,
+      "end_seconds": 17.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj dehogy. Adsz egy bort és kész.",
+      "start_seconds": 17.66,
+      "end_seconds": 20.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te hülye vagy. Én egy üveg bort adok te meg egy dárga új tévét. Utálni fog.",
+      "start_seconds": 20.57,
+      "end_seconds": 26.34,
+      "word_match_coverage": 0.938,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: üveg | Written / recognized: bort / üvegbort; dárga / drága",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem fog. Te vagy a kedvenc fia.",
+      "start_seconds": 26.77,
+      "end_seconds": 29.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én vagyok az egyetlen fia!",
+      "start_seconds": 29.55,
+      "end_seconds": 31.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na látod! Nincs itt probléma.",
+      "start_seconds": 32.12,
+      "end_seconds": 33.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit adsz általában születésnapra?",
+      "start_seconds": 35.2,
+      "end_seconds": 37.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

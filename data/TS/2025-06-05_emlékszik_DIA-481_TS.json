@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-481",
+  "title": "emlékszik",
+  "audio_filename": "2025-06-05_emlékszik_DIA-481.mp3",
+  "source_page_url": "https://app.notion.com/p/eml-kszik-2088e65dfc5880748126e45a296dd22e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hol voltál tavaly nyaralni?",
+    "Tavaly… Hm… Talán Horvátországban.",
+    "Nem emlékszel?",
+    "Nem, egyáltalán nem emlékszem. Ja, várj, nem! Tavaly Szlovákiában voltunk.",
+    "Biztos, hogy nem. Emlékszem, hogy a tengerparton voltál.",
+    "Igen? Akkor Szlovéniában?",
+    "Lehet, én nem tudom.",
+    "Áh, én sem tudom. Rossz a memóriám."
+  ],
+  "question_of_the_day": "Te jól emlékszel az utazásaidra?",
+  "audio_duration_seconds": 31.101,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-05_emlékszik_DIA-481.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:04:52+00:00",
+    "source_sha256": "bcec933a873baa4e040d221a49ff943e2776d6ca95ee8da0036c3714423760ae",
+    "audio_sha256": "d5b10c6ca34287d82b2682d5e37b280743d9b49320134a3511f342ea35fb561a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.961,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "emlékszik",
+      "start_seconds": 0.41,
+      "end_seconds": 1.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol voltál tavaly nyaralni?",
+      "start_seconds": 2.02,
+      "end_seconds": 3.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tavaly… Hm… Talán Horvátországban.",
+      "start_seconds": 4.1,
+      "end_seconds": 8.17,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Tavaly talán Horvátországban.",
+        "score": 0.963,
+        "previous_start": 4.1,
+        "previous_end": 8.17,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem emlékszel?",
+      "start_seconds": 8.36,
+      "end_seconds": 9.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, egyáltalán nem emlékszem. Ja, várj, nem! Tavaly Szlovákiában voltunk.",
+      "start_seconds": 9.92,
+      "end_seconds": 15.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos, hogy nem. Emlékszem, hogy a tengerparton voltál.",
+      "start_seconds": 16.02,
+      "end_seconds": 20.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Akkor Szlovéniában?",
+      "start_seconds": 20.39,
+      "end_seconds": 22.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, én nem tudom.",
+      "start_seconds": 22.99,
+      "end_seconds": 24.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áh, én sem tudom. Rossz a memóriám.",
+      "start_seconds": 25.14,
+      "end_seconds": 27.55,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Áh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te jól emlékszel az utazásaidra?",
+      "start_seconds": 28.51,
+      "end_seconds": 30.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

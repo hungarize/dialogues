@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1379",
+  "title": "ország",
+  "audio_filename": "2026-05-04_ország_DIA-1379.mp3",
+  "source_page_url": "https://app.notion.com/p/orsz-g-d543ef5e8c334bc2acd84236b3ee2462",
+  "language": "hu",
+  "dialogue_lines": [
+    "Júniusban Szlovéniába megyünk.",
+    "Már megint? Minden évben Szlovéniába mentek?",
+    "Igen. Szlovénia a kedvenc országom.",
+    "Miért?",
+    "Mert nagyon szépek a hegyek. És kedvesek az emberek is. Ó, és nagyon közel van.",
+    "Hát, szerintem Szlovénia egy kicsit unalmas.",
+    "Igen? Miért, mi a te kedvenc országod?",
+    "Japán. Nagyon tetszik a japán kultúra.",
+    "De Japán nagyon messze van. És nagyon drága.",
+    "Ez igaz. De nem baj, nem megyek minden évben oda."
+  ],
+  "question_of_the_day": "Mi a kedvenc országod?",
+  "audio_duration_seconds": 36.561,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-04_ország_DIA-1379.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:34:27+00:00",
+    "source_sha256": "5bb66d57afad9d7165069623ee3c9301fbce7c33cf3688c8bef96e2b5f586fb4",
+    "audio_sha256": "a8ad1dabd69735cd2d4aeee7a291f334c978cbbf634ac6c75eb8d02950439cde",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 26.541,
+        "end_seconds": 26.703
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ország",
+      "start_seconds": 0.49,
+      "end_seconds": 1.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Júniusban Szlovéniába megyünk.",
+      "start_seconds": 1.75,
+      "end_seconds": 3.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már megint? Minden évben Szlovéniába mentek?",
+      "start_seconds": 3.89,
+      "end_seconds": 7.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Szlovénia a kedvenc országom.",
+      "start_seconds": 7.97,
+      "end_seconds": 10.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 10.76,
+      "end_seconds": 11.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert nagyon szépek a hegyek. És kedvesek az emberek is. Ó, és nagyon közel van.",
+      "start_seconds": 11.98,
+      "end_seconds": 16.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, szerintem Szlovénia egy kicsit unalmas.",
+      "start_seconds": 17.03,
+      "end_seconds": 20.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Miért, mi a te kedvenc országod?",
+      "start_seconds": 20.19,
+      "end_seconds": 22.98,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: te | Written / recognized: mi / Miért",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Japán. Nagyon tetszik a japán kultúra.",
+      "start_seconds": 23.21,
+      "end_seconds": 26.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "De Japán nagyon messze van. És nagyon drága.",
+      "start_seconds": 26.74,
+      "end_seconds": 29.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez igaz. De nem baj, nem megyek minden évben oda.",
+      "start_seconds": 29.67,
+      "end_seconds": 33.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mi a kedvenc országod?",
+      "start_seconds": 34.6,
+      "end_seconds": 35.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    }
+  ]
+}

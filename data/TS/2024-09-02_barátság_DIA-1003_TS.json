@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1003",
+  "title": "barátság",
+  "audio_filename": "2024-09-02_barátság_DIA-1003.mp3",
+  "source_page_url": "https://app.notion.com/p/bar-ts-g-3e5ef5efb06f4a1f9f2369d6b33f6537",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jöhet egy kis pletyka?",
+    "Na még szép! Tudod, hogy imádom a pletykákat!",
+    "Tudod, kit láttam ma a kávézóban?",
+    "Na, kit?",
+    "Vikit. És tudod, kivel volt ott?",
+    "Na, kivel?",
+    "Tomival.",
+    "Na és? Régóta barátok.",
+    "Barátok… Persze… Tudtommal a barátok nem szokták egymást megcsókolni.",
+    "Miiii? Na ne már!",
+    "Én továbbra is azt mondom: nem létezik barátság férfi és nő között.",
+    "De hát mi is barátok vagyunk!",
+    "De te meleg vagy, az más.",
+    "Ez hülyeség."
+  ],
+  "question_of_the_day": "Egyetértesz? Tényleg nem létezik barátság férfi és nő között?",
+  "audio_duration_seconds": 43.56,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-02_barátság_DIA-1003.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:58:07+00:00",
+    "source_sha256": "9ff34e3708222b20e38b60aeed6222d669b463579d05367526ef3de8a8dbd184",
+    "audio_sha256": "7d6763bd102f672647ec14d9620460813f9ddcdba0514521fd33ffbd61aaa695",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 164,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na,",
+        "start_seconds": 18.302,
+        "end_seconds": 18.566
+      },
+      {
+        "text": "Jaj,",
+        "start_seconds": 34.823,
+        "end_seconds": 34.924
+      },
+      {
+        "text": "Egyet",
+        "start_seconds": 38.982,
+        "end_seconds": 39.304
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "barátság",
+      "start_seconds": 0.65,
+      "end_seconds": 1.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jöhet egy kis pletyka?",
+      "start_seconds": 1.92,
+      "end_seconds": 3.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: pletyka / plegyka?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na még szép! Tudod, hogy imádom a pletykákat!",
+      "start_seconds": 3.43,
+      "end_seconds": 6.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: pletykákat / plegykákat?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, kit láttam ma a kávézóban?",
+      "start_seconds": 6.58,
+      "end_seconds": 8.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, kit?",
+      "start_seconds": 9.04,
+      "end_seconds": 10.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vikit. És tudod, kivel volt ott?",
+      "start_seconds": 10.25,
+      "end_seconds": 12.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, kivel?",
+      "start_seconds": 12.86,
+      "end_seconds": 14.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tomival.",
+      "start_seconds": 14.29,
+      "end_seconds": 15.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na és? Régóta barátok.",
+      "start_seconds": 15.49,
+      "end_seconds": 17.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 253
+    },
+    {
+      "kind": "dialogue",
+      "text": "Barátok… Persze… Tudtommal a barátok nem szokták egymást megcsókolni.",
+      "start_seconds": 18.61,
+      "end_seconds": 23.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miiii? Na ne már!",
+      "start_seconds": 23.9,
+      "end_seconds": 26.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Miiii / Mi?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én továbbra is azt mondom: nem létezik barátság férfi és nő között.",
+      "start_seconds": 26.28,
+      "end_seconds": 31.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát mi is barátok vagyunk!",
+      "start_seconds": 31.97,
+      "end_seconds": 34.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "De te meleg vagy, az más.",
+      "start_seconds": 34.65,
+      "end_seconds": 36.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez hülyeség.",
+      "start_seconds": 36.72,
+      "end_seconds": 37.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: hülyeség / hülyesség.",
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Egyetértesz? Tényleg nem létezik barátság férfi és nő között?",
+      "start_seconds": 39.36,
+      "end_seconds": 42.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Egyetértesz / értesz?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    }
+  ]
+}

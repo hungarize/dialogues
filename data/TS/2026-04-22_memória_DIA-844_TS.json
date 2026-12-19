@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-844",
+  "title": "memória",
+  "audio_filename": "2026-04-22_memória_DIA-844.mp3",
+  "source_page_url": "https://app.notion.com/p/mem-ria-3488e65dfc5880a59980c508ecfff299",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hol is voltunk tavaly nyaralni? Portugáliában?",
+    "Nem. Ott tavalyelőtt voltunk. Tavaly Szlovéniában voltunk.",
+    "Ja! Ott volt a finom pékség a szálloda mellett?",
+    "Nem. Az Horvátországban volt.",
+    "És ott mikor voltunk?",
+    "Tavalyelőtt.",
+    "Tavalyelőtt kétszer voltunk nyaralni?",
+    "Igen. Nagyon rossz a memóriád.",
+    "Ez nem igaz. Pontosan emlékszem a pékségekre, az éttermekre és a cukrászdákra.",
+    "Akkor miért utazunk külföldre? Pékségek, éttermek és cukrászdák Budapesten is vannak.",
+    "De külföldön más ételek vannak!",
+    "Neked csak a hasad a fontos…",
+    "Hát… Igen."
+  ],
+  "question_of_the_day": "Neked jó a memóriád?",
+  "audio_duration_seconds": 48.066,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-04-22_memória_DIA-844.mp3",
+    "best_candidate": "2026-04-22_memória_DIA-844.mp3",
+    "best_candidate_folder": "2026 - Start",
+    "best_candidate_score": 0.419,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:27:44+00:00",
+    "source_sha256": "0cc95b768cfecadfbb2e01d83a37a62a1796c69453974e3920ee7ddd2495d6ba",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": false,
+      "turn_agreement": 0.769
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.989,
+    "unmatched_recognized_words": [
+      {
+        "text": "előtt",
+        "start_seconds": 7.605,
+        "end_seconds": 7.827
+      },
+      {
+        "text": "előtt.",
+        "start_seconds": 19.843,
+        "end_seconds": 20.15
+      },
+      {
+        "text": "előtt",
+        "start_seconds": 21.357,
+        "end_seconds": 21.559
+      },
+      {
+        "text": "ah!",
+        "start_seconds": 23.548,
+        "end_seconds": 23.61
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "memória",
+      "start_seconds": 0.26,
+      "end_seconds": 1.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol is voltunk tavaly nyaralni? Portugáliában?",
+      "start_seconds": 2.35,
+      "end_seconds": 6.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Ott tavalyelőtt voltunk. Tavaly Szlovéniában voltunk.",
+      "start_seconds": 6.21,
+      "end_seconds": 10.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: tavalyelőtt / tavaly",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja! Ott volt a finom pékség a szálloda mellett?",
+      "start_seconds": 10.9,
+      "end_seconds": 14.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Ja / Jaaa!; mellett / mennet.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Az Horvátországban volt.",
+      "start_seconds": 14.68,
+      "end_seconds": 16.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ott mikor voltunk?",
+      "start_seconds": 17.94,
+      "end_seconds": 19.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tavalyelőtt.",
+      "start_seconds": 19.43,
+      "end_seconds": 20.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Tavalyelőtt / Tavaly",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 319
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tavalyelőtt kétszer voltunk nyaralni?",
+      "start_seconds": 21.05,
+      "end_seconds": 22.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Tavalyelőtt / Tavaly",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nagyon rossz a memóriád.",
+      "start_seconds": 23.05,
+      "end_seconds": 25.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nem igaz. Pontosan emlékszem a pékségekre, az éttermekre és a cukrászdákra.",
+      "start_seconds": 26.01,
+      "end_seconds": 31.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Ez / Enszen; nem / ne; igaz / bígassz!; cukrászdákra / cukrázdákra.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor miért utazunk külföldre? Pékségek, éttermek és cukrászdák Budapesten is vannak.",
+      "start_seconds": 32.06,
+      "end_seconds": 37.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: cukrászdák / cukrázzák",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "De külföldön más ételek vannak!",
+      "start_seconds": 37.98,
+      "end_seconds": 40.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Neked csak a hasad a fontos…",
+      "start_seconds": 40.5,
+      "end_seconds": 42.15,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: a | Written / recognized: hasad / hasada",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Igen.",
+      "start_seconds": 42.51,
+      "end_seconds": 44.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked jó a memóriád?",
+      "start_seconds": 45.45,
+      "end_seconds": 46.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    }
+  ]
+}

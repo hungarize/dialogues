@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-485",
+  "title": "kéznél van",
+  "audio_filename": "2024-02-02_kéznél-van_DIA-485.mp3",
+  "source_page_url": "https://app.notion.com/p/k-zn-l-van-20e0031658b34755ba6908fb6fd1554f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem láttad a telefonomat?",
+    "…",
+    "Hahóóóó!",
+    "Hogy? Tessék? Hozzám beszélsz?",
+    "Van más is itt a lakásban?",
+    "Ja, bocsi, nagyon izgalmas a film. Mit mondtál?",
+    "Csak azt kérdeztem, láttad-e a telefonomat.",
+    "Ja, igen, itt van nálam.",
+    "Miért?",
+    "Meg akartam nézni, hogy hívják ezt a jóképű színészt.",
+    "Pfff… Miért az enyémen?",
+    "Mert az itt volt kéznél. Na, de ne zavarj, tényleg nagyon izgi a film és nagyon jóképű a pasi!"
+  ],
+  "question_of_the_day": "Láttál mostanában valami izgi filmet?",
+  "audio_duration_seconds": 34.031,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-02_kéznél-van_DIA-485.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:42:59+00:00",
+    "source_sha256": "98072d0938d5ec8b047214649c51f7ebd44113fdcb7a7fd344e385b6e687b04c",
+    "audio_sha256": "77134768344fd8b61d447f79ab11de6c4ef7b17385ad618f64db2f84b1816220",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 170,
+      "alternating_turns": true,
+      "turn_agreement": 0.818
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.9,
+    "unmatched_recognized_words": [
+      {
+        "text": "Böh,",
+        "start_seconds": 22.784,
+        "end_seconds": 23.228
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kéznél van",
+      "start_seconds": 0.29,
+      "end_seconds": 1.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem láttad a telefonomat?",
+      "start_seconds": 1.81,
+      "end_seconds": 3.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 3.36,
+      "end_seconds": 4.16,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hahóóóó!",
+      "start_seconds": 5.34,
+      "end_seconds": 5.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Hahóóóó / Hahó!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy? Tessék? Hozzám beszélsz?",
+      "start_seconds": 6.28,
+      "end_seconds": 7.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van más is itt a lakásban?",
+      "start_seconds": 8.31,
+      "end_seconds": 10.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, bocsi, nagyon izgalmas a film. Mit mondtál?",
+      "start_seconds": 10.8,
+      "end_seconds": 13.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak azt kérdeztem, láttad-e a telefonomat.",
+      "start_seconds": 13.75,
+      "end_seconds": 16.28,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: e | Written / recognized: láttad / láttad-e",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, igen, itt van nálam.",
+      "start_seconds": 16.58,
+      "end_seconds": 18.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 18.55,
+      "end_seconds": 19.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meg akartam nézni, hogy hívják ezt a jóképű színészt.",
+      "start_seconds": 19.56,
+      "end_seconds": 22.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pfff… Miért az enyémen?",
+      "start_seconds": 22.67,
+      "end_seconds": 24.73,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Böh... Miért az enyémen?",
+        "score": 0.8,
+        "previous_start": 23.52,
+        "previous_end": 24.75,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert az itt volt kéznél. Na, de ne zavarj, tényleg nagyon izgi a film és nagyon jóképű a pasi!",
+      "start_seconds": 25.05,
+      "end_seconds": 30.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "closing_question",
+      "text": "Láttál mostanában valami izgi filmet?",
+      "start_seconds": 31.35,
+      "end_seconds": 33.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    }
+  ]
+}

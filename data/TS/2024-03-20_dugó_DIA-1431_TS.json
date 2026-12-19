@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1431",
+  "title": "dugó",
+  "audio_filename": "2024-03-20_dugó_DIA-1431.mp3",
+  "source_page_url": "https://app.notion.com/p/dug-eddba8ba06284fb4b24df2bb9578829a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Zsuzsi!",
+    "Szia, Beni! Mi újság?",
+    "Csak azért hívlak, mert sajnos nem leszek ott 10-re.",
+    "Ó, hogyhogy?",
+    "Dugóban ülök.",
+    "Hol?",
+    "A Kálvin térnél.",
+    "Akkor nem vagy messze. Kábé 10 percet késel, nem?",
+    "Nem tudom, tényleg nagyon nagy a dugó.",
+    "Oké, semmi baj, a kávézóban várlak, jó?",
+    "Rendben. Szia."
+  ],
+  "question_of_the_day": "Gyakran ülsz dugóban?",
+  "audio_duration_seconds": 27.599,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-20_dugó_DIA-1431.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:06:31+00:00",
+    "source_sha256": "91d6a5e5c56d6037522d39c3c32bab8af61642132bb873c9fad8f7f0cfb5bbff",
+    "audio_sha256": "a66d9d34b93fa63d879682c1eee57d43a12756572543f266c7951d6ee7bc62e1",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 9.186,
+        "end_seconds": 9.227
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 10.833,
+        "end_seconds": 11.017
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "dugó",
+      "start_seconds": 0.52,
+      "end_seconds": 1.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Zsuzsi!",
+      "start_seconds": 1.72,
+      "end_seconds": 2.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Beni! Mi újság?",
+      "start_seconds": 2.79,
+      "end_seconds": 4.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak azért hívlak, mert sajnos nem leszek ott 10-re.",
+      "start_seconds": 4.44,
+      "end_seconds": 7.68,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: 10 | Written / recognized: re / tízre.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, hogyhogy?",
+      "start_seconds": 7.8,
+      "end_seconds": 8.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dugóban ülök.",
+      "start_seconds": 9.14,
+      "end_seconds": 10.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol?",
+      "start_seconds": 11.06,
+      "end_seconds": 11.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Kálvin térnél.",
+      "start_seconds": 11.75,
+      "end_seconds": 13.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Kálvin / Calvin",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor nem vagy messze. Kábé 10 percet késel, nem?",
+      "start_seconds": 13.47,
+      "end_seconds": 16.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Kábé / Kb.; 10 / tíz; késel / késsel,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, tényleg nagyon nagy a dugó.",
+      "start_seconds": 17.02,
+      "end_seconds": 19.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, semmi baj, a kávézóban várlak, jó?",
+      "start_seconds": 19.95,
+      "end_seconds": 22.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Szia.",
+      "start_seconds": 22.98,
+      "end_seconds": 24.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran ülsz dugóban?",
+      "start_seconds": 25.34,
+      "end_seconds": 26.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: dugóban / Dugó",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 215
+    }
+  ]
+}

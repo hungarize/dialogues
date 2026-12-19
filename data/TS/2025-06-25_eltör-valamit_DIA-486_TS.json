@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-486",
+  "title": "eltör valamit (Laci)",
+  "audio_filename": "2025-06-25_eltör-valamit_DIA-486.mp3",
+  "source_page_url": "https://app.notion.com/p/elt-r-valamit-2108e65dfc58801cb65ddb2f2ef9d2e0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te jó ég, mi történt veled?",
+    "Ó, semmiség.",
+    "Semmiség? Gipszben van a karod!",
+    "Hát igen. Eltörtem. De nem vészes.",
+    "Hogy történt?",
+    "Leestem a lépcsőn. De kutya bajom, hidd el!",
+    "Te jó ég. Fogadjunk, hogy mobiloztál lépcsőzés közben.",
+    "Előfordulhat.",
+    "Én megmondtam, hogy ez lesz.",
+    "Igen, igen, te megmondtad. Na, hagyjuk a témát, inkább rajzolj valamit a gipszemre!"
+  ],
+  "question_of_the_day": "Te törted már el valamidet?",
+  "audio_duration_seconds": 35.495,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_eltör-valamit_DIA-486.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:19:59+00:00",
+    "source_sha256": "93fcf3ee36890d9d42a71e13567d9e37add426e481ca973a2fa13653b37f3067",
+    "audio_sha256": "9d4aee31f06200549b77f601133846337dd628c941ef5184580030b7cbdf9f87",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.972,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hmm,",
+        "start_seconds": 21.569,
+        "end_seconds": 21.65
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "eltör valamit (Laci)",
+      "start_seconds": 0.54,
+      "end_seconds": 1.6,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Eltör valamit.",
+        "score": 1.0,
+        "previous_start": 0.54,
+        "previous_end": 1.6,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég, mi történt veled?",
+      "start_seconds": 2.14,
+      "end_seconds": 3.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: mi / mit",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, semmiség.",
+      "start_seconds": 4.11,
+      "end_seconds": 5.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmiség? Gipszben van a karod!",
+      "start_seconds": 5.34,
+      "end_seconds": 7.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Gipszben / Kipszben",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát igen. Eltörtem. De nem vészes.",
+      "start_seconds": 7.73,
+      "end_seconds": 11.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy történt?",
+      "start_seconds": 11.94,
+      "end_seconds": 12.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Leestem a lépcsőn. De kutya bajom, hidd el!",
+      "start_seconds": 13.37,
+      "end_seconds": 16.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég. Fogadjunk, hogy mobiloztál lépcsőzés közben.",
+      "start_seconds": 16.72,
+      "end_seconds": 20.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Előfordulhat.",
+      "start_seconds": 21.73,
+      "end_seconds": 22.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én megmondtam, hogy ez lesz.",
+      "start_seconds": 23.63,
+      "end_seconds": 25.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, igen, te megmondtad. Na, hagyjuk a témát, inkább rajzolj valamit a gipszemre!",
+      "start_seconds": 25.32,
+      "end_seconds": 31.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te törted már el valamidet?",
+      "start_seconds": 32.96,
+      "end_seconds": 34.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: törted / tölted",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 250
+    }
+  ]
+}

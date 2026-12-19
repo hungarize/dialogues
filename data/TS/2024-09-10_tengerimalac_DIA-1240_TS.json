@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1240",
+  "title": "tengerimalac",
+  "audio_filename": "2024-09-10_tengerimalac_DIA-1240.mp3",
+  "source_page_url": "https://app.notion.com/p/tengerimalac-8eb18fc74db94b63bff0e66ef10607f5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Halat szeretnék a szülinapomra.",
+    "Hogy mit szeretnél?",
+    "Halat.",
+    "Akkor jól hallottam. És… étel vagy háziállat formájában szeretnél halat?",
+    "Jaj, hát persze, hogy háziállat! Tudod, hogy nem szeretek halat enni.",
+    "Tudom, viszont a háziállat éppen olyan hihetetlen.",
+    "Kell valaki, akivel beszélhetek napközben. Kutyát nem szeretnél, a macskára allergiás vagyok, tehát hal kell.",
+    "Más háziállat tényleg nincs a világon?",
+    "Miért? Mi van?",
+    "Nyuszi… Tengerimalac… Teknős…",
+    "Ó, tengerimalac! Jó, akkor inkább tengerimalacot kérek. Az cukibb, mint a hal."
+  ],
+  "question_of_the_day": "Te szeretnél halat vagy tengerimalacot? Miért?",
+  "audio_duration_seconds": 50.015,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-10_tengerimalac_DIA-1240.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:04:53+00:00",
+    "source_sha256": "47e45f4730ddfd7d3ad9d7ce7dead073e6e103852cb38fd70e8829e7b3dbd0ff",
+    "audio_sha256": "7f8ae2fa1def80b3e0eafc8bb676b7d87dd0954515ba8c4d95b56a628aeac093",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "malac.",
+        "start_seconds": 0.975,
+        "end_seconds": 1.259
+      },
+      {
+        "text": "házi",
+        "start_seconds": 11.75,
+        "end_seconds": 12.132
+      },
+      {
+        "text": "házi",
+        "start_seconds": 15.793,
+        "end_seconds": 16.096
+      },
+      {
+        "text": "házi",
+        "start_seconds": 20.248,
+        "end_seconds": 20.73
+      },
+      {
+        "text": "házi",
+        "start_seconds": 32.305,
+        "end_seconds": 32.608
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tengerimalac",
+      "start_seconds": 0.42,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: tengerimalac / Tengeri",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halat szeretnék a szülinapomra.",
+      "start_seconds": 2.1,
+      "end_seconds": 3.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mit szeretnél?",
+      "start_seconds": 4.71,
+      "end_seconds": 6.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halat.",
+      "start_seconds": 6.61,
+      "end_seconds": 7.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor jól hallottam. És… étel vagy háziállat formájában szeretnél halat?",
+      "start_seconds": 7.63,
+      "end_seconds": 14.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: háziállat / állat",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, hát persze, hogy háziállat! Tudod, hogy nem szeretek halat enni.",
+      "start_seconds": 14.66,
+      "end_seconds": 18.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: háziállat / állat.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, viszont a háziállat éppen olyan hihetetlen.",
+      "start_seconds": 19.01,
+      "end_seconds": 22.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: háziállat / állat",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kell valaki, akivel beszélhetek napközben. Kutyát nem szeretnél, a macskára allergiás vagyok, tehát hal kell.",
+      "start_seconds": 23.53,
+      "end_seconds": 31.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: allergiás / alergiás",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Más háziállat tényleg nincs a világon?",
+      "start_seconds": 31.92,
+      "end_seconds": 34.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: háziállat / állat",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Mi van?",
+      "start_seconds": 34.66,
+      "end_seconds": 35.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 319
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyuszi… Tengerimalac… Teknős…",
+      "start_seconds": 36.74,
+      "end_seconds": 39.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, tengerimalac! Jó, akkor inkább tengerimalacot kérek. Az cukibb, mint a hal.",
+      "start_seconds": 39.29,
+      "end_seconds": 44.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Az / Azt; cukibb / szukik,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretnél halat vagy tengerimalacot? Miért?",
+      "start_seconds": 45.78,
+      "end_seconds": 49.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    }
+  ]
+}

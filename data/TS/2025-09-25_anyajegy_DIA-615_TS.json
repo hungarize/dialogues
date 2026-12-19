@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-615",
+  "title": "anyajegy",
+  "audio_filename": "2025-09-25_anyajegy_DIA-615.mp3",
+  "source_page_url": "https://app.notion.com/p/anyajegy-2798e65dfc5880c59527dc359f77089f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Kovács Léna?",
+    "Igen, itt vagyok! Jó napot, doktor úr!",
+    "Jó napot! Fáradjon be!",
+    "Köszönöm.",
+    "Anyajegyvizsgálatra jött, igaz?",
+    "Igen.",
+    "Járt már nálunk korábban?",
+    "Igen.",
+    "Rendben. Történt változás az adataiban?",
+    "Nem, nincs semmi változás.",
+    "Jó. Akkor kezdjük is el! Látom, sok anyajegye van.",
+    "Igen, rengeteg.",
+    "Mindig ilyen sok volt?",
+    "Mindig sok volt, de nem ennyire.",
+    "Ez teljesen természetes, emiatt még nem kell aggódni. Volt már korábban anyajegyvizsgálaton?",
+    "Nem.",
+    "Akkor itt az ideje. A géppel készítünk pár fotót és megnézzük a gyanús anyajegyeket. Kérem, vetkőzzön le fehérneműig!"
+  ],
+  "question_of_the_day": "Sok anyajegyed van? Voltál már anyajegy-vizsgálaton?",
+  "audio_duration_seconds": 54.646,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_anyajegy_DIA-615.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:22:51+00:00",
+    "source_sha256": "eda21e7da5b954c83b46996e38d4a6bb27274c406bc0480cc8149571b68f39df",
+    "audio_sha256": "8160d494a46f5fbf9daea5d8393c26ca2d4285a26c1df5f8e3ef76835ce031b6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.941
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Anya",
+        "start_seconds": 0.711,
+        "end_seconds": 1.016
+      },
+      {
+        "text": "Anya",
+        "start_seconds": 9.304,
+        "end_seconds": 9.626
+      },
+      {
+        "text": "jegy",
+        "start_seconds": 9.646,
+        "end_seconds": 9.808
+      },
+      {
+        "text": "anya",
+        "start_seconds": 23.712,
+        "end_seconds": 23.935
+      },
+      {
+        "text": "vetd",
+        "start_seconds": 47.486,
+        "end_seconds": 47.668
+      },
+      {
+        "text": "fehér",
+        "start_seconds": 48.294,
+        "end_seconds": 48.596
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "anyajegy",
+      "start_seconds": 1.04,
+      "end_seconds": 1.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: anyajegy / jegy.",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Anyajegy",
+        "score": 1.0,
+        "previous_start": 1.04,
+        "previous_end": 1.24,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kovács Léna?",
+      "start_seconds": 2.25,
+      "end_seconds": 3.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, itt vagyok! Jó napot, doktor úr!",
+      "start_seconds": 3.75,
+      "end_seconds": 5.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot! Fáradjon be!",
+      "start_seconds": 6.0,
+      "end_seconds": 7.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm.",
+      "start_seconds": 7.68,
+      "end_seconds": 8.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Anyajegyvizsgálatra jött, igaz?",
+      "start_seconds": 9.85,
+      "end_seconds": 11.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Anyajegyvizsgálatra / vizsgálatra",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 11.7,
+      "end_seconds": 12.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Járt már nálunk korábban?",
+      "start_seconds": 12.42,
+      "end_seconds": 13.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 14.14,
+      "end_seconds": 14.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Történt változás az adataiban?",
+      "start_seconds": 15.04,
+      "end_seconds": 18.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nincs semmi változás.",
+      "start_seconds": 18.9,
+      "end_seconds": 20.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó. Akkor kezdjük is el! Látom, sok anyajegye van.",
+      "start_seconds": 20.51,
+      "end_seconds": 24.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: anyajegye / jegye",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, rengeteg.",
+      "start_seconds": 24.99,
+      "end_seconds": 26.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindig ilyen sok volt?",
+      "start_seconds": 26.68,
+      "end_seconds": 28.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindig sok volt, de nem ennyire.",
+      "start_seconds": 28.66,
+      "end_seconds": 30.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez teljesen természetes, emiatt még nem kell aggódni. Volt már korábban anyajegyvizsgálaton?",
+      "start_seconds": 31.35,
+      "end_seconds": 38.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: természetes / természetesen,; emiatt / miatt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 38.57,
+      "end_seconds": 38.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor itt az ideje. A géppel készítünk pár fotót és megnézzük a gyanús anyajegyeket. Kérem, vetkőzzön le fehérneműig!",
+      "start_seconds": 39.34,
+      "end_seconds": 49.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "recognition_notes": "Written / recognized: vetkőzzön / közön; fehérneműig / neműig.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "closing_question",
+      "text": "Sok anyajegyed van? Voltál már anyajegy-vizsgálaton?",
+      "start_seconds": 50.65,
+      "end_seconds": 53.98,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: anyajegy | Written / recognized: vizsgálaton / anyajegyvizsgálaton?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 202
+    }
+  ]
+}

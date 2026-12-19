@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-639",
+  "title": "levegő",
+  "audio_filename": "2025-10-15_levegő_DIA-639.mp3",
+  "source_page_url": "https://app.notion.com/p/leveg-28d8e65dfc588021a020f91ed52ac7c8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi a terved mára?",
+    "Nincs semmi tervem. Csak pihenni szeretnék. Miért?",
+    "Olyan szép idő van ma! Nem sétálunk egyet a friss levegőn?",
+    "Ahh… Nincs kedvem sétálni. Nagyon nehéz volt ez a hét.",
+    "De a friss levegő nagyon jót tesz!",
+    "Kinyitom az ablakot és lesz friss levegő a lakásban.",
+    "Naaa… Csak egy órát sétálunk a Városligetben, jó?",
+    "Ahh… És utána eszünk egy lángost?",
+    "Oké, utána eszünk egy lángost.",
+    "És utána hazajövünk és pihenünk?",
+    "Hát… A lángos elég nehéz étel. Utána még egy kicsit sétálunk, és aztán hazajövünk.",
+    "Na-na! Nem kell több séta.",
+    "Akkor először eszünk lángost, és utána sétálunk.",
+    "Oké."
+  ],
+  "question_of_the_day": "Te szeretsz sétálni a friss levegőn?",
+  "audio_duration_seconds": 52.965,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-10-15_levegő_DIA-639.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:40:11+00:00",
+    "source_sha256": "85c294912bef568eba60f4992540cea59c259af1fdc8f7f54ea08cd3aa0bcbcc",
+    "audio_sha256": "2d00de31ff47244151ad2d42c5dd7d7a2781fccd949710bf190a264f19297911",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.983,
+    "unmatched_recognized_words": [
+      {
+        "text": "város",
+        "start_seconds": 25.494,
+        "end_seconds": 25.877
+      },
+      {
+        "text": "Jó.",
+        "start_seconds": 26.46,
+        "end_seconds": 26.66
+      },
+      {
+        "text": "Jó,",
+        "start_seconds": 44.143,
+        "end_seconds": 44.464
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "levegő",
+      "start_seconds": 0.72,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a terved mára?",
+      "start_seconds": 2.23,
+      "end_seconds": 3.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs semmi tervem. Csak pihenni szeretnék. Miért?",
+      "start_seconds": 3.93,
+      "end_seconds": 7.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan szép idő van ma! Nem sétálunk egyet a friss levegőn?",
+      "start_seconds": 8.19,
+      "end_seconds": 11.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Nincs kedvem sétálni. Nagyon nehéz volt ez a hét.",
+      "start_seconds": 12.78,
+      "end_seconds": 16.07,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a friss levegő nagyon jót tesz!",
+      "start_seconds": 16.46,
+      "end_seconds": 18.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kinyitom az ablakot és lesz friss levegő a lakásban.",
+      "start_seconds": 18.78,
+      "end_seconds": 22.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Naaa… Csak egy órát sétálunk a Városligetben, jó?",
+      "start_seconds": 23.09,
+      "end_seconds": 26.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Naaa / Na,; Városligetben / kliketben,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… És utána eszünk egy lángost?",
+      "start_seconds": 28.36,
+      "end_seconds": 30.14,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, utána eszünk egy lángost.",
+      "start_seconds": 30.58,
+      "end_seconds": 32.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "És utána hazajövünk és pihenünk?",
+      "start_seconds": 32.72,
+      "end_seconds": 34.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… A lángos elég nehéz étel. Utána még egy kicsit sétálunk, és aztán hazajövünk.",
+      "start_seconds": 35.18,
+      "end_seconds": 40.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na-na! Nem kell több séta.",
+      "start_seconds": 41.12,
+      "end_seconds": 43.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor először eszünk lángost, és utána sétálunk.",
+      "start_seconds": 44.55,
+      "end_seconds": 47.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 48.23,
+      "end_seconds": 48.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 87
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz sétálni a friss levegőn?",
+      "start_seconds": 50.08,
+      "end_seconds": 51.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 209
+    }
+  ]
+}

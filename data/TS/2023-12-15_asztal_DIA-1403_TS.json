@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1403",
+  "title": "asztal",
+  "audio_filename": "2023-12-15_asztal_DIA-1403.mp3",
+  "source_page_url": "https://app.notion.com/p/asztal-e2ab208fe4f94f7b844bd7f152aecd5d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Barbi! Azért hívlak, mert dráma van! Nem találom a könyvet amit Timiéknek akartam adni ajándékba. Nem tudod, hol van?",
+    "Szerintem az asztalon, ahol tegnap hagytad.",
+    "Nem, nincs az asztalon, már mindent megnéztem.",
+    "Várj! Melyik asztalt is nézted pontosan?",
+    "Hát az összeset! A konyhaasztalon sincs, a nappaliban a dohányzóasztalon sem találtam, és az íróasztalomon sincs. Nem tudom, hol lehet…",
+    "Ooooké. Szóval tegnap az irodában voltunk, emlékszel? És ott hagytad az íróasztalodon, amikor hazamentél.",
+    "Basszus! Neeee, akkor most be kell mennem az irodába is?",
+    "Én most itt vagyok, elhozom neked.",
+    "Te egy angyal vagy!"
+  ],
+  "question_of_the_day": "Te felejtettél már ott valamit az asztalodon?",
+  "audio_duration_seconds": 52.458,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-15_asztal_DIA-1403.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:18:23+00:00",
+    "source_sha256": "47be9ce053eaf1a8a3a83d4a18ec170916f07ab2116ef98ec17bf636357c8dbd",
+    "audio_sha256": "b19bdf1a74fd43db8b74cf7114a674d6f18c5840d5d8c54cddd66f2c9e99a4a9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 173,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "és",
+        "start_seconds": 29.54,
+        "end_seconds": 29.884
+      },
+      {
+        "text": "akkor",
+        "start_seconds": 29.925,
+        "end_seconds": 30.269
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "asztal",
+      "start_seconds": 0.33,
+      "end_seconds": 0.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Barbi! Azért hívlak, mert dráma van! Nem találom a könyvet amit Timiéknek akartam adni ajándékba. Nem tudod, hol van?",
+      "start_seconds": 1.26,
+      "end_seconds": 10.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Barbi / Barbie!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem az asztalon, ahol tegnap hagytad.",
+      "start_seconds": 11.66,
+      "end_seconds": 13.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nincs az asztalon, már mindent megnéztem.",
+      "start_seconds": 14.03,
+      "end_seconds": 17.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj! Melyik asztalt is nézted pontosan?",
+      "start_seconds": 17.53,
+      "end_seconds": 20.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát az összeset! A konyhaasztalon sincs, a nappaliban a dohányzóasztalon sem találtam, és az íróasztalomon sincs. Nem tudom, hol lehet…",
+      "start_seconds": 20.91,
+      "end_seconds": 31.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: íróasztalomon / íróasztalon",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 146
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ooooké. Szóval tegnap az irodában voltunk, emlékszel? És ott hagytad az íróasztalodon, amikor hazamentél.",
+      "start_seconds": 31.97,
+      "end_seconds": 38.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Ooooké / Oké,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Basszus! Neeee, akkor most be kell mennem az irodába is?",
+      "start_seconds": 39.37,
+      "end_seconds": 43.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Neeee / ne!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 152
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én most itt vagyok, elhozom neked.",
+      "start_seconds": 44.35,
+      "end_seconds": 46.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te egy angyal vagy!",
+      "start_seconds": 47.01,
+      "end_seconds": 48.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te felejtettél már ott valamit az asztalodon?",
+      "start_seconds": 49.23,
+      "end_seconds": 51.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 210
+    }
+  ]
+}

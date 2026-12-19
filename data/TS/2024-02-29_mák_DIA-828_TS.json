@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-828",
+  "title": "mák",
+  "audio_filename": "2024-02-29_mák_DIA-828.mp3",
+  "source_page_url": "https://app.notion.com/p/m-k-3327bce1c27f4c65bd7aed59daf09bfd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Csináltam mákos gubát.",
+    "Ó. Ne haragudj, de én nem kérek.",
+    "Nem szereted?",
+    "Egyáltalán nem.",
+    "Komolyan? Azt hittem, a mákos gubát mindenki szereti.",
+    "Hát, aki szereti a mákot, az biztos szereti a mákos gubát is.",
+    "Nem szereted a mákot??",
+    "Nem.",
+    "A mákos bejglit sem szereted?",
+    "Nem.",
+    "És a mákos tésztát?",
+    "Azt sem. Egyáltalán nem eszem semmilyen mákos ételt."
+  ],
+  "question_of_the_day": "Te szereted a mákos ételeket?",
+  "audio_duration_seconds": 30.321,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-29_mák_DIA-828.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:59:13+00:00",
+    "source_sha256": "1af8537b157f82ab134ceffb4ac328fb67b90cd05ff125d1a58ce8fb3153ea32",
+    "audio_sha256": "0aa81b6a7bc4d1bdd1e15bc59633a66d0d59b893a6b83de49054523c21ac2053",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 7.942,
+        "end_seconds": 8.102
+      },
+      {
+        "text": "Itt...",
+        "start_seconds": 30.0,
+        "end_seconds": 30.3
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "mák",
+      "start_seconds": 0.32,
+      "end_seconds": 0.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csináltam mákos gubát.",
+      "start_seconds": 1.66,
+      "end_seconds": 3.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Ne haragudj, de én nem kérek.",
+      "start_seconds": 3.45,
+      "end_seconds": 5.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted?",
+      "start_seconds": 5.63,
+      "end_seconds": 6.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 279
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyáltalán nem.",
+      "start_seconds": 6.6,
+      "end_seconds": 7.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Azt hittem, a mákos gubát mindenki szereti.",
+      "start_seconds": 8.14,
+      "end_seconds": 11.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, aki szereti a mákot, az biztos szereti a mákos gubát is.",
+      "start_seconds": 11.49,
+      "end_seconds": 15.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted a mákot??",
+      "start_seconds": 15.51,
+      "end_seconds": 16.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 16.97,
+      "end_seconds": 17.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "A mákos bejglit sem szereted?",
+      "start_seconds": 18.5,
+      "end_seconds": 20.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: bejglit / bejegyvét",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 20.27,
+      "end_seconds": 20.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "És a mákos tésztát?",
+      "start_seconds": 21.04,
+      "end_seconds": 22.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 321
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt sem. Egyáltalán nem eszem semmilyen mákos ételt.",
+      "start_seconds": 22.51,
+      "end_seconds": 26.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a mákos ételeket?",
+      "start_seconds": 27.64,
+      "end_seconds": 29.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    }
+  ]
+}

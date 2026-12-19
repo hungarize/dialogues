@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-833",
+  "title": "kiskutya",
+  "audio_filename": "2026-04-22_kiskutya_DIA-833.mp3",
+  "source_page_url": "https://app.notion.com/p/kiskutya-3488e65dfc58802e8b09c11760670d7b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te, Fruzsi…",
+    "Igen, Márk?",
+    "Akarok egy kiskutyát.",
+    "Kutyát? Te?",
+    "Igen.",
+    "Umm, ugye tudod, hogy a kutyát mindennap sétáltatni kell?",
+    "Aha.",
+    "Egy nap többször is.",
+    "Igen, tudom.",
+    "És te sétáltatod majd a kutyát napi háromszor?",
+    "Igen. Miért olyan hihetetlen ez?",
+    "Mert a szemetet is lusta vagy levinni."
+  ],
+  "question_of_the_day": "Neked van kutyád? Szereted sétáltatni?",
+  "audio_duration_seconds": 32.686,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-04-22_kiskutya_DIA-833.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:24:32+00:00",
+    "source_sha256": "1ea774bd8c730d5c05e064cdee631d2d8755822734e72a9a2585f9583216f9b2",
+    "audio_sha256": "481717f46ee89d90690bef0baff58e6a1c3b754e0e28e8af59f9e23c6ac6d9a7",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Kis",
+        "start_seconds": 0.612,
+        "end_seconds": 0.815
+      },
+      {
+        "text": "kis",
+        "start_seconds": 6.032,
+        "end_seconds": 6.214
+      },
+      {
+        "text": "nap",
+        "start_seconds": 12.293,
+        "end_seconds": 12.434
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kiskutya",
+      "start_seconds": 0.58,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kiskutya / kutya."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, Fruzsi…",
+      "start_seconds": 2.4,
+      "end_seconds": 3.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Márk?",
+      "start_seconds": 3.78,
+      "end_seconds": 4.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akarok egy kiskutyát.",
+      "start_seconds": 5.42,
+      "end_seconds": 6.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: kiskutyát / kutyát.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kutyát? Te?",
+      "start_seconds": 7.04,
+      "end_seconds": 8.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 393
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 8.94,
+      "end_seconds": 9.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Umm, ugye tudod, hogy a kutyát mindennap sétáltatni kell?",
+      "start_seconds": 10.15,
+      "end_seconds": 13.7,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Umm | Written / recognized: mindennap / minden",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 13.99,
+      "end_seconds": 14.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy nap többször is.",
+      "start_seconds": 14.87,
+      "end_seconds": 16.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom.",
+      "start_seconds": 16.77,
+      "end_seconds": 17.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És te sétáltatod majd a kutyát napi háromszor?",
+      "start_seconds": 18.03,
+      "end_seconds": 21.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Miért olyan hihetetlen ez?",
+      "start_seconds": 21.94,
+      "end_seconds": 24.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert a szemetet is lusta vagy levinni.",
+      "start_seconds": 25.15,
+      "end_seconds": 27.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van kutyád? Szereted sétáltatni?",
+      "start_seconds": 28.63,
+      "end_seconds": 31.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 91
+    }
+  ]
+}

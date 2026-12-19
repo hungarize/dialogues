@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-933",
+  "title": "megölel",
+  "audio_filename": "2026-07-06_megölel_DIA-933.mp3",
+  "source_page_url": "https://app.notion.com/p/meg-lel-3938e65dfc58803f8b47da4efc0502c4",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tessék, megcsináltam a gépedet.",
+    "Komolyan?",
+    "Jobb, mint újkorában.",
+    "Viiii de jó, imádlak, köszi!",
+    "Jól van, jól van, nem kell ezért ölelgetni.",
+    "Nem szereted, ha megölelnek?",
+    "Nem. Én csak a páromat szoktam megölelni.",
+    "Ó, én mindenkit megölelek, akit szeretek.",
+    "Igen, tudom, már észrevettem.",
+    "Oké, oké, megjegyzem, hogy te nem vagy egy ölelkezős ember."
+  ],
+  "question_of_the_day": "Téged zavar, ha megölelnek? Ölelkezős ember vagy? 🙂",
+  "audio_duration_seconds": 29.736,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-06_megölel_DIA-933.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:04:34+00:00",
+    "source_sha256": "6ec8e3ed5e419f841fa625b1e9d94c26a764930c145a59a4186013141f6016f4",
+    "audio_sha256": "90bb9100bf08d46f8f8438e2e608d571c584648bee0a0ec0356a5a3dd88798be",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.983,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 6.141,
+        "end_seconds": 6.525
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "megölel",
+      "start_seconds": 0.48,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék, megcsináltam a gépedet.",
+      "start_seconds": 1.7,
+      "end_seconds": 3.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 3.75,
+      "end_seconds": 4.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 299
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jobb, mint újkorában.",
+      "start_seconds": 4.65,
+      "end_seconds": 5.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Viiii de jó, imádlak, köszi!",
+      "start_seconds": 6.59,
+      "end_seconds": 8.29,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Viiii",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 282
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, jól van, nem kell ezért ölelgetni.",
+      "start_seconds": 8.58,
+      "end_seconds": 11.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted, ha megölelnek?",
+      "start_seconds": 11.87,
+      "end_seconds": 13.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Én csak a páromat szoktam megölelni.",
+      "start_seconds": 13.53,
+      "end_seconds": 16.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, én mindenkit megölelek, akit szeretek.",
+      "start_seconds": 16.26,
+      "end_seconds": 18.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom, már észrevettem.",
+      "start_seconds": 18.86,
+      "end_seconds": 21.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, oké, megjegyzem, hogy te nem vagy egy ölelkezős ember.",
+      "start_seconds": 21.45,
+      "end_seconds": 24.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged zavar, ha megölelnek? Ölelkezős ember vagy? 🙂",
+      "start_seconds": 25.93,
+      "end_seconds": 29.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    }
+  ]
+}

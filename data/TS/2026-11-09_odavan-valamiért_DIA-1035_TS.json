@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1035",
+  "title": "odavan valamiért",
+  "audio_filename": "2026-11-09_odavan-valamiért_DIA-1035.mp3",
+  "source_page_url": "https://app.notion.com/p/odavan-valami-rt-4128e65dfc5880099e86d022f53a523f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, milyen filmet nézünk ma?",
+    "Nézünk ma filmet?",
+    "Igen. Nem emlékszel? Múlt héten megegyeztünk, hogy minden csütörtök este filmeste.",
+    "Ja, tényleg. Oké. Nekem mindegy. Válassz te valamit!",
+    "Mit szólsz a legújabb Mission Impossible-höz? Még nem láttam.",
+    "Miii? Ne már. Tudod, hogy nem vagyok oda az akciófilmeket.",
+    "Azt mondtad, neked mindegy.",
+    "Mindegy is. Csak ne akciófilm, horror vagy romantikus vígjáték legyen. Ja, és lehetőleg ne is valami háborús film.",
+    "Akkor mi lehet?",
+    "Dráma! Vagy thriller. Odavagyok a jó thrillerekért. És a jó drámákért.",
+    "Nem vagy könnyű eset."
+  ],
+  "question_of_the_day": "Te milyen filmeket szeretsz nézni? És milyen filmeket nem?",
+  "audio_duration_seconds": 51.6,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_odavan-valamiért_DIA-1035.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:04:31+00:00",
+    "source_sha256": "cebf286686c28af291232cb86a4e3e06c630a90bb96b76cee091f3d03474530d",
+    "audio_sha256": "0cb766c394b7f3ad8b3f6c950c80775656e38eeb0c09344556dc80551ac877e9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Oda",
+        "start_seconds": 0.588,
+        "end_seconds": 0.771
+      },
+      {
+        "text": "film",
+        "start_seconds": 11.457,
+        "end_seconds": 11.819
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 39.843,
+        "end_seconds": 40.185
+      },
+      {
+        "text": "oda",
+        "start_seconds": 40.225,
+        "end_seconds": 40.386
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "odavan valamiért",
+      "start_seconds": 0.52,
+      "end_seconds": 1.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: odavan / van",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, milyen filmet nézünk ma?",
+      "start_seconds": 2.93,
+      "end_seconds": 4.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézünk ma filmet?",
+      "start_seconds": 5.34,
+      "end_seconds": 6.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nem emlékszel? Múlt héten megegyeztünk, hogy minden csütörtök este filmeste.",
+      "start_seconds": 6.81,
+      "end_seconds": 12.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: filmeste / este.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, tényleg. Oké. Nekem mindegy. Válassz te valamit!",
+      "start_seconds": 12.68,
+      "end_seconds": 16.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Válassz / választ; te / el",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szólsz a legújabb Mission Impossible-höz? Még nem láttam.",
+      "start_seconds": 17.25,
+      "end_seconds": 21.61,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: höz | Written / recognized: Impossible / Impossible-höz?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miii? Ne már. Tudod, hogy nem vagyok oda az akciófilmeket.",
+      "start_seconds": 21.88,
+      "end_seconds": 25.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Miii / Mi,; akciófilmeket / akciófilmekért.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt mondtad, neked mindegy.",
+      "start_seconds": 26.08,
+      "end_seconds": 27.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindegy is. Csak ne akciófilm, horror vagy romantikus vígjáték legyen. Ja, és lehetőleg ne is valami háborús film.",
+      "start_seconds": 28.06,
+      "end_seconds": 36.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: vígjáték / végjáték",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor mi lehet?",
+      "start_seconds": 36.5,
+      "end_seconds": 37.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dráma! Vagy thriller. Odavagyok a jó thrillerekért. És a jó drámákért.",
+      "start_seconds": 37.95,
+      "end_seconds": 42.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Odavagyok / vagyok",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem vagy könnyű eset.",
+      "start_seconds": 44.21,
+      "end_seconds": 45.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen filmeket szeretsz nézni? És milyen filmeket nem?",
+      "start_seconds": 47.26,
+      "end_seconds": 50.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 208
+    }
+  ]
+}

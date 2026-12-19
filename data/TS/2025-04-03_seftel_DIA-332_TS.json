@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-332",
+  "title": "seftel",
+  "audio_filename": "2025-04-03_seftel_DIA-332.mp3",
+  "source_page_url": "https://app.notion.com/p/seftel-18c8e65dfc58806f875dc4bc6c1c735e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te már megint az apróhirdetéseket nézed?",
+    "Aha. Tudod, hogy imádok seftelni! Most épp felteszek pár dolgot.",
+    "Mit árulsz már megint?",
+    "A régi Xbox-ot, azt a basszusgitárt, amit sose használunk, meg azt a vintage lámpát a...",
+    "Tá, tá, tá, tá … mi van a gitárommal?",
+    "Eladjuk.",
+    "Dehogy adjuk el! Jézusom, te képes vagy mindent eladni! Lassan üres lesz a ház!",
+    "Ugyan már! Csak ami nem kell. Nézd, a gitárra már három érdeklődő is van! És mind készpénzzel fizet.",
+    "Nem fogod eladni a basszusgitáromat!",
+    "Akkor porosodjon csak tovább a padláson! Igazad van.",
+    "Ennyi erővel add el a Nintendo-t, azt sem használod.",
+    "A Nintendo nem egy használati eszköz. Az a gyerekkorom szimbóluma.",
+    "Ez sok mindent megmagyaráz, szívem."
+  ],
+  "question_of_the_day": "Te szoktál seftelni?",
+  "audio_duration_seconds": 57.442,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-03_seftel_DIA-332.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:27:54+00:00",
+    "source_sha256": "e193b06cf74c3e9baf8efdad4748957f68cecc8bbe9496b3c6db56f688b9f51d",
+    "audio_sha256": "d65f1b381b057880886911a71dd555853ec35314ddcd411f26c9150dd75dbe8c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.952,
+    "unmatched_recognized_words": [
+      {
+        "text": "apró",
+        "start_seconds": 2.948,
+        "end_seconds": 3.231
+      },
+      {
+        "text": "Tátátátátá,",
+        "start_seconds": 17.542,
+        "end_seconds": 18.832
+      },
+      {
+        "text": "basszus",
+        "start_seconds": 36.372,
+        "end_seconds": 36.695
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "seftel",
+      "start_seconds": 0.66,
+      "end_seconds": 1.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te már megint az apróhirdetéseket nézed?",
+      "start_seconds": 2.07,
+      "end_seconds": 4.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: apróhirdetéseket / hirdetéseket",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Tudod, hogy imádok seftelni! Most épp felteszek pár dolgot.",
+      "start_seconds": 4.81,
+      "end_seconds": 9.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit árulsz már megint?",
+      "start_seconds": 10.16,
+      "end_seconds": 11.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "A régi Xbox-ot, azt a basszusgitárt, amit sose használunk, meg azt a vintage lámpát a...",
+      "start_seconds": 11.9,
+      "end_seconds": 17.18,
+      "word_match_coverage": 0.938,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: ot | Written / recognized: Xbox / Xboxot,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tá, tá, tá, tá … mi van a gitárommal?",
+      "start_seconds": 17.56,
+      "end_seconds": 20.09,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 4,
+      "review_reason": "Not recognized: Tá, tá, tá, tá",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 242,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "ta ta ta ta Mi van a gitáronmal?",
+        "score": 0.958,
+        "previous_start": 18.89,
+        "previous_end": 20.09
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Eladjuk.",
+      "start_seconds": 20.76,
+      "end_seconds": 21.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 83
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy adjuk el! Jézusom, te képes vagy mindent eladni! Lassan üres lesz a ház!",
+      "start_seconds": 21.88,
+      "end_seconds": 27.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugyan már! Csak ami nem kell. Nézd, a gitárra már három érdeklődő is van! És mind készpénzzel fizet.",
+      "start_seconds": 27.65,
+      "end_seconds": 34.84,
+      "word_match_coverage": 0.944,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: már | Written / recognized: Ugyan / Ugyanmár,; gitárra / gitára",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem fogod eladni a basszusgitáromat!",
+      "start_seconds": 35.07,
+      "end_seconds": 37.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: basszusgitáromat / gitáromat.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor porosodjon csak tovább a padláson! Igazad van.",
+      "start_seconds": 37.95,
+      "end_seconds": 42.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ennyi erővel add el a Nintendo-t, azt sem használod.",
+      "start_seconds": 42.61,
+      "end_seconds": 45.91,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: t | Written / recognized: Nintendo / Nintendót,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Nintendo nem egy használati eszköz. Az a gyerekkorom szimbóluma.",
+      "start_seconds": 46.49,
+      "end_seconds": 51.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez sok mindent megmagyaráz, szívem.",
+      "start_seconds": 52.52,
+      "end_seconds": 54.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál seftelni?",
+      "start_seconds": 55.59,
+      "end_seconds": 57.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    }
+  ]
+}

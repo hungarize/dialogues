@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-877",
+  "title": "felháborító",
+  "audio_filename": "2026-05-21_felháborító_DIA-877.mp3",
+  "source_page_url": "https://app.notion.com/p/felh-bor-t-3668e65dfc5880c19be7d3fb12e0b01f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elnézést!",
+    "Igen, hölgyem?",
+    "Nem működik a konnektor.",
+    "Valóban? Elnézést a kellemetlenségért.",
+    "Felháborítónak tartom a szolgáltatást. Első osztályú jegyet vettem. Az ülések koszosak, nincs wifi, csak egy vécé működik, és még a telefonomat sem tudom tölteni.",
+    "Még egyszer elnézést kérünk a kellemetlenségért. A másik első osztályú kocsiban van még pár üres hely. Nyugodtan üljön át oda! Az egy újabb kocsi, ott van wifi is.",
+    "Nem tartom fairnek, hogy ugyanannyit fizettem az első osztályú jegyért, mégis egy rosszabb kocsiban kaptam helyet.",
+    "Nagyon sajnálom, hölgyem. Sajnos nagy különbségek vannak a kocsik között.",
+    "Felháborító a vasúti közlekedés ebben az országban."
+  ],
+  "question_of_the_day": "Nálatok jó a vasúti közlekedés?",
+  "audio_duration_seconds": 53.111,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-21_felháborító_DIA-877.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:38:07+00:00",
+    "source_sha256": "238e46aaff471595a3c161bd86600c2671b3b6dfdc173b0f16b5497e91338722",
+    "audio_sha256": "078f00d195c9c84c197ac287b7bf37ca225736ce9cb5ac54602b516217e3aeab",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.996,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 7.323,
+        "end_seconds": 7.484
+      },
+      {
+        "text": "WC",
+        "start_seconds": 19.696,
+        "end_seconds": 20.078
+      },
+      {
+        "text": "ilyen",
+        "start_seconds": 42.027,
+        "end_seconds": 42.268
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "felháborító",
+      "start_seconds": 0.81,
+      "end_seconds": 1.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést!",
+      "start_seconds": 2.45,
+      "end_seconds": 3.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, hölgyem?",
+      "start_seconds": 3.74,
+      "end_seconds": 4.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem működik a konnektor.",
+      "start_seconds": 5.29,
+      "end_seconds": 6.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valóban? Elnézést a kellemetlenségért.",
+      "start_seconds": 7.22,
+      "end_seconds": 10.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felháborítónak tartom a szolgáltatást. Első osztályú jegyet vettem. Az ülések koszosak, nincs wifi, csak egy vécé működik, és még a telefonomat sem tudom tölteni.",
+      "start_seconds": 11.89,
+      "end_seconds": 23.01,
+      "word_match_coverage": 0.958,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: vécé",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még egyszer elnézést kérünk a kellemetlenségért. A másik első osztályú kocsiban van még pár üres hely. Nyugodtan üljön át oda! Az egy újabb kocsi, ott van wifi is.",
+      "start_seconds": 23.68,
+      "end_seconds": 33.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tartom fairnek, hogy ugyanannyit fizettem az első osztályú jegyért, mégis egy rosszabb kocsiban kaptam helyet.",
+      "start_seconds": 34.35,
+      "end_seconds": 40.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: fairnek / fernek,; kocsiban / kocsipan",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon sajnálom, hölgyem. Sajnos nagy különbségek vannak a kocsik között.",
+      "start_seconds": 40.87,
+      "end_seconds": 44.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: hölgyem / hogy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felháborító a vasúti közlekedés ebben az országban.",
+      "start_seconds": 45.66,
+      "end_seconds": 48.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Felháborító / Ferháborító",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok jó a vasúti közlekedés?",
+      "start_seconds": 50.01,
+      "end_seconds": 52.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

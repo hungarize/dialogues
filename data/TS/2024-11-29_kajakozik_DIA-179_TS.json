@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-179",
+  "title": "kajakozik",
+  "audio_filename": "2024-11-29_kajakozik_DIA-179.mp3",
+  "source_page_url": "https://app.notion.com/p/kajakozik-12f8e65dfc5880939bc3d445ed4f016f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi a terv a hétvégére?",
+    "Nem tudok dönteni. Azon gondolkodtam, hogy vajon jó ötlet-e kajakozni menni...",
+    "Miért ne lenne jó ötlet?",
+    "Mert nem tudom, hogy mindenki tud-e úszni.",
+    "Azért van a mentőmellény.",
+    "Jó, jó, persze, de lehet, hogy valakinek emiatt nem lesz kedve, mert fél.",
+    "Szerintem mindenki tud, de ha nem, akkor majd vigyázunk egymásra. Kajakozni nagyon király dolog, biztos lesz kedvük.",
+    "Te mikor voltál kajakozni?",
+    "Tavaly ősszel a kollégákkal. Nem meséltem?",
+    "Nem, de nagyon király, akkor tudsz segíteni megtanulni."
+  ],
+  "question_of_the_day": "Te voltál már kajakozni?",
+  "audio_duration_seconds": 40.461,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-11-29_kajakozik_DIA-179.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:57:21+00:00",
+    "source_sha256": "5c1421eb5b0d20b8ef4c9c77de7744e56d43c68fc7c81e2b9ebee249afb4ae05",
+    "audio_sha256": "b640fa82bb06b093ea1b47c5af0b1ee565ee73326568b424e1cecd470f7989b6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.983,
+    "unmatched_recognized_words": [
+      {
+        "text": "mentő",
+        "start_seconds": 15.651,
+        "end_seconds": 15.996
+      },
+      {
+        "text": "nekem",
+        "start_seconds": 19.011,
+        "end_seconds": 19.252
+      },
+      {
+        "text": "Há,",
+        "start_seconds": 21.762,
+        "end_seconds": 21.983
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kajakozik",
+      "start_seconds": 0.18,
+      "end_seconds": 0.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a terv a hétvégére?",
+      "start_seconds": 1.69,
+      "end_seconds": 3.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: terv / terve",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudok dönteni. Azon gondolkodtam, hogy vajon jó ötlet-e kajakozni menni...",
+      "start_seconds": 4.15,
+      "end_seconds": 9.69,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: e | Written / recognized: ötlet / ötlete",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért ne lenne jó ötlet?",
+      "start_seconds": 9.98,
+      "end_seconds": 11.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert nem tudom, hogy mindenki tud-e úszni.",
+      "start_seconds": 12.3,
+      "end_seconds": 14.76,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: e | Written / recognized: Mert / Miért; tud / tud-e",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azért van a mentőmellény.",
+      "start_seconds": 15.02,
+      "end_seconds": 16.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: mentőmellény / mellény.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, persze, de lehet, hogy valakinek emiatt nem lesz kedve, mert fél.",
+      "start_seconds": 16.74,
+      "end_seconds": 21.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: valakinek / valaki; emiatt / miatt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem mindenki tud, de ha nem, akkor majd vigyázunk egymásra. Kajakozni nagyon király dolog, biztos lesz kedvük.",
+      "start_seconds": 21.74,
+      "end_seconds": 28.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te mikor voltál kajakozni?",
+      "start_seconds": 29.25,
+      "end_seconds": 30.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tavaly ősszel a kollégákkal. Nem meséltem?",
+      "start_seconds": 31.12,
+      "end_seconds": 33.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: kollégákkal / kollégekkal,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, de nagyon király, akkor tudsz segíteni megtanulni.",
+      "start_seconds": 33.56,
+      "end_seconds": 37.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te voltál már kajakozni?",
+      "start_seconds": 37.94,
+      "end_seconds": 39.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 201
+    }
+  ]
+}

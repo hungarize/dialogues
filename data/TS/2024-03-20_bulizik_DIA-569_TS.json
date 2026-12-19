@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-569",
+  "title": "bulizik",
+  "audio_filename": "2024-03-20_bulizik_DIA-569.mp3",
+  "source_page_url": "https://app.notion.com/p/bulizik-25a06a68547b4f1ba1b3139a359e1f0f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jössz velünk bulizni pénteken?",
+    "Sajnos nem. Pénteken színházba megyek. Hova mentek bulizni?",
+    "Nem is tudom pontosan, valahova a Gozsdu udvarba.",
+    "A Gozsduba? Hú, az a bulinegyed szíve!",
+    "Voltál már ott?",
+    "Persze. Mindig rengeteg ember van ott.",
+    "Én még nem voltam, de nagyon kíváncsi vagyok.",
+    "Jó bulizást!",
+    "Köszi, neked meg jó színházat!"
+  ],
+  "question_of_the_day": "Voltál már a budapesti bulinegyedben?",
+  "audio_duration_seconds": 30.748,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-20_bulizik_DIA-569.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:06:14+00:00",
+    "source_sha256": "a522bc4ab3dc5df1831fa2d1e267f64d662a66cbd9547468e0cd01d9ca50e472",
+    "audio_sha256": "9b0cd613b169d001a55c0bea1b635b47de248964211ae0da2f0aa1ae3f05ec38",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "buli",
+        "start_seconds": 14.514,
+        "end_seconds": 14.736
+      },
+      {
+        "text": "buli",
+        "start_seconds": 28.695,
+        "end_seconds": 28.916
+      },
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 30.0,
+        "end_seconds": 30.226
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 30.247,
+        "end_seconds": 30.35
+      },
+      {
+        "text": "megnéztétek!",
+        "start_seconds": 30.37,
+        "end_seconds": 30.72
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bulizik",
+      "start_seconds": 0.51,
+      "end_seconds": 1.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jössz velünk bulizni pénteken?",
+      "start_seconds": 1.8,
+      "end_seconds": 3.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 151
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnos nem. Pénteken színházba megyek. Hova mentek bulizni?",
+      "start_seconds": 4.54,
+      "end_seconds": 8.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudom pontosan, valahova a Gozsdu udvarba.",
+      "start_seconds": 8.98,
+      "end_seconds": 12.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Gozsdu / Gosdú",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Gozsduba? Hú, az a bulinegyed szíve!",
+      "start_seconds": 12.55,
+      "end_seconds": 15.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Gozsduba / Gosdúba?; bulinegyed / legyet",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Voltál már ott?",
+      "start_seconds": 15.93,
+      "end_seconds": 16.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Mindig rengeteg ember van ott.",
+      "start_seconds": 16.94,
+      "end_seconds": 19.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én még nem voltam, de nagyon kíváncsi vagyok.",
+      "start_seconds": 19.71,
+      "end_seconds": 22.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó bulizást!",
+      "start_seconds": 22.64,
+      "end_seconds": 23.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi, neked meg jó színházat!",
+      "start_seconds": 23.74,
+      "end_seconds": 25.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: színházat / színházak.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "closing_question",
+      "text": "Voltál már a budapesti bulinegyedben?",
+      "start_seconds": 27.34,
+      "end_seconds": 29.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: bulinegyedben / negyedben?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 216
+    }
+  ]
+}

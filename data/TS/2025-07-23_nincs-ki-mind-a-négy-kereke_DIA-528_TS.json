@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-528",
+  "title": "Nincs ki mind a négy kereke.",
+  "audio_filename": "2025-07-23_nincs-ki-mind-a-négy-kereke_DIA-528.mp3",
+  "source_page_url": "https://app.notion.com/p/nincs-ki-mind-a-n-gy-kereke-2378e65dfc588086839feb8ea72b0780",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elnézést!",
+    "Igen? Jó napot!",
+    "Mondja, ez a vonat Nyíregyházára megy?",
+    "Nem.",
+    "Hova megy?",
+    "Monorra.",
+    "És megáll Nyíregyházán?",
+    "Nem.",
+    "Biztos?",
+    "Igen, egészen biztos. Ez csak Monorig megy.",
+    "És melyik vonat megy Nyíregyházára?",
+    "Fogalmam sincs, uram, de nekem most fel kell szállnom erre a vonatra.",
+    "Nyíregyházára utazik?",
+    "Nem, én Kőbányára megyek.",
+    "Ja, jó.",
+    "Huh, ennek sincs ki mind a négy kereke…"
+  ],
+  "question_of_the_day": "A te nyelveden van valami vicces kifejezés arra, hogy valaki nem normális?",
+  "audio_duration_seconds": 39.842,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_nincs-ki-mind-a-négy-kereke_DIA-528.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:45:17+00:00",
+    "source_sha256": "50208b09231affa8df2bc418bfba179e18d8e6fba0522dd3e712dace503398da",
+    "audio_sha256": "f69c61416882546b0e3e0b38611b3afdfd50f9d313e0dde222d1b3e929cf29b0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "ön",
+        "start_seconds": 5.252,
+        "end_seconds": 5.334
+      },
+      {
+        "text": "Na,",
+        "start_seconds": 9.664,
+        "end_seconds": 9.808
+      },
+      {
+        "text": "jó.",
+        "start_seconds": 28.732,
+        "end_seconds": 29.039
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Nincs ki mind a négy kereke.",
+      "start_seconds": 0.71,
+      "end_seconds": 2.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést!",
+      "start_seconds": 3.5,
+      "end_seconds": 4.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Jó napot!",
+      "start_seconds": 4.82,
+      "end_seconds": 5.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mondja, ez a vonat Nyíregyházára megy?",
+      "start_seconds": 6.17,
+      "end_seconds": 8.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 8.83,
+      "end_seconds": 9.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova megy?",
+      "start_seconds": 9.6,
+      "end_seconds": 10.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Monorra.",
+      "start_seconds": 10.56,
+      "end_seconds": 11.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "És megáll Nyíregyházán?",
+      "start_seconds": 11.69,
+      "end_seconds": 13.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 13.32,
+      "end_seconds": 13.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos?",
+      "start_seconds": 14.48,
+      "end_seconds": 15.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, egészen biztos. Ez csak Monorig megy.",
+      "start_seconds": 15.26,
+      "end_seconds": 17.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "És melyik vonat megy Nyíregyházára?",
+      "start_seconds": 18.17,
+      "end_seconds": 20.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fogalmam sincs, uram, de nekem most fel kell szállnom erre a vonatra.",
+      "start_seconds": 20.68,
+      "end_seconds": 24.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyíregyházára utazik?",
+      "start_seconds": 24.59,
+      "end_seconds": 26.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, én Kőbányára megyek.",
+      "start_seconds": 26.33,
+      "end_seconds": 28.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 258
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, jó.",
+      "start_seconds": 28.42,
+      "end_seconds": 29.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh, ennek sincs ki mind a négy kereke…",
+      "start_seconds": 29.82,
+      "end_seconds": 32.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "recognition_notes": "Written / recognized: Huh / Hú,; ennek / annak",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te nyelveden van valami vicces kifejezés arra, hogy valaki nem normális?",
+      "start_seconds": 34.42,
+      "end_seconds": 39.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

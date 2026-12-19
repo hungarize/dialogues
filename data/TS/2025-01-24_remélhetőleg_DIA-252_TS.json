@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-252",
+  "title": "remélhetőleg",
+  "audio_filename": "2025-01-24_remélhetőleg_DIA-252.mp3",
+  "source_page_url": "https://app.notion.com/p/rem-lhet-leg-16e8e65dfc58805abda4d3bb75bf58e3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Láttad, hogy megint felújítják az Operaházat?",
+    "Nem láttam.",
+    "Azt írják, hogy egy év múlva remélhetőleg kész lesz. Hát nem szuper? Mehetünk majd operába végre.",
+    "Remélhetőleg egy év múlva már külföldön fogok élni.",
+    "Külföldön? Mi a baj Magyarországgal?",
+    "Tudod te, hogy mennyit keresnek a tanárok itthon?",
+    "Hát úgy hallottam, hogy nem túl sokat.",
+    "Nevetségesen keveset.",
+    "De remélhetőleg jövőre már duplájára nő a fizetésetek.",
+    "A remény hal meg utoljára."
+  ],
+  "question_of_the_day": "Fejezd be a mondatot: “Egy év múlva remélhetőleg…\"",
+  "audio_duration_seconds": 36.992,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-24_remélhetőleg_DIA-252.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:32:33+00:00",
+    "source_sha256": "7d4782ee1795dfd4f5a34bf2b3c488023df7d64c9bc13db7867fdfc8b4f6e0b5",
+    "audio_sha256": "620aae7e33ccc5c7d52d9c0cb5bd81329147a43eb2995f4e5ff80659ced4f320",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "opera",
+        "start_seconds": 4.055,
+        "end_seconds": 4.358
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "remélhetőleg",
+      "start_seconds": 0.43,
+      "end_seconds": 1.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Láttad, hogy megint felújítják az Operaházat?",
+      "start_seconds": 2.36,
+      "end_seconds": 4.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Operaházat / házat?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem láttam.",
+      "start_seconds": 5.0,
+      "end_seconds": 5.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt írják, hogy egy év múlva remélhetőleg kész lesz. Hát nem szuper? Mehetünk majd operába végre.",
+      "start_seconds": 6.23,
+      "end_seconds": 12.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Remélhetőleg egy év múlva már külföldön fogok élni.",
+      "start_seconds": 12.36,
+      "end_seconds": 15.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Külföldön? Mi a baj Magyarországgal?",
+      "start_seconds": 15.66,
+      "end_seconds": 18.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod te, hogy mennyit keresnek a tanárok itthon?",
+      "start_seconds": 18.82,
+      "end_seconds": 21.56,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: te | Written / recognized: Tudod / Tudott-e,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát úgy hallottam, hogy nem túl sokat.",
+      "start_seconds": 21.66,
+      "end_seconds": 24.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nevetségesen keveset.",
+      "start_seconds": 24.92,
+      "end_seconds": 26.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "De remélhetőleg jövőre már duplájára nő a fizetésetek.",
+      "start_seconds": 26.4,
+      "end_seconds": 30.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "A remény hal meg utoljára.",
+      "start_seconds": 30.65,
+      "end_seconds": 32.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "closing_question",
+      "text": "Fejezd be a mondatot: “Egy év múlva remélhetőleg…\"",
+      "start_seconds": 33.02,
+      "end_seconds": 36.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 195
+    }
+  ]
+}

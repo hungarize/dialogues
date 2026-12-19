@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-150",
+  "title": "lóg",
+  "audio_filename": "2024-10-17_lóg_DIA-150.mp3",
+  "source_page_url": "https://app.notion.com/p/l-g-1218e65dfc5880b6ad08e7dfa1a0249f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi van Lalival? Olyan morcos volt ma.",
+    "Valószínűleg megint összevesztek Julival a hétvégén.",
+    "Összevesztek? Na de min?",
+    "Szerintem megint azon, hogy hol töltsék a hétvégét.",
+    "Hogy lehet ilyen apróságon összeveszni?",
+    "Gondolom, Lali nem akart késő este buszozni a város másik végébe, Juli meg valószínűleg túl fáradt volt már este, hogy kocsiba üljön.",
+    "És ezeket a teóriákat te honnan szeded?",
+    "Mindketten teleposztolták az Instájukat a sírásukkal, nem volt nehéz összerakni a sztorit.",
+    "Az eszem megáll! Igazi kis Sherlock vagy.",
+    "Talán. De valószínűleg csak túl sokat lógok Instán."
+  ],
+  "question_of_the_day": "Te sokat lógsz valamilyen közösségi oldalon?",
+  "audio_duration_seconds": 48.066,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_lóg_DIA-150.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:30:49+00:00",
+    "source_sha256": "16abd7bf30ddbfa3a35c04d2920f79060afb85e5fb06dd722a7348d310060f83",
+    "audio_sha256": "37ca150d42e588e0d351540bd298297b5ba82b105f2eb00616579f560399955a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "az",
+        "start_seconds": 42.817,
+        "end_seconds": 42.898
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lóg",
+      "start_seconds": 0.4,
+      "end_seconds": 0.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van Lalival? Olyan morcos volt ma.",
+      "start_seconds": 1.46,
+      "end_seconds": 4.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: morcos / marcos",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valószínűleg megint összevesztek Julival a hétvégén.",
+      "start_seconds": 4.42,
+      "end_seconds": 7.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Összevesztek? Na de min?",
+      "start_seconds": 7.96,
+      "end_seconds": 9.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem megint azon, hogy hol töltsék a hétvégét.",
+      "start_seconds": 10.18,
+      "end_seconds": 13.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy lehet ilyen apróságon összeveszni?",
+      "start_seconds": 13.94,
+      "end_seconds": 16.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gondolom, Lali nem akart késő este buszozni a város másik végébe, Juli meg valószínűleg túl fáradt volt már este, hogy kocsiba üljön.",
+      "start_seconds": 16.95,
+      "end_seconds": 25.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ezeket a teóriákat te honnan szeded?",
+      "start_seconds": 26.25,
+      "end_seconds": 28.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindketten teleposztolták az Instájukat a sírásukkal, nem volt nehéz összerakni a sztorit.",
+      "start_seconds": 29.91,
+      "end_seconds": 36.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az eszem megáll! Igazi kis Sherlock vagy.",
+      "start_seconds": 36.29,
+      "end_seconds": 38.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Sherlock / sárlok",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán. De valószínűleg csak túl sokat lógok Instán.",
+      "start_seconds": 39.63,
+      "end_seconds": 43.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: lógok / logok; Instán / instám.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te sokat lógsz valamilyen közösségi oldalon?",
+      "start_seconds": 44.86,
+      "end_seconds": 47.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: lógsz / logsz",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 231
+    }
+  ]
+}

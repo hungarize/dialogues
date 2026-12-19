@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-874",
+  "title": "bőr",
+  "audio_filename": "2026-07-03_bőr_DIA-874.mp3",
+  "source_page_url": "https://app.notion.com/p/b-r-3668e65dfc588092810fed8b62ed2549",
+  "language": "hu",
+  "dialogue_lines": [
+    "Végre itt a nyár! Irány a strand!",
+    "Jupiiiiii. (szarkasztikus)",
+    "Mi a baj? Nem szereted a nyarat?",
+    "A nyarat szeretem, a strandot nem.",
+    "Jaj már, nincs is jobb, mint napozni egész délután, amíg gyönyörű barna nem lesz a bőröd.",
+    "Úgy érted addig, amíg vörös nem lesz a bőröd.",
+    "Mert egész nap a lakásban ülsz és nem edzed a bőrödet. A bőrt edzeni kell a naphoz.",
+    "Vaaaagy, érzékeny bőrrel nem kell a napra menni. Probléma megoldva.",
+    "Ha minden héten járnál szoláriumba, akkor nem lenne bajod folyton a bőröddel.",
+    "Inkább olvasok a légkondis nappaliban, az olcsóbb és a bőrömnek is jobb."
+  ],
+  "question_of_the_day": "Neked is érzékeny a bőröd?",
+  "audio_duration_seconds": 47.902,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-03_bőr_DIA-874.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:04:03+00:00",
+    "source_sha256": "9bc813698c0c77592671f712da3b9df5181f8df8bed77b7bddde2c10034697d0",
+    "audio_sha256": "6db87df6ab4379030ff19a793c7e9cc10d6a76005d34ba3168df7f6aa23f08d6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.958,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 4.781,
+        "end_seconds": 5.124
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bőr",
+      "start_seconds": 0.24,
+      "end_seconds": 0.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Végre itt a nyár! Irány a strand!",
+      "start_seconds": 1.62,
+      "end_seconds": 3.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jupiiiiii. (szarkasztikus)",
+      "start_seconds": 3.68,
+      "end_seconds": 4.15,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Jupiiiiii / Júpi",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 198,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Juppi! Ó, mi a...",
+        "score": 0.387,
+        "previous_start": 3.68,
+        "previous_end": 4.15,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj? Nem szereted a nyarat?",
+      "start_seconds": 5.85,
+      "end_seconds": 7.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "A nyarat szeretem, a strandot nem.",
+      "start_seconds": 7.79,
+      "end_seconds": 9.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj már, nincs is jobb, mint napozni egész délután, amíg gyönyörű barna nem lesz a bőröd.",
+      "start_seconds": 10.3,
+      "end_seconds": 16.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy érted addig, amíg vörös nem lesz a bőröd.",
+      "start_seconds": 16.52,
+      "end_seconds": 19.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert egész nap a lakásban ülsz és nem edzed a bőrödet. A bőrt edzeni kell a naphoz.",
+      "start_seconds": 20.26,
+      "end_seconds": 26.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vaaaagy, érzékeny bőrrel nem kell a napra menni. Probléma megoldva.",
+      "start_seconds": 26.43,
+      "end_seconds": 32.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Vaaaagy / vagy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha minden héten járnál szoláriumba, akkor nem lenne bajod folyton a bőröddel.",
+      "start_seconds": 33.42,
+      "end_seconds": 38.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Inkább olvasok a légkondis nappaliban, az olcsóbb és a bőrömnek is jobb.",
+      "start_seconds": 39.1,
+      "end_seconds": 44.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked is érzékeny a bőröd?",
+      "start_seconds": 45.23,
+      "end_seconds": 46.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 238
+    }
+  ]
+}

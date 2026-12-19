@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-608",
+  "title": "álhír",
+  "audio_filename": "2025-09-25_álhír_DIA-608.mp3",
+  "source_page_url": "https://app.notion.com/p/lh-r-2788e65dfc5880c5b57efb3b2765ae64",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hallottad, hogy Budapest jövőre újra szétválik?",
+    "Hogy mi?",
+    "Olvastam a neten, hogy külön város lesz Buda és Pest.",
+    "Zoli, ez biztosan kamu! Ezt hol olvastad?",
+    "Hát itt, ezen a weboldalon. Azt írják, hogy a külföldiek soha nem tudják, melyik oldal a budai, és melyik a pesti, és ez nagyon nagy probléma.",
+    "Jaj Zoli, de hisz’ egy egy álhír oldal! Itt egyik hír sem igaz.",
+    "Honnan tudod?",
+    "Nézd meg, mit írnak az oldal alján!",
+    "“Álhír-portál, 1543 óta” … De hát 1543-ban még nem is volt internet.",
+    "Jaj, Zoli..."
+  ],
+  "question_of_the_day": "Te gyakran találkozol álhírekkel online?",
+  "audio_duration_seconds": 51.051,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_álhír_DIA-608.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:32:22+00:00",
+    "source_sha256": "2ba0dbf07310fe4915ff1d985fe3ab0052bf425f8e8f5cfb377cfb607f44b2b2",
+    "audio_sha256": "32426be181f4bf440d4f0b266bee7deed7542b64c1800f4fca796eaf2d9c55ff",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.974,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aj,",
+        "start_seconds": 11.322,
+        "end_seconds": 11.523
+      },
+      {
+        "text": "Jó",
+        "start_seconds": 26.13,
+        "end_seconds": 26.295
+      },
+      {
+        "text": "Elég",
+        "start_seconds": 27.36,
+        "end_seconds": 27.522
+      },
+      {
+        "text": "Őőő,",
+        "start_seconds": 36.504,
+        "end_seconds": 36.748
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "álhír",
+      "start_seconds": 0.49,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hallottad, hogy Budapest jövőre újra szétválik?",
+      "start_seconds": 2.29,
+      "end_seconds": 5.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mi?",
+      "start_seconds": 6.01,
+      "end_seconds": 6.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olvastam a neten, hogy külön város lesz Buda és Pest.",
+      "start_seconds": 7.52,
+      "end_seconds": 10.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Zoli, ez biztosan kamu! Ezt hol olvastad?",
+      "start_seconds": 11.23,
+      "end_seconds": 14.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: kamu / kammú.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát itt, ezen a weboldalon. Azt írják, hogy a külföldiek soha nem tudják, melyik oldal a budai, és melyik a pesti, és ez nagyon nagy probléma.",
+      "start_seconds": 15.04,
+      "end_seconds": 25.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj Zoli, de hisz’ egy egy álhír oldal! Itt egyik hír sem igaz.",
+      "start_seconds": 26.04,
+      "end_seconds": 30.76,
+      "word_match_coverage": 0.846,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Jaj, de | Written / recognized: Zoli / éjszóli!; hisz / szó,; egy / hogy; álhír / álhíró",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudod?",
+      "start_seconds": 31.1,
+      "end_seconds": 32.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd meg, mit írnak az oldal alján!",
+      "start_seconds": 32.55,
+      "end_seconds": 34.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "“Álhír-portál, 1543 óta” … De hát 1543-ban még nem is volt internet.",
+      "start_seconds": 36.44,
+      "end_seconds": 45.3,
+      "word_match_coverage": 0.846,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Álhír, 1543 | Written / recognized: portál / álhírportál; ban / 1543-ban; internet / internát.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, Zoli...",
+      "start_seconds": 45.67,
+      "end_seconds": 46.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Jaj / Aj,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran találkozol álhírekkel online?",
+      "start_seconds": 47.9,
+      "end_seconds": 50.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

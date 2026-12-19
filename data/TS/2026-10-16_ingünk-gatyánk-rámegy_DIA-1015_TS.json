@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1015",
+  "title": "ingünk-gatyánk rámegy",
+  "audio_filename": "2026-10-16_ingünk-gatyánk-rámegy_DIA-1015.mp3",
+  "source_page_url": "https://app.notion.com/p/ing-nk-gaty-nk-r-megy-3fa8e65dfc588015b2a9f84de44b9939",
+  "language": "hu",
+  "dialogue_lines": [
+    "Olyan szép ez a környék!",
+    "Igen, én is imádom.",
+    "Nem akarsz ide költözni?",
+    "Persze, hogy akarok, de lehetetlen. Ingünk-gatyánk rámenne itt egy lakásra.",
+    "Annyira drágák itt a lakások?",
+    "Nagyon. Ezen a környéken egy ezeréves, háromszobás lakás drágább, mint a 18. kerületben egy új építésű négyszobás kertes ház.",
+    "Komolyan??",
+    "Ühüm.",
+    "Ó. Akkor marad a 18. kerület.",
+    "Szerintem is."
+  ],
+  "question_of_the_day": "Hova költöznél, ha a pénz nem számítana?",
+  "audio_duration_seconds": 38.462,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-10-16_ingünk-gatyánk-rámegy_DIA-1015.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:46:00+00:00",
+    "source_sha256": "bb43abc281639376df45b334ac6fa4e50a784702701f1dfd563f2eef8db8ec68",
+    "audio_sha256": "ab003df6a0c2700faf0f9a7e8e096fd6450c0485c313928e8f108d1f8a50cf94",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.984,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 13.336,
+        "end_seconds": 13.376
+      },
+      {
+        "text": "ezer",
+        "start_seconds": 18.948,
+        "end_seconds": 19.21
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ingünk-gatyánk rámegy",
+      "start_seconds": 0.57,
+      "end_seconds": 2.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan szép ez a környék!",
+      "start_seconds": 3.33,
+      "end_seconds": 4.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, én is imádom.",
+      "start_seconds": 5.14,
+      "end_seconds": 6.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem akarsz ide költözni?",
+      "start_seconds": 7.01,
+      "end_seconds": 8.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 300
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, hogy akarok, de lehetetlen. Ingünk-gatyánk rámenne itt egy lakásra.",
+      "start_seconds": 8.63,
+      "end_seconds": 14.07,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: egy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Annyira drágák itt a lakások?",
+      "start_seconds": 14.59,
+      "end_seconds": 16.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon. Ezen a környéken egy ezeréves, háromszobás lakás drágább, mint a 18. kerületben egy új építésű négyszobás kertes ház.",
+      "start_seconds": 16.41,
+      "end_seconds": 26.39,
+      "word_match_coverage": 0.895,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: új, ház | Written / recognized: ezeréves / éves; építésű / újépítésű; kertes / kertesház.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan??",
+      "start_seconds": 27.15,
+      "end_seconds": 27.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ühüm.",
+      "start_seconds": 28.27,
+      "end_seconds": 28.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Ühüm / Mhm.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Akkor marad a 18. kerület.",
+      "start_seconds": 29.89,
+      "end_seconds": 32.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is.",
+      "start_seconds": 33.02,
+      "end_seconds": 33.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "closing_question",
+      "text": "Hova költöznél, ha a pénz nem számítana?",
+      "start_seconds": 35.22,
+      "end_seconds": 37.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    }
+  ]
+}

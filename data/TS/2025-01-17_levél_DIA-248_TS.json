@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-248",
+  "title": "levél",
+  "audio_filename": "2025-01-17_levél_DIA-248.mp3",
+  "source_page_url": "https://app.notion.com/p/lev-l-16e8e65dfc588017ae50dee2db31d9d8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Kaptál egy levelet.",
+    "Levelet? Postán?",
+    "Igen.",
+    "Kitől?",
+    "Valami Annától.",
+    "Annától? Londonból?",
+    "Aha.",
+    "De kedves! … Ó, boldog szülinapot akar kívánni.",
+    "És ezért kézzel írt egy levelet, elment a postára Londonban, és feladta Magyarországra?",
+    "Úgy tűnik. Ezer éve nem kaptam már kézzel írt levelet!",
+    "Én szerintem még soha nem kaptam kézzel írt levelet.",
+    "De nagyon jólesett, válaszolok is neki!",
+    "Kézzel?",
+    "Persze. Veszek valami szép levélpapírt. Lehet még olyat kapni?",
+    "Honnan tudjam? Én maradok inkább az emailnél."
+  ],
+  "question_of_the_day": "Szoktál levelet kapni ismerősöktől? És te szoktál küldeni?",
+  "audio_duration_seconds": 46.093,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-17_levél_DIA-248.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:31:11+00:00",
+    "source_sha256": "b81e9836486e9c32326bc63df5eb6051a2233b41ed36254aa13475ecbc1e2cea",
+    "audio_sha256": "b4973e4d09207c296f5793f10a2dd0ca8e80edbdb2f479b12b08897921a6e898",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 0.857
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szuli",
+        "start_seconds": 12.713,
+        "end_seconds": 12.914
+      },
+      {
+        "text": "jól",
+        "start_seconds": 29.61,
+        "end_seconds": 29.791
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 33.385,
+        "end_seconds": 33.506
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "levél",
+      "start_seconds": 0.45,
+      "end_seconds": 0.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kaptál egy levelet.",
+      "start_seconds": 1.57,
+      "end_seconds": 2.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Levelet? Postán?",
+      "start_seconds": 3.02,
+      "end_seconds": 4.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 4.67,
+      "end_seconds": 5.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kitől?",
+      "start_seconds": 5.39,
+      "end_seconds": 5.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami Annától.",
+      "start_seconds": 6.24,
+      "end_seconds": 7.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Annától? Londonból?",
+      "start_seconds": 7.83,
+      "end_seconds": 9.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 320
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 9.84,
+      "end_seconds": 10.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 267
+    },
+    {
+      "kind": "dialogue",
+      "text": "De kedves! … Ó, boldog szülinapot akar kívánni.",
+      "start_seconds": 10.56,
+      "end_seconds": 14.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: szülinapot / napot; akar / akart",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ezért kézzel írt egy levelet, elment a postára Londonban, és feladta Magyarországra?",
+      "start_seconds": 14.73,
+      "end_seconds": 20.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy tűnik. Ezer éve nem kaptam már kézzel írt levelet!",
+      "start_seconds": 20.79,
+      "end_seconds": 24.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én szerintem még soha nem kaptam kézzel írt levelet.",
+      "start_seconds": 25.25,
+      "end_seconds": 28.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "De nagyon jólesett, válaszolok is neki!",
+      "start_seconds": 29.08,
+      "end_seconds": 31.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: jólesett / esett,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kézzel?",
+      "start_seconds": 31.49,
+      "end_seconds": 32.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Veszek valami szép levélpapírt. Lehet még olyat kapni?",
+      "start_seconds": 32.4,
+      "end_seconds": 36.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudjam? Én maradok inkább az emailnél.",
+      "start_seconds": 36.84,
+      "end_seconds": 40.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál levelet kapni ismerősöktől? És te szoktál küldeni?",
+      "start_seconds": 41.43,
+      "end_seconds": 45.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 265
+    }
+  ]
+}

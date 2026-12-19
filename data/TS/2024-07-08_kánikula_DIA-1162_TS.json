@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1162",
+  "title": "kánikula",
+  "audio_filename": "2024-07-08_kánikula_DIA-1162.mp3",
+  "source_page_url": "https://app.notion.com/p/k-nikula-6fc80e5d25d545bc968f593a796b033e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hány fok van ma?",
+    "Nem tudom… Szerintem legalább 100.",
+    "Mindjárt megnézem. … Az internet szerint ma Budapesten 37 fok van.",
+    "Jézusom! Kánikula van.",
+    "Igen. És holnap még melegebb lesz.",
+    "Komolyan?",
+    "Aha. 39 fok lesz.",
+    "Jézusom! Biztos, hogy egész nap itthon maradok.",
+    "Én is.",
+    "És hétvégén milyen idő lesz?",
+    "Hétvégén egy kicsit hidegebb lesz.",
+    "Az mit jelent?",
+    "Csak 34 fok lesz.",
+    "Pf."
+  ],
+  "question_of_the_day": "Nálatok gyakran van kánikula?",
+  "audio_duration_seconds": 41.469,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_kánikula_DIA-1162.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:16:44+00:00",
+    "source_sha256": "69bd653e17c6efd07fcc13e50002927999423655bca3218e276eb32d44ff2e38",
+    "audio_sha256": "ad6bd2d0d69c5f5290b3822580feb3b375c618a9070ce496e8918e9159d574c8",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "fok",
+        "start_seconds": 35.939,
+        "end_seconds": 36.144
+      },
+      {
+        "text": "lesz.",
+        "start_seconds": 36.185,
+        "end_seconds": 36.43
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kánikula",
+      "start_seconds": 0.46,
+      "end_seconds": 1.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hány fok van ma?",
+      "start_seconds": 3.41,
+      "end_seconds": 4.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom… Szerintem legalább 100.",
+      "start_seconds": 4.84,
+      "end_seconds": 7.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 100 / száz.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindjárt megnézem. … Az internet szerint ma Budapesten 37 fok van.",
+      "start_seconds": 8.17,
+      "end_seconds": 13.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom! Kánikula van.",
+      "start_seconds": 15.19,
+      "end_seconds": 16.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. És holnap még melegebb lesz.",
+      "start_seconds": 17.52,
+      "end_seconds": 20.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 20.63,
+      "end_seconds": 21.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. 39 fok lesz.",
+      "start_seconds": 21.45,
+      "end_seconds": 22.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "A 39 fok lesz.",
+        "score": 0.955,
+        "previous_start": 21.55,
+        "previous_end": 22.1
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom! Biztos, hogy egész nap itthon maradok.",
+      "start_seconds": 24.3,
+      "end_seconds": 27.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is.",
+      "start_seconds": 27.56,
+      "end_seconds": 28.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hétvégén milyen idő lesz?",
+      "start_seconds": 28.79,
+      "end_seconds": 30.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hétvégén egy kicsit hidegebb lesz.",
+      "start_seconds": 31.34,
+      "end_seconds": 33.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az mit jelent?",
+      "start_seconds": 33.65,
+      "end_seconds": 34.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak 34 fok lesz.",
+      "start_seconds": 34.74,
+      "end_seconds": 35.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pf.",
+      "start_seconds": 35.84,
+      "end_seconds": 36.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: Pf / 4",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok gyakran van kánikula?",
+      "start_seconds": 38.63,
+      "end_seconds": 40.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 135
+    }
+  ]
+}

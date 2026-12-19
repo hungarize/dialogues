@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1118",
+  "title": "először",
+  "audio_filename": "2024-07-22_először_DIA-1118.mp3",
+  "source_page_url": "https://app.notion.com/p/el-sz-r-563259e692eb40068a1b49f266ea0680",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mióta élsz Magyarországon?",
+    "2019 óta.",
+    "És szeretsz itt élni?",
+    "Imádok! Budapest gyönyörű város. Imádom az épületeket, az ételeket, az embereket… Mindent.",
+    "És előtte voltál Magyarországon?",
+    "Persze, nagyon sokszor voltam itt. Először 2000-ben voltam itt egy konferencián."
+  ],
+  "question_of_the_day": "Mikor voltál először Magyarországon?",
+  "audio_duration_seconds": 28.176,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-22_először_DIA-1118.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:32:42+00:00",
+    "source_sha256": "b0d09d62df3587b347f5cae778a42a30020efb6b513bef8d46a248214392b250",
+    "audio_sha256": "3f9a5f7be20cb0d54aecfc57af18065d493d5ee24a76c99811218af1327562f2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "először",
+      "start_seconds": 0.14,
+      "end_seconds": 0.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mióta élsz Magyarországon?",
+      "start_seconds": 1.3,
+      "end_seconds": 2.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "2019 óta.",
+      "start_seconds": 3.12,
+      "end_seconds": 3.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És szeretsz itt élni?",
+      "start_seconds": 5.93,
+      "end_seconds": 7.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádok! Budapest gyönyörű város. Imádom az épületeket, az ételeket, az embereket… Mindent.",
+      "start_seconds": 7.34,
+      "end_seconds": 15.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És előtte voltál Magyarországon?",
+      "start_seconds": 15.76,
+      "end_seconds": 17.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, nagyon sokszor voltam itt. Először 2000-ben voltam itt egy konferencián.",
+      "start_seconds": 18.22,
+      "end_seconds": 24.35,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: 2000 | Written / recognized: ben / 2000-ben",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mikor voltál először Magyarországon?",
+      "start_seconds": 25.2,
+      "end_seconds": 27.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 171
+    }
+  ]
+}

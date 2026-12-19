@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1293",
+  "title": "végre-valahára",
+  "audio_filename": "2023-09-27_végre-valahára_DIA-1293.mp3",
+  "source_page_url": "https://app.notion.com/p/v-gre-valah-ra-a84123ce5cba40caa945504ca7d54d8c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ez a nagy doboz a kertben az, amire gondolok?",
+    "Ha az előszobaszekrényre gondolsz, akkor igen.",
+    "Végre-valahára megjött?",
+    "Igen.",
+    "Ideje volt! Mikor rendeltük? 2 hete?",
+    "Van az 3 is. De most itt van.",
+    "Jaj, de jó, végre rend lesz az előszobában!",
+    "Igen, az tényleg jó lesz. Azonban…",
+    "Azonban mi?",
+    "Még össze is kell szerelnünk ezt a szekrényt. És ahogy ismerem magunkat, ez újabb 1-2 hét lesz.",
+    "Hát, a jövő hétre nagy esőket mondanak, szóval nem lenne jó hetekig kint hagyni a dobozt a kertben.",
+    "Oké, akkor a hétvégén összeszereljük."
+  ],
+  "question_of_the_day": "Fejezd be a mondatot: … végre-valahára …",
+  "audio_duration_seconds": 49.758,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-09-27_végre-valahára_DIA-1293.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:58:44+00:00",
+    "source_sha256": "f24c3ec0030f14076ecf3cdab9fa81d16326d7cf13504a8f9fab4c035c2acbd8",
+    "audio_sha256": "41a4f2bd6692adaa3b74f9f1bb8d46b7a2a2a5e7b3d245632fce1b6ac86fa276",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.996,
+    "unmatched_recognized_words": [
+      {
+        "text": "előszoba",
+        "start_seconds": 7.625,
+        "end_seconds": 8.048
+      },
+      {
+        "text": "mi?",
+        "start_seconds": 27.277,
+        "end_seconds": 27.42
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "végre-valahára",
+      "start_seconds": 0.81,
+      "end_seconds": 1.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez a nagy doboz a kertben az, amire gondolok?",
+      "start_seconds": 3.64,
+      "end_seconds": 6.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha az előszobaszekrényre gondolsz, akkor igen.",
+      "start_seconds": 7.38,
+      "end_seconds": 9.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: előszobaszekrényre / szekrényre",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 263
+    },
+    {
+      "kind": "dialogue",
+      "text": "Végre-valahára megjött?",
+      "start_seconds": 10.27,
+      "end_seconds": 11.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 12.04,
+      "end_seconds": 12.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ideje volt! Mikor rendeltük? 2 hete?",
+      "start_seconds": 12.89,
+      "end_seconds": 16.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: 2 / Két",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van az 3 is. De most itt van.",
+      "start_seconds": 16.34,
+      "end_seconds": 18.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de jó, végre rend lesz az előszobában!",
+      "start_seconds": 19.33,
+      "end_seconds": 22.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, az tényleg jó lesz. Azonban…",
+      "start_seconds": 22.79,
+      "end_seconds": 25.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azonban mi?",
+      "start_seconds": 26.37,
+      "end_seconds": 27.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még össze is kell szerelnünk ezt a szekrényt. És ahogy ismerem magunkat, ez újabb 1-2 hét lesz.",
+      "start_seconds": 28.16,
+      "end_seconds": 34.36,
+      "word_match_coverage": 0.944,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: 1 | Written / recognized: 2 / egy-két",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 244
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a jövő hétre nagy esőket mondanak, szóval nem lenne jó hetekig kint hagyni a dobozt a kertben.",
+      "start_seconds": 34.7,
+      "end_seconds": 41.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, akkor a hétvégén összeszereljük.",
+      "start_seconds": 42.1,
+      "end_seconds": 44.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "closing_question",
+      "text": "Fejezd be a mondatot: … végre-valahára …",
+      "start_seconds": 45.62,
+      "end_seconds": 49.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118
+    }
+  ]
+}

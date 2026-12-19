@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-279",
+  "title": "egy köpésre van",
+  "audio_filename": "2025-01-16_egy-köpésre-van_DIA-279.mp3",
+  "source_page_url": "https://app.notion.com/p/egy-k-p-sre-van-1758e65dfc588086b866c04b3f326181",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit vacsizunk?",
+    "Amit találunk a hűtőben.",
+    "Ne már! Nem akarok ma is szendvicset enni. Menjünk el valahova vacsorázni!",
+    "Egy étterembe? Mit ünneplünk?",
+    "Nem kell ahhoz ünnep, hogy étterembe menjünk.",
+    "Hát jó… De tudod, én most nem ehetek se cukrot, se glutént, se tejtermékeket.",
+    "Nem baj. Találtam egy jó vegán éttermet neked. Minden étel glutén- és tejmentes.",
+    "Te kerestél nekem vegán éttermet? Gyanús vagy… Biztos nem ünneplünk semmit?",
+    "Nem. Na, akkor mehetünk?",
+    "Oké. És hol van ez az étterem?",
+    "Egy köpésre innen. A Jászai Mari tér közelében.",
+    "Az tényleg egy köpésre van. Oké. Veszem a kabátomat."
+  ],
+  "question_of_the_day": "Van a közeledben jó étterem? Gyakran mész oda?",
+  "audio_duration_seconds": 55.34,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-16_egy-köpésre-van_DIA-279.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:25:44+00:00",
+    "source_sha256": "a550e1e68278fe17fd209a4997bff093c49609186146d088ee085a70dfb9c5dd",
+    "audio_sha256": "77b106f57fb166f065676de72a0d7074306b7c7cd77ade37736e3ba14f0fed43",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hm,",
+        "start_seconds": 46.261,
+        "end_seconds": 46.423
+      },
+      {
+        "text": "Gyakran.",
+        "start_seconds": 54.68,
+        "end_seconds": 55.238
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "egy köpésre van",
+      "start_seconds": 0.28,
+      "end_seconds": 1.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit vacsizunk?",
+      "start_seconds": 2.07,
+      "end_seconds": 2.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amit találunk a hűtőben.",
+      "start_seconds": 3.64,
+      "end_seconds": 5.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Nem akarok ma is szendvicset enni. Menjünk el valahova vacsorázni!",
+      "start_seconds": 5.78,
+      "end_seconds": 11.35,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: is | Written / recognized: Ne / De; ma / mai",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy étterembe? Mit ünneplünk?",
+      "start_seconds": 11.75,
+      "end_seconds": 14.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kell ahhoz ünnep, hogy étterembe menjünk.",
+      "start_seconds": 14.55,
+      "end_seconds": 17.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát jó… De tudod, én most nem ehetek se cukrot, se glutént, se tejtermékeket.",
+      "start_seconds": 17.53,
+      "end_seconds": 23.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem baj. Találtam egy jó vegán éttermet neked. Minden étel glutén- és tejmentes.",
+      "start_seconds": 23.8,
+      "end_seconds": 30.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te kerestél nekem vegán éttermet? Gyanús vagy… Biztos nem ünneplünk semmit?",
+      "start_seconds": 30.65,
+      "end_seconds": 36.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: ünneplünk / ünnepülünk",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Na, akkor mehetünk?",
+      "start_seconds": 36.61,
+      "end_seconds": 39.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. És hol van ez az étterem?",
+      "start_seconds": 40.08,
+      "end_seconds": 42.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 245
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy köpésre innen. A Jászai Mari tér közelében.",
+      "start_seconds": 42.23,
+      "end_seconds": 45.83,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Mari | Written / recognized: Jászai / Jászai-Mari",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 87
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az tényleg egy köpésre van. Oké. Veszem a kabátomat.",
+      "start_seconds": 46.75,
+      "end_seconds": 50.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van a közeledben jó étterem? Gyakran mész oda?",
+      "start_seconds": 51.54,
+      "end_seconds": 54.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

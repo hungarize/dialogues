@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1279",
+  "title": "eszik",
+  "audio_filename": "2023-12-22_eszik_DIA-1279.mp3",
+  "source_page_url": "https://app.notion.com/p/eszik-a1eaa836acdc4e0db89dfb8a05767758",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit eszünk ma vacsorára?",
+    "Nem tudom. Nincs itthon semmi. Nincs kedved étteremben enni?",
+    "A héten már voltunk egyszer étteremben.",
+    "Akkor vásárolni megyünk?",
+    "Jaj, ne, nincs kedvem vásárolni.",
+    "Akkor, étterembe megyünk.",
+    "Jó, oké. Az új pizzériába a sarkon?",
+    "Benne vagyok!"
+  ],
+  "question_of_the_day": "Te mit eszel ma vacsorára?",
+  "audio_duration_seconds": 28.202,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-22_eszik_DIA-1279.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:24:22+00:00",
+    "source_sha256": "187ebda2824345508c70f1e47609da31ed7fc20fdec928fcbc4f4b4758fde8ea",
+    "audio_sha256": "3a388117dcadcd0fb2177e106ebc08e38a7fbd9aa733274c9c1169bd5f75b8da",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 136,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "eszik",
+      "start_seconds": 0.84,
+      "end_seconds": 1.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit eszünk ma vacsorára?",
+      "start_seconds": 1.87,
+      "end_seconds": 3.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Nincs itthon semmi. Nincs kedved étteremben enni?",
+      "start_seconds": 3.7,
+      "end_seconds": 8.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "A héten már voltunk egyszer étteremben.",
+      "start_seconds": 9.26,
+      "end_seconds": 11.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor vásárolni megyünk?",
+      "start_seconds": 12.19,
+      "end_seconds": 14.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne, nincs kedvem vásárolni.",
+      "start_seconds": 14.59,
+      "end_seconds": 16.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor, étterembe megyünk.",
+      "start_seconds": 17.35,
+      "end_seconds": 19.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, oké. Az új pizzériába a sarkon?",
+      "start_seconds": 19.77,
+      "end_seconds": 23.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: pizzériába / pizzeriába",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Benne vagyok!",
+      "start_seconds": 23.71,
+      "end_seconds": 24.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit eszel ma vacsorára?",
+      "start_seconds": 25.84,
+      "end_seconds": 27.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 168
+    }
+  ]
+}

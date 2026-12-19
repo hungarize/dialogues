@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1432",
+  "title": "horkol",
+  "audio_filename": "2024-08-28_horkol_DIA-1432.mp3",
+  "source_page_url": "https://app.notion.com/p/horkol-ee3e1e43f2d54f738fbe773ab68147fc",
+  "language": "hu",
+  "dialogue_lines": [
+    "Józsi, kelj fel!",
+    "Mmm…",
+    "Józsi! Hahó!",
+    "Mi az? Hány óra van?",
+    "Hajnali 3.",
+    "Mi a baj?",
+    "Nagyon horkolsz.",
+    "És?",
+    "Nem tudok aludni.",
+    "Sajnálom. Nagyon fárasztó hetem volt. Biztos ezért horkolok.",
+    "És nem tudsz esetleg a kanapén horkolni?",
+    "Miért nem alszol te a kanapén?",
+    "Nem én horkolok!"
+  ],
+  "question_of_the_day": "Te horkolsz?",
+  "audio_duration_seconds": 34.416,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-08-28_horkol_DIA-1432.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:55:20+00:00",
+    "source_sha256": "f4168f3518633f9ffc1d811b370e49b88e6bb8b95562e4d2b821343279392f1a",
+    "audio_sha256": "a6d0ecc4f058ff2985e06a1cd139f06d9f6c5bcfdaa656538a1cff7d45e5de4f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "ha",
+        "start_seconds": 5.835,
+        "end_seconds": 5.976
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "horkol",
+      "start_seconds": 0.44,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Józsi, kelj fel!",
+      "start_seconds": 1.88,
+      "end_seconds": 3.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: kelj / kej",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mmm…",
+      "start_seconds": 3.83,
+      "end_seconds": 4.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Mmm / Mmmmm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Józsi! Hahó!",
+      "start_seconds": 5.22,
+      "end_seconds": 6.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Hahó / hó!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az? Hány óra van?",
+      "start_seconds": 7.77,
+      "end_seconds": 10.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hajnali 3.",
+      "start_seconds": 10.25,
+      "end_seconds": 11.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: 3 / három.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj?",
+      "start_seconds": 11.54,
+      "end_seconds": 12.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon horkolsz.",
+      "start_seconds": 12.71,
+      "end_seconds": 14.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 15.39,
+      "end_seconds": 15.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudok aludni.",
+      "start_seconds": 16.51,
+      "end_seconds": 17.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnálom. Nagyon fárasztó hetem volt. Biztos ezért horkolok.",
+      "start_seconds": 18.79,
+      "end_seconds": 23.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "És nem tudsz esetleg a kanapén horkolni?",
+      "start_seconds": 24.02,
+      "end_seconds": 26.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem alszol te a kanapén?",
+      "start_seconds": 28.08,
+      "end_seconds": 30.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 262
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem én horkolok!",
+      "start_seconds": 30.25,
+      "end_seconds": 31.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te horkolsz?",
+      "start_seconds": 32.61,
+      "end_seconds": 33.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

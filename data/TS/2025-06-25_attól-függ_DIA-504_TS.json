@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-504",
+  "title": "Attól függ.",
+  "audio_filename": "2025-06-25_attól-függ_DIA-504.mp3",
+  "source_page_url": "https://app.notion.com/p/att-l-f-gg-21c8e65dfc588098935cda3f36e20e0b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Milyen nap van ma?",
+    "Szerda.",
+    "Még csak? Ah..",
+    "Fáradt vagy?",
+    "Igen. Nem bírom jól ezt a meleget.",
+    "Én sem. Szerencse, hogy van légkondi az irodában.",
+    "Igen. De még így sem könnyű dolgozni. Alig várom a hétvégét.",
+    "Mit csináltok?",
+    "Attól függ, milyen idő lesz. Ha kánikula lesz, nem megyünk sehova. És ti?",
+    "Mi a Balatonra megyünk.",
+    "Ó, az jól hangzik!"
+  ],
+  "question_of_the_day": "Mit csinálsz a hétvégén?",
+  "audio_duration_seconds": 32.289,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_attól-függ_DIA-504.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:17:51+00:00",
+    "source_sha256": "f43f13c16d44c46b2f1602c12cbe991260f7b818d429bd4e6affb495bdb49541",
+    "audio_sha256": "860a8fb7e564b7e9ce561ed6fa84560dd6703e4975146c79a32605b87dd6bcc6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.974,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 4.205,
+        "end_seconds": 4.492
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Attól függ.",
+      "start_seconds": 0.39,
+      "end_seconds": 1.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen nap van ma?",
+      "start_seconds": 2.0,
+      "end_seconds": 2.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerda.",
+      "start_seconds": 3.21,
+      "end_seconds": 3.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még csak? Ah..",
+      "start_seconds": 4.53,
+      "end_seconds": 5.2,
+      "word_match_coverage": 0.667,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "megcsak!",
+        "score": 0.875,
+        "previous_start": 4.53,
+        "previous_end": 5.2,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fáradt vagy?",
+      "start_seconds": 6.12,
+      "end_seconds": 6.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nem bírom jól ezt a meleget.",
+      "start_seconds": 7.78,
+      "end_seconds": 10.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: jól / jó; ezt / lesz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én sem. Szerencse, hogy van légkondi az irodában.",
+      "start_seconds": 10.53,
+      "end_seconds": 14.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Szerencse / Szerencsé,; irodában / iradában.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. De még így sem könnyű dolgozni. Alig várom a hétvégét.",
+      "start_seconds": 14.28,
+      "end_seconds": 19.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csináltok?",
+      "start_seconds": 19.34,
+      "end_seconds": 20.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Attól függ, milyen idő lesz. Ha kánikula lesz, nem megyünk sehova. És ti?",
+      "start_seconds": 20.75,
+      "end_seconds": 25.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a Balatonra megyünk.",
+      "start_seconds": 26.56,
+      "end_seconds": 27.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Balatonra / Balatóra",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, az jól hangzik!",
+      "start_seconds": 28.15,
+      "end_seconds": 29.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 168
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mit csinálsz a hétvégén?",
+      "start_seconds": 30.19,
+      "end_seconds": 31.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hétvégén / hétvégem?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    }
+  ]
+}

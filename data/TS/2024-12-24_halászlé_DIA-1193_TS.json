@@ -1,0 +1,382 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1193",
+  "title": "halászlé",
+  "audio_filename": "2024-12-24_halászlé_DIA-1193.mp3",
+  "source_page_url": "https://app.notion.com/p/hal-szl-7cc7e1d8e3e04e79a682545b9b6a8f73",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit eszünk karácsonykor?",
+    "Halászlét, hát mi mást?",
+    "De ugye lesz más is? Tudod, hogy utálom a halászlét.",
+    "Persze. Lesz rántott hal is.",
+    "És még?",
+    "Harcsapaprikást is csinálhatok.",
+    "Most csak szívatsz, ugye? Utálok minden halételt.",
+    "Persze, hogy csak szívatlak. Lesz töltött pulyka is.",
+    "Nyami!",
+    "Ha segítesz.",
+    "Jaj… Mit kell csinálnom?",
+    "24-én délelőtt megfőzöm a halászlét és a pulykát. A rántott halat frissen készítem majd vacsorára.",
+    "És mit kell segítenem?",
+    "Ki kell takarítanod a lakást, amíg én főzök.",
+    "Ahh… Nem tudok inkább a főzésben segíteni?",
+    "Hát, segítesz halat pucolni?",
+    "Melyik szobával kezdjem a takarítást?"
+  ],
+  "question_of_the_day": "Szereted a halászlét? Milyen ünnepi ételeket szeretsz?",
+  "audio_duration_seconds": 26.749,
+  "alignment_metadata": {
+    "status": "audio_not_confirmed",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-24_halászlé_DIA-1193.mp3",
+    "best_candidate": "2024-12-24_halászlé_DIA-1193.mp3",
+    "best_candidate_folder": "16. Hungarikumok",
+    "best_candidate_score": 0.215,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:10:20+00:00",
+    "source_sha256": "90a40e01885b63614ca59a5bd6ae0b8bc712b1f6518231e4dad6b29bca36c324",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": null,
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.159,
+    "unmatched_recognized_words": [
+      {
+        "text": "le...",
+        "start_seconds": 0.796,
+        "end_seconds": 0.919
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 2.259,
+        "end_seconds": 2.542
+      },
+      {
+        "text": "alig",
+        "start_seconds": 2.582,
+        "end_seconds": 2.804
+      },
+      {
+        "text": "már",
+        "start_seconds": 3.148,
+        "end_seconds": 3.269
+      },
+      {
+        "text": "hétvégét.",
+        "start_seconds": 3.37,
+        "end_seconds": 3.815
+      },
+      {
+        "text": "Mierd.",
+        "start_seconds": 4.798,
+        "end_seconds": 5.169
+      },
+      {
+        "text": "Megyünk",
+        "start_seconds": 6.318,
+        "end_seconds": 6.621
+      },
+      {
+        "text": "nagyimékhoz",
+        "start_seconds": 6.742,
+        "end_seconds": 7.408
+      },
+      {
+        "text": "halászlét",
+        "start_seconds": 7.489,
+        "end_seconds": 8.195
+      },
+      {
+        "text": "enni.",
+        "start_seconds": 8.255,
+        "end_seconds": 8.437
+      },
+      {
+        "text": "finom",
+        "start_seconds": 9.509,
+        "end_seconds": 9.73
+      },
+      {
+        "text": "de",
+        "start_seconds": 10.958,
+        "end_seconds": 11.018
+      },
+      {
+        "text": "sajnos",
+        "start_seconds": 11.079,
+        "end_seconds": 11.381
+      },
+      {
+        "text": "nagyon",
+        "start_seconds": 11.421,
+        "end_seconds": 11.642
+      },
+      {
+        "text": "ritkán.",
+        "start_seconds": 11.683,
+        "end_seconds": 12.045
+      },
+      {
+        "text": "utálom",
+        "start_seconds": 13.983,
+        "end_seconds": 14.407
+      },
+      {
+        "text": "leveseket",
+        "start_seconds": 15.671,
+        "end_seconds": 16.195
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 16.98,
+        "end_seconds": 17.141
+      },
+      {
+        "text": "hal",
+        "start_seconds": 17.242,
+        "end_seconds": 17.564
+      },
+      {
+        "text": "van",
+        "start_seconds": 17.604,
+        "end_seconds": 17.745
+      },
+      {
+        "text": "levesben...",
+        "start_seconds": 17.866,
+        "end_seconds": 18.53
+      },
+      {
+        "text": "legjobb",
+        "start_seconds": 20.666,
+        "end_seconds": 20.99
+      },
+      {
+        "text": "dolog",
+        "start_seconds": 21.01,
+        "end_seconds": 21.213
+      },
+      {
+        "text": "világon.",
+        "start_seconds": 21.314,
+        "end_seconds": 21.557
+      },
+      {
+        "text": "Ettél",
+        "start_seconds": 23.691,
+        "end_seconds": 23.995
+      },
+      {
+        "text": "magyar",
+        "start_seconds": 24.238,
+        "end_seconds": 24.521
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "halászlé",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: halászlé"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit eszünk karácsonykor?",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 0,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: Mit, eszünk, karácsonykor"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halászlét, hát mi mást?",
+      "start_seconds": 0.28,
+      "end_seconds": 0.47,
+      "word_match_coverage": 0.25,
+      "needs_review": true,
+      "line_index": 1,
+      "review_reason": "Not recognized: Halászlét, mi, mást",
+      "recognition_notes": "Written / recognized: hát / Ha"
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ugye lesz más is? Tudod, hogy utálom a halászlét.",
+      "start_seconds": 0.51,
+      "end_seconds": 4.02,
+      "word_match_coverage": 0.3,
+      "needs_review": true,
+      "line_index": 2,
+      "review_reason": "Not recognized: De, ugye, más, is, Tudod, hogy, halászlét",
+      "recognition_notes": "Written / recognized: utálom / várom"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Lesz rántott hal is.",
+      "start_seconds": 6.28,
+      "end_seconds": 6.7,
+      "word_match_coverage": 0.2,
+      "needs_review": true,
+      "line_index": 3,
+      "review_reason": "Not recognized: Persze, Lesz, rántott, is",
+      "recognition_notes": "Written / recognized: hal / a"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És még?",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 4,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: És, még"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Harcsapaprikást is csinálhatok.",
+      "start_seconds": 9.08,
+      "end_seconds": 9.47,
+      "word_match_coverage": 0.333,
+      "needs_review": true,
+      "line_index": 5,
+      "review_reason": "Not recognized: Harcsapaprikást, csinálhatok",
+      "recognition_notes": "Written / recognized: is / Isteni"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most csak szívatsz, ugye? Utálok minden halételt.",
+      "start_seconds": 9.77,
+      "end_seconds": 10.29,
+      "word_match_coverage": 0.143,
+      "needs_review": true,
+      "line_index": 6,
+      "review_reason": "Not recognized: Most, csak, szívatsz, ugye, Utálok, minden",
+      "recognition_notes": "Written / recognized: halételt / halászlét"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, hogy csak szívatlak. Lesz töltött pulyka is.",
+      "start_seconds": 10.33,
+      "end_seconds": 10.77,
+      "word_match_coverage": 0.125,
+      "needs_review": true,
+      "line_index": 7,
+      "review_reason": "Not recognized: Persze, hogy, szívatlak, Lesz, töltött, pulyka, is",
+      "recognition_notes": "Written / recognized: csak / csinál,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyami!",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 8,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: Nyami"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha segítesz.",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 9,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: Ha, segítesz"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj… Mit kell csinálnom?",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 10,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: Jaj, Mit, kell, csinálnom"
+    },
+    {
+      "kind": "dialogue",
+      "text": "24-én délelőtt megfőzöm a halászlét és a pulykát. A rántott halat frissen készítem majd vacsorára.",
+      "start_seconds": 13.09,
+      "end_seconds": 16.78,
+      "word_match_coverage": 0.375,
+      "needs_review": true,
+      "line_index": 11,
+      "review_reason": "Not recognized: délelőtt, megfőzöm, és, a, pulykát, rántott, halat, frissen, készítem, vacsorára",
+      "recognition_notes": "Written / recognized: 24 / Jú,; majd / imádom,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mit kell segítenem?",
+      "start_seconds": 16.86,
+      "end_seconds": 16.94,
+      "word_match_coverage": 0.25,
+      "needs_review": true,
+      "line_index": 12,
+      "review_reason": "Not recognized: mit, kell, segítenem",
+      "recognition_notes": "Written / recognized: És / de"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki kell takarítanod a lakást, amíg én főzök.",
+      "start_seconds": 17.77,
+      "end_seconds": 18.64,
+      "word_match_coverage": 0.125,
+      "needs_review": true,
+      "line_index": 13,
+      "review_reason": "Not recognized: Ki, kell, takarítanod, lakást, amíg, én, főzök"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Nem tudok inkább a főzésben segíteni?",
+      "start_seconds": 20.12,
+      "end_seconds": 20.64,
+      "word_match_coverage": 0.286,
+      "needs_review": true,
+      "line_index": 14,
+      "review_reason": "Not recognized: Nem, tudok, inkább, főzésben, segíteni",
+      "recognition_notes": "Written / recognized: Ahh / Ah,"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, segítesz halat pucolni?",
+      "start_seconds": null,
+      "end_seconds": null,
+      "word_match_coverage": 0.0,
+      "needs_review": true,
+      "line_index": 15,
+      "review_reason": "No words matched; timestamps unavailable | Not recognized: Hát, segítesz, halat, pucolni"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyik szobával kezdjem a takarítást?",
+      "start_seconds": 21.23,
+      "end_seconds": 21.73,
+      "word_match_coverage": 0.2,
+      "needs_review": true,
+      "line_index": 16,
+      "review_reason": "Not recognized: Melyik, szobával, kezdjem, takarítást"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szereted a halászlét? Milyen ünnepi ételeket szeretsz?",
+      "start_seconds": 23.8,
+      "end_seconds": 26.23,
+      "word_match_coverage": 0.429,
+      "needs_review": true,
+      "review_reason": "Not recognized: Szereted, Milyen, ünnepi, ételeket",
+      "recognition_notes": "Written / recognized: a / már; szeretsz / Szeretem!"
+    }
+  ]
+}

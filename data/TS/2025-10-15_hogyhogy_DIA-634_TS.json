@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-634",
+  "title": "Hogyhogy?",
+  "audio_filename": "2025-10-15_hogyhogy_DIA-634.mp3",
+  "source_page_url": "https://app.notion.com/p/Hogyhogy-28c8e65dfc5880c48475efc88dee2e65",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hulla vagyok.",
+    "Hogyhogy?",
+    "Nagyon rosszul aludtam.",
+    "Na, mert?",
+    "Tegnap este elmentünk a Burger Kingbe.",
+    "Oké, és?",
+    "Este 10-kor.",
+    "Este 10-kor mentél a Burger Kingbe enni?",
+    "Aha.",
+    "Hogyhogy?",
+    "Depis voltam. És nagyon megkívántam a sült krumplit. Utólag visszagondolva, ez nem volt a legjobb ötlet.",
+    "Hát tényleg nem. Nem csoda, hogy rosszul aludtál."
+  ],
+  "question_of_the_day": "Mikor és miért aludtál legutóbb rosszul?",
+  "audio_duration_seconds": 35.854,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-10-15_hogyhogy_DIA-634.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:38:47+00:00",
+    "source_sha256": "71a57b18be57a09fa115701baedd5767a02a26a31089523d6f292114fe120b93",
+    "audio_sha256": "e07b9b3737dbec85f754db3e786cdc48d0a07f8e7f8aeb2f28840423a264f5ae",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ezt",
+        "start_seconds": 12.495,
+        "end_seconds": 12.82
+      },
+      {
+        "text": "Úgyhogy",
+        "start_seconds": 24.66,
+        "end_seconds": 25.023
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Hogyhogy?",
+      "start_seconds": 0.51,
+      "end_seconds": 0.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hulla vagyok.",
+      "start_seconds": 2.97,
+      "end_seconds": 3.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 4.15,
+      "end_seconds": 4.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon rosszul aludtam.",
+      "start_seconds": 5.24,
+      "end_seconds": 6.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mert?",
+      "start_seconds": 7.09,
+      "end_seconds": 7.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tegnap este elmentünk a Burger Kingbe.",
+      "start_seconds": 8.45,
+      "end_seconds": 10.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, és?",
+      "start_seconds": 11.06,
+      "end_seconds": 11.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este 10-kor.",
+      "start_seconds": 11.64,
+      "end_seconds": 13.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Este / És...; 10 / a; kor / tízkor...",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este 10-kor mentél a Burger Kingbe enni?",
+      "start_seconds": 13.98,
+      "end_seconds": 16.91,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: 10 | Written / recognized: kor / tízkor",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha.",
+      "start_seconds": 17.22,
+      "end_seconds": 17.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 152
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 18.12,
+      "end_seconds": 18.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 321
+    },
+    {
+      "kind": "dialogue",
+      "text": "Depis voltam. És nagyon megkívántam a sült krumplit. Utólag visszagondolva, ez nem volt a legjobb ötlet.",
+      "start_seconds": 19.48,
+      "end_seconds": 27.32,
+      "word_match_coverage": 0.938,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Utólag",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát tényleg nem. Nem csoda, hogy rosszul aludtál.",
+      "start_seconds": 27.6,
+      "end_seconds": 30.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mikor és miért aludtál legutóbb rosszul?",
+      "start_seconds": 32.45,
+      "end_seconds": 35.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 150
+    }
+  ]
+}

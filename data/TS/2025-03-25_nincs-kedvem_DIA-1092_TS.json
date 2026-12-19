@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1092",
+  "title": "Nincs kedvem.",
+  "audio_filename": "2025-03-25_nincs-kedvem_DIA-1092.mp3",
+  "source_page_url": "https://app.notion.com/p/nincs-kedvem-4af213358275477dbe256745ca40d063",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te mit csinálsz?",
+    "Játszom.",
+    "Azt látom, de miért? Holnapután lesz a vizsgád!",
+    "Tudom, de most nincs kedvem tanulni. Majd tanulok este.",
+    "Pf…",
+    "És te miért nem dolgozol?",
+    "Én dolgozom, csak tartok egy kis szünetet. Iszom egy kávét. Kérsz?",
+    "Most nem, kösz. Majd egy kicsit később.",
+    "Rendben."
+  ],
+  "question_of_the_day": "Egészítsd ki a mondatot: Most nincs kedvem …, majd … .",
+  "audio_duration_seconds": 30.542,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-03-25_nincs-kedvem_DIA-1092.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:10:48+00:00",
+    "source_sha256": "155f1632d0a44d5ba50e79390bfaf2ef1b40f7336e51b175571a5a45bb9458b6",
+    "audio_sha256": "c56b7d3d22e8fbd47e6d4523c945726fdf6532d50829afb057cc0986358d504a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.909,
+    "unmatched_recognized_words": [
+      {
+        "text": "után",
+        "start_seconds": 8.535,
+        "end_seconds": 8.776
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Nincs kedvem.",
+      "start_seconds": 0.88,
+      "end_seconds": 1.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te mit csinálsz?",
+      "start_seconds": 3.81,
+      "end_seconds": 5.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Játszom.",
+      "start_seconds": 5.17,
+      "end_seconds": 6.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt látom, de miért? Holnapután lesz a vizsgád!",
+      "start_seconds": 6.37,
+      "end_seconds": 9.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Holnapután / Holnap",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, de most nincs kedvem tanulni. Majd tanulok este.",
+      "start_seconds": 9.77,
+      "end_seconds": 13.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pf…",
+      "start_seconds": 13.52,
+      "end_seconds": 14.32,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 4,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Pff,",
+        "score": 0.8,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "És te miért nem dolgozol?",
+      "start_seconds": 14.78,
+      "end_seconds": 16.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 297
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én dolgozom, csak tartok egy kis szünetet. Iszom egy kávét. Kérsz?",
+      "start_seconds": 16.49,
+      "end_seconds": 21.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most nem, kösz. Majd egy kicsit később.",
+      "start_seconds": 21.32,
+      "end_seconds": 23.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben.",
+      "start_seconds": 23.84,
+      "end_seconds": 24.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "closing_question",
+      "text": "Egészítsd ki a mondatot: Most nincs kedvem …, majd … .",
+      "start_seconds": 25.3,
+      "end_seconds": 29.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Egészítsd / Egészíts",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-583",
+  "title": "tájékoztat valakit",
+  "audio_filename": "2025-09-11_tájékoztat-valakit_DIA-583.mp3",
+  "source_page_url": "https://app.notion.com/p/t-j-koztat-valakit-26a8e65dfc5880b8a684c966973c1d6d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Halló, tessék, Kovács Péter!",
+    "Jó napot kívánok, én Mészáros Gizella vagyok, a Paprika Bankból keresem. Feltarthatom 5 percre?",
+    "Sajnálom, most nem alkalmas.",
+    "Visszahívhatom a nap folyamán valamikor?",
+    "Megkérdezhetem, hogy milyen ügyben szeretne beszélni velem?",
+    "Egy különleges ajánlattal kapcsolatban keresem Önt.",
+    "Sajnálom, de én elégedett vagyok a jelenlegi bankommal, nem szeretnék váltani.",
+    "Egy teljesen új szolgáltatásról szeretném tájékoztatni Önt, ami kizárólag a mi bankunknál érhető el.",
+    "Köszönöm, de nem érdekel az ajánlat.",
+    "Rendben. További szép napot kívánok Önnek!",
+    "Köszönöm, Önnek is szép napot! Viszonthallásra!",
+    "Viszhall!"
+  ],
+  "question_of_the_day": "Téged gyakran hívnak telefonon marketingesek?",
+  "audio_duration_seconds": 49.309,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-11_tájékoztat-valakit_DIA-583.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:20:00+00:00",
+    "source_sha256": "86ce9ed905e145dfde9ede4b2c2d10a4a4c1275af19579dd0abc54bd356735eb",
+    "audio_sha256": "1aa8f75c86a82d7ca6a775c432daee7af00cc1bb457667ec9dab85b1f86b154a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.974,
+    "unmatched_recognized_words": [
+      {
+        "text": "el.",
+        "start_seconds": 24.2,
+        "end_seconds": 24.28
+      },
+      {
+        "text": "viszont",
+        "start_seconds": 42.734,
+        "end_seconds": 43.037
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tájékoztat valakit",
+      "start_seconds": 0.34,
+      "end_seconds": 1.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halló, tessék, Kovács Péter!",
+      "start_seconds": 3.04,
+      "end_seconds": 5.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Halló / Haló,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot kívánok, én Mészáros Gizella vagyok, a Paprika Bankból keresem. Feltarthatom 5 percre?",
+      "start_seconds": 5.35,
+      "end_seconds": 11.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnálom, most nem alkalmas.",
+      "start_seconds": 11.7,
+      "end_seconds": 13.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Visszahívhatom a nap folyamán valamikor?",
+      "start_seconds": 15.07,
+      "end_seconds": 17.37,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: nap | Written / recognized: folyamán / napfolyamán",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megkérdezhetem, hogy milyen ügyben szeretne beszélni velem?",
+      "start_seconds": 17.81,
+      "end_seconds": 20.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy különleges ajánlattal kapcsolatban keresem Önt.",
+      "start_seconds": 21.51,
+      "end_seconds": 24.16,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Önt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sajnálom, de én elégedett vagyok a jelenlegi bankommal, nem szeretnék váltani.",
+      "start_seconds": 24.4,
+      "end_seconds": 29.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: jelenlegi / jelölegi",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy teljesen új szolgáltatásról szeretném tájékoztatni Önt, ami kizárólag a mi bankunknál érhető el.",
+      "start_seconds": 29.54,
+      "end_seconds": 35.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm, de nem érdekel az ajánlat.",
+      "start_seconds": 35.82,
+      "end_seconds": 38.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. További szép napot kívánok Önnek!",
+      "start_seconds": 38.2,
+      "end_seconds": 40.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm, Önnek is szép napot! Viszonthallásra!",
+      "start_seconds": 40.92,
+      "end_seconds": 43.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Viszonthallásra / halásra.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Viszhall!",
+      "start_seconds": 43.8,
+      "end_seconds": 44.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Viszhall / Viszhal.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged gyakran hívnak telefonon marketingesek?",
+      "start_seconds": 45.56,
+      "end_seconds": 48.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

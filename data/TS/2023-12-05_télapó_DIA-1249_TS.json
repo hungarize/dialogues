@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1249",
+  "title": "Télapó",
+  "audio_filename": "2023-12-05_télapó_DIA-1249.mp3",
+  "source_page_url": "https://app.notion.com/p/T-lap-94baeef19c72435fb90344dc59247d4a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tiszta a csizmád?",
+    "Nem. Miért?",
+    "Holnap jön a Télapó. És a Télapó csak tiszta csizmába hoz ajándékot.",
+    "Ööö… Eszter. 35 éves vagyok. Nem várok a Télapótól ajándékot.",
+    "Jaj, ne már! Nem kérsz csokit? Mogyorót? Mandarint?",
+    "Nem, köszi. Diétázom.",
+    "Én kérek. Az én csizmám már az ablakban van.",
+    "És ki tesz a csizmádba ajándékot? Mert én nem, az biztos!",
+    "A Télapó!",
+    "Ööö… Oké."
+  ],
+  "question_of_the_day": "A te országodban mikor jön a Télapó? Mit hoz a gyerekeknek?",
+  "audio_duration_seconds": 41.469,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-05_télapó_DIA-1249.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:15:47+00:00",
+    "source_sha256": "813cf6f5eb81491aaed98a5d8a1ec2b3be6ce586f10d7f2c13dcbe1810d399bc",
+    "audio_sha256": "23d444e04faa235efd587d65f999e3705e722e2042358580f2df2efa6825cc6b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.95,
+    "unmatched_recognized_words": [
+      {
+        "text": "Öhm,",
+        "start_seconds": 10.581,
+        "end_seconds": 11.142
+      },
+      {
+        "text": "Nyíííí,",
+        "start_seconds": 34.18,
+        "end_seconds": 34.912
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Télapó",
+      "start_seconds": 0.52,
+      "end_seconds": 1.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tiszta a csizmád?",
+      "start_seconds": 1.89,
+      "end_seconds": 2.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 157
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Miért?",
+      "start_seconds": 3.43,
+      "end_seconds": 4.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Holnap jön a Télapó. És a Télapó csak tiszta csizmába hoz ajándékot.",
+      "start_seconds": 5.28,
+      "end_seconds": 10.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Eszter. 35 éves vagyok. Nem várok a Télapótól ajándékot.",
+      "start_seconds": 10.5,
+      "end_seconds": 16.91,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: Ööö",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne már! Nem kérsz csokit? Mogyorót? Mandarint?",
+      "start_seconds": 17.15,
+      "end_seconds": 21.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, köszi. Diétázom.",
+      "start_seconds": 21.5,
+      "end_seconds": 23.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én kérek. Az én csizmám már az ablakban van.",
+      "start_seconds": 24.02,
+      "end_seconds": 27.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ki tesz a csizmádba ajándékot? Mert én nem, az biztos!",
+      "start_seconds": 27.56,
+      "end_seconds": 31.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Télapó!",
+      "start_seconds": 32.49,
+      "end_seconds": 33.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 162
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Oké.",
+      "start_seconds": 33.69,
+      "end_seconds": 35.79,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Nyeee, oké.",
+        "score": 0.429,
+        "previous_start": 35.18,
+        "previous_end": 35.81,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te országodban mikor jön a Télapó? Mit hoz a gyerekeknek?",
+      "start_seconds": 36.65,
+      "end_seconds": 40.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    }
+  ]
+}

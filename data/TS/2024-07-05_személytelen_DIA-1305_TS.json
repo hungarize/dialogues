@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1305",
+  "title": "személytelen",
+  "audio_filename": "2024-07-05_személytelen_DIA-1305.mp3",
+  "source_page_url": "https://app.notion.com/p/szem-lytelen-aff21144bb4e49f3ac64abbad70400d6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Még mindig némettanárt keresel?",
+    "Igen, még mindig.",
+    "Van egy nagyon szupi némettanár barátnőm Győrben. Online szokott tanítani.",
+    "Hááát, nem is tudom. Szerintem az online tanulás olyan személytelen.",
+    "Biztosan személyesebb nem-online tanulni, de nagyon sok előnye is van az online tanulásnak.",
+    "Például?",
+    "Például, hogy nem kell kitakarítani a lakást, ha jön a tanár.",
+    "Hú tényleg basszus. Ha most idejönne egy tanár, akkor kicsit szégyenkeznék, hogy milyen kupi van.",
+    "Na látod.",
+    "De akkor legalább lenne motivációm takarítani.",
+    "Az bizony ráfér a lakásodra.",
+    "Hééé!"
+  ],
+  "question_of_the_day": "Szerinted is személytelen az online tanulás?",
+  "audio_duration_seconds": 46.763,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-05_személytelen_DIA-1305.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:13:48+00:00",
+    "source_sha256": "904e49d54294668aaa1a76ae3832fcaa7e6bc4256e4f0908652b25555741e282",
+    "audio_sha256": "bc2678b64b60fbb5f547deed3c03b3f4d2ae45c879db4eb0d09833779366627d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "német",
+        "start_seconds": 2.826,
+        "end_seconds": 3.13
+      },
+      {
+        "text": "ide",
+        "start_seconds": 30.849,
+        "end_seconds": 31.029
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "személytelen",
+      "start_seconds": 0.58,
+      "end_seconds": 1.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még mindig némettanárt keresel?",
+      "start_seconds": 2.3,
+      "end_seconds": 4.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: némettanárt / tanárt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, még mindig.",
+      "start_seconds": 4.34,
+      "end_seconds": 5.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van egy nagyon szupi némettanár barátnőm Győrben. Online szokott tanítani.",
+      "start_seconds": 6.16,
+      "end_seconds": 11.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: némettanár / német; barátnőm / tanárbarátnőm",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hááát, nem is tudom. Szerintem az online tanulás olyan személytelen.",
+      "start_seconds": 11.59,
+      "end_seconds": 16.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Hááát / Hát,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztosan személyesebb nem-online tanulni, de nagyon sok előnye is van az online tanulásnak.",
+      "start_seconds": 17.3,
+      "end_seconds": 23.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Például?",
+      "start_seconds": 23.75,
+      "end_seconds": 24.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Például, hogy nem kell kitakarítani a lakást, ha jön a tanár.",
+      "start_seconds": 24.9,
+      "end_seconds": 28.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 355
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú tényleg basszus. Ha most idejönne egy tanár, akkor kicsit szégyenkeznék, hogy milyen kupi van.",
+      "start_seconds": 28.6,
+      "end_seconds": 34.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Hú / Ú,; idejönne / jönne",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na látod.",
+      "start_seconds": 34.63,
+      "end_seconds": 35.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "De akkor legalább lenne motivációm takarítani.",
+      "start_seconds": 35.96,
+      "end_seconds": 38.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az bizony ráfér a lakásodra.",
+      "start_seconds": 39.59,
+      "end_seconds": 41.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hééé!",
+      "start_seconds": 41.74,
+      "end_seconds": 42.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Hééé / Hé.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 82
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted is személytelen az online tanulás?",
+      "start_seconds": 43.59,
+      "end_seconds": 45.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 199
+    }
+  ]
+}

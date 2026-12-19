@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1132",
+  "title": "talál",
+  "audio_filename": "2024-05-31_talál_DIA-1132.mp3",
+  "source_page_url": "https://app.notion.com/p/tal-l-5f617dd355904c7cb2b0c113ff4f1ac5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, de cukiii! Miért nem mondtad, hogy vettetek egy kutyát?",
+    "Mert nem vettünk, az utcán találtam szegényt.",
+    "Úristen! Ki dob ki az utcára egy ilyen kis édes kutyust!?",
+    "Nem tudom, nem volt rajta nyakörv.",
+    "Még szerencse, hogy rátaláltatok, mielőtt megfagy ebben a hidegben.",
+    "Igen. Próbáltuk megtalálni a gazdáját is, de senki nem ismerte fel a környéken.",
+    "Akkor megtartjátok?",
+    "Én nagyon szeretném, még soha nem volt kutyám. Már csak egy jó nevet kell találnom neki…",
+    "Legyen Mázli! Az unokatestvérem kutyusát is Mázlinak hívják. Olyan aranyos név, és rá különösen passzol!"
+  ],
+  "question_of_the_day": "Te találtál már valamit az utcán?",
+  "audio_duration_seconds": 45.726,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-31_talál_DIA-1132.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:59:14+00:00",
+    "source_sha256": "76d67df44d0c11c330b46c530d5066c517268d41ec9bc29d9f7e546bdfa2b462",
+    "audio_sha256": "756bd8053b6d1d0b9ff75fc7c5e56611cdb1c28fdae2e8e6af1cabfaa3f73e6d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 34.701,
+        "end_seconds": 34.901
+      },
+      {
+        "text": "unok",
+        "start_seconds": 36.406,
+        "end_seconds": 36.626
+      },
+      {
+        "text": "a",
+        "start_seconds": 36.646,
+        "end_seconds": 36.686
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "talál",
+      "start_seconds": 0.56,
+      "end_seconds": 1.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de cukiii! Miért nem mondtad, hogy vettetek egy kutyát?",
+      "start_seconds": 1.57,
+      "end_seconds": 5.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: cukiii / Cuki!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert nem vettünk, az utcán találtam szegényt.",
+      "start_seconds": 6.03,
+      "end_seconds": 9.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úristen! Ki dob ki az utcára egy ilyen kis édes kutyust!?",
+      "start_seconds": 9.59,
+      "end_seconds": 13.93,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Ki | Written / recognized: dob / kidobd",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, nem volt rajta nyakörv.",
+      "start_seconds": 14.12,
+      "end_seconds": 16.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még szerencse, hogy rátaláltatok, mielőtt megfagy ebben a hidegben.",
+      "start_seconds": 16.97,
+      "end_seconds": 20.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Próbáltuk megtalálni a gazdáját is, de senki nem ismerte fel a környéken.",
+      "start_seconds": 20.95,
+      "end_seconds": 26.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: környéken / környékem.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor megtartjátok?",
+      "start_seconds": 26.97,
+      "end_seconds": 28.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én nagyon szeretném, még soha nem volt kutyám. Már csak egy jó nevet kell találnom neki…",
+      "start_seconds": 28.75,
+      "end_seconds": 34.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Legyen Mázli! Az unokatestvérem kutyusát is Mázlinak hívják. Olyan aranyos név, és rá különösen passzol!",
+      "start_seconds": 34.94,
+      "end_seconds": 41.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: unokatestvérem / testvérem",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te találtál már valamit az utcán?",
+      "start_seconds": 42.61,
+      "end_seconds": 45.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

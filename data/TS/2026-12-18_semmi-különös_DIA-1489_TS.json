@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1489",
+  "title": "semmi különös",
+  "audio_filename": "2026-12-18_semmi-különös_DIA-1489.mp3",
+  "source_page_url": "https://app.notion.com/p/semmi-k-l-n-s-4398e65dfc5880a3a38acb3d2c1efd58",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Zsombi! Mizu?",
+    "Semmi különös. Miért?",
+    "Dolgozol a két ünnep között?",
+    "Nem, január negyedikéig szabadságon vagyok.",
+    "Szuper! Nincs kedved csinálni valamit holnap? Én egy kicsit unatkozom.",
+    "Holnap? Milyen nap van ma?",
+    "Kedd.",
+    "Akkor holnap szerda van?",
+    "Ööö… igen. A kedd után szerda jön.",
+    "Jól van, jól van. A szerda nem jó. Családi program lesz. De csütörtökön ráérek.",
+    "Oké, a csütörtök is jó nekem."
+  ],
+  "question_of_the_day": "Te mit csinálsz a két ünnep között?",
+  "audio_duration_seconds": 39.755,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-12-18_semmi-különös_DIA-1489.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:17:00+00:00",
+    "source_sha256": "2d296a34124e388ec42f415a25da8c2c2e473bf41116d68b0c2394ba3cb2c276",
+    "audio_sha256": "87476c57a9313f688f9a521bb20003f8275f8551c3da86bd70f28210d8ca2296",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.961,
+    "unmatched_recognized_words": [
+      {
+        "text": "4-éig",
+        "start_seconds": 9.089,
+        "end_seconds": 9.653
+      },
+      {
+        "text": "vagy",
+        "start_seconds": 33.348,
+        "end_seconds": 33.449
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "semmi különös",
+      "start_seconds": 0.54,
+      "end_seconds": 1.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Zsombi! Mizu?",
+      "start_seconds": 1.86,
+      "end_seconds": 2.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Mizu / mitú?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi különös. Miért?",
+      "start_seconds": 3.49,
+      "end_seconds": 5.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dolgozol a két ünnep között?",
+      "start_seconds": 6.06,
+      "end_seconds": 7.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, január negyedikéig szabadságon vagyok.",
+      "start_seconds": 7.53,
+      "end_seconds": 10.84,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: negyedikéig",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper! Nincs kedved csinálni valamit holnap? Én egy kicsit unatkozom.",
+      "start_seconds": 11.1,
+      "end_seconds": 15.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Holnap? Milyen nap van ma?",
+      "start_seconds": 16.26,
+      "end_seconds": 18.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kedd.",
+      "start_seconds": 18.64,
+      "end_seconds": 19.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Kedd / Kent.",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor holnap szerda van?",
+      "start_seconds": 19.91,
+      "end_seconds": 21.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… igen. A kedd után szerda jön.",
+      "start_seconds": 21.96,
+      "end_seconds": 24.4,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Ööö",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, jól van. A szerda nem jó. Családi program lesz. De csütörtökön ráérek.",
+      "start_seconds": 24.81,
+      "end_seconds": 31.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, a csütörtök is jó nekem.",
+      "start_seconds": 32.82,
+      "end_seconds": 34.74,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: a",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit csinálsz a két ünnep között?",
+      "start_seconds": 36.44,
+      "end_seconds": 38.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 148
+    }
+  ]
+}

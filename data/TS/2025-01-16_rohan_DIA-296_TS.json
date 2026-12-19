@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-296",
+  "title": "rohan",
+  "audio_filename": "2025-01-16_rohan_DIA-296.mp3",
+  "source_page_url": "https://app.notion.com/p/rohan-17c8e65dfc588077808fcbd2cd60d15d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Zsófi! Szia!",
+    "Szia, Máté.",
+    "Hogy vagy?",
+    "Jól, köszi. Éppen a nyelviskolába rohanok.",
+    "Jaj, te mindig rohansz valahova! Miért mész nyelviskolába?",
+    "Franciául tanulok.",
+    "Franciául? Miért?",
+    "Jövőre Franciaországba költözünk.",
+    "Komolyan? Hogyhogy?",
+    "Jaj, ez hosszú sztori, és most tényleg rohanok. Nem iszunk egy kávét valamikor?",
+    "De, jó ötlet!",
+    "Oké, akkor majd írok, és megbeszéljük. Puszi, szia!"
+  ],
+  "question_of_the_day": "Te is gyakran rohansz?",
+  "audio_duration_seconds": 37.731,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-16_rohan_DIA-296.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:29:22+00:00",
+    "source_sha256": "05eca9bfe40bb3594ba4e1b5f9960be3b20c90aad7daa49a5dcdd2ad093c948e",
+    "audio_sha256": "4bac55042ade1b2ca152dc1da38d6d55058afcc7433f4ddef138d477528382e0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 3.505,
+        "end_seconds": 3.587
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 17.522,
+        "end_seconds": 17.944
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rohan",
+      "start_seconds": 0.46,
+      "end_seconds": 1.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Zsófi! Szia!",
+      "start_seconds": 1.76,
+      "end_seconds": 2.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Máté.",
+      "start_seconds": 3.32,
+      "end_seconds": 4.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy vagy?",
+      "start_seconds": 4.6,
+      "end_seconds": 5.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól, köszi. Éppen a nyelviskolába rohanok.",
+      "start_seconds": 6.46,
+      "end_seconds": 9.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, te mindig rohansz valahova! Miért mész nyelviskolába?",
+      "start_seconds": 9.31,
+      "end_seconds": 13.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Franciául tanulok.",
+      "start_seconds": 13.29,
+      "end_seconds": 14.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Franciául? Miért?",
+      "start_seconds": 15.04,
+      "end_seconds": 17.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jövőre Franciaországba költözünk.",
+      "start_seconds": 18.19,
+      "end_seconds": 20.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Hogyhogy?",
+      "start_seconds": 20.75,
+      "end_seconds": 22.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ez hosszú sztori, és most tényleg rohanok. Nem iszunk egy kávét valamikor?",
+      "start_seconds": 23.25,
+      "end_seconds": 28.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, jó ötlet!",
+      "start_seconds": 28.71,
+      "end_seconds": 30.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, akkor majd írok, és megbeszéljük. Puszi, szia!",
+      "start_seconds": 30.53,
+      "end_seconds": 34.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: szia / zia!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is gyakran rohansz?",
+      "start_seconds": 35.57,
+      "end_seconds": 37.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-126",
+  "title": "sokan",
+  "audio_filename": "2024-10-09_sokan_DIA-126.mp3",
+  "source_page_url": "https://app.notion.com/p/sokan-1198e65dfc5880ad9810e28e3b767b3b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szeretnék egy új cipőt. Jössz velem vásárolni?",
+    "Hova?",
+    "Nem tudom, valamelyik plázába.",
+    "Biztos, hogy nem megyek plázába. Ott mindig nagyon sokan vannak.",
+    "Csütörtök délelőtt van. Az emberek dolgoznak. Biztos, hogy most nincsenek sokan.",
+    "Tényleg, te miért nem dolgozol most?",
+    "Szabadnapom van."
+  ],
+  "question_of_the_day": "Szeretsz plázában vásárolni? Nem zavar, ha sokan vannak?",
+  "audio_duration_seconds": 30.254,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-09_sokan_DIA-126.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:20:42+00:00",
+    "source_sha256": "fd4d9ccf5db5da9b83ccaa85f95b6f4c9a50d4ddef460b2170e0a57241ec131f",
+    "audio_sha256": "27065bcbe47291c1139db3f9e7797c5a88925c8f26f41577a60fe975a69521af",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 135,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "napom",
+        "start_seconds": 23.214,
+        "end_seconds": 23.478
+      },
+      {
+        "text": "A",
+        "start_seconds": 30.088,
+        "end_seconds": 30.11
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "sokan",
+      "start_seconds": 0.17,
+      "end_seconds": 0.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretnék egy új cipőt. Jössz velem vásárolni?",
+      "start_seconds": 1.57,
+      "end_seconds": 4.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 294
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova?",
+      "start_seconds": 4.88,
+      "end_seconds": 5.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, valamelyik plázába.",
+      "start_seconds": 5.73,
+      "end_seconds": 7.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos, hogy nem megyek plázába. Ott mindig nagyon sokan vannak.",
+      "start_seconds": 8.06,
+      "end_seconds": 12.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csütörtök délelőtt van. Az emberek dolgoznak. Biztos, hogy most nincsenek sokan.",
+      "start_seconds": 13.28,
+      "end_seconds": 18.39,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: most",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg, te miért nem dolgozol most?",
+      "start_seconds": 18.9,
+      "end_seconds": 22.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szabadnapom van.",
+      "start_seconds": 22.78,
+      "end_seconds": 23.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Szabadnapom / Szabad",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szeretsz plázában vásárolni? Nem zavar, ha sokan vannak?",
+      "start_seconds": 24.7,
+      "end_seconds": 29.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    }
+  ]
+}

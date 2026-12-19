@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-965",
+  "title": "nagybácsi",
+  "audio_filename": "2026-08-14_nagybácsi_DIA-965.mp3",
+  "source_page_url": "https://app.notion.com/p/nagyb-csi-3ac8e65dfc588025b02ffe7ffed68997",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ki ez a cuki baba a képen?",
+    "Az unokahúgom.",
+    "Az unokahúgod?",
+    "Igen. A bátyám lánya.",
+    "Nagyon cuki! Mennyi idős?",
+    "6 hónapos.",
+    "Óóó. Ő az egyetlen unokahúgod?",
+    "A nővéremnek van két fia. Szóval van két unokaöcsém is.",
+    "Ó! Szóval háromszoros nagybácsi vagy.",
+    "Jaj, nem szeretem ezt a szót! Öregnek érzem magam.",
+    "Hát…",
+    "Köszi."
+  ],
+  "question_of_the_day": "Neked van unokahúgod vagy unokaöcséd?",
+  "audio_duration_seconds": 33.055,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-08-14_nagybácsi_DIA-965.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:33:41+00:00",
+    "source_sha256": "6ece56357e69f1f8acb22153d6f842c681e17546a35a0a04c54aeb80cda5a4e9",
+    "audio_sha256": "f4ae567e7bfbe0af710e55bfaa158b350f75589f2f49c92a00e328331dd5fa03",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 2,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nagy",
+        "start_seconds": 0.61,
+        "end_seconds": 0.813
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 2.005,
+        "end_seconds": 2.328
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 4.628,
+        "end_seconds": 5.034
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 6.088,
+        "end_seconds": 6.414
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 9.363,
+        "end_seconds": 9.464
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 14.936,
+        "end_seconds": 15.218
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 18.771,
+        "end_seconds": 19.075
+      },
+      {
+        "text": "nagy",
+        "start_seconds": 21.735,
+        "end_seconds": 21.916
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 30.411,
+        "end_seconds": 30.734
+      },
+      {
+        "text": "unoka",
+        "start_seconds": 31.238,
+        "end_seconds": 31.46
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nagybácsi",
+      "start_seconds": 0.89,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nagybácsi / bácsi.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki ez a cuki baba a képen?",
+      "start_seconds": 2.39,
+      "end_seconds": 4.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az unokahúgom.",
+      "start_seconds": 4.42,
+      "end_seconds": 5.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: unokahúgom / hugom.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az unokahúgod?",
+      "start_seconds": 5.91,
+      "end_seconds": 6.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: unokahúgod / hugod?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 292
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. A bátyám lánya.",
+      "start_seconds": 7.45,
+      "end_seconds": 9.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon cuki! Mennyi idős?",
+      "start_seconds": 9.27,
+      "end_seconds": 11.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "6 hónapos.",
+      "start_seconds": 11.67,
+      "end_seconds": 12.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: 6 / Hat",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Óóó. Ő az egyetlen unokahúgod?",
+      "start_seconds": 12.98,
+      "end_seconds": 15.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Óóó / Ó,; unokahúgod / hugod?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "A nővéremnek van két fia. Szóval van két unokaöcsém is.",
+      "start_seconds": 16.18,
+      "end_seconds": 19.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: unokaöcsém / öcsém",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó! Szóval háromszoros nagybácsi vagy.",
+      "start_seconds": 19.89,
+      "end_seconds": 22.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: nagybácsi / bácsi",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nem szeretem ezt a szót! Öregnek érzem magam.",
+      "start_seconds": 22.75,
+      "end_seconds": 26.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát…",
+      "start_seconds": 26.49,
+      "end_seconds": 27.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Hát / Hááát!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 27.64,
+      "end_seconds": 28.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van unokahúgod vagy unokaöcséd?",
+      "start_seconds": 29.84,
+      "end_seconds": 31.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: unokahúgod / hugod; unokaöcséd / öcséd?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 209
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-468",
+  "title": "ráadásul",
+  "audio_filename": "2025-05-30_ráadásul_DIA-468.mp3",
+  "source_page_url": "https://app.notion.com/p/r-ad-sul-2018e65dfc5880b8bf70c94c476e9942",
+  "language": "hu",
+  "dialogue_lines": [
+    "Borzasztóan meleg van…",
+    "Ne is mondd… és még csak június eleje van! Mi lesz itt júliusban? Meg augusztusban?",
+    "Én nem tudom… De már most nem bírom. És nem működik a légkondink.",
+    "Nekünk nincs is légkondink.",
+    "És nem akartok venni?",
+    "De, nagyon szeretnék. De nagyon drága. Ráadásul csak augusztusban tudnák beszerelni.",
+    "Hú, még két hónap légkondi nélkül?",
+    "Bizony. Nekünk egyébként a fagyasztónk nem működik.",
+    "Hú, az sem jó! Nem tudsz jégkockát csinálni.",
+    "Nem. Ráadásul kiolvadt az összes kaja a fagyasztóban.",
+    "Uhh, basszus."
+  ],
+  "question_of_the_day": "Panaszkodj te is egy kicsit! Használd közben a “ráadásul” szót!",
+  "audio_duration_seconds": 47.139,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_ráadásul_DIA-468.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:00:20+00:00",
+    "source_sha256": "50745f18d8d78aeceb9108a7682ec60c8c3dd213d20f686a51e3eaf2a24e0beb",
+    "audio_sha256": "ebfb694d1f58735d42fc4a1818d081836438b8376da145f2d8b0fab1d2159787",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Pfff,",
+        "start_seconds": 2.925,
+        "end_seconds": 3.188
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 19.182,
+        "end_seconds": 19.343
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ráadásul",
+      "start_seconds": 0.82,
+      "end_seconds": 1.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Borzasztóan meleg van…",
+      "start_seconds": 2.91,
+      "end_seconds": 4.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne is mondd… és még csak június eleje van! Mi lesz itt júliusban? Meg augusztusban?",
+      "start_seconds": 4.63,
+      "end_seconds": 9.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én nem tudom… De már most nem bírom. És nem működik a légkondink.",
+      "start_seconds": 10.18,
+      "end_seconds": 15.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekünk nincs is légkondink.",
+      "start_seconds": 15.57,
+      "end_seconds": 17.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "És nem akartok venni?",
+      "start_seconds": 17.43,
+      "end_seconds": 18.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, nagyon szeretnék. De nagyon drága. Ráadásul csak augusztusban tudnák beszerelni.",
+      "start_seconds": 19.09,
+      "end_seconds": 24.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, még két hónap légkondi nélkül?",
+      "start_seconds": 25.32,
+      "end_seconds": 28.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bizony. Nekünk egyébként a fagyasztónk nem működik.",
+      "start_seconds": 28.12,
+      "end_seconds": 31.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, az sem jó! Nem tudsz jégkockát csinálni.",
+      "start_seconds": 32.16,
+      "end_seconds": 35.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: jégkockát / égkockát",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Ráadásul kiolvadt az összes kaja a fagyasztóban.",
+      "start_seconds": 35.59,
+      "end_seconds": 39.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Uhh, basszus.",
+      "start_seconds": 40.09,
+      "end_seconds": 41.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Uhh / Ú,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "closing_question",
+      "text": "Panaszkodj te is egy kicsit! Használd közben a “ráadásul” szót!",
+      "start_seconds": 42.23,
+      "end_seconds": 46.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Panaszkodj / Banaszkodj",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 177
+    }
+  ]
+}

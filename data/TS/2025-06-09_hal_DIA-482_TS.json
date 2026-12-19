@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-482",
+  "title": "hal",
+  "audio_filename": "2025-06-09_hal_DIA-482.mp3",
+  "source_page_url": "https://app.notion.com/p/hal-20c8e65dfc58808c9610da2e39b352db",
+  "language": "hu",
+  "dialogue_lines": [
+    "Este ünnepeljük anya szülinapját, emlékszel?",
+    "Igen, igen. Melyik étterembe megyünk?",
+    "A Némóba.",
+    "Nem ismerem.",
+    "Még én sem voltam. Valami hal étterem.",
+    "Hal étterem?? Csak halat lehet ott enni?",
+    "Nem tudom.",
+    "Utálom a halat.",
+    "De most nem a te szülinapod van. Anya szülinapját ünnepeljük, és ő imádja a halat.",
+    "Megnézem az étlapot. Ha csak halat lehet enni, én nem megyek."
+  ],
+  "question_of_the_day": "Te szereted a halat?",
+  "audio_duration_seconds": 34.029,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-09_hal_DIA-482.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:05:09+00:00",
+    "source_sha256": "30f5e07fb27365690d8592d05b267c4e877f7c1a8f85bd3db0e09c2b01119799",
+    "audio_sha256": "9e8fd6949d0a5486826cce9e3b87c2e50c8f4939802276c1440c927444bfa9f9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szüli",
+        "start_seconds": 21.405,
+        "end_seconds": 21.645
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hal",
+      "start_seconds": 0.41,
+      "end_seconds": 0.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este ünnepeljük anya szülinapját, emlékszel?",
+      "start_seconds": 1.61,
+      "end_seconds": 4.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: anya / anyaszüli; szülinapját / napját.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, igen. Melyik étterembe megyünk?",
+      "start_seconds": 4.85,
+      "end_seconds": 7.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Némóba.",
+      "start_seconds": 7.91,
+      "end_seconds": 8.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem ismerem.",
+      "start_seconds": 9.03,
+      "end_seconds": 9.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még én sem voltam. Valami hal étterem.",
+      "start_seconds": 10.12,
+      "end_seconds": 13.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Még / Meg",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hal étterem?? Csak halat lehet ott enni?",
+      "start_seconds": 13.82,
+      "end_seconds": 17.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom.",
+      "start_seconds": 17.61,
+      "end_seconds": 18.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Utálom a halat.",
+      "start_seconds": 18.74,
+      "end_seconds": 20.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "De most nem a te szülinapod van. Anya szülinapját ünnepeljük, és ő imádja a halat.",
+      "start_seconds": 20.43,
+      "end_seconds": 26.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: szülinapod / napod; Anya / Anyaszüli; szülinapját / napját",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megnézem az étlapot. Ha csak halat lehet enni, én nem megyek.",
+      "start_seconds": 26.79,
+      "end_seconds": 30.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a halat?",
+      "start_seconds": 32.14,
+      "end_seconds": 33.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    }
+  ]
+}

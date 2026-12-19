@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1433",
+  "title": "vigyáz valakire",
+  "audio_filename": "2024-04-10_vigyáz-valakire_DIA-1433.mp3",
+  "source_page_url": "https://app.notion.com/p/vigy-z-valakire-ee58ba1942604117a63c146c3333ae21",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szeretnék kérni tőled valamit. Elutazom a hétvégére, és szeretném, ha Leila addig nálad lenne.",
+    "A tengerimalacod?",
+    "Nem, a nagymamám… Hát persze, hogy a tengerimalacom.",
+    "Miért nem a szüleid vigyáznak rá?",
+    "Mert mindig túletetik… 3 nap után olyan kövér, hogy félek, hogy kipukkan.",
+    "És mi van, ha elfelejtem megetetni?",
+    "Nem fogod elfelejteni, mert pontban 7 órakor kéri a vacsoráját.",
+    "És ha mégis elfelejtem?",
+    "Nem fog meghalni, ha egyszer nem eszik, nyugi.",
+    "Nem is tudom… Még soha nem vigyáztam állatra.",
+    "Micsoda? Nem volt soha háziállatod?",
+    "De volt, de mindig anyukám gondoskodott róla.",
+    "Te jó ég… Na, akkor itt az ideje kipróbálni! Leila nagyon cuki. Majd meglátod!"
+  ],
+  "question_of_the_day": "Te vigyáztál már valakinek a háziállatára? Szívesen vállalnál ilyen feladatot?",
+  "audio_duration_seconds": 56.144,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-04-10_vigyáz-valakire_DIA-1433.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:19:16+00:00",
+    "source_sha256": "9e263357779d0434af50d3b4b8468daa182939b137ae9737b65c98efae30af76",
+    "audio_sha256": "d206b060f7cae76892117b33e66342f0072a53a8cb8c9fddf7bb529b0ac1e1af",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.995,
+    "unmatched_recognized_words": [
+      {
+        "text": "tengeri",
+        "start_seconds": 8.967,
+        "end_seconds": 9.373
+      },
+      {
+        "text": "tengeri",
+        "start_seconds": 12.456,
+        "end_seconds": 12.778
+      },
+      {
+        "text": "házi",
+        "start_seconds": 39.394,
+        "end_seconds": 39.677
+      },
+      {
+        "text": "Lajla",
+        "start_seconds": 47.392,
+        "end_seconds": 47.673
+      },
+      {
+        "text": "házi",
+        "start_seconds": 51.626,
+        "end_seconds": 51.928
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vigyáz valakire",
+      "start_seconds": 0.55,
+      "end_seconds": 1.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: vigyáz / Vigyázz",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretnék kérni tőled valamit. Elutazom a hétvégére, és szeretném, ha Leila addig nálad lenne.",
+      "start_seconds": 2.5,
+      "end_seconds": 8.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "A tengerimalacod?",
+      "start_seconds": 8.8,
+      "end_seconds": 10.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: tengerimalacod / malacod?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, a nagymamám… Hát persze, hogy a tengerimalacom.",
+      "start_seconds": 10.19,
+      "end_seconds": 13.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: tengerimalacom / malacom.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem a szüleid vigyáznak rá?",
+      "start_seconds": 13.64,
+      "end_seconds": 15.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert mindig túletetik… 3 nap után olyan kövér, hogy félek, hogy kipukkan.",
+      "start_seconds": 16.04,
+      "end_seconds": 21.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: 3 / Három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mi van, ha elfelejtem megetetni?",
+      "start_seconds": 21.6,
+      "end_seconds": 23.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem fogod elfelejteni, mert pontban 7 órakor kéri a vacsoráját.",
+      "start_seconds": 24.22,
+      "end_seconds": 28.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 7 / hét",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ha mégis elfelejtem?",
+      "start_seconds": 28.63,
+      "end_seconds": 30.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem fog meghalni, ha egyszer nem eszik, nyugi.",
+      "start_seconds": 31.03,
+      "end_seconds": 33.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem is tudom… Még soha nem vigyáztam állatra.",
+      "start_seconds": 33.91,
+      "end_seconds": 37.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Micsoda? Nem volt soha háziállatod?",
+      "start_seconds": 37.82,
+      "end_seconds": 40.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: háziállatod / állatod?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "De volt, de mindig anyukám gondoskodott róla.",
+      "start_seconds": 40.45,
+      "end_seconds": 43.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te jó ég… Na, akkor itt az ideje kipróbálni! Leila nagyon cuki. Majd meglátod!",
+      "start_seconds": 43.61,
+      "end_seconds": 49.15,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: Leila | Written / recognized: Te / De",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te vigyáztál már valakinek a háziállatára? Szívesen vállalnál ilyen feladatot?",
+      "start_seconds": 50.16,
+      "end_seconds": 55.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: háziállatára / állatára?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    }
+  ]
+}

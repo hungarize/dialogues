@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1451",
+  "title": "vacillál",
+  "audio_filename": "2024-06-13_vacillál_DIA-1451.mp3",
+  "source_page_url": "https://app.notion.com/p/vacill-l-f5777654c3ba4d32a8d21e6b5f64957b",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tessék, a bor és a víz. Sikerült választani?",
+    "Még nem.",
+    "Semmi gond, visszajövök később.",
+    "…",
+    "Nos, mit hozhatok?",
+    "Elnézést, még mindig nem tudtam eldönteni.",
+    "Tudok esetleg segíteni?",
+    "Két leves között vacillálok… A minestrone az a hideg paradicsomos leves, ugye?",
+    "Nem, szerintem Ön a spanyol gazpachóra gondol. A minestrone egy meleg, olasz leves, sok zöldséggel.",
+    "Jól hangzik, megkóstolom azt. És főételnek szerintem valami tésztát szeretnék, de nem tudok választani.",
+    "A séf ajánlatát látta? Pappardelle vargányával és vargányaolajjal.",
+    "Hú, az fantasztikusan hangzik! Legyen az!"
+  ],
+  "question_of_the_day": "Te is nehezen tudsz választani az étteremben?",
+  "audio_duration_seconds": 52.16,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-13_vacillál_DIA-1451.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:07:29+00:00",
+    "source_sha256": "1da6a5d8c998bfae32b3e9c8e0f8bcd1826898390c3d719df31e01b29612f513",
+    "audio_sha256": "ecac61cdd466a7616262585de623605b24ded7b3e24ff4d4266f32e9047dc105",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.917,
+    "unmatched_recognized_words": [
+      {
+        "text": "de",
+        "start_seconds": 12.406,
+        "end_seconds": 12.467
+      },
+      {
+        "text": "Úúú,",
+        "start_seconds": 44.42,
+        "end_seconds": 45.044
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vacillál",
+      "start_seconds": 0.53,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék, a bor és a víz. Sikerült választani?",
+      "start_seconds": 2.26,
+      "end_seconds": 5.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 243
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem.",
+      "start_seconds": 5.49,
+      "end_seconds": 6.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi gond, visszajövök később.",
+      "start_seconds": 6.58,
+      "end_seconds": 8.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 8.57,
+      "end_seconds": 9.37,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nos, mit hozhatok?",
+      "start_seconds": 10.11,
+      "end_seconds": 11.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést, még mindig nem tudtam eldönteni.",
+      "start_seconds": 11.73,
+      "end_seconds": 14.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: eldönteni / elnönteni.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudok esetleg segíteni?",
+      "start_seconds": 14.93,
+      "end_seconds": 16.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "dialogue",
+      "text": "Két leves között vacillálok… A minestrone az a hideg paradicsomos leves, ugye?",
+      "start_seconds": 16.74,
+      "end_seconds": 22.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, szerintem Ön a spanyol gazpachóra gondol. A minestrone egy meleg, olasz leves, sok zöldséggel.",
+      "start_seconds": 22.71,
+      "end_seconds": 29.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: gazpachóra / gazpacsóra",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól hangzik, megkóstolom azt. És főételnek szerintem valami tésztát szeretnék, de nem tudok választani.",
+      "start_seconds": 30.33,
+      "end_seconds": 38.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: valami / valamit",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "A séf ajánlatát látta? Pappardelle vargányával és vargányaolajjal.",
+      "start_seconds": 39.26,
+      "end_seconds": 44.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Pappardelle / Papardelle; vargányaolajjal / vargányóolajjal.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, az fantasztikusan hangzik! Legyen az!",
+      "start_seconds": 44.31,
+      "end_seconds": 48.08,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: Hú",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is nehezen tudsz választani az étteremben?",
+      "start_seconds": 49.19,
+      "end_seconds": 51.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 216
+    }
+  ]
+}

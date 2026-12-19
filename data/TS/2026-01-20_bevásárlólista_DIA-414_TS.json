@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-414",
+  "title": "bevásárlólista",
+  "audio_filename": "2026-01-20_bevásárlólista_DIA-414.mp3",
+  "source_page_url": "https://app.notion.com/p/bev-s-rl-lista-1ccc709d256f41349e1e8739b9cd1807",
+  "language": "hu",
+  "dialogue_lines": [
+    "Megyek a boltba. Kell valami?",
+    "Persze! Minden.",
+    "Mi az, hogy minden?",
+    "Nincs itthon semmi. Tök üres a hűtő.",
+    "Ó. Mi kell?",
+    "Paradicsom, paprika, uborka, saláta, sajt, valami felvágott, vaj, vajkrém…",
+    "Várj, várj, ez túl sok! Írok egy bevásárlólistát. Hozok egy papírt.",
+    "Miért papírra írod? Miért nem a telefonodba?",
+    "Ó, ez jó ötlet! Szóval… mi kell?",
+    "Paradicsom, paprika, uborka…",
+    "Várj, ez túl gyors! Nem tudok ilyen gyorsan írni."
+  ],
+  "question_of_the_day": "Te írsz bevásárlólistát? Papírra vagy a telefonodba írod a bevásárlólistát?",
+  "audio_duration_seconds": 50.448,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-20_bevásárlólista_DIA-414.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:36:26+00:00",
+    "source_sha256": "88660ef06912df8a57655836f62e3476cd991da635ed2060ce98d8bdf4720176",
+    "audio_sha256": "b59944934ee61b884ba2d711e852091b1db0b3a3926eb9334b17e59bd25b7248",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "lista.",
+        "start_seconds": 1.177,
+        "end_seconds": 1.42
+      },
+      {
+        "text": "listát.",
+        "start_seconds": 24.456,
+        "end_seconds": 24.799
+      },
+      {
+        "text": "listát?",
+        "start_seconds": 45.585,
+        "end_seconds": 46.508
+      },
+      {
+        "text": "listát.",
+        "start_seconds": 49.079,
+        "end_seconds": 49.38
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bevásárlólista",
+      "start_seconds": 0.49,
+      "end_seconds": 1.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: bevásárlólista / Bevásárló",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megyek a boltba. Kell valami?",
+      "start_seconds": 2.69,
+      "end_seconds": 4.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Minden.",
+      "start_seconds": 5.18,
+      "end_seconds": 6.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az, hogy minden?",
+      "start_seconds": 6.71,
+      "end_seconds": 8.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs itthon semmi. Tök üres a hűtő.",
+      "start_seconds": 8.36,
+      "end_seconds": 10.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Mi kell?",
+      "start_seconds": 11.22,
+      "end_seconds": 13.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Paradicsom, paprika, uborka, saláta, sajt, valami felvágott, vaj, vajkrém…",
+      "start_seconds": 13.9,
+      "end_seconds": 20.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj, várj, ez túl sok! Írok egy bevásárlólistát. Hozok egy papírt.",
+      "start_seconds": 20.76,
+      "end_seconds": 26.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: bevásárlólistát / bevásárló",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért papírra írod? Miért nem a telefonodba?",
+      "start_seconds": 26.93,
+      "end_seconds": 29.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, ez jó ötlet! Szóval… mi kell?",
+      "start_seconds": 30.54,
+      "end_seconds": 34.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Paradicsom, paprika, uborka…",
+      "start_seconds": 35.75,
+      "end_seconds": 39.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várj, ez túl gyors! Nem tudok ilyen gyorsan írni.",
+      "start_seconds": 39.39,
+      "end_seconds": 43.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te írsz bevásárlólistát? Papírra vagy a telefonodba írod a bevásárlólistát?",
+      "start_seconds": 44.5,
+      "end_seconds": 49.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: bevásárlólistát / bevásárló; bevásárlólistát / bevásárló",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 250
+    }
+  ]
+}

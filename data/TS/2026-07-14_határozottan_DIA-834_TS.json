@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-834",
+  "title": "határozottan",
+  "audio_filename": "2026-07-14_határozottan_DIA-834.mp3",
+  "source_page_url": "https://app.notion.com/p/hat-rozottan-3488e65dfc5880348cedc4ec3978232e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csináljunk ma?",
+    "Gőzöm sincs, elég fos idő van. Menjünk fürdőbe!",
+    "Okés, az szimpi. Most úgyis te fizetsz.",
+    "Mi? Miért? A múltkorit is én fizettem.",
+    "Én határozottan emlékszem, hogy én fizettem. Emlékezz vissza, hogy még gond is volt az új bankkártyámmal, mert elfelejtettem a PIN kódot, de aztán végül eszembe jutott.",
+    "Oké, oké, igazad van, már emlékszem. Akkor mi lenne, ha máshova mennénk…",
+    "Le vagy égve?",
+    "Kurvára.",
+    "Hehe. Akkor is valami beltéri program legyen, mert ki nem állhatom az esőt.",
+    "Mit szólnál a Nemzeti Galériához? Oda van kedvezményem és most van egy posztmodern művészeti kiállítás, amiről nagyon jókat írtak.",
+    "Okés, akkor menjünk oda!"
+  ],
+  "question_of_the_day": "Melyik az az időjárás, amit határozottan ki nem állhatsz?",
+  "audio_duration_seconds": 59.594,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-07-14_határozottan_DIA-834.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:14:15+00:00",
+    "source_sha256": "36e3356e35edc7ffb31c659f8605b48f8f0186973819fd0515e894eb2f71bcda",
+    "audio_sha256": "9ee26b191e64e041fd4a3e56063c103facb10aa0830333724b24cc51911b9647",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.98,
+    "unmatched_recognized_words": [
+      {
+        "text": "Köszönöm.",
+        "start_seconds": 28.88,
+        "end_seconds": 29.1
+      },
+      {
+        "text": "és",
+        "start_seconds": 52.57,
+        "end_seconds": 52.631
+      },
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 58.88,
+        "end_seconds": 59.086
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 59.107,
+        "end_seconds": 59.23
+      },
+      {
+        "text": "megnéztétek!",
+        "start_seconds": 59.251,
+        "end_seconds": 59.56
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "határozottan",
+      "start_seconds": 1.02,
+      "end_seconds": 1.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csináljunk ma?",
+      "start_seconds": 2.61,
+      "end_seconds": 3.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gőzöm sincs, elég fos idő van. Menjünk fürdőbe!",
+      "start_seconds": 4.08,
+      "end_seconds": 7.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Okés, az szimpi. Most úgyis te fizetsz.",
+      "start_seconds": 8.08,
+      "end_seconds": 11.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Okés / Oké,; az / ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 267
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Miért? A múltkorit is én fizettem.",
+      "start_seconds": 11.84,
+      "end_seconds": 15.34,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: A | Written / recognized: múltkorit / Amúgykörét",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én határozottan emlékszem, hogy én fizettem. Emlékezz vissza, hogy még gond is volt az új bankkártyámmal, mert elfelejtettem a PIN kódot, de aztán végül eszembe jutott.",
+      "start_seconds": 15.64,
+      "end_seconds": 25.89,
+      "word_match_coverage": 0.962,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: PIN | Written / recognized: kódot / PIN-kódot.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, oké, igazad van, már emlékszem. Akkor mi lenne, ha máshova mennénk…",
+      "start_seconds": 26.36,
+      "end_seconds": 32.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 150
+    },
+    {
+      "kind": "dialogue",
+      "text": "Le vagy égve?",
+      "start_seconds": 33.4,
+      "end_seconds": 34.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kurvára.",
+      "start_seconds": 34.73,
+      "end_seconds": 35.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hehe. Akkor is valami beltéri program legyen, mert ki nem állhatom az esőt.",
+      "start_seconds": 37.07,
+      "end_seconds": 41.67,
+      "word_match_coverage": 0.923,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Hehe",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szólnál a Nemzeti Galériához? Oda van kedvezményem és most van egy posztmodern művészeti kiállítás, amiről nagyon jókat írtak.",
+      "start_seconds": 43.17,
+      "end_seconds": 51.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Okés, akkor menjünk oda!",
+      "start_seconds": 52.21,
+      "end_seconds": 53.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Okés / Oké,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "closing_question",
+      "text": "Melyik az az időjárás, amit határozottan ki nem állhatsz?",
+      "start_seconds": 55.26,
+      "end_seconds": 58.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    }
+  ]
+}

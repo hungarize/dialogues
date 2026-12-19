@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-982",
+  "title": "esetleg",
+  "audio_filename": "2026-08-14_esetleg_DIA-982.mp3",
+  "source_page_url": "https://app.notion.com/p/esetleg-3bc8e65dfc588046bce0ecacd1640abb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó napot!",
+    "Jó napot, tessék!",
+    "Egy félbarna kenyeret kérek szépen szeletelve.",
+    "Nem tudom sajnos szeletelni, mert nem működik a gép.",
+    "Ó, és van szeletelt kenyér esetleg?",
+    "Nincs már sajnos.",
+    "Értem. Nem baj, akkor jó lesz így.",
+    "Elnézést kérek, délután jön a szerelő megnézni a gépet.",
+    "Semmi baj, előfordul.",
+    "Mást kér esetleg?",
+    "Nem köszönöm."
+  ],
+  "question_of_the_day": "Te általában szeletelt kenyeret veszel?",
+  "audio_duration_seconds": 34.324,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-08-14_esetleg_DIA-982.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:27:04+00:00",
+    "source_sha256": "c213a18dde5849a97c4e95f17c765878f3ca0d6e347fe478f441da4461d258c2",
+    "audio_sha256": "2bdd4bea48effbb7f7e941e3281f0a92e1f7e6634f657f836725709ba98a7ccb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "fél",
+        "start_seconds": 5.083,
+        "end_seconds": 5.264
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "esetleg",
+      "start_seconds": 0.43,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot!",
+      "start_seconds": 2.4,
+      "end_seconds": 3.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot, tessék!",
+      "start_seconds": 3.5,
+      "end_seconds": 4.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy félbarna kenyeret kérek szépen szeletelve.",
+      "start_seconds": 4.88,
+      "end_seconds": 7.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: félbarna / barna; kenyeret / kenyéret",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom sajnos szeletelni, mert nem működik a gép.",
+      "start_seconds": 8.28,
+      "end_seconds": 11.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, és van szeletelt kenyér esetleg?",
+      "start_seconds": 11.88,
+      "end_seconds": 14.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs már sajnos.",
+      "start_seconds": 15.81,
+      "end_seconds": 16.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Értem. Nem baj, akkor jó lesz így.",
+      "start_seconds": 17.15,
+      "end_seconds": 20.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést kérek, délután jön a szerelő megnézni a gépet.",
+      "start_seconds": 20.7,
+      "end_seconds": 24.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi baj, előfordul.",
+      "start_seconds": 24.58,
+      "end_seconds": 26.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mást kér esetleg?",
+      "start_seconds": 26.92,
+      "end_seconds": 27.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem köszönöm.",
+      "start_seconds": 28.65,
+      "end_seconds": 29.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te általában szeletelt kenyeret veszel?",
+      "start_seconds": 31.15,
+      "end_seconds": 33.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Te / De",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 213
+    }
+  ]
+}

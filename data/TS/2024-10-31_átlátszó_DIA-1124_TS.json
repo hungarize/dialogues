@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1124",
+  "title": "átlátszó",
+  "audio_filename": "2024-10-31_átlátszó_DIA-1124.mp3",
+  "source_page_url": "https://app.notion.com/p/tl-tsz-5aab7458fbb74371a2923d6dc3bd1ae9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nagyon imádom ezt a boltot, nagyon sok jó cucc van.",
+    "Igen, és dobozból is van legalább 10 féle. Erről mit gondolsz?",
+    "Ehh, ez itt jobban tetszik.",
+    "De ez átlátszó.",
+    "És az miért baj?",
+    "Mert lehet látni, mi van benne.",
+    "Szerintem ez pozitívum. Ha keresel valamit, könnyebb megtalálni.",
+    "Igen, de mindenki látja, mi van a dobozban.",
+    "De az miért baj? Mit akarsz bele tenni, a sok szexi fehérneműdet?",
+    "Nincs is szexi fehérneműm!",
+    "Tudom, uncsi vagy. Na mindegy. És ez tetszik? Ez csak félig átlátszó.",
+    "Nem, nem akarok átlátszó dobozt!"
+  ],
+  "question_of_the_day": "Neked sok dobozod van a lakásodban? Mi van bennük?",
+  "audio_duration_seconds": 48.505,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-31_átlátszó_DIA-1124.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:41:07+00:00",
+    "source_sha256": "dce78db49673086d686953c4430373d4df314ded22225676dda0e845fd2575bd",
+    "audio_sha256": "8889ae4cdd59c568cf8b99a8a7387faa11a44bdce91d65af30771a5c41e2d7aa",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 142,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "hogy",
+        "start_seconds": 19.074,
+        "end_seconds": 19.175
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 26.754,
+        "end_seconds": 26.854
+      },
+      {
+        "text": "Aj,",
+        "start_seconds": 29.42,
+        "end_seconds": 29.621
+      },
+      {
+        "text": "fehér",
+        "start_seconds": 32.136,
+        "end_seconds": 32.418
+      },
+      {
+        "text": "fehér",
+        "start_seconds": 34.294,
+        "end_seconds": 34.597
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "átlátszó",
+      "start_seconds": 0.54,
+      "end_seconds": 1.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon imádom ezt a boltot, nagyon sok jó cucc van.",
+      "start_seconds": 2.15,
+      "end_seconds": 5.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, és dobozból is van legalább 10 féle. Erről mit gondolsz?",
+      "start_seconds": 6.18,
+      "end_seconds": 11.7,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: 10 | Written / recognized: féle / tízféle.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ehh, ez itt jobban tetszik.",
+      "start_seconds": 12.34,
+      "end_seconds": 14.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Ehh / Eh,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ez átlátszó.",
+      "start_seconds": 14.51,
+      "end_seconds": 15.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "És az miért baj?",
+      "start_seconds": 16.11,
+      "end_seconds": 17.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert lehet látni, mi van benne.",
+      "start_seconds": 17.88,
+      "end_seconds": 19.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem ez pozitívum. Ha keresel valamit, könnyebb megtalálni.",
+      "start_seconds": 20.65,
+      "end_seconds": 24.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de mindenki látja, mi van a dobozban.",
+      "start_seconds": 25.25,
+      "end_seconds": 27.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "De az miért baj? Mit akarsz bele tenni, a sok szexi fehérneműdet?",
+      "start_seconds": 28.51,
+      "end_seconds": 33.07,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: bele | Written / recognized: tenni / beletenni?; fehérneműdet / neműdet?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs is szexi fehérneműm!",
+      "start_seconds": 33.23,
+      "end_seconds": 34.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: fehérneműm / neműm.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, uncsi vagy. Na mindegy. És ez tetszik? Ez csak félig átlátszó.",
+      "start_seconds": 35.08,
+      "end_seconds": 40.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem akarok átlátszó dobozt!",
+      "start_seconds": 41.1,
+      "end_seconds": 43.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked sok dobozod van a lakásodban? Mi van bennük?",
+      "start_seconds": 44.55,
+      "end_seconds": 47.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    }
+  ]
+}

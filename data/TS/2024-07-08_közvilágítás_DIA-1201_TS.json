@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1201",
+  "title": "közvilágítás",
+  "audio_filename": "2024-07-08_közvilágítás_DIA-1201.mp3",
+  "source_page_url": "https://app.notion.com/p/k-zvil-g-t-s-80ba86c3d48c49659b98b7b6ae6ba9a0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Judit! Jössz a hétvégén Kató házibulijába?",
+    "Szia, megyek persze.",
+    "Kocsival jössz?",
+    "Aha. Jössz velem?",
+    "Nem gond?",
+    "Jaj, dehogy, van hely a kocsiban. De én nem maradok sokáig.",
+    "Meddig maradsz?",
+    "Szerintem max este 7-ig. Nem szeretek késő este hazajönni Katótól.",
+    "Miért?",
+    "A világ végén lakik és ott abban az utcában nincs közvilágítás.",
+    "Úú, tényleg, az kicsit para. Éjszaka a sötétben ott sétálni… és az egy nagyon hosszú utca."
+  ],
+  "question_of_the_day": "Szerinted para, ha nincs éjszaka közvilágítás?",
+  "audio_duration_seconds": 40.266,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_közvilágítás_DIA-1201.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:17:09+00:00",
+    "source_sha256": "a0104fe1f87584c129fee335179463d506bfca42c2e73500ee9711cfbf9d1a99",
+    "audio_sha256": "140eefa6c9bc6ebb8916140661225b14d15d7eea007b1c261fef2095c7e9a3c8",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 0.818
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.993,
+    "unmatched_recognized_words": [
+      {
+        "text": "hét",
+        "start_seconds": 3.891,
+        "end_seconds": 4.092
+      },
+      {
+        "text": "helyig.",
+        "start_seconds": 15.517,
+        "end_seconds": 15.78
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 17.401,
+        "end_seconds": 17.664
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "közvilágítás",
+      "start_seconds": 0.94,
+      "end_seconds": 1.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Judit! Jössz a hétvégén Kató házibulijába?",
+      "start_seconds": 2.27,
+      "end_seconds": 5.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: hétvégén / végén; Kató / Katóházi; házibulijába / bulijába?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, megyek persze.",
+      "start_seconds": 6.25,
+      "end_seconds": 7.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kocsival jössz?",
+      "start_seconds": 7.96,
+      "end_seconds": 9.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Jössz velem?",
+      "start_seconds": 9.2,
+      "end_seconds": 10.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem gond?",
+      "start_seconds": 11.07,
+      "end_seconds": 11.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, dehogy, van hely a kocsiban. De én nem maradok sokáig.",
+      "start_seconds": 12.11,
+      "end_seconds": 15.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: sokáig / sok",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meddig maradsz?",
+      "start_seconds": 16.2,
+      "end_seconds": 17.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem max este 7-ig. Nem szeretek késő este hazajönni Katótól.",
+      "start_seconds": 17.34,
+      "end_seconds": 22.33,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: 7 | Written / recognized: ig / hétig.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 22.51,
+      "end_seconds": 23.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "A világ végén lakik és ott abban az utcában nincs közvilágítás.",
+      "start_seconds": 23.65,
+      "end_seconds": 28.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úú, tényleg, az kicsit para. Éjszaka a sötétben ott sétálni… és az egy nagyon hosszú utca.",
+      "start_seconds": 28.46,
+      "end_seconds": 35.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Úú / Ú,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted para, ha nincs éjszaka közvilágítás?",
+      "start_seconds": 36.28,
+      "end_seconds": 39.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 207
+    }
+  ]
+}

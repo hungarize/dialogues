@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-602",
+  "title": "biciklizik",
+  "audio_filename": "2025-09-25_biciklizik_DIA-602.mp3",
+  "source_page_url": "https://app.notion.com/p/biciklizik-2788e65dfc5880839cd0d5b936350f6c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Klári, hallom, jövő héten szabin leszel?",
+    "Igen, végre! Már nagyon elegem van a melóból.",
+    "Megértem, tényleg elég sok volt mostanában a munka.",
+    "Elég sok?? Rohadt sok.",
+    "Igaz. És hova mentek?",
+    "Biciklizni.",
+    "Komolyan? Akkor nem fogsz sokat pihenni!",
+    "Tudod, én nem vagyok az a tengerparton punnyadós típus.",
+    "És hova mentek biciklizni?",
+    "Körbebiciklizzük a Balatont.",
+    "Azta! Az nagyon hosszú, nem?",
+    "Nem annyira. Csak 204 km.",
+    "204 km!? Az rohadt sok!"
+  ],
+  "question_of_the_day": "Te bicikliztél már a Balaton környékén? Körbebicikliznéd a Balatont?",
+  "audio_duration_seconds": 46.871,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_biciklizik_DIA-602.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:23:36+00:00",
+    "source_sha256": "2e70613745a950105f88ebc9db121b29163dd553f6cd77a1421b33e9634a6cc7",
+    "audio_sha256": "c7565fca7e08749a7a904a21b324c2a5236dd71297b23838eae57e15ec15c826",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.923
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jó,",
+        "start_seconds": 15.544,
+        "end_seconds": 15.745
+      },
+      {
+        "text": "Körbe",
+        "start_seconds": 28.666,
+        "end_seconds": 28.969
+      },
+      {
+        "text": "kilométer.",
+        "start_seconds": 35.012,
+        "end_seconds": 35.435
+      },
+      {
+        "text": "kilométer?",
+        "start_seconds": 37.827,
+        "end_seconds": 38.753
+      },
+      {
+        "text": "Körbe",
+        "start_seconds": 44.245,
+        "end_seconds": 44.508
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "biciklizik",
+      "start_seconds": 0.53,
+      "end_seconds": 1.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Klári, hallom, jövő héten szabin leszel?",
+      "start_seconds": 2.17,
+      "end_seconds": 4.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: szabin / Szabill",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, végre! Már nagyon elegem van a melóból.",
+      "start_seconds": 5.07,
+      "end_seconds": 8.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megértem, tényleg elég sok volt mostanában a munka.",
+      "start_seconds": 8.5,
+      "end_seconds": 12.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elég sok?? Rohadt sok.",
+      "start_seconds": 12.58,
+      "end_seconds": 14.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igaz. És hova mentek?",
+      "start_seconds": 15.82,
+      "end_seconds": 17.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biciklizni.",
+      "start_seconds": 18.13,
+      "end_seconds": 18.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Akkor nem fogsz sokat pihenni!",
+      "start_seconds": 19.21,
+      "end_seconds": 22.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, én nem vagyok az a tengerparton punnyadós típus.",
+      "start_seconds": 22.98,
+      "end_seconds": 26.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: tengerparton / tengerpalton; punnyadós / punyadós",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hova mentek biciklizni?",
+      "start_seconds": 26.53,
+      "end_seconds": 28.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Körbebiciklizzük a Balatont.",
+      "start_seconds": 28.64,
+      "end_seconds": 30.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Körbebiciklizzük / bicikliztük",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta! Az nagyon hosszú, nem?",
+      "start_seconds": 30.65,
+      "end_seconds": 33.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Azta / Aztán?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem annyira. Csak 204 km.",
+      "start_seconds": 33.69,
+      "end_seconds": 34.99,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: km",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "204 km!? Az rohadt sok!",
+      "start_seconds": 37.26,
+      "end_seconds": 40.35,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: km",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te bicikliztél már a Balaton környékén? Körbebicikliznéd a Balatont?",
+      "start_seconds": 41.64,
+      "end_seconds": 45.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Körbebicikliznéd / bicikliznéd",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 241
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1320",
+  "title": "recept",
+  "audio_filename": "2026-01-23_recept_DIA-1320.mp3",
+  "source_page_url": "https://app.notion.com/p/recept-b4c29c61349346a995e1e94924230fbd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, hova mész?",
+    "A gyógyszertárba.",
+    "Fáj valamid? Beteg vagy?",
+    "Nyugi, nincs semmi baj. Ez a pár recept a nagymamámé. Neki veszek gyógyszert.",
+    "Ó értem. Jézusom, ez nagyon sok recept. Hány gyógyszert szed?",
+    "Nyolcat.",
+    "Nyolcat? Jézusom, az rengeteg.",
+    "Szerintem is, de már majdnem 90 éves a nagyi, szerintem ez normális. Kell valami neked is a gyógyszertárból?",
+    "Nincs itthon C-vitamin. Veszel?",
+    "Aha, okés.",
+    "Köszi."
+  ],
+  "question_of_the_day": "Gyakran ír fel receptet az orvosod?",
+  "audio_duration_seconds": 41.321,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-23_recept_DIA-1320.mp3",
+    "best_candidate": "2026-01-23_recept_DIA-1320.mp3",
+    "best_candidate_folder": "09. Szeptember - ALL IN NOTION",
+    "best_candidate_score": 0.403,
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:37:15+00:00",
+    "source_sha256": "88c2b5e6bf718cc461f10b18f47e9e4450eb482ed70d01ae333ee68bc0e34dc2",
+    "audio_sha256": null,
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Új",
+        "start_seconds": 15.394,
+        "end_seconds": 15.557
+      },
+      {
+        "text": "át!",
+        "start_seconds": 22.052,
+        "end_seconds": 22.318
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "recept",
+      "start_seconds": 0.91,
+      "end_seconds": 1.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, hova mész?",
+      "start_seconds": 3.63,
+      "end_seconds": 4.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "A gyógyszertárba.",
+      "start_seconds": 5.07,
+      "end_seconds": 6.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fáj valamid? Beteg vagy?",
+      "start_seconds": 6.93,
+      "end_seconds": 8.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: valamid / valamit?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 289
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, nincs semmi baj. Ez a pár recept a nagymamámé. Neki veszek gyógyszert.",
+      "start_seconds": 9.24,
+      "end_seconds": 14.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: nagymamámé / nagybamámé.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó értem. Jézusom, ez nagyon sok recept. Hány gyógyszert szed?",
+      "start_seconds": 15.31,
+      "end_seconds": 20.21,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ó | Written / recognized: gyógyszert / gyógyszer",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyolcat.",
+      "start_seconds": 20.47,
+      "end_seconds": 21.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyolcat? Jézusom, az rengeteg.",
+      "start_seconds": 21.48,
+      "end_seconds": 24.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Nyolcat / Nyolc",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is, de már majdnem 90 éves a nagyi, szerintem ez normális. Kell valami neked is a gyógyszertárból?",
+      "start_seconds": 24.46,
+      "end_seconds": 33.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs itthon C-vitamin. Veszel?",
+      "start_seconds": 33.54,
+      "end_seconds": 35.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, okés.",
+      "start_seconds": 35.68,
+      "end_seconds": 36.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 264
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 36.98,
+      "end_seconds": 37.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 262
+    },
+    {
+      "kind": "closing_question",
+      "text": "Gyakran ír fel receptet az orvosod?",
+      "start_seconds": 38.71,
+      "end_seconds": 41.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

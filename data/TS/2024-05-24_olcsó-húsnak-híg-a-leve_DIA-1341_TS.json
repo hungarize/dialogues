@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1341",
+  "title": "olcsó húsnak híg a leve",
+  "audio_filename": "2024-05-24_olcsó-húsnak-híg-a-leve_DIA-1341.mp3",
+  "source_page_url": "https://app.notion.com/p/olcs-h-snak-h-g-a-leve-c3675a321b954d1a9d254585a5fc8d07",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hát te meg hova mész?",
+    "Szervizbe viszem a telefonomat.",
+    "Már megint?",
+    "Igen. Bekrepált a kijelző.",
+    "De hisz’ a múlt hónapban is szervizben volt.",
+    "Igen, tudom, akkor a kamera szarakodott.",
+    "Én mondtam, hogy vegyél egy iPhone-t!",
+    "Én pedig mondtam, hogy nem költök ennyit egy telefonra.",
+    "Hát akkor így jártál. Olcsó húsnak híg a leve.",
+    "Ez nem feltétlenül igaz. A tévénk is egy nagyon olcsó gagyi márka, mégis tökéletesen működik már évek óta.",
+    "Jó, egy tévénél talán ez nem gond, de szerinted az normális, hogy minden hónapban a telefonszervizbe rohangálsz?",
+    "De az iPhone irreálisan drága.",
+    "Vegyél használtan egy régebbi modellt.",
+    "Nem veszek. Most megcsinálják jól és működni fog.",
+    "He te mondod…"
+  ],
+  "question_of_the_day": "Egyetértesz, hogy “olcsó húsnak híg a leve”?",
+  "audio_duration_seconds": 56.278,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-24_olcsó-húsnak-híg-a-leve_DIA-1341.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:48:11+00:00",
+    "source_sha256": "5f92726d0a0e8b1a2cb10a7be1f0570116b9e00d1ccc3e0851a6d66acad26706",
+    "audio_sha256": "a40c0be72735773172aeb42f1eaf46854d8893c3ff5a6fa0937861f2926bab0d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 157,
+      "alternating_turns": true,
+      "turn_agreement": 0.933
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "jön,",
+        "start_seconds": 13.124,
+        "end_seconds": 13.366
+      },
+      {
+        "text": "Egyet",
+        "start_seconds": 52.583,
+        "end_seconds": 52.906
+      },
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 55.3,
+        "end_seconds": 55.566
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 55.586,
+        "end_seconds": 55.709
+      },
+      {
+        "text": "megnéztétek!",
+        "start_seconds": 55.75,
+        "end_seconds": 56.24
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "olcsó húsnak híg a leve",
+      "start_seconds": 0.39,
+      "end_seconds": 2.13,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: a | Written / recognized: híg / híga",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 161
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát te meg hova mész?",
+      "start_seconds": 2.71,
+      "end_seconds": 3.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szervizbe viszem a telefonomat.",
+      "start_seconds": 4.12,
+      "end_seconds": 6.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már megint?",
+      "start_seconds": 6.38,
+      "end_seconds": 7.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Bekrepált a kijelző.",
+      "start_seconds": 7.58,
+      "end_seconds": 10.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hisz’ a múlt hónapban is szervizben volt.",
+      "start_seconds": 10.28,
+      "end_seconds": 12.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom, akkor a kamera szarakodott.",
+      "start_seconds": 12.61,
+      "end_seconds": 15.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Igen / Így",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én mondtam, hogy vegyél egy iPhone-t!",
+      "start_seconds": 15.97,
+      "end_seconds": 18.35,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: t | Written / recognized: iPhone / iPhone-t.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én pedig mondtam, hogy nem költök ennyit egy telefonra.",
+      "start_seconds": 18.57,
+      "end_seconds": 21.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát akkor így jártál. Olcsó húsnak híg a leve.",
+      "start_seconds": 22.18,
+      "end_seconds": 25.53,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: a | Written / recognized: híg / híga",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nem feltétlenül igaz. A tévénk is egy nagyon olcsó gagyi márka, mégis tökéletesen működik már évek óta.",
+      "start_seconds": 25.73,
+      "end_seconds": 33.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, egy tévénél talán ez nem gond, de szerinted az normális, hogy minden hónapban a telefonszervizbe rohangálsz?",
+      "start_seconds": 33.78,
+      "end_seconds": 40.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "De az iPhone irreálisan drága.",
+      "start_seconds": 41.33,
+      "end_seconds": 43.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: irreálisan / irrealisan",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vegyél használtan egy régebbi modellt.",
+      "start_seconds": 44.06,
+      "end_seconds": 46.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem veszek. Most megcsinálják jól és működni fog.",
+      "start_seconds": 46.46,
+      "end_seconds": 49.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "He te mondod…",
+      "start_seconds": 50.43,
+      "end_seconds": 51.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: He / Ha",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 333
+    },
+    {
+      "kind": "closing_question",
+      "text": "Egyetértesz, hogy “olcsó húsnak híg a leve”?",
+      "start_seconds": 52.95,
+      "end_seconds": 55.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Egyetértesz / értesz,",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

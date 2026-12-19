@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1095",
+  "title": "fűbe harap",
+  "audio_filename": "2024-07-08_fűbe-harap_DIA-1095.mp3",
+  "source_page_url": "https://app.notion.com/p/f-be-harap-4c3e0815515b46b9bcd78db11a1cfe3f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hallottad, hogy Jutka néni itt hagyott minket?",
+    "Tessék? Ezt hogy érted? Elköltözött?",
+    "Nem. Elhunyt.",
+    "Hogy micsoda?",
+    "Jutka néni távozott az élők sorából. Fűbe harapott. Alulról szagolja az ibolyát. Kipurcant. Meghalt. Kész. Vége. Nem tudom már máshogy mondani.",
+    "Értem, amit mondasz, csak nem hiszem el!",
+    "Most mit csodálkozol? Vagy 100 éves volt szegény.",
+    "Igen, tudom. De olyan aranyos és kedves szomszéd volt.",
+    "Tudom. Szeretnél elmenni a temetésére?",
+    "Persze. Jézusom, mi van a cicáival?",
+    "Tudom, mire gondolsz, és a válaszom: nem. Nem fogjuk befogadni a cicáit.",
+    "De jól vannak?",
+    "Honnan tudjam? Én csak láttam a gyászjelentést az ajtón."
+  ],
+  "question_of_the_day": "A te nyelveden van valamilyen érdekes kifejezés arra, hogy “meghalt”?",
+  "audio_duration_seconds": 57.283,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_fűbe-harap_DIA-1095.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:15:16+00:00",
+    "source_sha256": "e5db10caa87d5a4fb03953637757ff7348552c726d5a86a108961538af43975d",
+    "audio_sha256": "4d1fbe9a5ab55c6a63502992c1255c41ed9b239ab2ae96ca778814ff169bd7c3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.997,
+    "unmatched_recognized_words": [
+      {
+        "text": "Én",
+        "start_seconds": 23.584,
+        "end_seconds": 23.665
+      },
+      {
+        "text": "Na",
+        "start_seconds": 26.263,
+        "end_seconds": 26.384
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fűbe harap",
+      "start_seconds": 0.67,
+      "end_seconds": 1.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hallottad, hogy Jutka néni itt hagyott minket?",
+      "start_seconds": 1.91,
+      "end_seconds": 4.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék? Ezt hogy érted? Elköltözött?",
+      "start_seconds": 5.02,
+      "end_seconds": 7.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Elhunyt.",
+      "start_seconds": 7.95,
+      "end_seconds": 9.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy micsoda?",
+      "start_seconds": 9.75,
+      "end_seconds": 10.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jutka néni távozott az élők sorából. Fűbe harapott. Alulról szagolja az ibolyát. Kipurcant. Meghalt. Kész. Vége. Nem tudom már máshogy mondani.",
+      "start_seconds": 11.63,
+      "end_seconds": 23.08,
+      "word_match_coverage": 0.952,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Fűbe | Written / recognized: harapott / fűbeharapott,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Értem, amit mondasz, csak nem hiszem el!",
+      "start_seconds": 23.88,
+      "end_seconds": 25.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 268
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mit csodálkozol? Vagy 100 éves volt szegény.",
+      "start_seconds": 26.18,
+      "end_seconds": 29.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 100 / száz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, tudom. De olyan aranyos és kedves szomszéd volt.",
+      "start_seconds": 29.76,
+      "end_seconds": 33.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. Szeretnél elmenni a temetésére?",
+      "start_seconds": 33.6,
+      "end_seconds": 36.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Jézusom, mi van a cicáival?",
+      "start_seconds": 37.18,
+      "end_seconds": 40.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, mire gondolsz, és a válaszom: nem. Nem fogjuk befogadni a cicáit.",
+      "start_seconds": 41.05,
+      "end_seconds": 45.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "De jól vannak?",
+      "start_seconds": 46.71,
+      "end_seconds": 47.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudjam? Én csak láttam a gyászjelentést az ajtón.",
+      "start_seconds": 47.92,
+      "end_seconds": 51.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te nyelveden van valamilyen érdekes kifejezés arra, hogy “meghalt”?",
+      "start_seconds": 52.5,
+      "end_seconds": 56.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 201
+    }
+  ]
+}

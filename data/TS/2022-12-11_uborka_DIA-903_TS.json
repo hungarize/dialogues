@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-903",
+  "title": "uborka",
+  "audio_filename": "2022-12-11_uborka_DIA-903.mp3",
+  "source_page_url": "https://app.notion.com/p/uborka-3688e65dfc5880ceb31ac1eda94272d0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Még be kell ugranunk a piacra. Majdnem elfelejtettem uborkát venni.",
+    "Az fontos.",
+    "Még jó, hogy eszembe jutott, kell a gyerek reggelijébe.",
+    "De a múltkor nem azt mondtad, hogy mindig müzlit reggelizik?",
+    "Igen, uborkával.",
+    "Tessék?",
+    "Tudom, mi is kicsit kiakadtunk, de annyira szereti az uborkát, hogy mindent azzal eszik.",
+    "De hát ez elég undi.",
+    "Hát figyu, amíg egészséges dolgokat eszik, addig mi örülünk.",
+    "Oké, jogos. Később majd könyörögni kell neki, hogy ne mindig gyorskaját egyen."
+  ],
+  "question_of_the_day": "Te szereted az uborkát?",
+  "audio_duration_seconds": 36.992,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2022-12-11_uborka_DIA-903.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:52:43+00:00",
+    "source_sha256": "3f26ab557917066e33611537aeecc3fc623fceb76c24043da3480e6911e3013d",
+    "audio_sha256": "941ef8d893354a78fe4c86a53dc6727f49208949c702a07c9626a3c776d66021",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 16.662,
+        "end_seconds": 16.885
+      },
+      {
+        "text": "ha",
+        "start_seconds": 25.482,
+        "end_seconds": 25.543
+      },
+      {
+        "text": "gyors",
+        "start_seconds": 32.977,
+        "end_seconds": 33.218
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "uborka",
+      "start_seconds": 0.55,
+      "end_seconds": 1.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még be kell ugranunk a piacra. Majdnem elfelejtettem uborkát venni.",
+      "start_seconds": 1.71,
+      "end_seconds": 5.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az fontos.",
+      "start_seconds": 5.67,
+      "end_seconds": 6.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 142
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még jó, hogy eszembe jutott, kell a gyerek reggelijébe.",
+      "start_seconds": 6.83,
+      "end_seconds": 9.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Még / Meg",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a múltkor nem azt mondtad, hogy mindig müzlit reggelizik?",
+      "start_seconds": 10.38,
+      "end_seconds": 13.64,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: a | Written / recognized: múltkor / amúgykor; müzlit / műzlit",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, uborkával.",
+      "start_seconds": 13.98,
+      "end_seconds": 14.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: uborkával / uborkából.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék?",
+      "start_seconds": 15.4,
+      "end_seconds": 16.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, mi is kicsit kiakadtunk, de annyira szereti az uborkát, hogy mindent azzal eszik.",
+      "start_seconds": 16.93,
+      "end_seconds": 21.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát ez elég undi.",
+      "start_seconds": 22.26,
+      "end_seconds": 23.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát figyu, amíg egészséges dolgokat eszik, addig mi örülünk.",
+      "start_seconds": 24.54,
+      "end_seconds": 28.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: figyu / figyelj,; amíg / még",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 255
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, jogos. Később majd könyörögni kell neki, hogy ne mindig gyorskaját egyen.",
+      "start_seconds": 28.65,
+      "end_seconds": 34.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: ne / nem; gyorskaját / kaját",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted az uborkát?",
+      "start_seconds": 34.89,
+      "end_seconds": 36.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: uborkát / uporkát?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    }
+  ]
+}

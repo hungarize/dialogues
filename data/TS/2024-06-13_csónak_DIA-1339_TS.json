@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1339",
+  "title": "csónak",
+  "audio_filename": "2024-06-13_csónak_DIA-1339.mp3",
+  "source_page_url": "https://app.notion.com/p/cs-nak-c2eb82bd300e4970be537dde13eb978a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nééézd! Lehet csónakot bérelni!",
+    "Na, azt már nem! Utálok csónakázni.",
+    "Miért? Tök romantikus lenne! Vajdahunyad-vára, naplemente, kacsák…",
+    "Nem, nem, nem. Egyszer csónakáztam Lillafüreden. Szörnyű élmény volt.",
+    "Miért? Lillafüred gyönyörű!",
+    "Igen, Lillafüred gyönyörű, de a csónakázás szörnyű volt.",
+    "Miért?",
+    "Mert féltem, hogy beleesünk a vízbe. Nem tudok úszni. És félek a mély víztől.",
+    "Ne viccelj, a Városligeti tó egyáltalán nem mély! Sétálni lehet benne!",
+    "Ebben biztos vagy?",
+    "Igen. De megnézem neked… Városligeti tó mélysége… Keresés… Na, itt is van. Azt írja: “Legnagyobb mélysége is csak 67 centiméter, így aki beleesik, nincs más dolga, mint visszamászni a csónakba vagy kigyalogolni a partra.”",
+    "Hm. Na jó. Próbáljuk meg!"
+  ],
+  "question_of_the_day": "Te csónakáztál már? Hol? Hogy tetszett?",
+  "audio_duration_seconds": 68.15,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-13_csónak_DIA-1339.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:05:00+00:00",
+    "source_sha256": "7e44efe517a11e10450fe228d3fc2603189acdea0a4ece94121a29adee536c69",
+    "audio_sha256": "56c805ed154609549459d08fea007e121e933b0af89dc1c175a890e60bf9871d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.984,
+    "unmatched_recognized_words": [
+      {
+        "text": "Vajda",
+        "start_seconds": 9.702,
+        "end_seconds": 10.145
+      },
+      {
+        "text": "a",
+        "start_seconds": 10.85,
+        "end_seconds": 10.91
+      },
+      {
+        "text": "cm.",
+        "start_seconds": 51.773,
+        "end_seconds": 51.853
+      },
+      {
+        "text": "És",
+        "start_seconds": 66.776,
+        "end_seconds": 66.876
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "csónak",
+      "start_seconds": 0.06,
+      "end_seconds": 0.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nééézd! Lehet csónakot bérelni!",
+      "start_seconds": 1.11,
+      "end_seconds": 3.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Nééézd / Nézd,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, azt már nem! Utálok csónakázni.",
+      "start_seconds": 3.63,
+      "end_seconds": 6.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Tök romantikus lenne! Vajdahunyad-vára, naplemente, kacsák…",
+      "start_seconds": 7.1,
+      "end_seconds": 12.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Vajdahunyad / hunyad; vára / vár",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem, nem. Egyszer csónakáztam Lillafüreden. Szörnyű élmény volt.",
+      "start_seconds": 12.92,
+      "end_seconds": 18.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Lillafüreden / lilafüreden,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Lillafüred gyönyörű!",
+      "start_seconds": 18.9,
+      "end_seconds": 20.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Lillafüred / Lilafüred",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Lillafüred gyönyörű, de a csónakázás szörnyű volt.",
+      "start_seconds": 20.91,
+      "end_seconds": 25.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Lillafüred / lilafüred",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 25.88,
+      "end_seconds": 26.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert féltem, hogy beleesünk a vízbe. Nem tudok úszni. És félek a mély víztől.",
+      "start_seconds": 27.04,
+      "end_seconds": 32.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne viccelj, a Városligeti tó egyáltalán nem mély! Sétálni lehet benne!",
+      "start_seconds": 32.94,
+      "end_seconds": 37.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ebben biztos vagy?",
+      "start_seconds": 38.27,
+      "end_seconds": 39.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. De megnézem neked… Városligeti tó mélysége… Keresés… Na, itt is van. Azt írja: “Legnagyobb mélysége is csak 67 centiméter, így aki beleesik, nincs más dolga, mint visszamászni a csónakba vagy kigyalogolni a partra.”",
+      "start_seconds": 40.03,
+      "end_seconds": 58.96,
+      "word_match_coverage": 0.971,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: centiméter",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Na jó. Próbáljuk meg!",
+      "start_seconds": 60.47,
+      "end_seconds": 63.16,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: Hm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te csónakáztál már? Hol? Hogy tetszett?",
+      "start_seconds": 64.27,
+      "end_seconds": 67.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-705",
+  "title": "másnapos",
+  "audio_filename": "2025-12-04_másnapos_DIA-705.mp3",
+  "source_page_url": "https://app.notion.com/p/m-snapos-2be8e65dfc5880a6b1feef9d96f23eb7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Robi!",
+    "Ó. Szia, Vivi.",
+    "Minden rendben? Nem nézel ki túl jól.",
+    "Hát, lehet, hogy egy kicsit másnapos vagyok. Tegnap hatalmas buli volt.",
+    "Tegnap? De Szilveszter nem tegnap volt.",
+    "Tudom. A szilveszteri buli is fasza volt, de a tegnapi az egy újévi buli volt.",
+    "Egy afterparty? Ezek a mai fiatalok…",
+    "Na látod, ez a baj. Már nem vagyok fiatal. Jövőre otthon maradok és alszom.",
+    "Szerintem ez egy remek ötlet."
+  ],
+  "question_of_the_day": "Te szoktál bulizni?",
+  "audio_duration_seconds": 43.118,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-04_másnapos_DIA-705.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:12:26+00:00",
+    "source_sha256": "8b64dacbbdebb452cecbf06c8247bbff88f57f37b5674ff2745f6eda07b2eb4d",
+    "audio_sha256": "e1c69f93a8a953d29aba49ac4ff6c8d918ddf1ab583d4411c1c65bedbb058ba6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "Oh,",
+        "start_seconds": 28.572,
+        "end_seconds": 28.773
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "másnapos",
+      "start_seconds": 0.43,
+      "end_seconds": 1.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Robi!",
+      "start_seconds": 1.96,
+      "end_seconds": 2.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Szia, Vivi.",
+      "start_seconds": 3.25,
+      "end_seconds": 5.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minden rendben? Nem nézel ki túl jól.",
+      "start_seconds": 6.62,
+      "end_seconds": 9.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, lehet, hogy egy kicsit másnapos vagyok. Tegnap hatalmas buli volt.",
+      "start_seconds": 9.4,
+      "end_seconds": 16.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tegnap? De Szilveszter nem tegnap volt.",
+      "start_seconds": 16.84,
+      "end_seconds": 19.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. A szilveszteri buli is fasza volt, de a tegnapi az egy újévi buli volt.",
+      "start_seconds": 20.15,
+      "end_seconds": 26.56,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: volt | Written / recognized: fasza / faszavolt,",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 167
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy afterparty? Ezek a mai fiatalok…",
+      "start_seconds": 27.01,
+      "end_seconds": 30.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Ezek / azek",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na látod, ez a baj. Már nem vagyok fiatal. Jövőre otthon maradok és alszom.",
+      "start_seconds": 30.84,
+      "end_seconds": 36.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem ez egy remek ötlet.",
+      "start_seconds": 37.16,
+      "end_seconds": 38.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál bulizni?",
+      "start_seconds": 40.34,
+      "end_seconds": 41.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

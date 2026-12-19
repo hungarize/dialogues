@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-454",
+  "title": "tart",
+  "audio_filename": "2025-05-23_tart_DIA-454.mp3",
+  "source_page_url": "https://app.notion.com/p/tart-1fb8e65dfc588010a945f49f89f8279a",
+  "language": "hu",
+  "dialogue_lines": [
+    "De jó hogy látlak! Ezer éve nem ültünk le kávézni. Mesélj, mi újság?",
+    "Húú, nagyon sok pletykám van. Nem fogod elhinni, hol tartják Réka szülinapját.",
+    "Na, ne csigázz már! Hol lesz?",
+    "Egy hajón.",
+    "Mármint egy jachton?",
+    "Jaj nem, annyi pénzük azért nincs, de kibéreltek egy nagyobb vitorlást a Balatonon.",
+    "Az elég menő. És meghívtak téged is?",
+    "Jaj dehogy, a Kati mesélte. Engem még az esküvőjére sem hívott meg.",
+    "Ha jól emlékszem azt meg egy ötcsillagos hotelben tartották, ugye?",
+    "Van ezeknek mit a tejbe aprítani.",
+    "Pedig mindig sírnak, hogy nincs pénzük.",
+    "Na de most te mesélj! Neked van valami jó sztorid?"
+  ],
+  "question_of_the_day": "Te hol szoktad tartani a szülinapodat?",
+  "audio_duration_seconds": 49.04,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-23_tart_DIA-454.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:51:35+00:00",
+    "source_sha256": "e185049ca8fc26a44dd9e456944076232b2b3498976910ff4ba934c254aa350f",
+    "audio_sha256": "4c4a52583d68460347e6b20730ebe0b5df27d1955760951e528b867e968d323a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Már",
+        "start_seconds": 16.825,
+        "end_seconds": 16.947
+      },
+      {
+        "text": "de",
+        "start_seconds": 27.567,
+        "end_seconds": 27.709
+      },
+      {
+        "text": "szűri",
+        "start_seconds": 47.215,
+        "end_seconds": 47.436
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tart",
+      "start_seconds": 0.59,
+      "end_seconds": 1.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "De jó hogy látlak! Ezer éve nem ültünk le kávézni. Mesélj, mi újság?",
+      "start_seconds": 1.43,
+      "end_seconds": 6.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Húú, nagyon sok pletykám van. Nem fogod elhinni, hol tartják Réka szülinapját.",
+      "start_seconds": 7.02,
+      "end_seconds": 12.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Húú / Hú,; pletykám / plegykám",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, ne csigázz már! Hol lesz?",
+      "start_seconds": 12.81,
+      "end_seconds": 15.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: csigázz / csigáz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy hajón.",
+      "start_seconds": 15.44,
+      "end_seconds": 16.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mármint egy jachton?",
+      "start_seconds": 16.76,
+      "end_seconds": 18.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Mármint / mint; jachton / jakton?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj nem, annyi pénzük azért nincs, de kibéreltek egy nagyobb vitorlást a Balatonon.",
+      "start_seconds": 18.3,
+      "end_seconds": 23.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az elég menő. És meghívtak téged is?",
+      "start_seconds": 23.66,
+      "end_seconds": 26.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj dehogy, a Kati mesélte. Engem még az esküvőjére sem hívott meg.",
+      "start_seconds": 27.15,
+      "end_seconds": 31.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Jaj / Aj,; dehogy / hogy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha jól emlékszem azt meg egy ötcsillagos hotelben tartották, ugye?",
+      "start_seconds": 31.91,
+      "end_seconds": 36.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van ezeknek mit a tejbe aprítani.",
+      "start_seconds": 36.65,
+      "end_seconds": 38.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pedig mindig sírnak, hogy nincs pénzük.",
+      "start_seconds": 39.11,
+      "end_seconds": 41.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na de most te mesélj! Neked van valami jó sztorid?",
+      "start_seconds": 42.1,
+      "end_seconds": 44.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: sztorid / sztorit?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hol szoktad tartani a szülinapodat?",
+      "start_seconds": 45.87,
+      "end_seconds": 48.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szülinapodat / napodat?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-436",
+  "title": "kamuzik",
+  "audio_filename": "2025-04-29_kamuzik_DIA-436.mp3",
+  "source_page_url": "https://app.notion.com/p/kamuzik-1e38e65dfc5880df9908d7bdbdd1df63",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem tudod, mi van Petivel meg a barátnőjével?",
+    "Thaiföldön vannak.",
+    "Dehogy vannak Thaiföldön! Tegnap láttam Petit az IKEA-ban.",
+    "Hogy mi? Nekem tegnap reggel írt, hogy milyen szuper a kaja Thaiföldön.",
+    "Kamuzik összevissza. Tegnap az IKEA-ban látványosan került.",
+    "És a barátnője nem volt vele?",
+    "Nem. Szerintem kidobta.",
+    "Mármint a csaj Petit?",
+    "Persze. Ezért volt az IKEA-ban, gondolom, bútor kell neki az új lakásba.",
+    "De miért kell kamuzni, hogy Thaiföldön van?",
+    "Peti mindig is ilyen kamugép volt. Gondolom, cikinek érzi, hogy most nincs pénze utazni.",
+    "Hát ja, mindig mindent a csaj fizetett. Nem értem az embereket."
+  ],
+  "question_of_the_day": "Te ismersz valakit, aki folyton kamuzik?",
+  "audio_duration_seconds": 50.747,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_kamuzik_DIA-436.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:37:27+00:00",
+    "source_sha256": "b8ea5a6afd5eebe2a334137233310c66e0cb02100db3fc5f65f36f42e458af54",
+    "audio_sha256": "ee1fc01dc671b2d3f47e4a13ed1f81a52b767de995e6a135a349c23d66d6c3a5",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 135,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.978,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ka",
+        "start_seconds": 0.471,
+        "end_seconds": 0.594
+      },
+      {
+        "text": "Ka",
+        "start_seconds": 15.924,
+        "end_seconds": 16.025
+      },
+      {
+        "text": "neki",
+        "start_seconds": 37.987,
+        "end_seconds": 38.209
+      },
+      {
+        "text": "Pff,",
+        "start_seconds": 44.121,
+        "end_seconds": 44.607
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kamuzik",
+      "start_seconds": 0.43,
+      "end_seconds": 1.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kamuzik / muzik.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudod, mi van Petivel meg a barátnőjével?",
+      "start_seconds": 2.17,
+      "end_seconds": 5.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Thaiföldön vannak.",
+      "start_seconds": 5.38,
+      "end_seconds": 6.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Thaiföldön / Tájföldön",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy vannak Thaiföldön! Tegnap láttam Petit az IKEA-ban.",
+      "start_seconds": 6.88,
+      "end_seconds": 10.71,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: ban | Written / recognized: Thaiföldön / tájföldön.; IKEA / IKEA-ban.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mi? Nekem tegnap reggel írt, hogy milyen szuper a kaja Thaiföldön.",
+      "start_seconds": 11.04,
+      "end_seconds": 15.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Thaiföldön / tájföldön.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kamuzik összevissza. Tegnap az IKEA-ban látványosan került.",
+      "start_seconds": 15.91,
+      "end_seconds": 20.14,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: ban | Written / recognized: Kamuzik / muzik; IKEA / IKEA-ban",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "És a barátnője nem volt vele?",
+      "start_seconds": 20.65,
+      "end_seconds": 22.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Szerintem kidobta.",
+      "start_seconds": 22.36,
+      "end_seconds": 24.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mármint a csaj Petit?",
+      "start_seconds": 24.63,
+      "end_seconds": 25.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Ezért volt az IKEA-ban, gondolom, bútor kell neki az új lakásba.",
+      "start_seconds": 26.28,
+      "end_seconds": 30.77,
+      "word_match_coverage": 0.923,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: ban | Written / recognized: IKEA / IKEA-ban.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért kell kamuzni, hogy Thaiföldön van?",
+      "start_seconds": 31.55,
+      "end_seconds": 34.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: kamuzni / kamúzni,; Thaiföldön / tájföldön",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Peti mindig is ilyen kamugép volt. Gondolom, cikinek érzi, hogy most nincs pénze utazni.",
+      "start_seconds": 34.6,
+      "end_seconds": 40.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Peti / Felti; kamugép / kamúgép; cikinek / Ciki",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ja, mindig mindent a csaj fizetett. Nem értem az embereket.",
+      "start_seconds": 40.63,
+      "end_seconds": 45.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te ismersz valakit, aki folyton kamuzik?",
+      "start_seconds": 47.44,
+      "end_seconds": 49.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kamuzik / kamúzik?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 219
+    }
+  ]
+}

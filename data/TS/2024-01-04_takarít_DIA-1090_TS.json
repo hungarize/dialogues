@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1090",
+  "title": "takarít",
+  "audio_filename": "2024-01-04_takarít_DIA-1090.mp3",
+  "source_page_url": "https://app.notion.com/p/takar-t-49e1538b6e924e84bc3c223aab547326",
+  "language": "hu",
+  "dialogue_lines": [
+    "Kérsz kávét?",
+    "Nem.",
+    "Most mi a baj?",
+    "Haragszom rád.",
+    "Haragszol? De miért?",
+    "Mert soha nem segítesz takarítani.",
+    "Ez nem igaz.",
+    "De igaz. Itthon vagy egész nap, én dolgozom és mindig én takarítok.",
+    "De tudod, hogy depressziós vagyok.",
+    "Nem depressziós vagy, hanem lusta. Szóval ma te takarítasz a konyhában.",
+    "Oké."
+  ],
+  "question_of_the_day": "A te otthonodban ki takarít?",
+  "audio_duration_seconds": 32.466,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-04_takarít_DIA-1090.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:30:16+00:00",
+    "source_sha256": "1fc22bd2221eceb4ef86bb33bbc13df425bd93bc1ce7656ff91c157fa82a07e4",
+    "audio_sha256": "4f079f7ae913d2c0c94dffbcae58ff20e50362c9b0b24a06c36de2139bb3b992",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "ezt",
+        "start_seconds": 11.894,
+        "end_seconds": 11.995
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "takarít",
+      "start_seconds": 0.59,
+      "end_seconds": 1.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kérsz kávét?",
+      "start_seconds": 1.86,
+      "end_seconds": 2.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem.",
+      "start_seconds": 3.03,
+      "end_seconds": 3.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mi a baj?",
+      "start_seconds": 4.17,
+      "end_seconds": 5.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haragszom rád.",
+      "start_seconds": 6.02,
+      "end_seconds": 6.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 166
+    },
+    {
+      "kind": "dialogue",
+      "text": "Haragszol? De miért?",
+      "start_seconds": 7.85,
+      "end_seconds": 10.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert soha nem segítesz takarítani.",
+      "start_seconds": 10.79,
+      "end_seconds": 12.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: segítesz / segít",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nem igaz.",
+      "start_seconds": 12.98,
+      "end_seconds": 13.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "De igaz. Itthon vagy egész nap, én dolgozom és mindig én takarítok.",
+      "start_seconds": 14.31,
+      "end_seconds": 19.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "De tudod, hogy depressziós vagyok.",
+      "start_seconds": 19.99,
+      "end_seconds": 22.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem depressziós vagy, hanem lusta. Szóval ma te takarítasz a konyhában.",
+      "start_seconds": 22.4,
+      "end_seconds": 27.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 27.87,
+      "end_seconds": 28.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te otthonodban ki takarít?",
+      "start_seconds": 29.78,
+      "end_seconds": 31.47,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: ki | Written / recognized: takarít / kitakarít.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 270
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1135",
+  "title": "hatalmas",
+  "audio_filename": "2023-12-08_hatalmas_DIA-1135.mp3",
+  "source_page_url": "https://app.notion.com/p/hatalmas-609ca67d6e8c43b6afa7d853c54de86d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia! De jól nézel ki!",
+    "Köszi, végre nem dolgoztam a hétvégén. Olaszban voltunk.",
+    "Tényleg? Hol?",
+    "Velencében a karneválon.",
+    "Azta! És milyen volt?",
+    "Nagyon jó volt, csak hatalmas volt a tömeg.",
+    "Azt elhiszem. Mi is akartunk menni tavaly, de aztán láttam a tévében a hatalmas tömeget és inkább itthon maradtunk.",
+    "Brutális volt, de egy kis utcában találtunk egy csendes pizzériát, ahol tudtunk ebédelni.",
+    "És vásároltatok is valamit kint?",
+    "Persze, vettünk olasz tésztát, egy jó bort a nagybátyámnak és gumicukrot.",
+    "Gumicukrot?",
+    "Aha. Volt ott egy hatalmas gumicukorbolt és oda muszáj volt bemennünk. Kérsz?"
+  ],
+  "question_of_the_day": "Te mikor láttál utoljára hatalmas tömeget?",
+  "audio_duration_seconds": 50.024,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-08_hatalmas_DIA-1135.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:16:51+00:00",
+    "source_sha256": "e97548141aa09f0a8cf39de5f148ea7a5c6408032f1196b706ffdc5403010ced",
+    "audio_sha256": "30096c34351bba6b655827dde1831b9aef3d66411705899afbb6ad496a0c1237",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 1.804,
+        "end_seconds": 1.905
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hatalmas",
+      "start_seconds": 0.47,
+      "end_seconds": 1.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia! De jól nézel ki!",
+      "start_seconds": 1.66,
+      "end_seconds": 3.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi, végre nem dolgoztam a hétvégén. Olaszban voltunk.",
+      "start_seconds": 3.87,
+      "end_seconds": 8.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Hol?",
+      "start_seconds": 8.18,
+      "end_seconds": 9.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Velencében a karneválon.",
+      "start_seconds": 9.42,
+      "end_seconds": 11.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azta! És milyen volt?",
+      "start_seconds": 11.41,
+      "end_seconds": 12.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Azta / Aztán,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon jó volt, csak hatalmas volt a tömeg.",
+      "start_seconds": 13.08,
+      "end_seconds": 16.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt elhiszem. Mi is akartunk menni tavaly, de aztán láttam a tévében a hatalmas tömeget és inkább itthon maradtunk.",
+      "start_seconds": 16.59,
+      "end_seconds": 24.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Brutális volt, de egy kis utcában találtunk egy csendes pizzériát, ahol tudtunk ebédelni.",
+      "start_seconds": 24.24,
+      "end_seconds": 30.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És vásároltatok is valamit kint?",
+      "start_seconds": 30.81,
+      "end_seconds": 32.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, vettünk olasz tésztát, egy jó bort a nagybátyámnak és gumicukrot.",
+      "start_seconds": 33.12,
+      "end_seconds": 38.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gumicukrot?",
+      "start_seconds": 38.58,
+      "end_seconds": 39.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Volt ott egy hatalmas gumicukorbolt és oda muszáj volt bemennünk. Kérsz?",
+      "start_seconds": 40.01,
+      "end_seconds": 45.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mikor láttál utoljára hatalmas tömeget?",
+      "start_seconds": 46.97,
+      "end_seconds": 49.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Te / De",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 162
+    }
+  ]
+}

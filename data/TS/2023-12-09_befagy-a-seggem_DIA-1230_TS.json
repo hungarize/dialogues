@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1230",
+  "title": "befagy a seggem",
+  "audio_filename": "2023-12-09_befagy-a-seggem_DIA-1230.mp3",
+  "source_page_url": "https://app.notion.com/p/befagy-a-seggem-8ac5347b76a449208a5f2c1acb472461",
+  "language": "hu",
+  "dialogue_lines": [
+    "Miért van ilyen hideg? Befagy a seggem.",
+    "Tél van. Miért nem öltöztél fel rendesen?",
+    "Felöltöztem, van rajtam téli kabát, sapka, sál.",
+    "És mi van a téli kabát alatt?",
+    "Egy póló.",
+    "Na látod, itt a hiba. Rajtam van egy trikó, egy vékony hosszú ujjú felső, egy polár pulcsi, és a téli kabát. A nadrág alatt pedig egy harisnya.",
+    "Na én biztos, hogy nem veszek fel harisnyát.",
+    "Vékony nadrágot is felvehetsz.",
+    "Cicanacit?",
+    "Például.",
+    "Nem, köszi.",
+    "Akkor meg ne hisztizz!"
+  ],
+  "question_of_the_day": "Téged zavar a hideg?",
+  "audio_duration_seconds": 41.241,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-09_befagy-a-seggem_DIA-1230.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:17:10+00:00",
+    "source_sha256": "c194297c91eee1b255f98d51baa5e32786a9cf8a8ee3d25533682afe97be2bd8",
+    "audio_sha256": "6471879a906c9b50c3ae2c39826c4b2f242dddc3760342285978c7ec0344c2b3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 162,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.997,
+    "unmatched_recognized_words": [
+      {
+        "text": "Cica",
+        "start_seconds": 32.761,
+        "end_seconds": 33.15
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "befagy a seggem",
+      "start_seconds": 0.33,
+      "end_seconds": 1.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért van ilyen hideg? Befagy a seggem.",
+      "start_seconds": 2.18,
+      "end_seconds": 5.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 158
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tél van. Miért nem öltöztél fel rendesen?",
+      "start_seconds": 6.15,
+      "end_seconds": 8.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felöltöztem, van rajtam téli kabát, sapka, sál.",
+      "start_seconds": 9.52,
+      "end_seconds": 13.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: sapka / csapka,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mi van a téli kabát alatt?",
+      "start_seconds": 13.49,
+      "end_seconds": 14.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy póló.",
+      "start_seconds": 15.5,
+      "end_seconds": 16.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na látod, itt a hiba. Rajtam van egy trikó, egy vékony hosszú ujjú felső, egy polár pulcsi, és a téli kabát. A nadrág alatt pedig egy harisnya.",
+      "start_seconds": 16.47,
+      "end_seconds": 26.9,
+      "word_match_coverage": 0.963,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: polár | Written / recognized: pulcsi / polárpulcsi",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 252
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na én biztos, hogy nem veszek fel harisnyát.",
+      "start_seconds": 27.2,
+      "end_seconds": 29.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vékony nadrágot is felvehetsz.",
+      "start_seconds": 30.44,
+      "end_seconds": 32.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Cicanacit?",
+      "start_seconds": 33.19,
+      "end_seconds": 33.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Cicanacit / nacit?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Például.",
+      "start_seconds": 34.02,
+      "end_seconds": 34.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, köszi.",
+      "start_seconds": 35.37,
+      "end_seconds": 36.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor meg ne hisztizz!",
+      "start_seconds": 36.73,
+      "end_seconds": 38.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: hisztizz / hisztiz.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged zavar a hideg?",
+      "start_seconds": 38.91,
+      "end_seconds": 40.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

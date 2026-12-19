@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1010",
+  "title": "lámpalázas",
+  "audio_filename": "2023-08-01_lámpalázas_DIA-1010.mp3",
+  "source_page_url": "https://app.notion.com/p/l-mpal-zas-3f98e65dfc588022953af7cad042e84a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Arra gondoltam, hogy csinálhatnánk egy webináriumot.",
+    "Egy webináriumot? Miről?",
+    "Hát valami nyelvtanulási témáról.",
+    "Jól hangzik. És hogy képzeled?",
+    "Úgy, hogy én segítek neked felkészülni, te pedig megtartod a webináriumot.",
+    "Én tartom meg? Te nem leszel ott?",
+    "De, ott leszek, de csak nézőként.",
+    "Ne viccelj már!",
+    "Tudod, hogy lámpalázas vagyok. Nem szeretek sok ember előtt beszélni.",
+    "Tanár vagy, az istenért, hogy lehet, hogy félsz emberek előtt beszélni?",
+    "Nem tudom. Félek, és kész."
+  ],
+  "question_of_the_day": "Te lámpalázas vagy?",
+  "audio_duration_seconds": 44.398,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-08-01_lámpalázas_DIA-1010.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:54:25+00:00",
+    "source_sha256": "787435a8755fbf369102219d84305621f6624358962493a53be9266e8ea9e2d4",
+    "audio_sha256": "163a48b72c37b7dfc00dc9351e9c4496dc5b2581be0227ef08e731bc1672e7e6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 175,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aj,",
+        "start_seconds": 30.183,
+        "end_seconds": 30.305
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lámpalázas",
+      "start_seconds": 0.56,
+      "end_seconds": 1.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Arra gondoltam, hogy csinálhatnánk egy webináriumot.",
+      "start_seconds": 4.14,
+      "end_seconds": 7.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 250
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy webináriumot? Miről?",
+      "start_seconds": 8.39,
+      "end_seconds": 10.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát valami nyelvtanulási témáról.",
+      "start_seconds": 11.09,
+      "end_seconds": 13.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 263
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól hangzik. És hogy képzeled?",
+      "start_seconds": 14.43,
+      "end_seconds": 16.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy, hogy én segítek neked felkészülni, te pedig megtartod a webináriumot.",
+      "start_seconds": 17.28,
+      "end_seconds": 22.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 255
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én tartom meg? Te nem leszel ott?",
+      "start_seconds": 22.95,
+      "end_seconds": 25.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 162
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, ott leszek, de csak nézőként.",
+      "start_seconds": 26.14,
+      "end_seconds": 28.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne viccelj már!",
+      "start_seconds": 28.54,
+      "end_seconds": 29.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 156
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, hogy lámpalázas vagyok. Nem szeretek sok ember előtt beszélni.",
+      "start_seconds": 29.99,
+      "end_seconds": 34.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds male; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tanár vagy, az istenért, hogy lehet, hogy félsz emberek előtt beszélni?",
+      "start_seconds": 34.98,
+      "end_seconds": 39.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Félek, és kész.",
+      "start_seconds": 40.24,
+      "end_seconds": 41.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te lámpalázas vagy?",
+      "start_seconds": 42.66,
+      "end_seconds": 43.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    }
+  ]
+}

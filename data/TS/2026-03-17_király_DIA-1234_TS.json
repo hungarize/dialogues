@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1234",
+  "title": "király",
+  "audio_filename": "2026-03-17_király_DIA-1234.mp3",
+  "source_page_url": "https://app.notion.com/p/kir-ly-8b61ab877ab64d619dda35abac0675e3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te, melyik királyunk is volt az a nagy orrú?",
+    "Mátyás királyra gondolsz?",
+    "Talán igen. Aki a mesékben is van.",
+    "Az az.",
+    "Ő volt az, aki bevezette a kereszténységet Magyarországon?",
+    "Dehogyis. Az István volt.",
+    "Ja, róla szól a rockopera is, ugye?",
+    "Te csak a mesékből és a filmekből ismered a magyar történelmet?",
+    "Aham. Jó, mi?",
+    "Hát, én erre nem lennék ilyen büszke."
+  ],
+  "question_of_the_day": "Te jól ismered a magyar királyokat és a magyar történelmet?",
+  "audio_duration_seconds": 35.64,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-17_király_DIA-1234.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:02:47+00:00",
+    "source_sha256": "6e4156f244316e58c96619f8e5266d5cb962502c907cb40b0b4efd20e5413627",
+    "audio_sha256": "5367b4d51a0f77f76805e35eaa3815420342cf705b7958e68776fce7d0dd5440",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 0.8
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "mi?",
+        "start_seconds": 26.899,
+        "end_seconds": 26.96
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "király",
+      "start_seconds": 0.59,
+      "end_seconds": 1.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, melyik királyunk is volt az a nagy orrú?",
+      "start_seconds": 1.91,
+      "end_seconds": 4.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mátyás királyra gondolsz?",
+      "start_seconds": 5.37,
+      "end_seconds": 7.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán igen. Aki a mesékben is van.",
+      "start_seconds": 7.56,
+      "end_seconds": 9.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 249
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az az.",
+      "start_seconds": 9.94,
+      "end_seconds": 11.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Az / Azaz!; az / Áh...",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ő volt az, aki bevezette a kereszténységet Magyarországon?",
+      "start_seconds": 11.8,
+      "end_seconds": 14.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogyis. Az István volt.",
+      "start_seconds": 15.05,
+      "end_seconds": 17.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, róla szól a rockopera is, ugye?",
+      "start_seconds": 18.08,
+      "end_seconds": 20.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 293
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te csak a mesékből és a filmekből ismered a magyar történelmet?",
+      "start_seconds": 21.89,
+      "end_seconds": 25.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aham. Jó, mi?",
+      "start_seconds": 26.29,
+      "end_seconds": 27.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Aham / Aha,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, én erre nem lennék ilyen büszke.",
+      "start_seconds": 27.67,
+      "end_seconds": 30.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te jól ismered a magyar királyokat és a magyar történelmet?",
+      "start_seconds": 31.24,
+      "end_seconds": 34.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    }
+  ]
+}

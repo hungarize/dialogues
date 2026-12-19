@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1260",
+  "title": "család",
+  "audio_filename": "2024-06-17_család_DIA-1260.mp3",
+  "source_page_url": "https://app.notion.com/p/csal-d-9a043551218e4b0d987800ebf24591a0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Steve, te londoni vagy, ugye?",
+    "Igen.",
+    "A családod Londonban él?",
+    "Igen, a szüleim Londonban élnek, de a testvérem most éppen Dublinban él.",
+    "És mikor mész Londonba meglátogatni a családodat?",
+    "Nem tudom. Talán nyáron. Miért?",
+    "Júniusban megyek Londonba egy konferenciára. Nem megyünk együtt?",
+    "Jó ötlet, benne vagyok!"
+  ],
+  "question_of_the_day": "Hol él a családod?",
+  "audio_duration_seconds": 27.204,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-06-17_család_DIA-1260.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:09:07+00:00",
+    "source_sha256": "d1fe0b1ecd1d6bcf6e318130e5195b6b84376fd70bd530d12802ecc6f6abaab7",
+    "audio_sha256": "d5f8a2ba10e303f893721cba9d86c3aefe5b4936380d41be357451547225c835",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "család",
+      "start_seconds": 0.15,
+      "end_seconds": 0.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Steve, te londoni vagy, ugye?",
+      "start_seconds": 1.54,
+      "end_seconds": 3.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 3.55,
+      "end_seconds": 4.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "A családod Londonban él?",
+      "start_seconds": 4.52,
+      "end_seconds": 6.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, a szüleim Londonban élnek, de a testvérem most éppen Dublinban él.",
+      "start_seconds": 6.34,
+      "end_seconds": 11.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mikor mész Londonba meglátogatni a családodat?",
+      "start_seconds": 11.96,
+      "end_seconds": 14.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Talán nyáron. Miért?",
+      "start_seconds": 14.88,
+      "end_seconds": 17.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Júniusban megyek Londonba egy konferenciára. Nem megyünk együtt?",
+      "start_seconds": 18.06,
+      "end_seconds": 22.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó ötlet, benne vagyok!",
+      "start_seconds": 22.89,
+      "end_seconds": 24.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "closing_question",
+      "text": "Hol él a családod?",
+      "start_seconds": 25.22,
+      "end_seconds": 26.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 169
+    }
+  ]
+}

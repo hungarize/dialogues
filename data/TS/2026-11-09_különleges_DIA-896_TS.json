@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-896",
+  "title": "különleges",
+  "audio_filename": "2026-11-09_különleges_DIA-896.mp3",
+  "source_page_url": "https://app.notion.com/p/k-l-nleges-3688e65dfc588069b19ce593705ad018",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, kiheverted a tegnapi bulit?",
+    "Azt azért nem mondanám, de közel sem vagyok annyira ramatyul, mint vártam.",
+    "Augustin is most írt, hogy életben van, de nem emlékszik, hogy jutott haza.",
+    "Nagyon jófej az a srác. Tök jó, hogy elhívtad!",
+    "Ugye? Most kezdett magyarul tanulni, pedig csak fél évet fog itt dolgozni.",
+    "Cuki tőle, hogy ennek ellenére magyarul tanul. Hány nyelven beszél?",
+    "Angolul, németül és spanyolul beszél folyékonyan, dánul és hollandul elég jól, magyarul, bolgárul és svédül még csak egy kicsit. Ja, meg persze franciául, de hát az az anyanyelve.",
+    "Miii? Jézusom! Hogy csinálja ezt?",
+    "Imád nyelveket tanulni. Ez a hobbija.",
+    "És magyarul miért tanul?",
+    "A spanyol után olyan nyelvet akart tanulni, ami nem hasonlít semmire.",
+    "Hát, a magyar nyelv tényleg különleges.",
+    "Az biztos. Azt mondta, hogy ez az egyik legkülönlegesebb nyelv, amit valaha tanult."
+  ],
+  "question_of_the_day": "Mit gondolsz, a magyar nyelv tényleg különleges?",
+  "audio_duration_seconds": 66.151,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_különleges_DIA-896.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:03:12+00:00",
+    "source_sha256": "7b647d25faa3baddddbff39d5472742b28dc383622a941fa8d2435aa8fe6f75f",
+    "audio_sha256": "33669db44e1e3171610876d0aa0791149fd22ca96bc472fe76d2aebbd0dc60e6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.979,
+    "unmatched_recognized_words": [
+      {
+        "text": "fejez",
+        "start_seconds": 16.711,
+        "end_seconds": 16.994
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 23.961,
+        "end_seconds": 24.343
+      },
+      {
+        "text": "olyan",
+        "start_seconds": 39.836,
+        "end_seconds": 40.078
+      },
+      {
+        "text": "ez",
+        "start_seconds": 62.788,
+        "end_seconds": 62.909
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "különleges",
+      "start_seconds": 0.41,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, kiheverted a tegnapi bulit?",
+      "start_seconds": 2.1,
+      "end_seconds": 4.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt azért nem mondanám, de közel sem vagyok annyira ramatyul, mint vártam.",
+      "start_seconds": 5.66,
+      "end_seconds": 10.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: ramatyul / ramatjúl,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Augustin is most írt, hogy életben van, de nem emlékszik, hogy jutott haza.",
+      "start_seconds": 11.19,
+      "end_seconds": 15.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon jófej az a srác. Tök jó, hogy elhívtad!",
+      "start_seconds": 16.16,
+      "end_seconds": 18.75,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: az | Written / recognized: jófej / jól",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye? Most kezdett magyarul tanulni, pedig csak fél évet fog itt dolgozni.",
+      "start_seconds": 19.02,
+      "end_seconds": 23.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Cuki tőle, hogy ennek ellenére magyarul tanul. Hány nyelven beszél?",
+      "start_seconds": 24.42,
+      "end_seconds": 28.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Angolul, németül és spanyolul beszél folyékonyan, dánul és hollandul elég jól, magyarul, bolgárul és svédül még csak egy kicsit. Ja, meg persze franciául, de hát az az anyanyelve.",
+      "start_seconds": 28.6,
+      "end_seconds": 40.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: folyékonyan / folyikonyan,; anyanyelve / nyelve.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miii? Jézusom! Hogy csinálja ezt?",
+      "start_seconds": 41.44,
+      "end_seconds": 43.21,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Miii",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imád nyelveket tanulni. Ez a hobbija.",
+      "start_seconds": 43.6,
+      "end_seconds": 45.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "És magyarul miért tanul?",
+      "start_seconds": 46.12,
+      "end_seconds": 47.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "A spanyol után olyan nyelvet akart tanulni, ami nem hasonlít semmire.",
+      "start_seconds": 48.61,
+      "end_seconds": 52.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: akart / akar",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a magyar nyelv tényleg különleges.",
+      "start_seconds": 53.01,
+      "end_seconds": 55.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 230
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az biztos. Azt mondta, hogy ez az egyik legkülönlegesebb nyelv, amit valaha tanult.",
+      "start_seconds": 55.43,
+      "end_seconds": 60.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mit gondolsz, a magyar nyelv tényleg különleges?",
+      "start_seconds": 62.16,
+      "end_seconds": 64.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: gondolsz / gondol,",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    }
+  ]
+}

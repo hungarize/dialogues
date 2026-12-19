@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1043",
+  "title": "miatt",
+  "audio_filename": "2026-11-09_miatt_DIA-1043.mp3",
+  "source_page_url": "https://app.notion.com/p/miatt-4128e65dfc58809fa2fce3e3645567b8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Huh! Itt vagyok. Szia!",
+    "Végre! 15 perce várok.",
+    "Elnézést a késésért.",
+    "Mindig késel.",
+    "Tudom, bocsi. A busz miatt. Nagyon ritkán jön.",
+    "A busz miatt… A vonat miatt… A kutya miatt… A szomszéd miatt… A telefonod miatt… Mindig van valami kifogásod.",
+    "Igen.",
+    "Én soha nem kések. Mert mindig időben indulok.",
+    "Jól van, jól van. Bocsánat. Legközelebb időben indulok."
+  ],
+  "question_of_the_day": "Te általában mi miatt késel?",
+  "audio_duration_seconds": 35.245,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-11-09_miatt_DIA-1043.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:03:40+00:00",
+    "source_sha256": "3e3302db4b0149689f94f8b5a004fc04ea0ef5c2164bb417bb62d123c4ef86cc",
+    "audio_sha256": "404e54e53de92a03f5baffafe25494258b92b225df986cdce01c8b12e1f3f602",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Sánat,",
+        "start_seconds": 28.2,
+        "end_seconds": 28.806
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "miatt",
+      "start_seconds": 0.28,
+      "end_seconds": 1.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh! Itt vagyok. Szia!",
+      "start_seconds": 1.5,
+      "end_seconds": 3.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Végre! 15 perce várok.",
+      "start_seconds": 3.73,
+      "end_seconds": 6.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 145
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést a késésért.",
+      "start_seconds": 6.35,
+      "end_seconds": 7.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindig késel.",
+      "start_seconds": 8.27,
+      "end_seconds": 9.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: késel / késen.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, bocsi. A busz miatt. Nagyon ritkán jön.",
+      "start_seconds": 9.54,
+      "end_seconds": 12.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "A busz miatt… A vonat miatt… A kutya miatt… A szomszéd miatt… A telefonod miatt… Mindig van valami kifogásod.",
+      "start_seconds": 12.96,
+      "end_seconds": 21.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: szomszéd / szamszéd",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 21.12,
+      "end_seconds": 21.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én soha nem kések. Mert mindig időben indulok.",
+      "start_seconds": 22.63,
+      "end_seconds": 26.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, jól van. Bocsánat. Legközelebb időben indulok.",
+      "start_seconds": 26.84,
+      "end_seconds": 30.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te általában mi miatt késel?",
+      "start_seconds": 31.98,
+      "end_seconds": 34.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 128
+    }
+  ]
+}

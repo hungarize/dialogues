@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1102",
+  "title": "finom",
+  "audio_filename": "2024-07-18_finom_DIA-1102.mp3",
+  "source_page_url": "https://app.notion.com/p/finom-4dee4172696144a694c5545346af3531",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit eszel?",
+    "Jaj, nem tudom. Nem igazán tetszik semmi az étlapon.",
+    "Micsoda??",
+    "Csak magyar ételek vannak.",
+    "Persze. Egy hagyományos magyar étteremben vagyunk.",
+    "Ah..",
+    "Nem szereted a magyar ételeket?",
+    "Nem igazán. A magyar sütik finomak, de a főételek…",
+    "Mi a baj a főételekkel?",
+    "Nem tudom. Az olasz ételek szerintem sokkal finomabbak."
+  ],
+  "question_of_the_day": "Szerinted finomak a magyar ételek?",
+  "audio_duration_seconds": 31.296,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-18_finom_DIA-1102.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:26:18+00:00",
+    "source_sha256": "d37dcf873bc15b1272c664a8ce6cad5723149eb389c28339922b7c1aad7ec723",
+    "audio_sha256": "81ad11722377f470c620f5a2d8ba60a8d002ecf0fd051a2e00979cba7d3f0319",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "fő",
+        "start_seconds": 20.616,
+        "end_seconds": 20.696
+      },
+      {
+        "text": "fő",
+        "start_seconds": 22.712,
+        "end_seconds": 22.853
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "finom",
+      "start_seconds": 0.52,
+      "end_seconds": 0.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit eszel?",
+      "start_seconds": 1.38,
+      "end_seconds": 2.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, nem tudom. Nem igazán tetszik semmi az étlapon.",
+      "start_seconds": 2.54,
+      "end_seconds": 6.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Micsoda??",
+      "start_seconds": 6.33,
+      "end_seconds": 7.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak magyar ételek vannak.",
+      "start_seconds": 8.01,
+      "end_seconds": 9.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Egy hagyományos magyar étteremben vagyunk.",
+      "start_seconds": 10.34,
+      "end_seconds": 13.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ah..",
+      "start_seconds": 13.98,
+      "end_seconds": 14.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Ah / Na?",
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted a magyar ételeket?",
+      "start_seconds": 15.01,
+      "end_seconds": 16.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem igazán. A magyar sütik finomak, de a főételek…",
+      "start_seconds": 17.14,
+      "end_seconds": 21.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: főételek / ételek...",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 256
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj a főételekkel?",
+      "start_seconds": 21.98,
+      "end_seconds": 23.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: főételekkel / ételekkel?",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Az olasz ételek szerintem sokkal finomabbak.",
+      "start_seconds": 24.3,
+      "end_seconds": 27.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted finomak a magyar ételek?",
+      "start_seconds": 28.57,
+      "end_seconds": 30.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: ételek / étenek?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 122
+    }
+  ]
+}

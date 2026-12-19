@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-670",
+  "title": "ház",
+  "audio_filename": "2025-11-20_ház_DIA-670.mp3",
+  "source_page_url": "https://app.notion.com/p/h-z-2b08e65dfc58800a8ce0f772a8eb29d3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzed, Marcival házat veszünk!",
+    "Komolyan? Itt Pesten?",
+    "Nem, nem. Vidéken akarunk lakni.",
+    "Vidéken? Én nem szeretnék vidékre költözni, biztos nagyon unalmas.",
+    "Én nagyon szeretnék vidéken lakni, mert nagyon jó a levegő.",
+    "Na jó, ebben igazad van. Itt Budapesten szörnyű rossz a levegő. Három barátom is asztmás.",
+    "Nyáron persze nem ideális, ha allergiás vagy, de szerencsére nem vagyok.",
+    "És hol vesztek házat?",
+    "A Balaton mellett.",
+    "Az nyáron szuper lesz, tudtok fürdeni a Balcsiban. De jó!",
+    "És tudsz nálunk aludni nyáron, ha strandolni szeretnél.",
+    "Imádom a vidéket!"
+  ],
+  "question_of_the_day": "Te hol laksz? Városban vagy vidéken?",
+  "audio_duration_seconds": 49.187,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-11-20_ház_DIA-670.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:58:37+00:00",
+    "source_sha256": "742ccc321d3481b37b1905556bf455dd372b496bb4a55c19049fed7a401a322e",
+    "audio_sha256": "4f5f7c2bbdd9e761eee4e4861273afdc82c1e47acd1de46c0ae93aff6ca54b07",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "azt",
+        "start_seconds": 25.557,
+        "end_seconds": 25.759
+      },
+      {
+        "text": "Úúú,",
+        "start_seconds": 42.722,
+        "end_seconds": 43.409
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ház",
+      "start_seconds": 0.69,
+      "end_seconds": 1.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzed, Marcival házat veszünk!",
+      "start_seconds": 1.93,
+      "end_seconds": 4.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Képzed / Képzeld,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Itt Pesten?",
+      "start_seconds": 4.36,
+      "end_seconds": 6.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem. Vidéken akarunk lakni.",
+      "start_seconds": 6.47,
+      "end_seconds": 8.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vidéken? Én nem szeretnék vidékre költözni, biztos nagyon unalmas.",
+      "start_seconds": 8.89,
+      "end_seconds": 14.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én nagyon szeretnék vidéken lakni, mert nagyon jó a levegő.",
+      "start_seconds": 15.59,
+      "end_seconds": 19.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na jó, ebben igazad van. Itt Budapesten szörnyű rossz a levegő. Három barátom is asztmás.",
+      "start_seconds": 19.63,
+      "end_seconds": 26.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: asztmás / más.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyáron persze nem ideális, ha allergiás vagy, de szerencsére nem vagyok.",
+      "start_seconds": 26.59,
+      "end_seconds": 31.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: allergiás / alergias",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hol vesztek házat?",
+      "start_seconds": 31.63,
+      "end_seconds": 33.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Balaton mellett.",
+      "start_seconds": 33.24,
+      "end_seconds": 34.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nyáron szuper lesz, tudtok fürdeni a Balcsiban. De jó!",
+      "start_seconds": 34.6,
+      "end_seconds": 38.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "És tudsz nálunk aludni nyáron, ha strandolni szeretnél.",
+      "start_seconds": 39.1,
+      "end_seconds": 42.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádom a vidéket!",
+      "start_seconds": 43.47,
+      "end_seconds": 44.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 86
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hol laksz? Városban vagy vidéken?",
+      "start_seconds": 46.19,
+      "end_seconds": 48.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 246
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-264",
+  "title": "káromkodik",
+  "audio_filename": "2025-02-28_káromkodik_DIA-264.mp3",
+  "source_page_url": "https://app.notion.com/p/k-romkodik-16e8e65dfc5880e0a6fbf4c52c7650e9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hogy az a *********!",
+    "Naaaa! Vigyázz a szádra!",
+    "Belerúgtam a rohadt szobabiciklidbe!",
+    "És ezért ilyen csúnyán kell káromkodni?",
+    "Nagyon fájt. És egyébként is, miért van még mindig itt a szoba közepén?",
+    "Mert nem tudom most máshova tenni. Zavar?",
+    "Ami azt illeti, igen, zavar. Főleg, mert soha nem is használod.",
+    "De használom!",
+    "Mikor használtad utoljára?",
+    "Amikor itthon voltam, mert bezárt az iroda.",
+    "Az egy éve volt.",
+    "Akkor se káromkodj! Ebben a házban így nem beszélünk."
+  ],
+  "question_of_the_day": "Te szoktál káromkodni?",
+  "audio_duration_seconds": 38.789,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-28_káromkodik_DIA-264.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:51:27+00:00",
+    "source_sha256": "5b282a01e1f3a607087bec43ab38be6ecd938a27a64780e2e92cda53cc30eb19",
+    "audio_sha256": "bea191dfbb18ff73677dea20e092ab3bb4e2787bdd0bacde19312de4b7a35814",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.833
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.988,
+    "unmatched_recognized_words": [
+      {
+        "text": "be.",
+        "start_seconds": 8.619,
+        "end_seconds": 8.68
+      },
+      {
+        "text": "kell",
+        "start_seconds": 10.028,
+        "end_seconds": 10.229
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "káromkodik",
+      "start_seconds": 0.55,
+      "end_seconds": 1.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy az a *********!",
+      "start_seconds": 2.35,
+      "end_seconds": 3.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Naaaa! Vigyázz a szádra!",
+      "start_seconds": 4.04,
+      "end_seconds": 5.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Naaaa / Na,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Belerúgtam a rohadt szobabiciklidbe!",
+      "start_seconds": 6.56,
+      "end_seconds": 8.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: szobabiciklidbe / szobabiciklit",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ezért ilyen csúnyán kell káromkodni?",
+      "start_seconds": 9.14,
+      "end_seconds": 11.75,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: kell",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon fájt. És egyébként is, miért van még mindig itt a szoba közepén?",
+      "start_seconds": 11.99,
+      "end_seconds": 17.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert nem tudom most máshova tenni. Zavar?",
+      "start_seconds": 17.51,
+      "end_seconds": 20.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ami azt illeti, igen, zavar. Főleg, mert soha nem is használod.",
+      "start_seconds": 20.77,
+      "end_seconds": 24.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: illeti / írti,; használod / használom.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 272
+    },
+    {
+      "kind": "dialogue",
+      "text": "De használom!",
+      "start_seconds": 25.04,
+      "end_seconds": 26.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor használtad utoljára?",
+      "start_seconds": 26.21,
+      "end_seconds": 28.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amikor itthon voltam, mert bezárt az iroda.",
+      "start_seconds": 28.32,
+      "end_seconds": 31.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az egy éve volt.",
+      "start_seconds": 31.59,
+      "end_seconds": 33.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor se káromkodj! Ebben a házban így nem beszélünk.",
+      "start_seconds": 33.25,
+      "end_seconds": 36.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál káromkodni?",
+      "start_seconds": 37.03,
+      "end_seconds": 38.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 110
+    }
+  ]
+}

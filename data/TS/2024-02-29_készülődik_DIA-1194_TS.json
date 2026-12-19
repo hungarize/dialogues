@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1194",
+  "title": "készülődik",
+  "audio_filename": "2024-02-29_készülődik_DIA-1194.mp3",
+  "source_page_url": "https://app.notion.com/p/k-sz-l-dik-7cfdc1e0ba2542229e7efdc9c7e79308",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hamarosan indulnunk kell. Nem kezdesz el készülődni?",
+    "Dehogy, 5 perc alatt felöltözöm.",
+    "A statisztikáim nem ezt mutatják.",
+    "A statisztikáid? Te statisztikát készítesz rólam?",
+    "Aha. Tegnap felírtam, mennyi idő alatt készülsz el.",
+    "Mi van??",
+    "Álldogálás a szekrény előtt, “Jaj, mit vegyek fel?” - 5 perc. Felöltözés - 1 perc. Álldogálás a tükör előtt, “Jaj, nem vagyok túl kövér ebben a ruhában?” - 5 perc. Új ruha választása és átöltözés - 3 perc. A megfelelő ékszer kiválasztása - 3 perc. “Jaj, még pisilnem kell!” további 5 perc. És ebben a sminkelés és a frizura még nincs benne.",
+    "Te bolond vagy."
+  ],
+  "question_of_the_day": "Te mennyi idő alatt készülsz el?",
+  "audio_duration_seconds": 60.155,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-29_készülődik_DIA-1194.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:58:11+00:00",
+    "source_sha256": "9429962e93cdfd5adf17821ac669b6afb3316452b31cf71a078a7c25af731ac0",
+    "audio_sha256": "45222893e012f2165a81feb2873b3aad0924ef949cdbee2c1e82c76351321b23",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 5.34,
+        "end_seconds": 5.543
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "készülődik",
+      "start_seconds": 0.66,
+      "end_seconds": 1.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hamarosan indulnunk kell. Nem kezdesz el készülődni?",
+      "start_seconds": 2.32,
+      "end_seconds": 5.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy, 5 perc alatt felöltözöm.",
+      "start_seconds": 5.56,
+      "end_seconds": 7.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 5 / öt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "A statisztikáim nem ezt mutatják.",
+      "start_seconds": 7.65,
+      "end_seconds": 9.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "A statisztikáid? Te statisztikát készítesz rólam?",
+      "start_seconds": 10.11,
+      "end_seconds": 13.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 265
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Tegnap felírtam, mennyi idő alatt készülsz el.",
+      "start_seconds": 13.76,
+      "end_seconds": 17.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van??",
+      "start_seconds": 17.81,
+      "end_seconds": 18.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 344
+    },
+    {
+      "kind": "dialogue",
+      "text": "Álldogálás a szekrény előtt, “Jaj, mit vegyek fel?” - 5 perc. Felöltözés - 1 perc. Álldogálás a tükör előtt, “Jaj, nem vagyok túl kövér ebben a ruhában?” - 5 perc. Új ruha választása és átöltözés - 3 perc. A megfelelő ékszer kiválasztása - 3 perc. “Jaj, még pisilnem kell!” további 5 perc. És ebben a sminkelés és a frizura még nincs benne.",
+      "start_seconds": 19.62,
+      "end_seconds": 53.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Álldogálás / Áldogálás; 5 / Öt; 1 / Egy; Álldogálás / Áldogálás",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te bolond vagy.",
+      "start_seconds": 54.53,
+      "end_seconds": 55.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mennyi idő alatt készülsz el?",
+      "start_seconds": 56.97,
+      "end_seconds": 58.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1300",
+  "title": "nyár",
+  "audio_filename": "2026-06-22_nyár_DIA-1300.mp3",
+  "source_page_url": "https://app.notion.com/p/ny-r-acbfb06304c14d7e91dba6574050dc77",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mész valahova a nyáron?",
+    "Még nem tudom pontosan. A Balatonra biztos megyünk.",
+    "Minden nyáron mentek a Balatonra?",
+    "Igen. A szüleimnek van egy nyaralója Badacsonyban.",
+    "Ó! Akkor sok időt töltesz ott?",
+    "Nyáron igen. Nincs kedved meglátogatni valamikor?",
+    "De, jó ötlet! Még soha nem voltam Badacsonyban."
+  ],
+  "question_of_the_day": "Mész valahova a nyáron?",
+  "audio_duration_seconds": 27.264,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-22_nyár_DIA-1300.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:02:03+00:00",
+    "source_sha256": "25124b0d6bc23f3a3b83c1ef8580197ea30a2bf69c4bea71ec3d3e54bf8a929e",
+    "audio_sha256": "dc44298e6ffe0d5642d68eea93806290866227ce865544d84264db93cf3a9043",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nyár",
+      "start_seconds": 0.52,
+      "end_seconds": 1.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mész valahova a nyáron?",
+      "start_seconds": 1.82,
+      "end_seconds": 3.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 264
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem tudom pontosan. A Balatonra biztos megyünk.",
+      "start_seconds": 3.59,
+      "end_seconds": 7.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minden nyáron mentek a Balatonra?",
+      "start_seconds": 7.41,
+      "end_seconds": 9.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. A szüleimnek van egy nyaralója Badacsonyban.",
+      "start_seconds": 9.46,
+      "end_seconds": 12.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó! Akkor sok időt töltesz ott?",
+      "start_seconds": 13.32,
+      "end_seconds": 15.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 255
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyáron igen. Nincs kedved meglátogatni valamikor?",
+      "start_seconds": 16.46,
+      "end_seconds": 20.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, jó ötlet! Még soha nem voltam Badacsonyban.",
+      "start_seconds": 20.58,
+      "end_seconds": 24.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mész valahova a nyáron?",
+      "start_seconds": 25.08,
+      "end_seconds": 26.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

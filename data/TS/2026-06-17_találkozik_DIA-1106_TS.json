@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1106",
+  "title": "találkozik",
+  "audio_filename": "2026-06-17_találkozik_DIA-1106.mp3",
+  "source_page_url": "https://app.notion.com/p/tal-lkozik-50fd03e24d094ed2b021af20016c6e78",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz a hétvégén?",
+    "Péterrel és Ricsivel találkozom.",
+    "Ricsivel?? Ő nem külföldön él?",
+    "De igen, de most Magyarországon van.",
+    "Hát ez szuper! Mikor találkoztok?",
+    "Még nem tudom pontosan. Talán szombat délután.",
+    "És hol?",
+    "Ezt sem tudom. Biztos valami kocsmában találkozunk.",
+    "Tipikus."
+  ],
+  "question_of_the_day": "Te találkozol valakivel a hétvégén? Hol találkoztok?",
+  "audio_duration_seconds": 30.516,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-06-17_találkozik_DIA-1106.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:00:15+00:00",
+    "source_sha256": "d529603d4fb3fbd9a71239105af76eeda6395c86589b022b768b2b0e49d1cdfb",
+    "audio_sha256": "13a0808c1ced553c1d5da7a63ac022359f1373e04d7d50d62d4b79e32e94f1bc",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 4.689,
+        "end_seconds": 4.709
+      },
+      {
+        "text": "Hú,",
+        "start_seconds": 11.561,
+        "end_seconds": 11.763
+      },
+      {
+        "text": "Ja,",
+        "start_seconds": 23.961,
+        "end_seconds": 24.105
+      },
+      {
+        "text": "Köszönöm.",
+        "start_seconds": 30.0,
+        "end_seconds": 30.36
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "találkozik",
+      "start_seconds": 0.62,
+      "end_seconds": 1.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz a hétvégén?",
+      "start_seconds": 1.95,
+      "end_seconds": 3.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Péterrel és Ricsivel találkozom.",
+      "start_seconds": 3.75,
+      "end_seconds": 6.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ricsivel?? Ő nem külföldön él?",
+      "start_seconds": 6.4,
+      "end_seconds": 8.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Ő / Ön",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "De igen, de most Magyarországon van.",
+      "start_seconds": 8.77,
+      "end_seconds": 11.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ez szuper! Mikor találkoztok?",
+      "start_seconds": 11.55,
+      "end_seconds": 13.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még nem tudom pontosan. Talán szombat délután.",
+      "start_seconds": 14.98,
+      "end_seconds": 18.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hol?",
+      "start_seconds": 18.78,
+      "end_seconds": 19.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt sem tudom. Biztos valami kocsmában találkozunk.",
+      "start_seconds": 20.46,
+      "end_seconds": 24.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tipikus.",
+      "start_seconds": 24.28,
+      "end_seconds": 24.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te találkozol valakivel a hétvégén? Hol találkoztok?",
+      "start_seconds": 26.01,
+      "end_seconds": 29.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 109
+    }
+  ]
+}

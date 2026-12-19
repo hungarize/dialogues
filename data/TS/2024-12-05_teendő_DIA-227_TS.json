@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-227",
+  "title": "teendő",
+  "audio_filename": "2024-12-05_teendő_DIA-227.mp3",
+  "source_page_url": "https://app.notion.com/p/teend-14f8e65dfc58809f9837eb4855275445",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Listát írok.",
+    "Listát írsz? Milyen listát írsz?",
+    "Teendőlistát.",
+    "Teendőlistát?",
+    "Igen. Rengeteg teendő van karácsonyig.",
+    "De… még csak december első hete van! Még 3 hét van karácsonyig.",
+    "Jaj, úristen! Már csak 3 hét van karácsonyig! Nem leszek kész…",
+    "Mivel nem leszel kész?",
+    "A sok teendővel! Ajándékokat vásárolni, takarítani, főzni, sütni, karácsonyi dekorációt készíteni, karácsonyfát venni, karácsonyfát díszíteni, szaloncukrot venni, satöbbi, satöbbi.",
+    "A szaloncukor a legfontosabb. Remélem, ez az első a listádon."
+  ],
+  "question_of_the_day": "Sok teendőd van karácsonyig?",
+  "audio_duration_seconds": 48.103,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-12-05_teendő_DIA-227.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:03:40+00:00",
+    "source_sha256": "7d41e423d34279d652074aaad59d2f82cd9db65f54a37484a208eea7e10f9763",
+    "audio_sha256": "38319138a0ac3cc5e5761adbec1e5858b129a3083f6490c0d41f3a0f9aac9873",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 132,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Teendő",
+        "start_seconds": 7.224,
+        "end_seconds": 7.754
+      },
+      {
+        "text": "listát.",
+        "start_seconds": 7.774,
+        "end_seconds": 8.079
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 14.223,
+        "end_seconds": 14.565
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 23.846,
+        "end_seconds": 24.149
+      },
+      {
+        "text": "én",
+        "start_seconds": 24.17,
+        "end_seconds": 24.21
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "teendő",
+      "start_seconds": 0.45,
+      "end_seconds": 1.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 1.87,
+      "end_seconds": 2.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Listát írok.",
+      "start_seconds": 3.03,
+      "end_seconds": 4.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Listát írsz? Milyen listát írsz?",
+      "start_seconds": 4.35,
+      "end_seconds": 6.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Teendőlistát.",
+      "start_seconds": 9.22,
+      "end_seconds": 9.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Teendőlistát / Teendő",
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds male; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Teendőlistát?",
+      "start_seconds": 9.93,
+      "end_seconds": 10.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Teendőlistát / listát?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Rengeteg teendő van karácsonyig.",
+      "start_seconds": 10.87,
+      "end_seconds": 13.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "De… még csak december első hete van! Még 3 hét van karácsonyig.",
+      "start_seconds": 14.47,
+      "end_seconds": 20.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, úristen! Már csak 3 hét van karácsonyig! Nem leszek kész…",
+      "start_seconds": 20.19,
+      "end_seconds": 25.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mivel nem leszel kész?",
+      "start_seconds": 25.47,
+      "end_seconds": 27.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "A sok teendővel! Ajándékokat vásárolni, takarítani, főzni, sütni, karácsonyi dekorációt készíteni, karácsonyfát venni, karácsonyfát díszíteni, szaloncukrot venni, satöbbi, satöbbi.",
+      "start_seconds": 27.1,
+      "end_seconds": 39.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: satöbbi / stb.; satöbbi / stb.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "A szaloncukor a legfontosabb. Remélem, ez az első a listádon.",
+      "start_seconds": 40.66,
+      "end_seconds": 44.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "closing_question",
+      "text": "Sok teendőd van karácsonyig?",
+      "start_seconds": 45.69,
+      "end_seconds": 47.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 227
+    }
+  ]
+}

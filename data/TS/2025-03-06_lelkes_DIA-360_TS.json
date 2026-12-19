@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-360",
+  "title": "lelkes",
+  "audio_filename": "2025-03-06_lelkes_DIA-360.mp3",
+  "source_page_url": "https://app.notion.com/p/lelkes-1ad8e65dfc5880c1b4fbcda6f460e4a5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, jövő héten szombaton lesz Grecsó Krisztián új könyvének a bemutatója! Eljössz velem?",
+    "Ahh… már megint egy könyvbemutató? Múlt héten is voltunk.",
+    "Hú, de lelkes vagy!",
+    "Tudod, hogy nem szeretem őket… Nem is értem, te miért szereted.",
+    "Mert a szerző személyesen beszél a művéről, és ha szerencsés vagyok, még autogramot is kaphatok!",
+    "Hűha, nagyon izgi…",
+    "Na, mert a legújabb szuperhősös film bemutatója nagyon izgi volt…",
+    "Persze, hogy az volt! Ott volt egy csomó celeb, és én voltam az egyik első ember az országban, aki látta a filmet!",
+    "Na, engem meg ez nem érdekel."
+  ],
+  "question_of_the_day": "Téged érdekelnek a könyv- vagy filmbemutatók?",
+  "audio_duration_seconds": 48.26,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-03-06_lelkes_DIA-360.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:55:28+00:00",
+    "source_sha256": "c7658693a164750a60208a122c1720fe628354a70659d05224ba607443ef833c",
+    "audio_sha256": "23ad8a301cd06d261174fb76eed5d7772cc68f88d7a04b546f6e51d6179047ff",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "könyv",
+        "start_seconds": 10.148,
+        "end_seconds": 10.369
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 13.365,
+        "end_seconds": 13.508
+      },
+      {
+        "text": "film",
+        "start_seconds": 46.514,
+        "end_seconds": 46.715
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lelkes",
+      "start_seconds": 0.37,
+      "end_seconds": 1.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, jövő héten szombaton lesz Grecsó Krisztián új könyvének a bemutatója! Eljössz velem?",
+      "start_seconds": 1.64,
+      "end_seconds": 8.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Grecsó / Grecso; Krisztián / Christian",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… már megint egy könyvbemutató? Múlt héten is voltunk.",
+      "start_seconds": 8.72,
+      "end_seconds": 12.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Ahh / Á,; könyvbemutató / bemutató?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, de lelkes vagy!",
+      "start_seconds": 13.27,
+      "end_seconds": 14.34,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 2,
+      "review_reason": "Not recognized: Hú",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "de lelkes vagy!",
+        "score": 0.923,
+        "previous_start": 13.27,
+        "previous_end": 14.34
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod, hogy nem szeretem őket… Nem is értem, te miért szereted.",
+      "start_seconds": 15.15,
+      "end_seconds": 18.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert a szerző személyesen beszél a művéről, és ha szerencsés vagyok, még autogramot is kaphatok!",
+      "start_seconds": 19.57,
+      "end_seconds": 25.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hűha, nagyon izgi…",
+      "start_seconds": 26.26,
+      "end_seconds": 28.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mert a legújabb szuperhősös film bemutatója nagyon izgi volt…",
+      "start_seconds": 28.04,
+      "end_seconds": 32.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, hogy az volt! Ott volt egy csomó celeb, és én voltam az egyik első ember az országban, aki látta a filmet!",
+      "start_seconds": 33.0,
+      "end_seconds": 40.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, engem meg ez nem érdekel.",
+      "start_seconds": 41.17,
+      "end_seconds": 43.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged érdekelnek a könyv- vagy filmbemutatók?",
+      "start_seconds": 44.62,
+      "end_seconds": 47.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: filmbemutatók / bemutatók?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

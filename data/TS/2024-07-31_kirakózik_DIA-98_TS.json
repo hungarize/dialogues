@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-98",
+  "title": "kirakózik",
+  "audio_filename": "2024-07-31_kirakózik_DIA-98.mp3",
+  "source_page_url": "https://app.notion.com/p/kirak-zik-107ee97ac10d434ebac3cada3786c00f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elmegyek tankolni. Mindjárt jövök.",
+    "Ú, várj, ide mész a MOL kúthoz?",
+    "Igen, miért?",
+    "Rendeltem valamit az Alzáról. Átveszed légyszi a csomagautomatából?",
+    "Persze. Küldd el a kódot!",
+    "Köszi.",
+    "…",
+    "Tessék, meghoztam a csomagodat. Ez egy kirakó?",
+    "Igen. Ugye, milyen jól néz ki?",
+    "Ööö… Aha. Kinek rendelted?",
+    "Magamnak. Ezer éve nem kirakóztam. Pedig régen imádtam a puzzle-öket.",
+    "És… Megkérdezhetem, hogy mégis hol szeretnéd kirakni az 1000 darabos puzzle-t?",
+    "Hm. Erre nem gondoltam. Majd a nappaliban a földön.",
+    "Az biztos könnyű lesz a kutya mellett.",
+    "Akkor az étkezőasztalon.",
+    "És addig nem eszünk?",
+    "Hát… Majd eszünk a kanapén."
+  ],
+  "question_of_the_day": "Te szeretsz kirakózni? Mikor kirakóztál legutóbb?",
+  "audio_duration_seconds": 57.23,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-31_kirakózik_DIA-98.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:38:15+00:00",
+    "source_sha256": "1fba4bbce2116b2f3f01f2a4d34f0a69843ae73cfdff9eeaf96dceb504c85dd3",
+    "audio_sha256": "aa9fd1859ecdb92f063c2d2168b78dc30cfc66414b3b444b04558c115333f681",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": false,
+      "turn_agreement": 0.667
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.925,
+    "unmatched_recognized_words": [
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 56.2,
+        "end_seconds": 56.853
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 56.894,
+        "end_seconds": 56.976
+      },
+      {
+        "text": "megnézted!",
+        "start_seconds": 56.996,
+        "end_seconds": 57.2
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kirakózik",
+      "start_seconds": 0.45,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elmegyek tankolni. Mindjárt jövök.",
+      "start_seconds": 1.86,
+      "end_seconds": 3.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ú, várj, ide mész a MOL kúthoz?",
+      "start_seconds": 3.83,
+      "end_seconds": 6.1,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: MOL | Written / recognized: kúthoz / mólkúthoz?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, miért?",
+      "start_seconds": 6.45,
+      "end_seconds": 7.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendeltem valamit az Alzáról. Átveszed légyszi a csomagautomatából?",
+      "start_seconds": 7.99,
+      "end_seconds": 12.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: légyszi / létszél",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Küldd el a kódot!",
+      "start_seconds": 12.46,
+      "end_seconds": 13.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 14.04,
+      "end_seconds": 14.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "…",
+      "start_seconds": 14.67,
+      "end_seconds": 15.47,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 6,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "",
+        "score": 0.0,
+        "method": "silent turn"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék, meghoztam a csomagodat. Ez egy kirakó?",
+      "start_seconds": 17.18,
+      "end_seconds": 20.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Ugye, milyen jól néz ki?",
+      "start_seconds": 20.62,
+      "end_seconds": 22.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… Aha. Kinek rendelted?",
+      "start_seconds": 22.88,
+      "end_seconds": 26.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Ööö / Ő,",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Magamnak. Ezer éve nem kirakóztam. Pedig régen imádtam a puzzle-öket.",
+      "start_seconds": 26.54,
+      "end_seconds": 31.38,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: öket | Written / recognized: puzzle / puzzle-öket.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "És… Megkérdezhetem, hogy mégis hol szeretnéd kirakni az 1000 darabos puzzle-t?",
+      "start_seconds": 32.19,
+      "end_seconds": 38.65,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: t | Written / recognized: 1000 / ezer; puzzle / puzzle-t?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Erre nem gondoltam. Majd a nappaliban a földön.",
+      "start_seconds": 39.19,
+      "end_seconds": 43.13,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Not recognized: Hm",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az biztos könnyű lesz a kutya mellett.",
+      "start_seconds": 43.69,
+      "end_seconds": 45.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor az étkezőasztalon.",
+      "start_seconds": 46.53,
+      "end_seconds": 48.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "És addig nem eszünk?",
+      "start_seconds": 48.76,
+      "end_seconds": 50.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Majd eszünk a kanapén.",
+      "start_seconds": 50.33,
+      "end_seconds": 52.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz kirakózni? Mikor kirakóztál legutóbb?",
+      "start_seconds": 52.97,
+      "end_seconds": 56.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-763",
+  "title": "tanya",
+  "audio_filename": "2026-01-29_tanya_DIA-763.mp3",
+  "source_page_url": "https://app.notion.com/p/tanya-2f78e65dfc58802fab09f78f46a0d160",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jaj, kiskacsa! Milyen cuki!",
+    "Az nem kacsa.",
+    "Nem? Akkor mi?",
+    "Liba.",
+    "Honnan tudod?",
+    "A nagyszüleim tanyán élnek. Sok állatuk van. Ló, disznó, tyúk, liba, nyúl…",
+    "Komolyan?",
+    "Igen. Gyerekkoromban sokat voltam ott az állatok között. Szóval jól ismerem az állatokat.",
+    "Nahát!"
+  ],
+  "question_of_the_day": "Ismersz valakit, aki tanyán él?",
+  "audio_duration_seconds": 28.493,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-29_tanya_DIA-763.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:49:54+00:00",
+    "source_sha256": "f15a039a8f791f17c4268e37ec69c471874ee6124b6952c0a24441a97a83f9e5",
+    "audio_sha256": "3497cdf042bcbbb05389e4398b1d9e180dc817127a7d5ee78c601471432e27fa",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.985,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na",
+        "start_seconds": 23.826,
+        "end_seconds": 23.969
+      },
+      {
+        "text": "volna",
+        "start_seconds": 26.368,
+        "end_seconds": 26.529
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tanya",
+      "start_seconds": 0.37,
+      "end_seconds": 0.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, kiskacsa! Milyen cuki!",
+      "start_seconds": 1.41,
+      "end_seconds": 4.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az nem kacsa.",
+      "start_seconds": 5.15,
+      "end_seconds": 6.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem? Akkor mi?",
+      "start_seconds": 6.64,
+      "end_seconds": 8.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Liba.",
+      "start_seconds": 8.45,
+      "end_seconds": 8.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudod?",
+      "start_seconds": 9.41,
+      "end_seconds": 10.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "A nagyszüleim tanyán élnek. Sok állatuk van. Ló, disznó, tyúk, liba, nyúl…",
+      "start_seconds": 10.68,
+      "end_seconds": 16.1,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Ló, tyúk | Written / recognized: disznó / lódisznóttyúk,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan?",
+      "start_seconds": 16.47,
+      "end_seconds": 17.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Gyerekkoromban sokat voltam ott az állatok között. Szóval jól ismerem az állatokat.",
+      "start_seconds": 17.75,
+      "end_seconds": 23.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nahát!",
+      "start_seconds": 23.7,
+      "end_seconds": 24.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Nahát / hát.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "closing_question",
+      "text": "Ismersz valakit, aki tanyán él?",
+      "start_seconds": 25.92,
+      "end_seconds": 27.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: valakit / kit,",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 119
+    }
+  ]
+}

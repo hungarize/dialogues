@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-117",
+  "title": "maradék",
+  "audio_filename": "2024-09-30_maradék_DIA-117.mp3",
+  "source_page_url": "https://app.notion.com/p/marad-k-1108e65dfc5880babcb6ed213c92454d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na jó, én nem bírok többet enni.",
+    "Nem csodálom.",
+    "Nem kéred a maradékot?",
+    "Dehogy, én is tele vagyok.",
+    "Akkor most mi lesz?",
+    "Semmi. Hazavisszük a maradékot.",
+    "Lehet ilyet kérni? Olyan puccos ez a hely.",
+    "Nem érdekel, kifizettük, hazavisszük.",
+    "És otthon mit csinálunk a maradékkal?",
+    "Megesszük vacsorára.",
+    "Én biztosan nem. Nem is tudok kajára gondolni.",
+    "Akkor majd megeszem én. Úgyis mindig én eszem meg a maradékot."
+  ],
+  "question_of_the_day": "Te haza szoktad vinni az étteremből a maradékot?",
+  "audio_duration_seconds": 34.581,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-30_maradék_DIA-117.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:15:37+00:00",
+    "source_sha256": "2b4e9ec017b086982597dae5724ca3f982c36c5b23621c97923a91ee7d066ea2",
+    "audio_sha256": "ebd6ad13e6f917e98ccb2704af3a19b43c4d88c758169dd26f7c0f9332e8b694",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 6.501,
+        "end_seconds": 6.864
+      },
+      {
+        "text": "is",
+        "start_seconds": 28.465,
+        "end_seconds": 28.566
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "maradék",
+      "start_seconds": 0.44,
+      "end_seconds": 1.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na jó, én nem bírok többet enni.",
+      "start_seconds": 1.44,
+      "end_seconds": 3.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem csodálom.",
+      "start_seconds": 3.67,
+      "end_seconds": 4.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kéred a maradékot?",
+      "start_seconds": 4.9,
+      "end_seconds": 6.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy, én is tele vagyok.",
+      "start_seconds": 6.91,
+      "end_seconds": 8.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor most mi lesz?",
+      "start_seconds": 9.12,
+      "end_seconds": 10.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 317
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmi. Hazavisszük a maradékot.",
+      "start_seconds": 10.49,
+      "end_seconds": 13.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet ilyet kérni? Olyan puccos ez a hely.",
+      "start_seconds": 13.7,
+      "end_seconds": 16.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 275
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem érdekel, kifizettük, hazavisszük.",
+      "start_seconds": 16.38,
+      "end_seconds": 19.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És otthon mit csinálunk a maradékkal?",
+      "start_seconds": 19.5,
+      "end_seconds": 21.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megesszük vacsorára.",
+      "start_seconds": 21.67,
+      "end_seconds": 23.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én biztosan nem. Nem is tudok kajára gondolni.",
+      "start_seconds": 23.36,
+      "end_seconds": 26.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor majd megeszem én. Úgyis mindig én eszem meg a maradékot.",
+      "start_seconds": 26.53,
+      "end_seconds": 30.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Úgyis / Úgy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te haza szoktad vinni az étteremből a maradékot?",
+      "start_seconds": 31.56,
+      "end_seconds": 33.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 216
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-176",
+  "title": "maga alatt van",
+  "audio_filename": "2024-11-05_maga-alatt-van_DIA-176.mp3",
+  "source_page_url": "https://app.notion.com/p/maga-alatt-van-12f8e65dfc588080b934dd3e9805de39",
+  "language": "hu",
+  "dialogue_lines": [
+    "Miért vagy magad alatt?",
+    "Ennyire látszik, hogy magam alatt vagyok?",
+    "Hát… Csak ülsz és bámulod a képernyőt.",
+    "Mindig ezt csinálom. Ez a munkám.",
+    "De nem mozgatod az egeret és nem írsz a billentyűzeten már vagy 10 perce.",
+    "Máshol jár az agyam.",
+    "Azt látom. Nehéz napjaid vannak?",
+    "Nehéz napjaim? Inkább nehéz heteim. Vagy hónapjaim.",
+    "Miért nem veszel ki egy hét szabadságot? Vagy kettőt?",
+    "Lehet, hogy ezt kéne tennem. Elmehetnék Ausztriába túrázni.",
+    "Nagyon jól hangzik! Tegyél így!"
+  ],
+  "question_of_the_day": "Te mit szeretsz csinálni, ha magad alatt vagy?",
+  "audio_duration_seconds": 40.656,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-11-05_maga-alatt-van_DIA-176.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:42:47+00:00",
+    "source_sha256": "b119b7f2e68023fdfbc2e89af39a5a31c32ec99254e8abbe9e6ac69f22668a1a",
+    "audio_sha256": "3ab6ef652c6dc909ead8ff2da87315ce28add13ca0693f843ee417f4358f7058",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.995,
+    "unmatched_recognized_words": [
+      {
+        "text": "jössz",
+        "start_seconds": 14.331,
+        "end_seconds": 14.532
+      },
+      {
+        "text": "el",
+        "start_seconds": 15.396,
+        "end_seconds": 15.476
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "maga alatt van",
+      "start_seconds": 0.48,
+      "end_seconds": 1.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért vagy magad alatt?",
+      "start_seconds": 2.63,
+      "end_seconds": 3.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ennyire látszik, hogy magam alatt vagyok?",
+      "start_seconds": 4.72,
+      "end_seconds": 6.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Csak ülsz és bámulod a képernyőt.",
+      "start_seconds": 6.76,
+      "end_seconds": 9.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: bámulod / bámolod",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mindig ezt csinálom. Ez a munkám.",
+      "start_seconds": 10.03,
+      "end_seconds": 12.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "De nem mozgatod az egeret és nem írsz a billentyűzeten már vagy 10 perce.",
+      "start_seconds": 12.42,
+      "end_seconds": 16.69,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: írsz | Written / recognized: billentyűzeten / billentyűzőt; 10 / tíz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Máshol jár az agyam.",
+      "start_seconds": 17.44,
+      "end_seconds": 18.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt látom. Nehéz napjaid vannak?",
+      "start_seconds": 18.69,
+      "end_seconds": 21.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nehéz napjaim? Inkább nehéz heteim. Vagy hónapjaim.",
+      "start_seconds": 21.78,
+      "end_seconds": 25.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 256
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem veszel ki egy hét szabadságot? Vagy kettőt?",
+      "start_seconds": 25.85,
+      "end_seconds": 29.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, hogy ezt kéne tennem. Elmehetnék Ausztriába túrázni.",
+      "start_seconds": 30.25,
+      "end_seconds": 34.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 262
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon jól hangzik! Tegyél így!",
+      "start_seconds": 34.41,
+      "end_seconds": 36.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit szeretsz csinálni, ha magad alatt vagy?",
+      "start_seconds": 37.87,
+      "end_seconds": 40.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 171
+    }
+  ]
+}

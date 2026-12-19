@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1218",
+  "title": "elmarad",
+  "audio_filename": "2023-12-14_elmarad_DIA-1218.mp3",
+  "source_page_url": "https://app.notion.com/p/elmarad-87ed50897a5348ec92d76ece452103b0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, mész a hétvégén a koncertre?",
+    "Milyen koncertre?",
+    "Az a híres francia rap koncert. Szombaton van, ugye?",
+    "Hát, a koncertre sajnos nem megyünk.",
+    "Mi? Miért nem?",
+    "Elmarad.",
+    "Komolyan? Miért?",
+    "Az énekes kórházban van.",
+    "Ó, nagyon sajnálom. Tudom, hogy a rap a kedvenc zenéd.",
+    "Ez van. Majd megyünk jövőre."
+  ],
+  "question_of_the_day": "Neked mi a kedvenc zenéd?",
+  "audio_duration_seconds": 33.495,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-14_elmarad_DIA-1218.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:17:56+00:00",
+    "source_sha256": "3420ac7d6d147b6deda6906feaa6dc345a26fcef824bbc686d1f6708e604e48c",
+    "audio_sha256": "6d1955411818fdc4996fb3cfbef25007b21f0f9f2275dd8e21a51b85aa6dedb6",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 11.381,
+        "end_seconds": 11.603
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "elmarad",
+      "start_seconds": 0.41,
+      "end_seconds": 1.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mész a hétvégén a koncertre?",
+      "start_seconds": 1.75,
+      "end_seconds": 4.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 166
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen koncertre?",
+      "start_seconds": 4.77,
+      "end_seconds": 5.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 154
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az a híres francia rap koncert. Szombaton van, ugye?",
+      "start_seconds": 6.25,
+      "end_seconds": 10.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a koncertre sajnos nem megyünk.",
+      "start_seconds": 11.68,
+      "end_seconds": 14.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 253
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Miért nem?",
+      "start_seconds": 14.29,
+      "end_seconds": 16.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elmarad.",
+      "start_seconds": 16.3,
+      "end_seconds": 17.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Miért?",
+      "start_seconds": 17.42,
+      "end_seconds": 19.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az énekes kórházban van.",
+      "start_seconds": 19.75,
+      "end_seconds": 21.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, nagyon sajnálom. Tudom, hogy a rap a kedvenc zenéd.",
+      "start_seconds": 21.81,
+      "end_seconds": 26.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez van. Majd megyünk jövőre.",
+      "start_seconds": 26.96,
+      "end_seconds": 29.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked mi a kedvenc zenéd?",
+      "start_seconds": 30.28,
+      "end_seconds": 31.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    }
+  ]
+}

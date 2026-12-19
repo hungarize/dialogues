@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-735",
+  "title": "időt szakít valamire",
+  "audio_filename": "2026-01-22_időt-szakít-valamire_DIA-735.mp3",
+  "source_page_url": "https://app.notion.com/p/id-t-szak-t-valamire-2ef8e65dfc58808e8587c2d1ea101492",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, hogy állsz a jógával?",
+    "Ó, nagyon jól! Képzeld, már 22 napja mindennap jógázom!",
+    "Wow, de jó neked! Nekem ilyenekre nincs időm.",
+    "Hát, ismered a mondást…",
+    "Melyiket?",
+    "Az embernek arra van ideje, amire időt szakít.",
+    "Ez baromság. Hogy szakítsak időt bármire, ha egész nap dolgozom?",
+    "Hát, ne dolgozz egész nap!",
+    "Akkor hogy fizessem ki a lakbért?",
+    "Én nem tudom. De önmagadra mindig kell időt szakítani."
+  ],
+  "question_of_the_day": "Egyetértesz azzal, hogy az embernek arra van ideje, amire időt szakít? Te elég időt szakítasz önmagadra?",
+  "audio_duration_seconds": 42.401,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-01-22_időt-szakít-valamire_DIA-735.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:36:41+00:00",
+    "source_sha256": "cf833661eece5326a6a98d7fc1d97dedabc2a11cb8505fc082c8154d5b037070",
+    "audio_sha256": "469742161ad039b9d5eb7a377ba9ccb946fd2570a949b7c82e3ed3e0dcfd057a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 156,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.99,
+    "unmatched_recognized_words": [
+      {
+        "text": "nap",
+        "start_seconds": 7.577,
+        "end_seconds": 7.738
+      },
+      {
+        "text": "Váó,",
+        "start_seconds": 8.721,
+        "end_seconds": 9.385
+      },
+      {
+        "text": "csak",
+        "start_seconds": 22.166,
+        "end_seconds": 22.347
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "időt szakít valamire",
+      "start_seconds": 0.51,
+      "end_seconds": 1.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, hogy állsz a jógával?",
+      "start_seconds": 2.37,
+      "end_seconds": 3.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: jógával / jogával?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, nagyon jól! Képzeld, már 22 napja mindennap jógázom!",
+      "start_seconds": 4.18,
+      "end_seconds": 8.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 22 / huszonkét; mindennap / minden; jógázom / jogázom.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Wow, de jó neked! Nekem ilyenekre nincs időm.",
+      "start_seconds": 9.52,
+      "end_seconds": 12.44,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Wow",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ismered a mondást…",
+      "start_seconds": 12.86,
+      "end_seconds": 14.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233
+    },
+    {
+      "kind": "dialogue",
+      "text": "Melyiket?",
+      "start_seconds": 14.83,
+      "end_seconds": 15.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az embernek arra van ideje, amire időt szakít.",
+      "start_seconds": 16.28,
+      "end_seconds": 19.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez baromság. Hogy szakítsak időt bármire, ha egész nap dolgozom?",
+      "start_seconds": 19.72,
+      "end_seconds": 24.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: szakítsak / szakít",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ne dolgozz egész nap!",
+      "start_seconds": 25.18,
+      "end_seconds": 26.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 300
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor hogy fizessem ki a lakbért?",
+      "start_seconds": 26.88,
+      "end_seconds": 29.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én nem tudom. De önmagadra mindig kell időt szakítani.",
+      "start_seconds": 29.5,
+      "end_seconds": 33.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "closing_question",
+      "text": "Egyetértesz azzal, hogy az embernek arra van ideje, amire időt szakít? Te elég időt szakítasz önmagadra?",
+      "start_seconds": 34.52,
+      "end_seconds": 42.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    }
+  ]
+}

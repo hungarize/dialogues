@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-189",
+  "title": "jógázik",
+  "audio_filename": "2024-11-14_jógázik_DIA-189.mp3",
+  "source_page_url": "https://app.notion.com/p/j-g-zik-1378e65dfc5880229c6fc89d030c5911",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nincs kedved jógázni jönni velem?",
+    "Jógázni? Miért?",
+    "Kell egy kis mozgás.",
+    "Ez igaz. De miért jóga? Miért nem megyünk squasholni? Vagy futni?",
+    "Fáj a hátam. És nagyon stresszes is vagyok mostanában. Talán a jóga segít.",
+    "Bocs, de nekem a jóga túl unalmas.",
+    "Honnan tudod? Voltál már jógaórán?",
+    "Nem, még nem voltam. De minden filmben jógáznak. Nagyon lassú. És unalmas.",
+    "Hát, én holnap munka után kipróbálom."
+  ],
+  "question_of_the_day": "Te jógázol?",
+  "audio_duration_seconds": 37.146,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-11-14_jógázik_DIA-189.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:50:14+00:00",
+    "source_sha256": "f7464ba15591a8a47d5ed2f83251e2432f395ada81032ed9a0c4827047ce269b",
+    "audio_sha256": "eef278b1b5ff871c9154eb2102dcf51fb49aaab994f77ee240c5222773bd25f0",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 7.463,
+        "end_seconds": 7.564
+      },
+      {
+        "text": "jóga",
+        "start_seconds": 23.616,
+        "end_seconds": 23.918
+      },
+      {
+        "text": "jó",
+        "start_seconds": 35.552,
+        "end_seconds": 35.714
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "jógázik",
+      "start_seconds": 0.1,
+      "end_seconds": 0.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs kedved jógázni jönni velem?",
+      "start_seconds": 1.43,
+      "end_seconds": 3.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jógázni? Miért?",
+      "start_seconds": 3.54,
+      "end_seconds": 5.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kell egy kis mozgás.",
+      "start_seconds": 5.89,
+      "end_seconds": 7.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez igaz. De miért jóga? Miért nem megyünk squasholni? Vagy futni?",
+      "start_seconds": 7.47,
+      "end_seconds": 11.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fáj a hátam. És nagyon stresszes is vagyok mostanában. Talán a jóga segít.",
+      "start_seconds": 12.76,
+      "end_seconds": 17.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocs, de nekem a jóga túl unalmas.",
+      "start_seconds": 18.64,
+      "end_seconds": 21.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan tudod? Voltál már jógaórán?",
+      "start_seconds": 21.37,
+      "end_seconds": 24.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: jógaórán / órán?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, még nem voltam. De minden filmben jógáznak. Nagyon lassú. És unalmas.",
+      "start_seconds": 25.0,
+      "end_seconds": 31.46,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: filmben | Written / recognized: minden / mindenféle",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, én holnap munka után kipróbálom.",
+      "start_seconds": 31.68,
+      "end_seconds": 34.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te jógázol?",
+      "start_seconds": 35.36,
+      "end_seconds": 36.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: jógázol / gázol!",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 86
+    }
+  ]
+}

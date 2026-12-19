@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-474",
+  "title": "árul valamit",
+  "audio_filename": "2025-05-30_árul_DIA-474.mp3",
+  "source_page_url": "https://app.notion.com/p/rul-2028e65dfc588021ae03d6238cc69804",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mikor jössz Budapestre, Hans?",
+    "Augusztusban.",
+    "Ez nagyon jó hír!",
+    "Szerintem is, de van egy kérdésem.",
+    "Igen?",
+    "Hol tudok Budapesten cigarettát venni?",
+    "Dohányboltban. Csak ott árulnak cigarettát.",
+    "Tényleg? Németországban a szupermarketben is árulnak cigit.",
+    "Régen Magyarországon is, de ma már nem. Csak a dohányboltban tudsz cigit venni.",
+    "Németországban mindenhol árulnak cigit, még cigi-automata is van."
+  ],
+  "question_of_the_day": "Nálatok árulnak a boltban cigarettát?",
+  "audio_duration_seconds": 34.232,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_árul_DIA-474.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:03:22+00:00",
+    "source_sha256": "85f8a75a77d88e712a4110f6363058ca4b0ca15aed746a6b852eacba44414cc1",
+    "audio_sha256": "f393e4db7f0211874662b15f8034382a1f6b16d5c68055eb5408de27c7a47102",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 5.124,
+        "end_seconds": 5.266
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "árul valamit",
+      "start_seconds": 0.39,
+      "end_seconds": 1.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor jössz Budapestre, Hans?",
+      "start_seconds": 2.11,
+      "end_seconds": 3.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Augusztusban.",
+      "start_seconds": 3.88,
+      "end_seconds": 4.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Augusztusban / Augustusban.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nagyon jó hír!",
+      "start_seconds": 5.31,
+      "end_seconds": 6.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is, de van egy kérdésem.",
+      "start_seconds": 6.48,
+      "end_seconds": 8.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 8.58,
+      "end_seconds": 9.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol tudok Budapesten cigarettát venni?",
+      "start_seconds": 9.6,
+      "end_seconds": 12.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: tudok / tudod",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dohányboltban. Csak ott árulnak cigarettát.",
+      "start_seconds": 12.21,
+      "end_seconds": 15.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Németországban a szupermarketben is árulnak cigit.",
+      "start_seconds": 15.49,
+      "end_seconds": 19.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Régen Magyarországon is, de ma már nem. Csak a dohányboltban tudsz cigit venni.",
+      "start_seconds": 19.9,
+      "end_seconds": 25.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Németországban mindenhol árulnak cigit, még cigi-automata is van.",
+      "start_seconds": 25.43,
+      "end_seconds": 29.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok árulnak a boltban cigarettát?",
+      "start_seconds": 30.89,
+      "end_seconds": 33.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 196
+    }
+  ]
+}

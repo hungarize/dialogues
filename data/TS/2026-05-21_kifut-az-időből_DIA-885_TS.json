@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-885",
+  "title": "kifut az időből",
+  "audio_filename": "2026-05-21_kifut-az-időből_DIA-885.mp3",
+  "source_page_url": "https://app.notion.com/p/kifut-az-id-b-l-3678e65dfc5880bebc44d7c2a8edb219",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, mi lesz már? Kifutunk az időből!",
+    "Nem tudom kinyitni ezt a hülye zárat.",
+    "Siess! Már csak fél percünk van.",
+    "Megpróbálod te?",
+    "Persze. Mi a kód?",
+    "Kettős kereszt (#), 3276.",
+    "Biztos?",
+    "Ezt írtad ide.",
+    "Mutasd! … Ez 9-es, nem 6-os!",
+    "Akkor ezért nem nyílt!",
+    "A francba! Tényleg kifutottunk az időből. Miattad.",
+    "Jól van, bocsi. Nem lehet elolvasni a macskakaparásodat. Ha legközelebb szabadulószobába jövünk, én írok.",
+    "Vagy én olvasok.",
+    "Vagy külön játszunk."
+  ],
+  "question_of_the_day": "Kivel mennél szívesen szabadulószobába?",
+  "audio_duration_seconds": 41.67,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-21_kifut-az-időből_DIA-885.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:40:03+00:00",
+    "source_sha256": "9b57b57e17a4db189c70650171298120d4fed6650c1b176eb1d612901ff8e16a",
+    "audio_sha256": "2ccee23c9dfd154f46654113cb22e962b675e16855b8c30a9d8e94d46f0b208c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 174,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "a",
+        "start_seconds": 16.497,
+        "end_seconds": 16.537
+      },
+      {
+        "text": "Aj,",
+        "start_seconds": 18.285,
+        "end_seconds": 18.426
+      },
+      {
+        "text": "Mi",
+        "start_seconds": 25.377,
+        "end_seconds": 25.498
+      },
+      {
+        "text": "macska",
+        "start_seconds": 29.635,
+        "end_seconds": 29.937
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kifut az időből",
+      "start_seconds": 0.77,
+      "end_seconds": 2.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mi lesz már? Kifutunk az időből!",
+      "start_seconds": 2.67,
+      "end_seconds": 4.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom kinyitni ezt a hülye zárat.",
+      "start_seconds": 5.01,
+      "end_seconds": 7.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 173
+    },
+    {
+      "kind": "dialogue",
+      "text": "Siess! Már csak fél percünk van.",
+      "start_seconds": 7.62,
+      "end_seconds": 9.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Siess / Sies,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megpróbálod te?",
+      "start_seconds": 9.8,
+      "end_seconds": 11.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Mi a kód?",
+      "start_seconds": 11.16,
+      "end_seconds": 12.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 247
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kettős kereszt (#), 3276.",
+      "start_seconds": 12.24,
+      "end_seconds": 13.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Kettős kereszt, 3276.",
+        "score": 1.0,
+        "previous_start": 12.45,
+        "previous_end": 13.55
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos?",
+      "start_seconds": 14.89,
+      "end_seconds": 15.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt írtad ide.",
+      "start_seconds": 15.87,
+      "end_seconds": 16.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: írtad / írt; ide / line.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 159
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mutasd! … Ez 9-es, nem 6-os!",
+      "start_seconds": 16.99,
+      "end_seconds": 19.29,
+      "word_match_coverage": 0.714,
+      "needs_review": false,
+      "line_index": 8,
+      "review_reason": "Not recognized: es, 6",
+      "recognition_notes": "Written / recognized: 9 / kilences,; os / hatos.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Mutasd! Aj, ez kilences, nem hatos!",
+        "score": 0.96,
+        "previous_start": 17.07,
+        "previous_end": 20.33
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor ezért nem nyílt!",
+      "start_seconds": 20.5,
+      "end_seconds": 21.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "A francba! Tényleg kifutottunk az időből. Miattad.",
+      "start_seconds": 22.22,
+      "end_seconds": 26.09,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: A | Written / recognized: Miattad / adtad?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól van, bocsi. Nem lehet elolvasni a macskakaparásodat. Ha legközelebb szabadulószobába jövünk, én írok.",
+      "start_seconds": 26.95,
+      "end_seconds": 34.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: macskakaparásodat / kaparásodat.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vagy én olvasok.",
+      "start_seconds": 34.37,
+      "end_seconds": 35.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vagy külön játszunk.",
+      "start_seconds": 35.67,
+      "end_seconds": 36.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "closing_question",
+      "text": "Kivel mennél szívesen szabadulószobába?",
+      "start_seconds": 38.54,
+      "end_seconds": 40.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 184
+    }
+  ]
+}

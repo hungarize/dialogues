@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-511",
+  "title": "kirúg",
+  "audio_filename": "2025-06-25_kirúg_DIA-511.mp3",
+  "source_page_url": "https://app.notion.com/p/kir-g-21d8e65dfc588072a798e1643d5c6bda",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi történt? Miért vagy ilyen rosszkedvű?",
+    "Kirúgtak.",
+    "Micsoda?",
+    "Jól hallottad. Kirúgtak. Vagy ahogy a főnököm mondta, elbocsátottak.",
+    "Ez szebben hangzik.",
+    "Leszarom, hogy szebben hangzik. Attól még nem lesz munkám.",
+    "És miért rúgtak ki?",
+    "A ChatGPT-nek köszönhetően már nincs szükség 2 marketingesre.",
+    "Ó, bakker. És most mit csinálsz?",
+    "Jól berúgok. Aztán majd meglátjuk.",
+    "Remek terv. Részegen mindig szuper döntéseket hoz az ember."
+  ],
+  "question_of_the_day": "Ismersz valakit, akit kirúgtak?",
+  "audio_duration_seconds": 41.268,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_kirúg_DIA-511.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:22:49+00:00",
+    "source_sha256": "53ea02dfae73e5f0120ad449c26f236e565ccf985b71cee6e2980a927a5f80fe",
+    "audio_sha256": "0c2d3d42f75263bef8e694241e782d860f34d6d39c46a897ac97f6815f6b5ab2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.991,
+    "unmatched_recognized_words": [
+      {
+        "text": "rossz",
+        "start_seconds": 3.596,
+        "end_seconds": 3.777
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 18.184,
+        "end_seconds": 18.85
+      },
+      {
+        "text": "Chedgyi",
+        "start_seconds": 21.149,
+        "end_seconds": 21.655
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kirúg",
+      "start_seconds": 0.59,
+      "end_seconds": 1.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi történt? Miért vagy ilyen rosszkedvű?",
+      "start_seconds": 1.97,
+      "end_seconds": 4.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: rosszkedvű / kedvű?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kirúgtak.",
+      "start_seconds": 4.71,
+      "end_seconds": 5.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 131
+    },
+    {
+      "kind": "dialogue",
+      "text": "Micsoda?",
+      "start_seconds": 5.69,
+      "end_seconds": 6.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól hallottad. Kirúgtak. Vagy ahogy a főnököm mondta, elbocsátottak.",
+      "start_seconds": 6.75,
+      "end_seconds": 12.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: elbocsátottak / elbocsájtottak.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez szebben hangzik.",
+      "start_seconds": 12.9,
+      "end_seconds": 14.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Leszarom, hogy szebben hangzik. Attól még nem lesz munkám.",
+      "start_seconds": 14.23,
+      "end_seconds": 17.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És miért rúgtak ki?",
+      "start_seconds": 18.99,
+      "end_seconds": 19.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "dialogue",
+      "text": "A ChatGPT-nek köszönhetően már nincs szükség 2 marketingesre.",
+      "start_seconds": 20.77,
+      "end_seconds": 25.95,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: ChatGPT | Written / recognized: nek / PT-nek; 2 / két",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, bakker. És most mit csinálsz?",
+      "start_seconds": 26.32,
+      "end_seconds": 28.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jól berúgok. Aztán majd meglátjuk.",
+      "start_seconds": 29.65,
+      "end_seconds": 32.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: meglátjuk / megváltjuk.",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Remek terv. Részegen mindig szuper döntéseket hoz az ember.",
+      "start_seconds": 33.1,
+      "end_seconds": 36.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "closing_question",
+      "text": "Ismersz valakit, akit kirúgtak?",
+      "start_seconds": 38.6,
+      "end_seconds": 40.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 112
+    }
+  ]
+}

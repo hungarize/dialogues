@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1159",
+  "title": "szakáll",
+  "audio_filename": "2024-09-06_szakáll_DIA-1159.mp3",
+  "source_page_url": "https://app.notion.com/p/szak-ll-6d3a5916399f4ea28163188ae52be967",
+  "language": "hu",
+  "dialogue_lines": [
+    "Imádom ezt a filmet! Ezerszer meg tudnám nézni!",
+    "Ki az a szakállas szőke pasi?",
+    "Nem ismered? Ő Thor!",
+    "Tudom, hogy Thor a karakter neve, de hogy hívják a színészt?",
+    "Chris Hamsworth.",
+    "Olyan ismerős a neve… Nem ő játszott a Black Hair című filmben is?",
+    "De igen, habár ott nem volt szakálla, szóval nem is néztem meg azt a filmet.",
+    "Pfff. Neked minden színész csak akkor tetszik, ha szakálla van?",
+    "Szakállal minden jobb, hidd el! Chris pedig különösen jól néz ki szakállasan.",
+    "Hát, hozzám is becsengethetne."
+  ],
+  "question_of_the_day": "Te is úgy gondolod, hogy szakállal minden jobb?",
+  "audio_duration_seconds": 44.954,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-06_szakáll_DIA-1159.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:59:26+00:00",
+    "source_sha256": "3437ea287c6d26a9416d6979203d8374b741288fa77094d795b3abbe83b0965b",
+    "audio_sha256": "3e45902deb64959d2eafefa49fb92fafac9239b70e4041eb38d034415b93e684",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 155,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.98,
+    "unmatched_recognized_words": [
+      {
+        "text": "már",
+        "start_seconds": 22.965,
+        "end_seconds": 23.126
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szakáll",
+      "start_seconds": 0.62,
+      "end_seconds": 1.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádom ezt a filmet! Ezerszer meg tudnám nézni!",
+      "start_seconds": 2.16,
+      "end_seconds": 5.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ki az a szakállas szőke pasi?",
+      "start_seconds": 6.39,
+      "end_seconds": 8.02,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: pasi | Written / recognized: az / ez; szőke / szőkepasi?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem ismered? Ő Thor!",
+      "start_seconds": 8.44,
+      "end_seconds": 10.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, hogy Thor a karakter neve, de hogy hívják a színészt?",
+      "start_seconds": 11.78,
+      "end_seconds": 15.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Chris Hamsworth.",
+      "start_seconds": 15.41,
+      "end_seconds": 16.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Hamsworth / Hemsworth",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan ismerős a neve… Nem ő játszott a Black Hair című filmben is?",
+      "start_seconds": 17.58,
+      "end_seconds": 21.44,
+      "word_match_coverage": 0.923,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Hair | Written / recognized: Black / Blackheart",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "De igen, habár ott nem volt szakálla, szóval nem is néztem meg azt a filmet.",
+      "start_seconds": 21.84,
+      "end_seconds": 26.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: habár / ha",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pfff. Neked minden színész csak akkor tetszik, ha szakálla van?",
+      "start_seconds": 27.42,
+      "end_seconds": 31.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Pfff / Pff,; színész / színés",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szakállal minden jobb, hidd el! Chris pedig különösen jól néz ki szakállasan.",
+      "start_seconds": 31.28,
+      "end_seconds": 36.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Chris / Krisz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, hozzám is becsengethetne.",
+      "start_seconds": 38.05,
+      "end_seconds": 40.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is úgy gondolod, hogy szakállal minden jobb?",
+      "start_seconds": 41.92,
+      "end_seconds": 44.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    }
+  ]
+}

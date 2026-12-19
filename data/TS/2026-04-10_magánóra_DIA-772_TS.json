@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-772",
+  "title": "magánóra",
+  "audio_filename": "2026-04-10_magánóra_DIA-772.mp3",
+  "source_page_url": "https://app.notion.com/p/mag-n-ra-2fb8e65dfc58803f86b2c545607752a0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Petra, te tanulsz hollandul ugye?",
+    "Igen, már két éve, miért?",
+    "Tanácsot szeretnék kérni tőled. Dániába akarunk költözni a feleségemmel, és ezért el akarok kezdeni dánul tanulni. Szerinted, hogy kezdjek neki?",
+    "Én mindenképp a magánórát javaslom az elején, az alapok nagyon fontosak.",
+    "Igen ezt értem, de a magánóra nagyon drága. Én inkább egy csoportos órára gondoltam a nyelviskolában.",
+    "A csoportos óra is jó tud lenni, ha sok szabadidőd van, de a magánóra sokkal rugalmasabb és könnyebb új időpontot találni, ha közbejön valami.",
+    "Ez igaz. És nem tudsz véletlenül egy jó dán magántanárt?",
+    "Nem, de megkérdezem a holland tanáromat, talán ő ismer valakit.",
+    "Köszi."
+  ],
+  "question_of_the_day": "Te szoktál magánórákat venni?",
+  "audio_duration_seconds": 54.571,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-04-10_magánóra_DIA-772.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:20:44+00:00",
+    "source_sha256": "a4dcfe78d355b403d264998a310cd5a0324cef85d0f0f986d56c3e6f70272cd9",
+    "audio_sha256": "bb9aa947ba57526eb41890e58b56f3748be37084e75fef1b05c5df18da51b67b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.991,
+    "unmatched_recognized_words": [
+      {
+        "text": "időd",
+        "start_seconds": 34.478,
+        "end_seconds": 34.719
+      },
+      {
+        "text": "jön",
+        "start_seconds": 39.997,
+        "end_seconds": 40.158
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "magánóra",
+      "start_seconds": 0.59,
+      "end_seconds": 1.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Petra, te tanulsz hollandul ugye?",
+      "start_seconds": 2.1,
+      "end_seconds": 4.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 86
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, már két éve, miért?",
+      "start_seconds": 4.64,
+      "end_seconds": 6.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tanácsot szeretnék kérni tőled. Dániába akarunk költözni a feleségemmel, és ezért el akarok kezdeni dánul tanulni. Szerinted, hogy kezdjek neki?",
+      "start_seconds": 6.88,
+      "end_seconds": 17.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Dániába / Dánielbe",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én mindenképp a magánórát javaslom az elején, az alapok nagyon fontosak.",
+      "start_seconds": 18.7,
+      "end_seconds": 23.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen ezt értem, de a magánóra nagyon drága. Én inkább egy csoportos órára gondoltam a nyelviskolában.",
+      "start_seconds": 23.58,
+      "end_seconds": 31.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "A csoportos óra is jó tud lenni, ha sok szabadidőd van, de a magánóra sokkal rugalmasabb és könnyebb új időpontot találni, ha közbejön valami.",
+      "start_seconds": 31.61,
+      "end_seconds": 40.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: szabadidőd / szabad; közbejön / közbe",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez igaz. És nem tudsz véletlenül egy jó dán magántanárt?",
+      "start_seconds": 41.55,
+      "end_seconds": 45.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, de megkérdezem a holland tanáromat, talán ő ismer valakit.",
+      "start_seconds": 46.24,
+      "end_seconds": 49.87,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: holland | Written / recognized: tanáromat / hollantanáromat,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 50.16,
+      "end_seconds": 50.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál magánórákat venni?",
+      "start_seconds": 51.92,
+      "end_seconds": 53.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 247
+    }
+  ]
+}

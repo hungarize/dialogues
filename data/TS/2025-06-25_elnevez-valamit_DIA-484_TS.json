@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-484",
+  "title": "elnevez valamit",
+  "audio_filename": "2025-06-25_elnevez-valamit_DIA-484.mp3",
+  "source_page_url": "https://app.notion.com/p/elnevez-valamit-20c8e65dfc5880f5a9d4ebc8c5867106",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Anita! Azért hívlak, mert a jövő héten nyaralni megyünk, be tudnál nézni párszor hozzánk, amíg nem vagyunk otthon?",
+    "Szia Gábor! Szívesen megtenném, de a jövő héten mi is elutazunk.",
+    "Jaj neee. De akkor ki fog vigyázni Brianre és Arankára?",
+    "Brian és Aranka? Ez most komoly?",
+    "Most miért?",
+    "Hagyjuk! Ezek a macskáid?",
+    "Dehogy, a tengerimalacaim!",
+    "Brian és Aranka?",
+    "Most mi van?",
+    "Hogy lehet így elnevezni két állatot?",
+    "Ezek legalább igazi nevek, nem mint a bodza, mangó, eper meg tudom is én milyen gyümölcsök."
+  ],
+  "question_of_the_day": "Te minek neveznéd el a tengerimalacaidat?",
+  "audio_duration_seconds": 50.394,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_elnevez-valamit_DIA-484.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:19:35+00:00",
+    "source_sha256": "06753a3ed5b0426de2f5a753bdf6f9388075df2e05a07aebe39b714e5ebf9014",
+    "audio_sha256": "8c57902f453f95c50653584d33ba352c82440f9562c749b3a8f017372b28c64e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.996,
+    "unmatched_recognized_words": [
+      {
+        "text": "De",
+        "start_seconds": 28.204,
+        "end_seconds": 28.365
+      },
+      {
+        "text": "tengeri",
+        "start_seconds": 29.292,
+        "end_seconds": 29.715
+      },
+      {
+        "text": "a",
+        "start_seconds": 41.17,
+        "end_seconds": 41.19
+      },
+      {
+        "text": "tengeri",
+        "start_seconds": 47.73,
+        "end_seconds": 48.154
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "elnevez valamit",
+      "start_seconds": 0.64,
+      "end_seconds": 1.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: elnevez / Elnevezd",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Anita! Azért hívlak, mert a jövő héten nyaralni megyünk, be tudnál nézni párszor hozzánk, amíg nem vagyunk otthon?",
+      "start_seconds": 2.31,
+      "end_seconds": 10.38,
+      "word_match_coverage": 0.947,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: be | Written / recognized: tudnál / Betudnál",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Gábor! Szívesen megtenném, de a jövő héten mi is elutazunk.",
+      "start_seconds": 10.45,
+      "end_seconds": 14.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj neee. De akkor ki fog vigyázni Brianre és Arankára?",
+      "start_seconds": 15.21,
+      "end_seconds": 19.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: neee / ne!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 149
+    },
+    {
+      "kind": "dialogue",
+      "text": "Brian és Aranka? Ez most komoly?",
+      "start_seconds": 20.96,
+      "end_seconds": 23.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most miért?",
+      "start_seconds": 23.7,
+      "end_seconds": 24.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hagyjuk! Ezek a macskáid?",
+      "start_seconds": 25.94,
+      "end_seconds": 27.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogy, a tengerimalacaim!",
+      "start_seconds": 28.45,
+      "end_seconds": 30.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Dehogy / hogy?; tengerimalacaim / malacaim?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Brian és Aranka?",
+      "start_seconds": 31.04,
+      "end_seconds": 32.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most mi van?",
+      "start_seconds": 33.05,
+      "end_seconds": 33.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy lehet így elnevezni két állatot?",
+      "start_seconds": 34.64,
+      "end_seconds": 37.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezek legalább igazi nevek, nem mint a bodza, mangó, eper meg tudom is én milyen gyümölcsök.",
+      "start_seconds": 37.83,
+      "end_seconds": 45.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: mangó / mango,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te minek neveznéd el a tengerimalacaidat?",
+      "start_seconds": 46.6,
+      "end_seconds": 48.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: Te / De; tengerimalacaidat / malacaidat?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    }
+  ]
+}

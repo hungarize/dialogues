@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-534",
+  "title": "működik",
+  "audio_filename": "2025-07-23_működik_DIA-534.mp3",
+  "source_page_url": "https://app.notion.com/p/m-k-dik-2378e65dfc5880fda7d2d1c2ab12ddc6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tomi, tudsz segíteni légyszi?",
+    "Persze. Mi a baj?",
+    "Nem működik a számítógépem.",
+    "Ó. Oké. Megpróbálom kikapcsolni és újra bekapcsolni.",
+    "Ez segít?",
+    "Néha igen.",
+    "Na?",
+    "Most működik.",
+    "Tényleg?",
+    "Igen. De elég régi már ez a számítógép…",
+    "Tudom… Nem tudom, mikor kapok végre egy új gépet.",
+    "Majd beszélek a főnökkel.",
+    "Köszi, az jó lenne!"
+  ],
+  "question_of_the_day": "Neked régi a számítógéped? Jól működik?",
+  "audio_duration_seconds": 37.414,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_működik_DIA-534.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:44:59+00:00",
+    "source_sha256": "3af17e16d458b78659fa94c433f572e233ff7052ccc83bd8526afbb3e0849ab7",
+    "audio_sha256": "ee92302b42c313ba3d64ea154746d4c04cdd579e4232bb5957831cf85a469707",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 160,
+      "alternating_turns": false,
+      "turn_agreement": 0.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 30.803,
+        "end_seconds": 31.046
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "működik",
+      "start_seconds": 0.13,
+      "end_seconds": 0.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tomi, tudsz segíteni légyszi?",
+      "start_seconds": 1.66,
+      "end_seconds": 3.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: tudsz / tud; légyszi / léci?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 311
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Mi a baj?",
+      "start_seconds": 4.02,
+      "end_seconds": 5.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem működik a számítógépem.",
+      "start_seconds": 6.01,
+      "end_seconds": 7.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Oké. Megpróbálom kikapcsolni és újra bekapcsolni.",
+      "start_seconds": 8.16,
+      "end_seconds": 13.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez segít?",
+      "start_seconds": 14.37,
+      "end_seconds": 15.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Néha igen.",
+      "start_seconds": 15.42,
+      "end_seconds": 16.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na?",
+      "start_seconds": 17.34,
+      "end_seconds": 17.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Most működik.",
+      "start_seconds": 18.78,
+      "end_seconds": 19.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg?",
+      "start_seconds": 19.8,
+      "end_seconds": 20.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. De elég régi már ez a számítógép…",
+      "start_seconds": 20.98,
+      "end_seconds": 25.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom… Nem tudom, mikor kapok végre egy új gépet.",
+      "start_seconds": 25.21,
+      "end_seconds": 28.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Majd beszélek a főnökkel.",
+      "start_seconds": 28.96,
+      "end_seconds": 30.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi, az jó lenne!",
+      "start_seconds": 31.13,
+      "end_seconds": 32.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked régi a számítógéped? Jól működik?",
+      "start_seconds": 33.33,
+      "end_seconds": 36.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

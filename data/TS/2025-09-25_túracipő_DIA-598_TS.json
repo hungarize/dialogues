@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-598",
+  "title": "túracipő",
+  "audio_filename": "2025-09-25_túracipő_DIA-598.mp3",
+  "source_page_url": "https://app.notion.com/p/t-racip-2788e65dfc58806dbcd9d37d4afe680c",
+  "language": "hu",
+  "dialogue_lines": [
+    "Huh, szia, Feri, itt vagyok! Kész vagyok!",
+    "Szia. Ööö… Mi ez a cipő a lábadon?",
+    "A teniszcipőm.",
+    "A teniszcipőd? Miért nem a túracipődet veszed fel?",
+    "Nincs túracipőm.",
+    "Nincs túracipőd? Klári, az Alpokba megyünk túrázni!",
+    "És?",
+    "Ez nehéz túra lesz. Nem lehet teniszcipőben sétálni az Alpokban 3 napig.",
+    "Nem lesz semmi baj.",
+    "Jesszusom! Hazajövünk és veszünk neked egy normális túracipőt.",
+    "Benne vagyok! Imádok cipőt vásárolni! Van rózsaszín túracipő is?",
+    "Jesszusom."
+  ],
+  "question_of_the_day": "Van túracipőd? Gyakran van a lábadon?",
+  "audio_duration_seconds": 46.262,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_túracipő_DIA-598.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:31:24+00:00",
+    "source_sha256": "1176413bb8cd4bdbbf35762373b215e9d9a6a35acaeaff3089c4822ecad5751f",
+    "audio_sha256": "f26219f02212c3f9a56e8cc50351ca2032a6c9e55888bd4ff20c90ad4e205c3d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 0.917
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aj,",
+        "start_seconds": 27.962,
+        "end_seconds": 28.165
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 34.301,
+        "end_seconds": 34.461
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "túracipő",
+      "start_seconds": 0.62,
+      "end_seconds": 1.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh, szia, Feri, itt vagyok! Kész vagyok!",
+      "start_seconds": 1.96,
+      "end_seconds": 4.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 221
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia. Ööö… Mi ez a cipő a lábadon?",
+      "start_seconds": 5.11,
+      "end_seconds": 8.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Ööö / őőő,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "A teniszcipőm.",
+      "start_seconds": 8.82,
+      "end_seconds": 10.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "A teniszcipőd? Miért nem a túracipődet veszed fel?",
+      "start_seconds": 10.63,
+      "end_seconds": 14.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs túracipőm.",
+      "start_seconds": 14.94,
+      "end_seconds": 16.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs túracipőd? Klári, az Alpokba megyünk túrázni!",
+      "start_seconds": 16.76,
+      "end_seconds": 20.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Alpokba / Alpokban",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 21.36,
+      "end_seconds": 21.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nehéz túra lesz. Nem lehet teniszcipőben sétálni az Alpokban 3 napig.",
+      "start_seconds": 22.8,
+      "end_seconds": 27.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 3 / három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem lesz semmi baj.",
+      "start_seconds": 28.18,
+      "end_seconds": 29.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszusom! Hazajövünk és veszünk neked egy normális túracipőt.",
+      "start_seconds": 30.0,
+      "end_seconds": 34.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Jesszusom / Jézusom!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Benne vagyok! Imádok cipőt vásárolni! Van rózsaszín túracipő is?",
+      "start_seconds": 34.52,
+      "end_seconds": 39.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 237
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszusom.",
+      "start_seconds": 40.16,
+      "end_seconds": 41.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Jesszusom / Jézusom!",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van túracipőd? Gyakran van a lábadon?",
+      "start_seconds": 42.79,
+      "end_seconds": 45.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 291
+    }
+  ]
+}

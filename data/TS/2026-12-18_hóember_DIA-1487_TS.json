@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1487",
+  "title": "hóember",
+  "audio_filename": "2026-12-18_hóember_DIA-1487.mp3",
+  "source_page_url": "https://app.notion.com/p/h-ember-4398e65dfc588004b99bd10f22b404f8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Sanyi?",
+    "Mi az?",
+    "Nem megyünk el a hétvégén Szlovákiába?",
+    "Szlovákiába? Miért?",
+    "Mert itthon nincs hó. Szegény gyerekek nem tudnak hóembert építeni és szánkózni.",
+    "Biztos itt is lesz hó.",
+    "Lehet, hogy lesz. De lehet, hogy nem. És most ráérünk. Nincs semmi dolgunk a hétvégén. És csak 5 óra az út.",
+    "Hhh… Jó. De te keresel szállást.",
+    "Juhú! Luca, Marci, szeretnétek hóembert építeni a hétvégén?"
+  ],
+  "question_of_the_day": "Nálatok van hó?",
+  "audio_duration_seconds": 40.922,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-12-18_hóember_DIA-1487.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T04:16:23+00:00",
+    "source_sha256": "0a197e98aada63e522555f8fc410028b1badcbc50b01c1193e0ba293aec99a30",
+    "audio_sha256": "bd043be6daaeec8d41001ccecdc8b931741fa063ad904f25636e9c610ab4b37f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 159,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jó.",
+        "start_seconds": 31.782,
+        "end_seconds": 32.605
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hóember",
+      "start_seconds": 0.47,
+      "end_seconds": 1.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sanyi?",
+      "start_seconds": 2.85,
+      "end_seconds": 3.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi az?",
+      "start_seconds": 3.78,
+      "end_seconds": 4.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem megyünk el a hétvégén Szlovákiába?",
+      "start_seconds": 4.97,
+      "end_seconds": 7.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szlovákiába? Miért?",
+      "start_seconds": 7.8,
+      "end_seconds": 9.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert itthon nincs hó. Szegény gyerekek nem tudnak hóembert építeni és szánkózni.",
+      "start_seconds": 10.04,
+      "end_seconds": 15.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 228
+    },
+    {
+      "kind": "dialogue",
+      "text": "Biztos itt is lesz hó.",
+      "start_seconds": 16.57,
+      "end_seconds": 18.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, hogy lesz. De lehet, hogy nem. És most ráérünk. Nincs semmi dolgunk a hétvégén. És csak 5 óra az út.",
+      "start_seconds": 18.66,
+      "end_seconds": 26.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: 5 / öt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hhh… Jó. De te keresel szállást.",
+      "start_seconds": 28.79,
+      "end_seconds": 31.27,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Hhh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juhú! Luca, Marci, szeretnétek hóembert építeni a hétvégén?",
+      "start_seconds": 33.05,
+      "end_seconds": 36.91,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Juhú",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 251
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok van hó?",
+      "start_seconds": 38.27,
+      "end_seconds": 39.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 120
+    }
+  ]
+}

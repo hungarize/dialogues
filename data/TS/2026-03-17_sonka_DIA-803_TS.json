@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-803",
+  "title": "sonka",
+  "audio_filename": "2026-03-17_sonka_DIA-803.mp3",
+  "source_page_url": "https://app.notion.com/p/sonka-3268e65dfc58800896ffeffa9b64addf",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nyitva van ma valami bolt?",
+    "Hát, hivatalosan nincs, mert nagypéntek ünnep. De szerintem a kínai kisbolt nyitva van.",
+    "Az jó. Kell néhány dolog.",
+    "Veszel sonkát is?",
+    "Nincs a listán, miért?",
+    "Húsvétkor sonkát kell enni.",
+    "Csak sonkát lehet? Más nem jó?",
+    "Sonka, kalács, töltött tojás tormával… nyami. Ezek a húsvéti ételek.",
+    "Hát, a többi dolog mind szuper, de a sonkát utálom.",
+    "Tényleg? Nem is tudtam. De fura vagy!",
+    "Hát, bocsi.",
+    "Nem baj. Ebben az évben sonka nélkül csinálom a húsvéti menüt."
+  ],
+  "question_of_the_day": "Te szereted a sonkát?",
+  "audio_duration_seconds": 45.774,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-17_sonka_DIA-803.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:05:10+00:00",
+    "source_sha256": "28394fb2637ce04fd7b6c6cb2e6902bb7e8cccd8a4810a782c932a105c78936d",
+    "audio_sha256": "c8e894d140d66b1135cf5de896ac49cab69c8c01ef245c272c51d11a34fe559b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 12.904,
+        "end_seconds": 13.086
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 17.102,
+        "end_seconds": 17.304
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "sonka",
+      "start_seconds": 0.48,
+      "end_seconds": 1.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyitva van ma valami bolt?",
+      "start_seconds": 1.98,
+      "end_seconds": 3.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, hivatalosan nincs, mert nagypéntek ünnep. De szerintem a kínai kisbolt nyitva van.",
+      "start_seconds": 4.05,
+      "end_seconds": 10.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az jó. Kell néhány dolog.",
+      "start_seconds": 10.52,
+      "end_seconds": 12.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Veszel sonkát is?",
+      "start_seconds": 13.21,
+      "end_seconds": 14.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs a listán, miért?",
+      "start_seconds": 15.15,
+      "end_seconds": 16.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Húsvétkor sonkát kell enni.",
+      "start_seconds": 17.57,
+      "end_seconds": 19.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 271
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csak sonkát lehet? Más nem jó?",
+      "start_seconds": 20.56,
+      "end_seconds": 23.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sonka, kalács, töltött tojás tormával… nyami. Ezek a húsvéti ételek.",
+      "start_seconds": 23.67,
+      "end_seconds": 29.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a többi dolog mind szuper, de a sonkát utálom.",
+      "start_seconds": 30.05,
+      "end_seconds": 33.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Nem is tudtam. De fura vagy!",
+      "start_seconds": 33.82,
+      "end_seconds": 36.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: De / Te",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 270
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, bocsi.",
+      "start_seconds": 36.79,
+      "end_seconds": 37.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem baj. Ebben az évben sonka nélkül csinálom a húsvéti menüt.",
+      "start_seconds": 38.14,
+      "end_seconds": 42.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a sonkát?",
+      "start_seconds": 43.6,
+      "end_seconds": 45.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-612",
+  "title": "szurkol",
+  "audio_filename": "2025-09-25_szurkol_DIA-612.mp3",
+  "source_page_url": "https://app.notion.com/p/szurkol-2788e65dfc5880f3b1f5e9ae9cec4fbc",
+  "language": "hu",
+  "dialogue_lines": [
+    "Este Bajnokok Ligája meccs lesz. Nézed?",
+    "Persze! Te is?",
+    "Naná!",
+    "Kinek szurkolsz?",
+    "A Barcának. Természetesen. És te?",
+    "Én is.",
+    "Nincs kedved együtt nézni?",
+    "De, jó ötlet! Hol?",
+    "Egy kocsmában? Vagy otthon? Nekem mindegy.",
+    "Nekem is.",
+    "Akkor a Ziccerben?",
+    "Oké. Munka után megyünk egyből?",
+    "Én még hazamegyek gyorsan átöltözni.",
+    "Oké, akkor ott találkozunk."
+  ],
+  "question_of_the_day": "Te szurkolsz valamilyen focicsapatnak?",
+  "audio_duration_seconds": 34.83,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_szurkol_DIA-612.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:29:55+00:00",
+    "source_sha256": "192e5bfe604fce1f23b219b0299e82df0219b799dd957405dde3704d26427046",
+    "audio_sha256": "16fed5fa3b556e3db52281fb154c39aefbf10276dfba4d7eb9eac16c1a469392",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 1.481,
+        "end_seconds": 1.843
+      },
+      {
+        "text": "Aj,",
+        "start_seconds": 8.061,
+        "end_seconds": 8.323
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 12.584,
+        "end_seconds": 12.968
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 26.484,
+        "end_seconds": 26.686
+      },
+      {
+        "text": "foti",
+        "start_seconds": 33.312,
+        "end_seconds": 33.555
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szurkol",
+      "start_seconds": 0.14,
+      "end_seconds": 0.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Este Bajnokok Ligája meccs lesz. Nézed?",
+      "start_seconds": 1.92,
+      "end_seconds": 4.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Te is?",
+      "start_seconds": 4.37,
+      "end_seconds": 5.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 299
+    },
+    {
+      "kind": "dialogue",
+      "text": "Naná!",
+      "start_seconds": 5.89,
+      "end_seconds": 6.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Naná / Ananá.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kinek szurkolsz?",
+      "start_seconds": 6.77,
+      "end_seconds": 7.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Barcának. Természetesen. És te?",
+      "start_seconds": 8.54,
+      "end_seconds": 10.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Barcának / barstának",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is.",
+      "start_seconds": 11.51,
+      "end_seconds": 12.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs kedved együtt nézni?",
+      "start_seconds": 13.12,
+      "end_seconds": 14.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 298
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, jó ötlet! Hol?",
+      "start_seconds": 14.51,
+      "end_seconds": 16.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy kocsmában? Vagy otthon? Nekem mindegy.",
+      "start_seconds": 17.36,
+      "end_seconds": 19.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem is.",
+      "start_seconds": 19.97,
+      "end_seconds": 20.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor a Ziccerben?",
+      "start_seconds": 21.19,
+      "end_seconds": 23.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Ziccerben / zipszerben?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Munka után megyünk egyből?",
+      "start_seconds": 23.39,
+      "end_seconds": 25.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én még hazamegyek gyorsan átöltözni.",
+      "start_seconds": 26.77,
+      "end_seconds": 28.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, akkor ott találkozunk.",
+      "start_seconds": 28.9,
+      "end_seconds": 30.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szurkolsz valamilyen focicsapatnak?",
+      "start_seconds": 32.18,
+      "end_seconds": 34.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szurkolsz / szolgálsz; focicsapatnak / csapatnak?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 228
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-973",
+  "title": "olvas",
+  "audio_filename": "2024-07-15_olvas_DIA-973.mp3",
+  "source_page_url": "https://app.notion.com/p/olvas-3b4bad6846f74e3aab83be4c8f9d74dd",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Olvasok.",
+    "Azt látom, de mit olvasol?",
+    "J.K. Rowling krimijét.",
+    "Szereted J.K. Rowlingot?",
+    "A Harry Pottert szeretem.",
+    "És milyen ez a könyv?",
+    "Nem tudom. Még csak a 20. oldalon vagyok. De eddig nem rossz.",
+    "Én is szeretek krimit olvasni. Ha jó, kölcsönadod?",
+    "Persze."
+  ],
+  "question_of_the_day": "Te mit olvasol most?",
+  "audio_duration_seconds": 26.259,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-15_olvas_DIA-973.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:25:30+00:00",
+    "source_sha256": "5a9c78aa9ec101957e86bb50d9adba3f49ff0c19679e6c68f4a73f19d01d528b",
+    "audio_sha256": "7fa225fe4e7cbb3ea022610d252e9d7f845acf41afe268c3beeaf02f277f99a9",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": false,
+      "turn_agreement": 0.778
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.958,
+    "unmatched_recognized_words": [
+      {
+        "text": "adod?",
+        "start_seconds": 21.817,
+        "end_seconds": 21.98
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "olvas",
+      "start_seconds": 0.48,
+      "end_seconds": 1.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 1.31,
+      "end_seconds": 2.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olvasok.",
+      "start_seconds": 2.48,
+      "end_seconds": 3.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt látom, de mit olvasol?",
+      "start_seconds": 3.58,
+      "end_seconds": 5.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "J.K. Rowling krimijét.",
+      "start_seconds": 5.95,
+      "end_seconds": 7.5,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: K / J.K.; krimijét / krimiét.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 238,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "J.K. Rowling krimiét!",
+        "score": 0.97,
+        "previous_start": 5.95,
+        "previous_end": 7.5,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szereted J.K. Rowlingot?",
+      "start_seconds": 7.71,
+      "end_seconds": 9.43,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 4,
+      "review_reason": "Not recognized: J",
+      "recognition_notes": "Written / recognized: K / J.K.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Szeret egy J.K. Rowling-ot?",
+        "score": 0.923,
+        "previous_start": 7.71,
+        "previous_end": 9.43
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Harry Pottert szeretem.",
+      "start_seconds": 10.09,
+      "end_seconds": 11.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "És milyen ez a könyv?",
+      "start_seconds": 11.96,
+      "end_seconds": 13.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Még csak a 20. oldalon vagyok. De eddig nem rossz.",
+      "start_seconds": 13.51,
+      "end_seconds": 17.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: 20 / huszadik",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is szeretek krimit olvasni. Ha jó, kölcsönadod?",
+      "start_seconds": 18.23,
+      "end_seconds": 22.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: kölcsönadod / kölcsön",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze.",
+      "start_seconds": 22.59,
+      "end_seconds": 23.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit olvasol most?",
+      "start_seconds": 24.07,
+      "end_seconds": 25.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 149
+    }
+  ]
+}

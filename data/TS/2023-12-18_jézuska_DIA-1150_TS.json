@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1150",
+  "title": "Jézuska",
+  "audio_filename": "2023-12-18_jézuska_DIA-1150.mp3",
+  "source_page_url": "https://app.notion.com/p/J-zuska-69a7ee6d6ee144778ca7d9448c6b93e6",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit szeretnél kapni a Mikulástól karácsonyra?",
+    "A Mikulástól?",
+    "Igen. Miért, nálatok nem a Mikulás hozza az ajándékot karácsonykor?",
+    "Nem. Magyarországon a Mikulás december 6-án jön. Karácsonykor a Jézuska hozza az ajándékot.",
+    "Ja, tényleg, bocsi. Akkor mit szeretnél kapni a Jézuskától karácsonyra?",
+    "Nagyon szeretnék zoknit kapni.",
+    "Zoknit?? Az emberek általában nem szeretnek zoknit kapni karácsonyra.",
+    "Tudom. De én imádok vicces zoknikat kapni."
+  ],
+  "question_of_the_day": "Nálatok ki hozza az ajándékot karácsonykor? Mit szeretnél kapni tőle?",
+  "audio_duration_seconds": 40.851,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-18_jézuska_DIA-1150.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:21:26+00:00",
+    "source_sha256": "c55128d9da29d59200df786c602c92b319e4b2d3932ff08e54b12520962782f5",
+    "audio_sha256": "378d09bc6659e1565b44b61c746ce1470196aff06cdf746369a4841bccf75b56",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 136,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.979,
+    "unmatched_recognized_words": [
+      {
+        "text": "És",
+        "start_seconds": 38.305,
+        "end_seconds": 38.366
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Jézuska",
+      "start_seconds": 0.89,
+      "end_seconds": 1.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szeretnél kapni a Mikulástól karácsonyra?",
+      "start_seconds": 2.33,
+      "end_seconds": 4.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Mikulástól?",
+      "start_seconds": 5.2,
+      "end_seconds": 6.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Miért, nálatok nem a Mikulás hozza az ajándékot karácsonykor?",
+      "start_seconds": 7.22,
+      "end_seconds": 11.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Magyarországon a Mikulás december 6-án jön. Karácsonykor a Jézuska hozza az ajándékot.",
+      "start_seconds": 11.66,
+      "end_seconds": 18.31,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: 6 | Written / recognized: Magyarországon / Banyarországon; án / 6-án",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, tényleg, bocsi. Akkor mit szeretnél kapni a Jézuskától karácsonyra?",
+      "start_seconds": 18.59,
+      "end_seconds": 23.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szeretnék zoknit kapni.",
+      "start_seconds": 23.56,
+      "end_seconds": 25.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Zoknit?? Az emberek általában nem szeretnek zoknit kapni karácsonyra.",
+      "start_seconds": 26.0,
+      "end_seconds": 30.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 169
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. De én imádok vicces zoknikat kapni.",
+      "start_seconds": 31.05,
+      "end_seconds": 34.21,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: vicces | Written / recognized: zoknikat / viccezoknikat",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok ki hozza az ajándékot karácsonykor? Mit szeretnél kapni tőle?",
+      "start_seconds": 35.41,
+      "end_seconds": 39.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 170
+    }
+  ]
+}

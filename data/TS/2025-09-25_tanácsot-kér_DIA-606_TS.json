@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-606",
+  "title": "tanácsot kér valakitől",
+  "audio_filename": "2025-09-25_tanácsot-kér_DIA-606.mp3",
+  "source_page_url": "https://app.notion.com/p/tan-csot-k-r-2788e65dfc5880bd8c82fe3f8b27f300",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi a baj? Gondterheltnek tűnsz.",
+    "Ennyire látszik?",
+    "5 perce a képernyővédőt bámulod.",
+    "Ó. Tényleg.",
+    "Mi történt?",
+    "Ajánlottak egy új munkát, egy másik cégnél. Jobb a fizu, rugalmasabb a munkaidő, de szeretek itt lenni… Adj tanácsot! Szerinted mit csináljak?",
+    "Nehéz kérdés. Mit mond az ösztönöd?",
+    "Hogy a legjobb, ha megkérdezlek téged.",
+    "Pfff. Figyelj, én 14 éve itt dolgozom, nem kerestem soha másik munkát és nem is ajánlottak nekem soha másik munkát. Szerintem nem tőlem kellene tanácsot kérned.",
+    "De te olyan bölcs vagy és mindig olyan jó tanácsokat adsz!",
+    "A kutyatartásról és a táplálkozásról.",
+    "Nem baj, bízom benned.",
+    "Rendben, akkor beszéljük át a dolgot munka után egy kávé mellett?",
+    "Egy angyal vagy, köszi."
+  ],
+  "question_of_the_day": "Te kitől szoktál tanácsot kérni?",
+  "audio_duration_seconds": 64.689,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_tanácsot-kér_DIA-606.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:30:43+00:00",
+    "source_sha256": "a1935b32a278ff58d8af7c44169680daf4196157e1e4c3a1d1c7f821771578d8",
+    "audio_sha256": "0c19abc4873411a0d7a17f8d5e6f1fb270949d7a3657d4bd5ea4cdf2bb2a7ca2",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 0.929
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.998,
+    "unmatched_recognized_words": [
+      {
+        "text": "meg",
+        "start_seconds": 4.636,
+        "end_seconds": 4.757
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 6.941,
+        "end_seconds": 7.304
+      },
+      {
+        "text": "Ah,",
+        "start_seconds": 24.682,
+        "end_seconds": 24.803
+      },
+      {
+        "text": "kutya",
+        "start_seconds": 49.505,
+        "end_seconds": 49.807
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tanácsot kér valakitől",
+      "start_seconds": 0.49,
+      "end_seconds": 2.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj? Gondterheltnek tűnsz.",
+      "start_seconds": 3.02,
+      "end_seconds": 5.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Gondterheltnek / Gontárhez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ennyire látszik?",
+      "start_seconds": 5.57,
+      "end_seconds": 6.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "5 perce a képernyővédőt bámulod.",
+      "start_seconds": 7.53,
+      "end_seconds": 9.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: 5 / öt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Tényleg.",
+      "start_seconds": 10.36,
+      "end_seconds": 12.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Ó / Oh,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 84
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi történt?",
+      "start_seconds": 12.43,
+      "end_seconds": 13.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajánlottak egy új munkát, egy másik cégnél. Jobb a fizu, rugalmasabb a munkaidő, de szeretek itt lenni… Adj tanácsot! Szerinted mit csináljak?",
+      "start_seconds": 14.93,
+      "end_seconds": 27.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: fizu / fizú,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 126
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nehéz kérdés. Mit mond az ösztönöd?",
+      "start_seconds": 28.26,
+      "end_seconds": 30.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy a legjobb, ha megkérdezlek téged.",
+      "start_seconds": 31.52,
+      "end_seconds": 33.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pfff. Figyelj, én 14 éve itt dolgozom, nem kerestem soha másik munkát és nem is ajánlottak nekem soha másik munkát. Szerintem nem tőlem kellene tanácsot kérned.",
+      "start_seconds": 34.5,
+      "end_seconds": 44.7,
+      "word_match_coverage": 0.962,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Pfff",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "De te olyan bölcs vagy és mindig olyan jó tanácsokat adsz!",
+      "start_seconds": 45.02,
+      "end_seconds": 48.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kutyatartásról és a táplálkozásról.",
+      "start_seconds": 49.42,
+      "end_seconds": 51.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: kutyatartásról / tartásról",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem baj, bízom benned.",
+      "start_seconds": 51.87,
+      "end_seconds": 53.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, akkor beszéljük át a dolgot munka után egy kávé mellett?",
+      "start_seconds": 54.5,
+      "end_seconds": 58.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy angyal vagy, köszi.",
+      "start_seconds": 59.13,
+      "end_seconds": 60.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te kitől szoktál tanácsot kérni?",
+      "start_seconds": 62.36,
+      "end_seconds": 64.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 180
+    }
+  ]
+}

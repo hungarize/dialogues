@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-342",
+  "title": "lábadozik",
+  "audio_filename": "2025-04-03_lábadozik_DIA-342.mp3",
+  "source_page_url": "https://app.notion.com/p/l-badozik-1988e65dfc588080aba0cb0c914136a0",
+  "language": "hu",
+  "dialogue_lines": [
+    "Olyan csendes az iroda…",
+    "Úgy érted Nándi nélkül?",
+    "Aha… tudom mindig azt mondtam, hogy az agyamra mennek a hülye viccei meg beszólásai, de azért most kicsit hiányzik. Mikor jön vissza?",
+    "Fogalmam sincs. Még csak múlt héten operálták.",
+    "Mivel is műtötték pontosan?",
+    "Gerincsérve volt.",
+    "Az durva. És meddig lábadozik?",
+    "Azt mondta, hogy másnap már kellett sétálnia, meg jár gyógytornára, de dolgozni majd csak néhány hét múlva jöhet.",
+    "Tényleg? Én azt hittem, nem szabad mozognia és hogy még hónapokig lábadozik.",
+    "A rehabilitáció tényleg sok idő lesz, de szerintem már ő is alig várja, hogy a vicceivel fáraszthasson téged.",
+    "Alig várom…"
+  ],
+  "question_of_the_day": "Ismersz valakit, akit megoperáltak? Meddig lábadozott?",
+  "audio_duration_seconds": 52.793,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-03_lábadozik_DIA-342.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:23:18+00:00",
+    "source_sha256": "5bca204c6c4af6caf3ae87535d61495d9d0591d20fad2ccd073c90909c2dce17",
+    "audio_sha256": "a4672cadf067eb93f274dd0f7ce1de8631a2abbd39c372b77f39cd214b15503d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "sérve",
+        "start_seconds": 21.312,
+        "end_seconds": 21.697
+      },
+      {
+        "text": "Hú,",
+        "start_seconds": 22.261,
+        "end_seconds": 22.603
+      },
+      {
+        "text": "majd.",
+        "start_seconds": 38.298,
+        "end_seconds": 38.48
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 46.283,
+        "end_seconds": 46.528
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "lábadozik",
+      "start_seconds": 0.2,
+      "end_seconds": 1.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olyan csendes az iroda…",
+      "start_seconds": 1.84,
+      "end_seconds": 3.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy érted Nándi nélkül?",
+      "start_seconds": 3.88,
+      "end_seconds": 5.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha… tudom mindig azt mondtam, hogy az agyamra mennek a hülye viccei meg beszólásai, de azért most kicsit hiányzik. Mikor jön vissza?",
+      "start_seconds": 5.69,
+      "end_seconds": 14.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fogalmam sincs. Még csak múlt héten operálták.",
+      "start_seconds": 15.17,
+      "end_seconds": 18.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mivel is műtötték pontosan?",
+      "start_seconds": 18.87,
+      "end_seconds": 20.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 241
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gerincsérve volt.",
+      "start_seconds": 20.82,
+      "end_seconds": 22.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Gerincsérve / Gerinc",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az durva. És meddig lábadozik?",
+      "start_seconds": 22.62,
+      "end_seconds": 24.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt mondta, hogy másnap már kellett sétálnia, meg jár gyógytornára, de dolgozni majd csak néhány hét múlva jöhet.",
+      "start_seconds": 25.34,
+      "end_seconds": 32.83,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg? Én azt hittem, nem szabad mozognia és hogy még hónapokig lábadozik.",
+      "start_seconds": 33.15,
+      "end_seconds": 38.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "A rehabilitáció tényleg sok idő lesz, de szerintem már ő is alig várja, hogy a vicceivel fáraszthasson téged.",
+      "start_seconds": 38.95,
+      "end_seconds": 46.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Alig várom…",
+      "start_seconds": 46.61,
+      "end_seconds": 47.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "closing_question",
+      "text": "Ismersz valakit, akit megoperáltak? Meddig lábadozott?",
+      "start_seconds": 48.65,
+      "end_seconds": 52.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 111
+    }
+  ]
+}

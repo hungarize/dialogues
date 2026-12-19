@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-872",
+  "title": "kimegy a divatból",
+  "audio_filename": "2026-05-21_kimegy-a-divatból_DIA-872.mp3",
+  "source_page_url": "https://app.notion.com/p/kimegy-a-divatb-l-3668e65dfc58808f9ffae60c4e43767f",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez a cucc rajtad?",
+    "A régi öltönyöm. Ebben megyek az esküvőre.",
+    "De hát ez csíkos!",
+    "És?",
+    "A csíkos öltöny ezer éve kiment a divatból.",
+    "Olvastam egy cikket a Feminán. Azt írták, a csíkos öltöny újra divatba jött.",
+    "A Feminán? Miért olvasol te Feminát?",
+    "Ahh… Kihíztam a sötétkék öltönyömet. És megnéztem, mennyire gáz a csíkos öltöny.",
+    "És tényleg azt írták, hogy újra divatba jött a csíkos öltöny?",
+    "Igen. A sztárok is ezt viselik.",
+    "A sztárok? Mint például?",
+    "Mit tudom én! Nekem elég annyit tudni, hogy én leszek a legmenőbb az esküvőn."
+  ],
+  "question_of_the_day": "Téged érdekel a divat?",
+  "audio_duration_seconds": 48.017,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-21_kimegy-a-divatból_DIA-872.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:40:23+00:00",
+    "source_sha256": "0c5df9f0f093c0137f55c177951cfbc49c4144a822c96b2d37ddad74122c997a",
+    "audio_sha256": "5f09ffbca9a1e5a0d9567982de3e6e3f173ad34bb05cb40de7408b93fd9a61d8",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.982,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ki",
+        "start_seconds": 0.526,
+        "end_seconds": 0.648
+      },
+      {
+        "text": "a",
+        "start_seconds": 22.076,
+        "end_seconds": 22.116
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kimegy a divatból",
+      "start_seconds": 0.39,
+      "end_seconds": 1.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kimegy / megy",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez a cucc rajtad?",
+      "start_seconds": 2.3,
+      "end_seconds": 3.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "A régi öltönyöm. Ebben megyek az esküvőre.",
+      "start_seconds": 4.43,
+      "end_seconds": 7.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát ez csíkos!",
+      "start_seconds": 7.43,
+      "end_seconds": 8.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 242
+    },
+    {
+      "kind": "dialogue",
+      "text": "És?",
+      "start_seconds": 9.56,
+      "end_seconds": 10.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "A csíkos öltöny ezer éve kiment a divatból.",
+      "start_seconds": 10.66,
+      "end_seconds": 13.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "Olvastam egy cikket a Feminán. Azt írták, a csíkos öltöny újra divatba jött.",
+      "start_seconds": 14.23,
+      "end_seconds": 19.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Feminán? Miért olvasol te Feminát?",
+      "start_seconds": 20.12,
+      "end_seconds": 22.79,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: te | Written / recognized: olvasol / olvasolt",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Kihíztam a sötétkék öltönyömet. És megnéztem, mennyire gáz a csíkos öltöny.",
+      "start_seconds": 23.48,
+      "end_seconds": 29.28,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ahh | Written / recognized: sötétkék / södétkék",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "És tényleg azt írták, hogy újra divatba jött a csíkos öltöny?",
+      "start_seconds": 29.77,
+      "end_seconds": 32.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: öltöny / altany?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. A sztárok is ezt viselik.",
+      "start_seconds": 32.92,
+      "end_seconds": 35.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "A sztárok? Mint például?",
+      "start_seconds": 36.19,
+      "end_seconds": 37.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit tudom én! Nekem elég annyit tudni, hogy én leszek a legmenőbb az esküvőn.",
+      "start_seconds": 38.9,
+      "end_seconds": 44.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 139
+    },
+    {
+      "kind": "closing_question",
+      "text": "Téged érdekel a divat?",
+      "start_seconds": 45.77,
+      "end_seconds": 47.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    }
+  ]
+}

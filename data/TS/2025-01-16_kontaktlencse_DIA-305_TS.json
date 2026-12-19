@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-305",
+  "title": "kontaktlencse",
+  "audio_filename": "2025-01-16_kontaktlencse_DIA-305.mp3",
+  "source_page_url": "https://app.notion.com/p/kontaktlencse-17d8e65dfc588091a002fcdafa860b95",
+  "language": "hu",
+  "dialogue_lines": [
+    "Úristen Marci, mi van veled?",
+    "Mire gondolsz?",
+    "Vörös a szemed. Beteg vagy?",
+    "Jaa, nem. Ez az új kontaktlencsém. Menő, ugye?",
+    "Inkább rémisztő. Olyan vagy, mint egy vámpír. Ez színes kontaktlencse?",
+    "Aha. A neten rendeltem. Nagyon jó lesz a farsangi buliba.",
+    "Lesz farsangi bulink?",
+    "Persze, és én vámpír leszek. Te mi leszel?",
+    "Van Helsing, a vámpírvadász.",
+    "Jaj."
+  ],
+  "question_of_the_day": "Próbáltál már kontaktlencsét?",
+  "audio_duration_seconds": 36.98,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-16_kontaktlencse_DIA-305.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:27:25+00:00",
+    "source_sha256": "8508454977b9ba6cecae86f6128261bff1c0a49e299b92c47d13ca62595de125",
+    "audio_sha256": "55d482a99a96dc3e3b95524b241d9f9aa27d716e5ca95a70c1fd5d49978cb39c",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.983,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hú,",
+        "start_seconds": 6.302,
+        "end_seconds": 6.785
+      },
+      {
+        "text": "annak",
+        "start_seconds": 19.584,
+        "end_seconds": 19.866
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kontaktlencse",
+      "start_seconds": 0.55,
+      "end_seconds": 1.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úristen Marci, mi van veled?",
+      "start_seconds": 2.76,
+      "end_seconds": 4.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mire gondolsz?",
+      "start_seconds": 4.9,
+      "end_seconds": 6.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vörös a szemed. Beteg vagy?",
+      "start_seconds": 6.87,
+      "end_seconds": 8.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaa, nem. Ez az új kontaktlencsém. Menő, ugye?",
+      "start_seconds": 9.16,
+      "end_seconds": 13.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Jaa / Ja,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 115
+    },
+    {
+      "kind": "dialogue",
+      "text": "Inkább rémisztő. Olyan vagy, mint egy vámpír. Ez színes kontaktlencse?",
+      "start_seconds": 13.69,
+      "end_seconds": 18.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. A neten rendeltem. Nagyon jó lesz a farsangi buliba.",
+      "start_seconds": 18.9,
+      "end_seconds": 23.01,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: A, neten | Written / recognized: rendeltem / elrendeltem.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lesz farsangi bulink?",
+      "start_seconds": 23.81,
+      "end_seconds": 25.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, és én vámpír leszek. Te mi leszel?",
+      "start_seconds": 25.55,
+      "end_seconds": 28.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van Helsing, a vámpírvadász.",
+      "start_seconds": 29.53,
+      "end_seconds": 31.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: vámpírvadász / vámpirvadász.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj.",
+      "start_seconds": 31.98,
+      "end_seconds": 32.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Próbáltál már kontaktlencsét?",
+      "start_seconds": 34.15,
+      "end_seconds": 35.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kontaktlencsét / kontaktláncsét?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 200
+    }
+  ]
+}

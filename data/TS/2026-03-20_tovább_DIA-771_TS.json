@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-771",
+  "title": "tovább",
+  "audio_filename": "2026-03-20_tovább_DIA-771.mp3",
+  "source_page_url": "https://app.notion.com/p/tov-bb-2fb8e65dfc588025b5dce8440641cec7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia Levi! Ne haragudj hogy telefonon zavarlak, tudsz nekem egy kicsit segíteni. Nem boldogulok ezzel az új fénymásolóval.",
+    "Persze. Simán másolni szeretnél?",
+    "Nem, igazából be szeretnék szkennelni egy a doksit.",
+    "Értem, akkor a főmenüben kiválasztod, hogy szkennelés.",
+    "Oké, kiválasztottam.",
+    "Oké, tovább.",
+    "Mi tovább?",
+    "Nyomd meg a tovább gombot!",
+    "Umm, nem látok ilyen gombot, hol kellene lennie?",
+    "A képernyő bal alsó sarkában.",
+    "Ja hogy a képernyőn! Én a gépen kerestem. Megvan. Megnyomtam.",
+    "Okés, akkor itt tudod beállítani az email címet, ahová a szkennelt dokumentumot kéred majd.",
+    "Beírtam. Most megint a tovább?",
+    "Igen, és aztán a következő képernyőn ha minden stimmel akkor START.",
+    "Köszi Levi, nagy segítség voltál.",
+    "Igazán nincs mit."
+  ],
+  "question_of_the_day": "Veled előfordult már, hogy segítséget kértél a munkahelyeden?",
+  "audio_duration_seconds": 62.71,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-20_tovább_DIA-771.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:08:52+00:00",
+    "source_sha256": "b66ff6b19f09be37c5ab7d386b4be8a9d75da6212b1cf6e5c085b1f746f5b5c2",
+    "audio_sha256": "eec4e6daab797eef20981d29c2d4d632c650b1c6fb8e4d9f3d13fb810b2c7637",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 0.938
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.981,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 25.485,
+        "end_seconds": 25.646
+      },
+      {
+        "text": "Éjj,",
+        "start_seconds": 33.664,
+        "end_seconds": 33.906
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 35.463,
+        "end_seconds": 35.665
+      },
+      {
+        "text": "és",
+        "start_seconds": 39.545,
+        "end_seconds": 39.585
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tovább",
+      "start_seconds": 0.69,
+      "end_seconds": 1.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia Levi! Ne haragudj hogy telefonon zavarlak, tudsz nekem egy kicsit segíteni. Nem boldogulok ezzel az új fénymásolóval.",
+      "start_seconds": 1.7,
+      "end_seconds": 8.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Simán másolni szeretnél?",
+      "start_seconds": 8.92,
+      "end_seconds": 11.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, igazából be szeretnék szkennelni egy a doksit.",
+      "start_seconds": 12.38,
+      "end_seconds": 15.83,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: a",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Értem, akkor a főmenüben kiválasztod, hogy szkennelés.",
+      "start_seconds": 16.2,
+      "end_seconds": 20.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, kiválasztottam.",
+      "start_seconds": 20.96,
+      "end_seconds": 22.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké, tovább.",
+      "start_seconds": 22.98,
+      "end_seconds": 24.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi tovább?",
+      "start_seconds": 24.25,
+      "end_seconds": 24.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 263
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyomd meg a tovább gombot!",
+      "start_seconds": 25.45,
+      "end_seconds": 27.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Umm, nem látok ilyen gombot, hol kellene lennie?",
+      "start_seconds": 27.39,
+      "end_seconds": 30.29,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Umm",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "A képernyő bal alsó sarkában.",
+      "start_seconds": 30.71,
+      "end_seconds": 33.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja hogy a képernyőn! Én a gépen kerestem. Megvan. Megnyomtam.",
+      "start_seconds": 33.58,
+      "end_seconds": 38.53,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: Ja | Written / recognized: hogy / ahogy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Okés, akkor itt tudod beállítani az email címet, ahová a szkennelt dokumentumot kéred majd.",
+      "start_seconds": 39.02,
+      "end_seconds": 44.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: Okés / Oké,; szkennelt / scannelt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Beírtam. Most megint a tovább?",
+      "start_seconds": 45.64,
+      "end_seconds": 48.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, és aztán a következő képernyőn ha minden stimmel akkor START.",
+      "start_seconds": 48.48,
+      "end_seconds": 53.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi Levi, nagy segítség voltál.",
+      "start_seconds": 54.24,
+      "end_seconds": 56.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igazán nincs mit.",
+      "start_seconds": 56.41,
+      "end_seconds": 57.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "Veled előfordult már, hogy segítséget kértél a munkahelyeden?",
+      "start_seconds": 58.59,
+      "end_seconds": 61.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 227
+    }
+  ]
+}

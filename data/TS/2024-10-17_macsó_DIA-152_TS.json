@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-152",
+  "title": "macsó",
+  "audio_filename": "2024-10-17_macsó_DIA-152.mp3",
+  "source_page_url": "https://app.notion.com/p/macs-1218e65dfc5880c3950fe511e99d46db",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó reggelt! Na készen állsz a túrára?",
+    "Szia. Nos az túlzás, de majd ez a kávé segít.",
+    "Gondoltam, hogy hulla leszel, ezért hoztam neked csokit is.",
+    "Ó, köszi.",
+    "Apropó, miért csak egyedül vagy? András hol van?",
+    "András nem jön kirándulni.",
+    "Hogy-hogy? Csak nem otthon lustálkodik?",
+    "Nem. Eléggé maga alatt van. Tegnap összeveszett a srácokkal.",
+    "Ajaj. Mi történt?",
+    "Egy elég nyomasztó és szomorú filmet néztünk este a moziban, és András elsírta magát. A többiek pedig kinevették.",
+    "De miért?",
+    "Azt mondták: “egy férfi nem sír”.",
+    "Ez hülyeség. Nem szeretem az ilyen macsó sztereotípiákat.",
+    "Szerintem is baromság. Mondtam is nekik, de csak nevettek.",
+    "Szegény András. Na, este felhívom majd.",
+    "Ez kedves tőled. Biztosan jól fog esni neki."
+  ],
+  "question_of_the_day": "Te milyen macsó sztereotípiákat ismersz?",
+  "audio_duration_seconds": 64.855,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_macsó_DIA-152.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:31:18+00:00",
+    "source_sha256": "c2a2eb8912ab10d8b522a0ed70e5a3b6ede4e5f6840be4de53269fa4b47dcec1",
+    "audio_sha256": "6c0b5f5cd33620c91740938cdb62ba27edc11cdde51a9f5f7ccfb4926d9cf65f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 152,
+      "alternating_turns": true,
+      "turn_agreement": 0.933
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.973,
+    "unmatched_recognized_words": [
+      {
+        "text": "Na,",
+        "start_seconds": 9.321,
+        "end_seconds": 9.703
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 39.923,
+        "end_seconds": 40.351
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 44.705,
+        "end_seconds": 44.787
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 52.642,
+        "end_seconds": 53.069
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "macsó",
+      "start_seconds": 0.32,
+      "end_seconds": 0.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó reggelt! Na készen állsz a túrára?",
+      "start_seconds": 2.66,
+      "end_seconds": 5.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia. Nos az túlzás, de majd ez a kávé segít.",
+      "start_seconds": 5.51,
+      "end_seconds": 9.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gondoltam, hogy hulla leszel, ezért hoztam neked csokit is.",
+      "start_seconds": 9.76,
+      "end_seconds": 13.08,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: hulla | Written / recognized: leszel / hullaleszel.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, köszi.",
+      "start_seconds": 13.35,
+      "end_seconds": 14.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Apropó, miért csak egyedül vagy? András hol van?",
+      "start_seconds": 15.62,
+      "end_seconds": 18.75,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "András nem jön kirándulni.",
+      "start_seconds": 19.27,
+      "end_seconds": 21.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy-hogy? Csak nem otthon lustálkodik?",
+      "start_seconds": 21.74,
+      "end_seconds": 24.11,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: Hogy | Written / recognized: hogy / Hogyhogy?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Eléggé maga alatt van. Tegnap összeveszett a srácokkal.",
+      "start_seconds": 24.53,
+      "end_seconds": 28.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: srácokkal / slácokkal.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajaj. Mi történt?",
+      "start_seconds": 29.2,
+      "end_seconds": 30.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy elég nyomasztó és szomorú filmet néztünk este a moziban, és András elsírta magát. A többiek pedig kinevették.",
+      "start_seconds": 31.9,
+      "end_seconds": 39.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "De miért?",
+      "start_seconds": 40.37,
+      "end_seconds": 41.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt mondták: “egy férfi nem sír”.",
+      "start_seconds": 41.7,
+      "end_seconds": 44.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez hülyeség. Nem szeretem az ilyen macsó sztereotípiákat.",
+      "start_seconds": 44.57,
+      "end_seconds": 48.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: hülyeség / fülyeség.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 180
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is baromság. Mondtam is nekik, de csak nevettek.",
+      "start_seconds": 48.78,
+      "end_seconds": 52.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 154
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szegény András. Na, este felhívom majd.",
+      "start_seconds": 53.11,
+      "end_seconds": 56.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez kedves tőled. Biztosan jól fog esni neki.",
+      "start_seconds": 56.36,
+      "end_seconds": 58.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen macsó sztereotípiákat ismersz?",
+      "start_seconds": 60.69,
+      "end_seconds": 63.3,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: macsó | Written / recognized: sztereotípiákat / macsóztereotípijákat",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 178
+    }
+  ]
+}

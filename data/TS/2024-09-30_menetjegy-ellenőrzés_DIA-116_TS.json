@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-116",
+  "title": "menetjegy-ellenőrzés",
+  "audio_filename": "2024-09-30_menetjegy-ellenőrzés_DIA-116.mp3",
+  "source_page_url": "https://app.notion.com/p/menetjegy-ellen-rz-s-1108e65dfc58804c9aa5c74515b993c9",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jó napot! Menetjegy-ellenőrzés!",
+    "Ó, jó napot! Egy pillanat. … A francba!",
+    "Mi a gond?",
+    "Elnézést, valamiért nem működik az applikáció.",
+    "Egy pár nappal ezelőtt frissítették. Újra be kell lépnie.",
+    "Ahh… Nem emlékszem a jelszavamra. Azonnal kérek új jelszót.",
+    "Jöjjön velem a kollégámhoz, kérem!",
+    "Rendben. Közben az e-mailjeim között megtaláltam a számlát a bérletvásárlásról. Az esetleg elég lehet?",
+    "Egyelőre igen, de a kollégámnak mutassa meg az érvényes bérletét!",
+    "Rendben, máris kész vagyok.",
+    "Rendben. Viszontlátásra, további jó utazást!",
+    "Köszönöm, viszlát!"
+  ],
+  "question_of_the_day": "Neked volt már problémád a menetjegyeddel vagy az ellenőrökkel?",
+  "audio_duration_seconds": 54.938,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-30_menetjegy-ellenőrzés_DIA-116.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:15:59+00:00",
+    "source_sha256": "97d1cbc084ba28aeb0cbe96eab6725b8293906d2806b7fb4fb27389025277078",
+    "audio_sha256": "e0e1c159919aa57e68557af46506c9b2a05adcdef1690c33827c0d80d5637784",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 151,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 37.881,
+        "end_seconds": 38.062
+      },
+      {
+        "text": "is",
+        "start_seconds": 43.153,
+        "end_seconds": 43.254
+      },
+      {
+        "text": "viszont",
+        "start_seconds": 45.706,
+        "end_seconds": 46.029
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "menetjegy-ellenőrzés",
+      "start_seconds": 0.65,
+      "end_seconds": 2.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó napot! Menetjegy-ellenőrzés!",
+      "start_seconds": 3.13,
+      "end_seconds": 5.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, jó napot! Egy pillanat. … A francba!",
+      "start_seconds": 5.56,
+      "end_seconds": 9.54,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: Ó",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a gond?",
+      "start_seconds": 11.74,
+      "end_seconds": 12.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést, valamiért nem működik az applikáció.",
+      "start_seconds": 13.5,
+      "end_seconds": 16.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy pár nappal ezelőtt frissítették. Újra be kell lépnie.",
+      "start_seconds": 17.22,
+      "end_seconds": 20.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Nem emlékszem a jelszavamra. Azonnal kérek új jelszót.",
+      "start_seconds": 22.2,
+      "end_seconds": 26.59,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jöjjön velem a kollégámhoz, kérem!",
+      "start_seconds": 27.53,
+      "end_seconds": 29.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Közben az e-mailjeim között megtaláltam a számlát a bérletvásárlásról. Az esetleg elég lehet?",
+      "start_seconds": 29.67,
+      "end_seconds": 37.43,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: e | Written / recognized: mailjeim / e-mailjaim",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyelőre igen, de a kollégámnak mutassa meg az érvényes bérletét!",
+      "start_seconds": 37.82,
+      "end_seconds": 41.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben, máris kész vagyok.",
+      "start_seconds": 42.2,
+      "end_seconds": 43.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: máris / már",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Viszontlátásra, további jó utazást!",
+      "start_seconds": 45.17,
+      "end_seconds": 47.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Viszontlátásra / látásra",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm, viszlát!",
+      "start_seconds": 48.2,
+      "end_seconds": 49.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked volt már problémád a menetjegyeddel vagy az ellenőrökkel?",
+      "start_seconds": 50.29,
+      "end_seconds": 53.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: menetjegyeddel / menethegyeddel",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

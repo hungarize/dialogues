@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1388",
+  "title": "szandál",
+  "audio_filename": "2024-07-31_szandál_DIA-1388.mp3",
+  "source_page_url": "https://app.notion.com/p/szand-l-da5767cb33ba4347afa581169fb8f1f5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nóri, itthon vagyok!",
+    "Szia!",
+    "Van itt valaki?",
+    "Nincs, csak én. Miért?",
+    "Van itt egy szandál. Ez kié?",
+    "Az enyém.",
+    "Ez új?",
+    "Igen. Ugye, milyen szép?",
+    "Nagyon szép, de már tízmilliárd cipőd van.",
+    "De akciós volt!",
+    "Az szuper, de nincs már hely a cipős szekrényben.",
+    "Akkor keresek egy akciós cipős szekrényt is."
+  ],
+  "question_of_the_day": "Neked sok cipőd van?",
+  "audio_duration_seconds": 32.271,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-31_szandál_DIA-1388.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:40:41+00:00",
+    "source_sha256": "0de5c8fa4d183c80666d0f28370818b92e85b28e02356b18a5d46f7d99eb2eff",
+    "audio_sha256": "008667e280a30ac447b6be3879b60c60c899f3c01da476e29cb22527891bcb3d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 184,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "És...",
+        "start_seconds": 28.52,
+        "end_seconds": 28.681
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szandál",
+      "start_seconds": 0.41,
+      "end_seconds": 1.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 161
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nóri, itthon vagyok!",
+      "start_seconds": 2.16,
+      "end_seconds": 4.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 138
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia!",
+      "start_seconds": 4.28,
+      "end_seconds": 4.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 252
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van itt valaki?",
+      "start_seconds": 5.69,
+      "end_seconds": 6.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 161
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs, csak én. Miért?",
+      "start_seconds": 7.22,
+      "end_seconds": 9.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van itt egy szandál. Ez kié?",
+      "start_seconds": 9.37,
+      "end_seconds": 11.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 266
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az enyém.",
+      "start_seconds": 11.96,
+      "end_seconds": 12.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez új?",
+      "start_seconds": 13.27,
+      "end_seconds": 14.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Ugye, milyen szép?",
+      "start_seconds": 14.66,
+      "end_seconds": 16.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szép, de már tízmilliárd cipőd van.",
+      "start_seconds": 16.68,
+      "end_seconds": 20.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 129
+    },
+    {
+      "kind": "dialogue",
+      "text": "De akciós volt!",
+      "start_seconds": 20.65,
+      "end_seconds": 21.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 200
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az szuper, de nincs már hely a cipős szekrényben.",
+      "start_seconds": 22.24,
+      "end_seconds": 25.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor keresek egy akciós cipős szekrényt is.",
+      "start_seconds": 25.95,
+      "end_seconds": 28.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 273
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked sok cipőd van?",
+      "start_seconds": 29.65,
+      "end_seconds": 31.09,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    }
+  ]
+}

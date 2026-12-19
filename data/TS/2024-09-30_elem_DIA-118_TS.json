@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-118",
+  "title": "elem",
+  "audio_filename": "2024-09-30_elem_DIA-118.mp3",
+  "source_page_url": "https://app.notion.com/p/elem-1118e65dfc588010a824d4f3fa409113",
+  "language": "hu",
+  "dialogue_lines": [
+    "Neee, basszus neee.",
+    "Mi a baj?",
+    "10 perc múlva kezdődik a sorozatom új része és nem tudom bekapcsolni a tévét!",
+    "Ajaj. Tényleg nem működik. Szerintem lemerült az elem a távirányítóban.",
+    "És van itthon elem?",
+    "Szerintem nincs.",
+    "Basszus. Most mi lesz? Este tíz van, már nincs nyitva semmi. Miért nincsenek gombok ezen a rohadt tévén?",
+    "Nyugi, szerintem a zseblámpámban van egy elem.",
+    "De a távirányítóba kettő kell.",
+    "Hmmm, hol lehet még elem?",
+    "Gyorsan, már csak nyolc perc van, ketyeg az óra.",
+    "Ez az!",
+    "Mi?",
+    "Az óra! A faliórában is van egy elem.",
+    "Te egy zseni vagy, szívem! Na, működik?",
+    "Egy pillanat… ééééés, működik! Parancsoljon, hölgyem!",
+    "Imádlak! Te vagy az én hősöm!"
+  ],
+  "question_of_the_day": "A te otthonodban sok dologhoz kell elem?",
+  "audio_duration_seconds": 65.615,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-09-30_elem_DIA-118.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:14:37+00:00",
+    "source_sha256": "de0c091ea8231f1506baa2c04f6489cf2b2f7854919665edb0f62b8845dad7e8",
+    "audio_sha256": "691d715fe8e96a7ec8e33a1c6a4c157b39271072c39b130eac89fe86c534ed3a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 169,
+      "alternating_turns": true,
+      "turn_agreement": 0.857
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.982,
+    "unmatched_recognized_words": [
+      {
+        "text": "Aha,",
+        "start_seconds": 4.661,
+        "end_seconds": 5.083
+      },
+      {
+        "text": "Á,",
+        "start_seconds": 25.843,
+        "end_seconds": 26.366
+      },
+      {
+        "text": "egy",
+        "start_seconds": 26.95,
+        "end_seconds": 27.051
+      },
+      {
+        "text": "fali",
+        "start_seconds": 44.991,
+        "end_seconds": 45.233
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 46.942,
+        "end_seconds": 47.485
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "elem",
+      "start_seconds": 0.41,
+      "end_seconds": 0.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Neee, basszus neee.",
+      "start_seconds": 1.3,
+      "end_seconds": 2.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Neee / Ne,; neee / ne!",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a baj?",
+      "start_seconds": 3.52,
+      "end_seconds": 4.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "10 perc múlva kezdődik a sorozatom új része és nem tudom bekapcsolni a tévét!",
+      "start_seconds": 5.48,
+      "end_seconds": 10.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: 10 / tíz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ajaj. Tényleg nem működik. Szerintem lemerült az elem a távirányítóban.",
+      "start_seconds": 10.71,
+      "end_seconds": 18.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 134
+    },
+    {
+      "kind": "dialogue",
+      "text": "És van itthon elem?",
+      "start_seconds": 18.43,
+      "end_seconds": 19.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem nincs.",
+      "start_seconds": 20.53,
+      "end_seconds": 21.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Basszus. Most mi lesz? Este tíz van, már nincs nyitva semmi. Miért nincsenek gombok ezen a rohadt tévén?",
+      "start_seconds": 21.71,
+      "end_seconds": 28.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: már / mert; nincsenek / nincsen",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, szerintem a zseblámpámban van egy elem.",
+      "start_seconds": 28.46,
+      "end_seconds": 31.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a távirányítóba kettő kell.",
+      "start_seconds": 32.41,
+      "end_seconds": 34.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: távirányítóba / távirányítóban",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmmm, hol lehet még elem?",
+      "start_seconds": 35.82,
+      "end_seconds": 37.61,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: Hmmm",
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Gyorsan, már csak nyolc perc van, ketyeg az óra.",
+      "start_seconds": 38.17,
+      "end_seconds": 41.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez az!",
+      "start_seconds": 42.03,
+      "end_seconds": 42.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi?",
+      "start_seconds": 42.66,
+      "end_seconds": 43.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az óra! A faliórában is van egy elem.",
+      "start_seconds": 43.69,
+      "end_seconds": 46.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: faliórában / órában",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te egy zseni vagy, szívem! Na, működik?",
+      "start_seconds": 47.55,
+      "end_seconds": 50.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy pillanat… ééééés, működik! Parancsoljon, hölgyem!",
+      "start_seconds": 50.67,
+      "end_seconds": 57.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "recognition_notes": "Written / recognized: ééééés / És",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Imádlak! Te vagy az én hősöm!",
+      "start_seconds": 58.6,
+      "end_seconds": 60.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "closing_question",
+      "text": "A te otthonodban sok dologhoz kell elem?",
+      "start_seconds": 61.58,
+      "end_seconds": 64.03,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: elem | Written / recognized: kell / kellene.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 113
+    }
+  ]
+}

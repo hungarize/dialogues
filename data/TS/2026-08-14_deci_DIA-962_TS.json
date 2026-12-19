@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-962",
+  "title": "deci",
+  "audio_filename": "2026-08-14_deci_DIA-962.mp3",
+  "source_page_url": "https://app.notion.com/p/deci-3ac8e65dfc58800d8be4eae90434ab85",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csinálsz?",
+    "Sütök.",
+    "Húú! Milyen süti lesz?",
+    "Rétes.",
+    "Ahh, imádom a rétest! Segítek.",
+    "Oké.",
+    "Mi kell?",
+    "10 (tíz) deka liszt, 3 (három) darab tojás, 3 (három) darab tej, 2 (két) csomag…",
+    "Tessék? 3 “darab” tej?",
+    "Mi? Nem. De hülye vagyok! Nem “db”, hanem “dl” van a receptben. Szóval 3 deci tej kell.",
+    "És egy erősebb szemüveg.",
+    "Ha-ha."
+  ],
+  "question_of_the_day": "Mit szoktál sütni?",
+  "audio_duration_seconds": 33.91,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-08-14_deci_DIA-962.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T03:25:41+00:00",
+    "source_sha256": "5cb8c2ff03f906d2985115c146d389e34f6a9450f37ac73a7c2cfef406cb256f",
+    "audio_sha256": "f54b10ab0abe9fcac28c84747a69933558f4e60e662cd27e3ce8f4634b70cb90",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 163,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.909,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ja,",
+        "start_seconds": 20.762,
+        "end_seconds": 20.942
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "deci",
+      "start_seconds": 0.46,
+      "end_seconds": 0.91,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csinálsz?",
+      "start_seconds": 2.1,
+      "end_seconds": 2.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sütök.",
+      "start_seconds": 3.15,
+      "end_seconds": 3.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Húú! Milyen süti lesz?",
+      "start_seconds": 3.93,
+      "end_seconds": 5.7,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 2,
+      "review_reason": "Not recognized: Húú",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 140,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ú, milyen süti lesz.",
+        "score": 0.938,
+        "previous_start": 3.93,
+        "previous_end": 5.7
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rétes.",
+      "start_seconds": 6.03,
+      "end_seconds": 6.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh, imádom a rétest! Segítek.",
+      "start_seconds": 7.75,
+      "end_seconds": 9.58,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ahh",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 9.91,
+      "end_seconds": 10.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi kell?",
+      "start_seconds": 10.43,
+      "end_seconds": 11.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "10 (tíz) deka liszt, 3 (három) darab tojás, 3 (három) darab tej, 2 (két) csomag…",
+      "start_seconds": 12.2,
+      "end_seconds": 16.96,
+      "word_match_coverage": 0.733,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: deka / dkg; darab / db; darab / db",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 233,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Tízek a liszt, három darab tojás, három darab tej, két csomag...",
+        "score": 0.97,
+        "previous_start": 12.19,
+        "previous_end": 16.79,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tessék? 3 “darab” tej?",
+      "start_seconds": 16.96,
+      "end_seconds": 20.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: 3 / Három",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Nem. De hülye vagyok! Nem “db”, hanem “dl” van a receptben. Szóval 3 deci tej kell.",
+      "start_seconds": 20.21,
+      "end_seconds": 27.93,
+      "word_match_coverage": 0.941,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: De | Written / recognized: hülye / Tehülye; 3 / három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "És egy erősebb szemüveg.",
+      "start_seconds": 28.47,
+      "end_seconds": 29.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha.",
+      "start_seconds": 30.03,
+      "end_seconds": 30.43,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 11,
+      "review_reason": "Not recognized: Ha",
+      "recognition_notes": "Written / recognized: ha / Ha-ha.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 289,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ha-ha.",
+        "score": 1.0,
+        "previous_start": 30.03,
+        "previous_end": 30.43
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mit szoktál sütni?",
+      "start_seconds": 31.73,
+      "end_seconds": 32.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    }
+  ]
+}

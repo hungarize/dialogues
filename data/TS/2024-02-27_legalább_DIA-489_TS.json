@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-489",
+  "title": "legalább",
+  "audio_filename": "2024-02-27_legalább_DIA-489.mp3",
+  "source_page_url": "https://app.notion.com/p/legal-bb-2143512618fa4379ae2870b869ab8c55",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi ez?",
+    "Mi mi?",
+    "Ez itt.",
+    "Hát egy könyv.",
+    "Azt látom. De mit keres egy könyv a te éjjeliszekrényeden?",
+    "Hát, ezt olvasom.",
+    "Hogy mit csinálsz?",
+    "Úgy tűnik, ma problémáid vannak a magyar szavakkal. Pedig a “könyv” is és az “olvas” is egy alapszó. Most mit nem értesz?",
+    "Négy éve élünk együtt, de még soha nem láttam könyvet a kezedben. Mi történik itt?",
+    "Elhatároztam, hogy ebben az évben legalább négy könyvet elolvasok.",
+    "Ez nagyon jól hangzik, de nem vagyok benne biztos, hogy a Rózsa neve a legjobb választás első könyvnek…",
+    "Miért? A film nagyon jó volt.",
+    "Igen, de a könyv nem könnyű olvasmány. Na gyere, keresünk neked valami jót!"
+  ],
+  "question_of_the_day": "Te hány könyvet szoktál olvasni egy évben? Idén hány könyvet szeretnél legalább olvasni?",
+  "audio_duration_seconds": 56.06,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-27_legalább_DIA-489.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:55:31+00:00",
+    "source_sha256": "c09f786c06628244b8b8df2a92c2b10925a654241deb3ef85baa8ab080b99eb2",
+    "audio_sha256": "4d7bb8f2c8c36c6da6d910e461fd8e5fe8d8defc308612128c3cb91629c6ad1a",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 161,
+      "alternating_turns": true,
+      "turn_agreement": 0.846
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.967,
+    "unmatched_recognized_words": [
+      {
+        "text": "éjjeli",
+        "start_seconds": 9.296,
+        "end_seconds": 9.618
+      },
+      {
+        "text": "Mit?",
+        "start_seconds": 28.74,
+        "end_seconds": 28.86
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "legalább",
+      "start_seconds": 0.66,
+      "end_seconds": 1.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi ez?",
+      "start_seconds": 1.75,
+      "end_seconds": 2.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi mi?",
+      "start_seconds": 3.19,
+      "end_seconds": 3.71,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 1,
+      "review_reason": "Not recognized: Mi",
+      "recognition_notes": "Written / recognized: mi / Mi-mi.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Mimi,",
+        "score": 1.0,
+        "previous_start": 3.19,
+        "previous_end": 3.71
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez itt.",
+      "start_seconds": 4.1,
+      "end_seconds": 4.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 357
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát egy könyv.",
+      "start_seconds": 5.08,
+      "end_seconds": 6.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt látom. De mit keres egy könyv a te éjjeliszekrényeden?",
+      "start_seconds": 6.52,
+      "end_seconds": 10.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: éjjeliszekrényeden / szekrényeden?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ezt olvasom.",
+      "start_seconds": 10.64,
+      "end_seconds": 12.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 254
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogy mit csinálsz?",
+      "start_seconds": 12.76,
+      "end_seconds": 13.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy tűnik, ma problémáid vannak a magyar szavakkal. Pedig a “könyv” is és az “olvas” is egy alapszó. Most mit nem értesz?",
+      "start_seconds": 14.83,
+      "end_seconds": 23.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Négy éve élünk együtt, de még soha nem láttam könyvet a kezedben. Mi történik itt?",
+      "start_seconds": 23.84,
+      "end_seconds": 28.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elhatároztam, hogy ebben az évben legalább négy könyvet elolvasok.",
+      "start_seconds": 29.65,
+      "end_seconds": 33.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez nagyon jól hangzik, de nem vagyok benne biztos, hogy a Rózsa neve a legjobb választás első könyvnek…",
+      "start_seconds": 34.62,
+      "end_seconds": 40.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? A film nagyon jó volt.",
+      "start_seconds": 40.61,
+      "end_seconds": 42.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de a könyv nem könnyű olvasmány. Na gyere, keresünk neked valami jót!",
+      "start_seconds": 43.44,
+      "end_seconds": 48.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hány könyvet szoktál olvasni egy évben? Idén hány könyvet szeretnél legalább olvasni?",
+      "start_seconds": 49.72,
+      "end_seconds": 55.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 114
+    }
+  ]
+}

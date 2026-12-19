@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-114",
+  "title": "kiöltözik",
+  "audio_filename": "2024-10-16_kiöltözik_DIA-114.mp3",
+  "source_page_url": "https://app.notion.com/p/ki-lt-zik-10f8e65dfc5880f59c8ff3a329cd79ab",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, sikerült ideérnem időben. Megvannak a jegyek?",
+    "Így jössz színházba?",
+    "Aha, miért?",
+    "Hát ööö… Nem öltöztél nagyon ki.",
+    "Ez egy vígjáték.",
+    "De akkor is, ha színházba megy az ember, akkor ki kell öltözni.",
+    "Szerintem manapság az emberek nem ünneplőben mennek a színházba. És én most elegáns vagyok, felvettem egy inget.",
+    "Igen, de virágmintás!",
+    "Ugye milyen szép? Imádom!",
+    "Nagyon szép, de nem színházba való! Mindenki minket fog bámulni!",
+    "Igen, de miattad. Te leszel az egyetlen, akin flancos ruha van, majd meglátod."
+  ],
+  "question_of_the_day": "Nálatok manapság milyen ruhában mennek az emberek a színházba? Te ki szoktál öltözni, ha színházba mész?",
+  "audio_duration_seconds": 48.103,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-16_kiöltözik_DIA-114.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:22:51+00:00",
+    "source_sha256": "6a374e072cfba6583a076bdaef84cfc051f36d940873ce4147c2573291975664",
+    "audio_sha256": "35e7d67a7c40eba74f8d2395ee829164d2c878c438a0675962bdd9c57f524704",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ki",
+        "start_seconds": 0.489,
+        "end_seconds": 0.611
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kiöltözik",
+      "start_seconds": 0.45,
+      "end_seconds": 1.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: kiöltözik / öltözik?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, sikerült ideérnem időben. Megvannak a jegyek?",
+      "start_seconds": 1.8,
+      "end_seconds": 6.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: ideérnem / idejérnem",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Így jössz színházba?",
+      "start_seconds": 6.91,
+      "end_seconds": 8.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, miért?",
+      "start_seconds": 8.91,
+      "end_seconds": 9.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ööö… Nem öltöztél nagyon ki.",
+      "start_seconds": 10.22,
+      "end_seconds": 12.25,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: ööö",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez egy vígjáték.",
+      "start_seconds": 12.76,
+      "end_seconds": 13.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: vígjáték / vígyjáték.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "De akkor is, ha színházba megy az ember, akkor ki kell öltözni.",
+      "start_seconds": 13.99,
+      "end_seconds": 17.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem manapság az emberek nem ünneplőben mennek a színházba. És én most elegáns vagyok, felvettem egy inget.",
+      "start_seconds": 18.27,
+      "end_seconds": 25.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de virágmintás!",
+      "start_seconds": 25.99,
+      "end_seconds": 27.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye milyen szép? Imádom!",
+      "start_seconds": 27.8,
+      "end_seconds": 30.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szép, de nem színházba való! Mindenki minket fog bámulni!",
+      "start_seconds": 30.77,
+      "end_seconds": 34.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, de miattad. Te leszel az egyetlen, akin flancos ruha van, majd meglátod.",
+      "start_seconds": 35.52,
+      "end_seconds": 40.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "closing_question",
+      "text": "Nálatok manapság milyen ruhában mennek az emberek a színházba? Te ki szoktál öltözni, ha színházba mész?",
+      "start_seconds": 41.61,
+      "end_seconds": 47.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    }
+  ]
+}

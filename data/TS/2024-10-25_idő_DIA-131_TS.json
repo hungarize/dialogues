@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-131",
+  "title": "idő",
+  "audio_filename": "2024-10-25_idő_DIA-131.mp3",
+  "source_page_url": "https://app.notion.com/p/id-11f8e65dfc5880bcbd8acd87e22ca024",
+  "language": "hu",
+  "dialogue_lines": [
+    "Jézusom, te még nem alszol?",
+    "Áh, dehogy.",
+    "Nagyon késő van, ugye tudod?",
+    "Igen? Miért, mennyi az idő?",
+    "Fél egy (0:30).",
+    "Ó.",
+    "Még most is dolgozol?",
+    "Igen. Sajnos.",
+    "Ez brutális. A héten minden este a laptop előtt ülsz.",
+    "Tudom, de most nincs időm pihenni. Nagyon sok munkám van.",
+    "És mikor lesz időd pihenni?",
+    "Talán májusban.",
+    "Májusban? Az még két hónap!"
+  ],
+  "question_of_the_day": "Neked van elég időd pihenni?",
+  "audio_duration_seconds": 33.696,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-25_idő_DIA-131.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:36:20+00:00",
+    "source_sha256": "65c90b4f5d4992d99c804c565fc4d8405334065a52f1dccb0b02af539953989e",
+    "audio_sha256": "e1d034b6e2762494848dda9d9fe3869ad7aad4b025e9fe272f6f9df5daed1582",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 147,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.967,
+    "unmatched_recognized_words": [
+      {
+        "text": "Úh,",
+        "start_seconds": 15.44,
+        "end_seconds": 15.581
+      },
+      {
+        "text": "májusban.",
+        "start_seconds": 27.113,
+        "end_seconds": 27.58
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "idő",
+      "start_seconds": 0.62,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, te még nem alszol?",
+      "start_seconds": 1.79,
+      "end_seconds": 3.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áh, dehogy.",
+      "start_seconds": 3.84,
+      "end_seconds": 5.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Áh / Á,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon késő van, ugye tudod?",
+      "start_seconds": 5.46,
+      "end_seconds": 6.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen? Miért, mennyi az idő?",
+      "start_seconds": 7.53,
+      "end_seconds": 9.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fél egy (0:30).",
+      "start_seconds": 10.14,
+      "end_seconds": 10.82,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Féledj!",
+        "score": 0.667,
+        "previous_start": 10.11,
+        "previous_end": 10.84,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó.",
+      "start_seconds": 11.28,
+      "end_seconds": 11.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 86
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még most is dolgozol?",
+      "start_seconds": 12.14,
+      "end_seconds": 13.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 229
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Sajnos.",
+      "start_seconds": 13.65,
+      "end_seconds": 15.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez brutális. A héten minden este a laptop előtt ülsz.",
+      "start_seconds": 15.83,
+      "end_seconds": 19.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, de most nincs időm pihenni. Nagyon sok munkám van.",
+      "start_seconds": 20.21,
+      "end_seconds": 23.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mikor lesz időd pihenni?",
+      "start_seconds": 24.25,
+      "end_seconds": 26.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán májusban.",
+      "start_seconds": 26.42,
+      "end_seconds": 27.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Májusban? Az még két hónap!",
+      "start_seconds": 28.16,
+      "end_seconds": 30.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van elég időd pihenni?",
+      "start_seconds": 31.24,
+      "end_seconds": 33.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: időd / időt",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 91
+    }
+  ]
+}

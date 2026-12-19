@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1079",
+  "title": "ókor",
+  "audio_filename": "2024-03-01_ókor_DIA-1079.mp3",
+  "source_page_url": "https://app.notion.com/p/kor-451ddb8d64444ff3a90239698af610db",
+  "language": "hu",
+  "dialogue_lines": [
+    "Miért vagy ilyen búskomor? Valami baj van?",
+    "Nem sikerült a japán nyelvvizsgám.",
+    "Ó, nagyon sajnálom. Mi volt a baj?",
+    "Nem tudtam eleget tanulni. Kell egy időgép.",
+    "Időgép? Miért?",
+    "Bárcsak visszamehetnék az időben, hogy többet tanuljak!",
+    "Ha időgépem lenne, én inkább valami izgalmas helyre és időbe mennék. Például az ókori Egyiptomba.",
+    "Ott meleg van és folyton háborúznak. Akkor már menjünk Görögországba! Szívesen élnék Athénban például.",
+    "Ahhoz görögül is meg kellene tanulnod, és még a japán sem megy…",
+    "Ahh..."
+  ],
+  "question_of_the_day": "Te hova utaznál, ha lenne egy időgéped?",
+  "audio_duration_seconds": 43.144,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-03-01_ókor_DIA-1079.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:02:14+00:00",
+    "source_sha256": "dc028f71427732ece76254f8efe926b270a1ed3a7f6fa509b621fef0b81c7029",
+    "audio_sha256": "161825c5b922f9e23392efbe44873da4cc1f4997efb98463e223e68bd1501032",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.911,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát",
+        "start_seconds": 27.42,
+        "end_seconds": 28.267
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "ókor",
+      "start_seconds": 0.99,
+      "end_seconds": 1.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: búskomor / Ókor",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért vagy ilyen búskomor? Valami baj van?",
+      "start_seconds": 3.52,
+      "end_seconds": 6.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem sikerült a japán nyelvvizsgám.",
+      "start_seconds": 6.55,
+      "end_seconds": 8.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, nagyon sajnálom. Mi volt a baj?",
+      "start_seconds": 9.0,
+      "end_seconds": 11.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudtam eleget tanulni. Kell egy időgép.",
+      "start_seconds": 11.95,
+      "end_seconds": 14.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Időgép? Miért?",
+      "start_seconds": 15.27,
+      "end_seconds": 16.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bárcsak visszamehetnék az időben, hogy többet tanuljak!",
+      "start_seconds": 17.19,
+      "end_seconds": 20.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha időgépem lenne, én inkább valami izgalmas helyre és időbe mennék. Például az ókori Egyiptomba.",
+      "start_seconds": 21.08,
+      "end_seconds": 27.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ott meleg van és folyton háborúznak. Akkor már menjünk Görögországba! Szívesen élnék Athénban például.",
+      "start_seconds": 28.16,
+      "end_seconds": 34.65,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: Ott | Written / recognized: Athénban / Aténban",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahhoz görögül is meg kellene tanulnod, és még a japán sem megy…",
+      "start_seconds": 34.87,
+      "end_seconds": 38.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh...",
+      "start_seconds": 38.92,
+      "end_seconds": 39.39,
+      "word_match_coverage": 0.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hmm.",
+        "score": 0.333,
+        "previous_start": null,
+        "previous_end": null,
+        "method": "sound only"
+      },
+      "timing": "estimated"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hova utaznál, ha lenne egy időgéped?",
+      "start_seconds": 40.06,
+      "end_seconds": 42.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 91
+    }
+  ]
+}

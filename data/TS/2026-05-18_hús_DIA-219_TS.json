@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-219",
+  "title": "hús",
+  "audio_filename": "2026-05-18_hús_DIA-219.mp3",
+  "source_page_url": "https://app.notion.com/p/h-s-14cb68b5804c4c95a6cc4a010eec26f3",
+  "language": "hu",
+  "dialogue_lines": [
+    "Vegetáriánus pizzát eszel?",
+    "Igen. Nagyon finom. Kérsz?",
+    "Nem, köszi. De… te vegetáriánus vagy?",
+    "Nem, nem vagyok vegetáriánus, de sok zöldséget eszem, és nem eszem sok húst.",
+    "Ó. Akkor nem vagy egy tipikus magyar.",
+    "Nem. Miért, te tipikus magyar vagy?",
+    "Abszolút! Én nagyon sok húst eszem. Reggelire, ebédre és vacsorára is húst eszem.",
+    "Soha nem eszel vegetáriánus ételeket?",
+    "Hát… Néha tízóraira eszem egy almát."
+  ],
+  "question_of_the_day": "Sok húst eszel?",
+  "audio_duration_seconds": 37.985,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-05-18_hús_DIA-219.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:36:54+00:00",
+    "source_sha256": "8e0c8ef93131b0ee64edcf17f6d717c5f7fcfadec42ab0a7222deadb7aa152ab",
+    "audio_sha256": "9d9ab0fae981e47efea92d5480857a8504acd6b211210018d8450a1f5acab7ef",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "tíz",
+        "start_seconds": 33.425,
+        "end_seconds": 33.667
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hús",
+      "start_seconds": 0.48,
+      "end_seconds": 0.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vegetáriánus pizzát eszel?",
+      "start_seconds": 1.69,
+      "end_seconds": 3.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Nagyon finom. Kérsz?",
+      "start_seconds": 3.98,
+      "end_seconds": 5.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, köszi. De… te vegetáriánus vagy?",
+      "start_seconds": 6.08,
+      "end_seconds": 9.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem vagyok vegetáriánus, de sok zöldséget eszem, és nem eszem sok húst.",
+      "start_seconds": 9.96,
+      "end_seconds": 15.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Akkor nem vagy egy tipikus magyar.",
+      "start_seconds": 15.49,
+      "end_seconds": 18.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 234
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Miért, te tipikus magyar vagy?",
+      "start_seconds": 18.82,
+      "end_seconds": 21.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Abszolút! Én nagyon sok húst eszem. Reggelire, ebédre és vacsorára is húst eszem.",
+      "start_seconds": 21.65,
+      "end_seconds": 28.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: vacsorára / vacsolára",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Soha nem eszel vegetáriánus ételeket?",
+      "start_seconds": 28.66,
+      "end_seconds": 30.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Néha tízóraira eszem egy almát.",
+      "start_seconds": 31.44,
+      "end_seconds": 35.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: tízóraira / óraira",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "closing_question",
+      "text": "Sok húst eszel?",
+      "start_seconds": 36.18,
+      "end_seconds": 37.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 215
+    }
+  ]
+}

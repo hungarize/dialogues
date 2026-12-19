@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-464",
+  "title": "kapcsolatot tart valakivel",
+  "audio_filename": "2025-05-30_kapcsolatot-tart-valakivel_DIA-464.mp3",
+  "source_page_url": "https://app.notion.com/p/kapcsolatot-tart-valakivel-2018e65dfc58805f9f6ce0bc33899315",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, kivel találkoztam!",
+    "Na kivel?",
+    "Egy régi osztálytársammal, Sárival.",
+    "Még soha nem meséltél róla.",
+    "Nem, nem voltunk túl szoros kapcsolatban egymással.",
+    "És? Most beszélgettetek?",
+    "Igen. Sokkal szimpatikusabb volt most, mint a gimiben.",
+    "Na, az jó hír.",
+    "Érdekes, hogy szinte senkivel nem tartom a kapcsolatot a régi osztálytársak közül.",
+    "Én se nagyon.",
+    "Dehogynem, Tomival állandóan együtt lógtok.",
+    "Jó, oké, de ő a legjobb barátom. De rajta kívül senkivel nem tartom a kapcsolatot."
+  ],
+  "question_of_the_day": "Te tartod még a kapcsolatot a régi osztálytársaiddal?",
+  "audio_duration_seconds": 40.412,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_kapcsolatot-tart-valakivel_DIA-464.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:58:13+00:00",
+    "source_sha256": "ea8bea53631b87c67879d7d27c4ba0fcc3ce274b20acbc6bf143c57fdb223eca",
+    "audio_sha256": "ef0321b63447b63d14289dbe89844d1cf03c8428caebb5d44527ca82a0d7300d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.963,
+    "unmatched_recognized_words": [
+      {
+        "text": "nem,",
+        "start_seconds": 28.268,
+        "end_seconds": 28.489
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "kapcsolatot tart valakivel",
+      "start_seconds": 0.45,
+      "end_seconds": 2.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 181
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, kivel találkoztam!",
+      "start_seconds": 3.2,
+      "end_seconds": 4.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na kivel?",
+      "start_seconds": 4.99,
+      "end_seconds": 5.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy régi osztálytársammal, Sárival.",
+      "start_seconds": 5.75,
+      "end_seconds": 8.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még soha nem meséltél róla.",
+      "start_seconds": 8.86,
+      "end_seconds": 10.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nem voltunk túl szoros kapcsolatban egymással.",
+      "start_seconds": 10.88,
+      "end_seconds": 14.04,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: túl | Written / recognized: szoros / túlszoros",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "És? Most beszélgettetek?",
+      "start_seconds": 14.18,
+      "end_seconds": 15.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Sokkal szimpatikusabb volt most, mint a gimiben.",
+      "start_seconds": 16.03,
+      "end_seconds": 19.29,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: most",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, az jó hír.",
+      "start_seconds": 19.72,
+      "end_seconds": 20.54,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: az / Ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 243,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Hm, ez jó hír.",
+        "score": 0.667,
+        "previous_start": 19.69,
+        "previous_end": 20.56,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Érdekes, hogy szinte senkivel nem tartom a kapcsolatot a régi osztálytársak közül.",
+      "start_seconds": 21.32,
+      "end_seconds": 26.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én se nagyon.",
+      "start_seconds": 26.3,
+      "end_seconds": 27.34,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: se / sem",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 205
+    },
+    {
+      "kind": "dialogue",
+      "text": "Dehogynem, Tomival állandóan együtt lógtok.",
+      "start_seconds": 27.75,
+      "end_seconds": 30.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Dehogynem / Dehogy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, oké, de ő a legjobb barátom. De rajta kívül senkivel nem tartom a kapcsolatot.",
+      "start_seconds": 30.51,
+      "end_seconds": 35.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tartod még a kapcsolatot a régi osztálytársaiddal?",
+      "start_seconds": 36.56,
+      "end_seconds": 39.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    }
+  ]
+}

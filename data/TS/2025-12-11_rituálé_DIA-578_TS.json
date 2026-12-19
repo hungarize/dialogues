@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-578",
+  "title": "rituálé",
+  "audio_filename": "2025-12-11_rituálé_DIA-578.mp3",
+  "source_page_url": "https://app.notion.com/p/ritu-l-26a8e65dfc588068b601e88ee3e186ab",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mikor legyen a következő meetingünk?",
+    "Nem tudom, most nincs semmi fontos, szóval szerintem ráér jövő héten találkozni.",
+    "Oké. Nekem a jövő hét elég sűrű, de például csütörtök délelőtt ráérek.",
+    "Hát, ha más nem jó, akkor megoldom. De csak 10 után. Fontos dolgom van csütörtökön reggel.",
+    "Na, micsoda?",
+    "A csütörtök a croissant napom. El kell mennem a pékségbe friss citromos croissant-ért.",
+    "Ez a fontos dolog?",
+    "Igen. Ez már egy rituálé. Egy éve minden csütörtök reggel elmegyek friss citromos croissant-ért.",
+    "Hát, ha neked ez tényleg olyan fontos, akkor találkozzunk 10-kor.",
+    "Oké. Vigyek neked is egy citromos croissant-t?",
+    "Nem vagyok oda a citromért, de most már kíváncsi vagyok, mit eszel egy éve minden csütörtök reggel."
+  ],
+  "question_of_the_day": "Neked van valamilyen rituáléd? Mióta csinálod ezt?",
+  "audio_duration_seconds": 61.179,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-11_rituálé_DIA-578.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:20:39+00:00",
+    "source_sha256": "4b661d1c51b4aeccc82169e5ed9ec0e7b47fd84175bec5c52494817313597a70",
+    "audio_sha256": "80bb96023770538b364844eee5bfbbfeb0a92a3fd1de3595bff9bcf1b65e6f14",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.929,
+    "unmatched_recognized_words": [
+      {
+        "text": "hogy",
+        "start_seconds": 14.39,
+        "end_seconds": 14.572
+      },
+      {
+        "text": "si",
+        "start_seconds": 14.592,
+        "end_seconds": 14.673
+      }
+    ],
+    "recovered": "phrase-by-phrase"
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rituálé",
+      "start_seconds": 0.51,
+      "end_seconds": 1.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: rituálé / Rituáli"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mikor legyen a következő meetingünk?",
+      "start_seconds": 2.41,
+      "end_seconds": 4.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: meetingünk / mítingünk?"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, most nincs semmi fontos, szóval szerintem ráér jövő héten találkozni.",
+      "start_seconds": 5.48,
+      "end_seconds": 10.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Nekem a jövő hét elég sűrű, de például csütörtök délelőtt ráérek.",
+      "start_seconds": 10.61,
+      "end_seconds": 16.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: csütörtök / törtök; délelőtt / dérelőt"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ha más nem jó, akkor megoldom. De csak 10 után. Fontos dolgom van csütörtökön reggel.",
+      "start_seconds": 16.51,
+      "end_seconds": 23.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: 10 / tíz"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, micsoda?",
+      "start_seconds": 24.43,
+      "end_seconds": 25.03,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 4,
+      "auto_review": {
+        "result": "confirmed",
+        "method": "phrase",
+        "score": 0.875,
+        "heard": "Micsoda."
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "A csütörtök a croissant napom. El kell mennem a pékségbe friss citromos croissant-ért.",
+      "start_seconds": 25.69,
+      "end_seconds": 31.96,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: croissant, ért | Written / recognized: napom / kroasszannapom.; citromos / titromos; croissant / kruászanért!"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez a fontos dolog?",
+      "start_seconds": 32.46,
+      "end_seconds": 33.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Ez már egy rituálé. Egy éve minden csütörtök reggel elmegyek friss citromos croissant-ért.",
+      "start_seconds": 34.05,
+      "end_seconds": 40.48,
+      "word_match_coverage": 0.933,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: ért | Written / recognized: croissant / kroaszanért."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, ha neked ez tényleg olyan fontos, akkor találkozzunk 10-kor.",
+      "start_seconds": 40.89,
+      "end_seconds": 45.37,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: 10 | Written / recognized: kor / tízkor."
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké. Vigyek neked is egy citromos croissant-t?",
+      "start_seconds": 46.2,
+      "end_seconds": 48.97,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: t"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem vagyok oda a citromért, de most már kíváncsi vagyok, mit eszel egy éve minden csütörtök reggel.",
+      "start_seconds": 49.54,
+      "end_seconds": 55.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: éve / éven"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van valamilyen rituáléd? Mióta csinálod ezt?",
+      "start_seconds": 57.1,
+      "end_seconds": 60.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

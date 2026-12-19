@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-483",
+  "title": "hungarocell",
+  "audio_filename": "2025-06-25_hungarocell_DIA-483.mp3",
+  "source_page_url": "https://app.notion.com/p/hungarocell-20c8e65dfc5880edb78bd9df10b05029",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ezt a fehér izét hova kell dobni?",
+    "Milyen fehér izét?",
+    "Ami a TV dobozában volt.",
+    "A hungarocellt?",
+    "Ezt így hívják?",
+    "Aha. És szerintem a műanyag szelektívbe.",
+    "Köszi. Miért hívják hungarocellnek? Ez ilyen magyar dolog? Egy magyar ember találta fel?",
+    "Nem hiszem, szerintem ez csak egy márkanév volt régen és rajta maradt. Mint a jakuzzi meg a dzsip.",
+    "Meg a mirelit.",
+    "Hmm. Tényleg."
+  ],
+  "question_of_the_day": "Van, hogy te sem tudod, hova kell dobnod a szemetet?",
+  "audio_duration_seconds": 38.031,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-06-25_hungarocell_DIA-483.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:21:26+00:00",
+    "source_sha256": "757869aa36434655101e2e80fff65f5f12c35dd98975a3c65c80b1327e89bf45",
+    "audio_sha256": "76c82102bdfc4b80691cc48e0ff75371922598031f17cd85c2d7f7db935eea42",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.954,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hm,",
+        "start_seconds": 16.106,
+        "end_seconds": 16.435
+      },
+      {
+        "text": "jeep.",
+        "start_seconds": 29.559,
+        "end_seconds": 29.7
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 30.367,
+        "end_seconds": 30.489
+      },
+      {
+        "text": "itt!",
+        "start_seconds": 30.998,
+        "end_seconds": 31.08
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hungarocell",
+      "start_seconds": 0.65,
+      "end_seconds": 1.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: hungarocell / Hungarocel.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt a fehér izét hova kell dobni?",
+      "start_seconds": 2.68,
+      "end_seconds": 5.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen fehér izét?",
+      "start_seconds": 5.75,
+      "end_seconds": 6.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ami a TV dobozában volt.",
+      "start_seconds": 7.01,
+      "end_seconds": 9.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: TV / tévé",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "A hungarocellt?",
+      "start_seconds": 9.65,
+      "end_seconds": 10.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: hungarocellt / hungarocelt?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt így hívják?",
+      "start_seconds": 11.37,
+      "end_seconds": 12.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. És szerintem a műanyag szelektívbe.",
+      "start_seconds": 12.89,
+      "end_seconds": 15.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi. Miért hívják hungarocellnek? Ez ilyen magyar dolog? Egy magyar ember találta fel?",
+      "start_seconds": 16.41,
+      "end_seconds": 22.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: hungarocellnek / hungarocelnek?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem hiszem, szerintem ez csak egy márkanév volt régen és rajta maradt. Mint a jakuzzi meg a dzsip.",
+      "start_seconds": 23.07,
+      "end_seconds": 29.8,
+      "word_match_coverage": 0.944,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: dzsip | Written / recognized: márkanév / márkanép; jakuzzi / jacuzzi,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meg a mirelit.",
+      "start_seconds": 30.3,
+      "end_seconds": 31.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: mirelit / Mirell",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 209
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm. Tényleg.",
+      "start_seconds": 31.86,
+      "end_seconds": 32.46,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 9,
+      "review_reason": "Not recognized: Hmm",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "tényleg,",
+        "score": 0.824,
+        "previous_start": 31.86,
+        "previous_end": 32.46
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Van, hogy te sem tudod, hova kell dobnod a szemetet?",
+      "start_seconds": 34.61,
+      "end_seconds": 37.12,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 201
+    }
+  ]
+}

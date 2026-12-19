@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-604",
+  "title": "Az nem kifejezés!",
+  "audio_filename": "2025-09-25_az-nem-kifejezés_DIA-604.mp3",
+  "source_page_url": "https://app.notion.com/p/Az-nem-kifejez-s-2788e65dfc58808fb598eca76cf055aa",
+  "language": "hu",
+  "dialogue_lines": [
+    "És ez itt a dolgozószobám…",
+    "Atyaég, ez a dolgozószobád? Ez inkább olyan, mint egy könyvtár!",
+    "Hát… Sok könyvem van, az egyszer biztos.",
+    "Sok? Az nem kifejezés! Nincs egy szabad polc sem.",
+    "Ne is mondd! Most rendeltem 8 könyvet. Nem tudom, hova fogom tenni őket. A könyveink egy része így is a padláson van.",
+    "És ezeket mind el is olvastad?",
+    "Van egy pár, amit még nem, de a legtöbbet igen.",
+    "Hát te tényleg egy könyvmoly vagy! De miért nem veszel egy e-könyv olvasót?",
+    "Az is van, és azon is sok könyvem van. De az igazi, nyomtatott könyveket sokkal jobban szeretem."
+  ],
+  "question_of_the_day": "Neked sok könyved van? Mit szeretsz jobban, az e-könyveket vagy a papír alapú könyveket?",
+  "audio_duration_seconds": 53.306,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-09-25_az-nem-kifejezés_DIA-604.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:23:13+00:00",
+    "source_sha256": "3260f16b2bc97d4808016fd5e2ea0c0519a6f5f85a08904ea4b7da71407b2d5f",
+    "audio_sha256": "3c7e88b64d5710caab0606d7b54c177bc66ffa5600dc8939d10f3776fdc7e872",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.971,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 18.604,
+        "end_seconds": 18.829
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Az nem kifejezés!",
+      "start_seconds": 0.46,
+      "end_seconds": 2.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ez itt a dolgozószobám…",
+      "start_seconds": 3.03,
+      "end_seconds": 5.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "Atyaég, ez a dolgozószobád? Ez inkább olyan, mint egy könyvtár!",
+      "start_seconds": 5.85,
+      "end_seconds": 10.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Atyaég / Atyaig,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Sok könyvem van, az egyszer biztos.",
+      "start_seconds": 10.78,
+      "end_seconds": 13.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Sok? Az nem kifejezés! Nincs egy szabad polc sem.",
+      "start_seconds": 13.77,
+      "end_seconds": 18.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne is mondd! Most rendeltem 8 könyvet. Nem tudom, hova fogom tenni őket. A könyveink egy része így is a padláson van.",
+      "start_seconds": 18.87,
+      "end_seconds": 26.98,
+      "word_match_coverage": 0.955,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: is | Written / recognized: Ne / na; mondd / ismond.; rendeltem / sendeltem; 8 / nyolc",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ezeket mind el is olvastad?",
+      "start_seconds": 27.4,
+      "end_seconds": 29.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van egy pár, amit még nem, de a legtöbbet igen.",
+      "start_seconds": 29.84,
+      "end_seconds": 32.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát te tényleg egy könyvmoly vagy! De miért nem veszel egy e-könyv olvasót?",
+      "start_seconds": 33.48,
+      "end_seconds": 38.3,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: e, könyv | Written / recognized: könyvmoly / könyvmolj; olvasót / e-könyvolvasót?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az is van, és azon is sok könyvem van. De az igazi, nyomtatott könyveket sokkal jobban szeretem.",
+      "start_seconds": 38.79,
+      "end_seconds": 45.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked sok könyved van? Mit szeretsz jobban, az e-könyveket vagy a papír alapú könyveket?",
+      "start_seconds": 46.72,
+      "end_seconds": 52.55,
+      "word_match_coverage": 0.867,
+      "needs_review": false,
+      "recognition_notes": "Not recognized: e, papír | Written / recognized: könyveket / e-könyveket; alapú / papíralapú",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 117
+    }
+  ]
+}

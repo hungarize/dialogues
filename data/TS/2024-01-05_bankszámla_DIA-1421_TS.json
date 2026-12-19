@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1421",
+  "title": "bankszámla",
+  "audio_filename": "2024-01-05_bankszámla_DIA-1421.mp3",
+  "source_page_url": "https://app.notion.com/p/banksz-mla-e86a74b2af0045e999f9f3bdd877d2de",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nagyon finom volt ez a pizza. Kérsz desszertet, vagy hívhatom a pincért?",
+    "Nem kérek, köszönöm. Akkor most te fizetsz?",
+    "Fizethetek én, csak tennem kell pénzt a számlámra.",
+    "Nincs pénz a bankszámládon?",
+    "De, az egyiken van, viszont amivel fizetni szoktam, azon nincs.",
+    "Miért van két bankszámlád?",
+    "Négy bankszámlám van. Miért, neked csak egy?",
+    "Hát, igen. De nem is értem, miért kellene több?",
+    "Az egyiken a megtakarításaim vannak, a másikra a fizetésemet kapom, a harmadikkal vásárolok és a negyedik a vésztartalék.",
+    "Wow. Én csak tudom, hogy mennyi pénz van a számlámon, és ennyivel nagyon boldog vagyok.",
+    "De mi lesz, ha valaki ellopja a kártyádat? Vagy ha a bank csődbe megy? Szerintem nagyon fontos minimum két banknál számlát vezetni.",
+    "Én ezt túl nagy macerának érzem."
+  ],
+  "question_of_the_day": "Szerinted is jobb, ha több bankszámlád van?",
+  "audio_duration_seconds": 59.226,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-01-05_bankszámla_DIA-1421.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:32:01+00:00",
+    "source_sha256": "d0755a0f55e9b25e670032d92117110f4fb3df4b71f765ed5629134cdc4ba645",
+    "audio_sha256": "6b90087c7347d5b5c705698256d2ae471cb416712e986849f32041dd0973a822",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "A",
+        "start_seconds": 58.631,
+        "end_seconds": 58.653
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "bankszámla",
+      "start_seconds": 0.44,
+      "end_seconds": 1.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon finom volt ez a pizza. Kérsz desszertet, vagy hívhatom a pincért?",
+      "start_seconds": 1.59,
+      "end_seconds": 5.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem kérek, köszönöm. Akkor most te fizetsz?",
+      "start_seconds": 6.18,
+      "end_seconds": 8.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 210
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fizethetek én, csak tennem kell pénzt a számlámra.",
+      "start_seconds": 9.28,
+      "end_seconds": 12.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs pénz a bankszámládon?",
+      "start_seconds": 13.35,
+      "end_seconds": 14.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, az egyiken van, viszont amivel fizetni szoktam, azon nincs.",
+      "start_seconds": 14.96,
+      "end_seconds": 18.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért van két bankszámlád?",
+      "start_seconds": 19.23,
+      "end_seconds": 20.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Négy bankszámlám van. Miért, neked csak egy?",
+      "start_seconds": 21.43,
+      "end_seconds": 24.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, igen. De nem is értem, miért kellene több?",
+      "start_seconds": 25.92,
+      "end_seconds": 28.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 260
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az egyiken a megtakarításaim vannak, a másikra a fizetésemet kapom, a harmadikkal vásárolok és a negyedik a vésztartalék.",
+      "start_seconds": 29.24,
+      "end_seconds": 37.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: egyiken / egyikre",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Wow. Én csak tudom, hogy mennyi pénz van a számlámon, és ennyivel nagyon boldog vagyok.",
+      "start_seconds": 37.78,
+      "end_seconds": 43.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 238
+    },
+    {
+      "kind": "dialogue",
+      "text": "De mi lesz, ha valaki ellopja a kártyádat? Vagy ha a bank csődbe megy? Szerintem nagyon fontos minimum két banknál számlát vezetni.",
+      "start_seconds": 44.07,
+      "end_seconds": 52.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én ezt túl nagy macerának érzem.",
+      "start_seconds": 53.21,
+      "end_seconds": 55.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szerinted is jobb, ha több bankszámlád van?",
+      "start_seconds": 56.09,
+      "end_seconds": 58.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

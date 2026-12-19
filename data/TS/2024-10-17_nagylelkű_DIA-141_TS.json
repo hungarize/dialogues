@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-141",
+  "title": "nagylelkű",
+  "audio_filename": "2024-10-17_nagylelkű_DIA-141.mp3",
+  "source_page_url": "https://app.notion.com/p/nagylelk-1218e65dfc5880438b63d32e1edf30e8",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mizu, hogy telik a nyár?",
+    "Köszi, egész jól, de már lassan augusztus vége van, és még mindig nem voltunk a Balatonon. Most hétvégén akartunk lemenni, de minden szállás tele van.",
+    "Tudod mit? Menjetek le a férjeddel a balatoni nyaralómba a hétvégén!",
+    "Komoly?",
+    "Aha, nekem úgyis Pesten kell lennem most a munka miatt, csak üresen áll.",
+    "Wow, ez igazán nagylelkű tőled!",
+    "És ha már ott lesztek, levinnétek két szőnyeget? A múltkor elfelejtettem.",
+    "Persze, simán! Ha az ember ilyen nagylelkű ajánlatot kap, ennyi simán belefér.",
+    "Szuper, akkor ezt megbeszéltük. Majd gyere át pénteken és odaadom a kulcsokat!"
+  ],
+  "question_of_the_day": "Te kaptál már valakitől igazán nagylelkű ajánlatot?",
+  "audio_duration_seconds": 47.091,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-17_nagylelkű_DIA-141.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:32:06+00:00",
+    "source_sha256": "2ec54ccad970fd25654fe6d14083d448ff696e0d7f1d41483412b255fded6446",
+    "audio_sha256": "78e82f8cb1a86b719fe0d129551a29e27c80a1b31bc4d6cd63a3599f18b92c27",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 1,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.992,
+    "unmatched_recognized_words": [
+      {
+        "text": "Nagy",
+        "start_seconds": 0.57,
+        "end_seconds": 0.753
+      },
+      {
+        "text": "nagy",
+        "start_seconds": 24.753,
+        "end_seconds": 24.934
+      },
+      {
+        "text": "módkar",
+        "start_seconds": 29.665,
+        "end_seconds": 30.07
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nagylelkű",
+      "start_seconds": 0.51,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: nagylelkű / lelkű.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mizu, hogy telik a nyár?",
+      "start_seconds": 1.88,
+      "end_seconds": 3.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi, egész jól, de már lassan augusztus vége van, és még mindig nem voltunk a Balatonon. Most hétvégén akartunk lemenni, de minden szállás tele van.",
+      "start_seconds": 3.49,
+      "end_seconds": 13.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudod mit? Menjetek le a férjeddel a balatoni nyaralómba a hétvégén!",
+      "start_seconds": 13.8,
+      "end_seconds": 17.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: nyaralómba / nyaralomba",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komoly?",
+      "start_seconds": 18.31,
+      "end_seconds": 19.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, nekem úgyis Pesten kell lennem most a munka miatt, csak üresen áll.",
+      "start_seconds": 19.16,
+      "end_seconds": 23.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Wow, ez igazán nagylelkű tőled!",
+      "start_seconds": 23.7,
+      "end_seconds": 25.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: nagylelkű / lelkű",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "És ha már ott lesztek, levinnétek két szőnyeget? A múltkor elfelejtettem.",
+      "start_seconds": 26.08,
+      "end_seconds": 31.12,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: múltkor",
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, simán! Ha az ember ilyen nagylelkű ajánlatot kap, ennyi simán belefér.",
+      "start_seconds": 31.36,
+      "end_seconds": 36.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper, akkor ezt megbeszéltük. Majd gyere át pénteken és odaadom a kulcsokat!",
+      "start_seconds": 36.72,
+      "end_seconds": 41.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te kaptál már valakitől igazán nagylelkű ajánlatot?",
+      "start_seconds": 43.02,
+      "end_seconds": 46.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197
+    }
+  ]
+}

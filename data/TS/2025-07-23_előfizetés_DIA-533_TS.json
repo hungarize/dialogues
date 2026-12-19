@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-533",
+  "title": "előfizetés",
+  "audio_filename": "2025-07-23_előfizetés_DIA-533.mp3",
+  "source_page_url": "https://app.notion.com/p/el-fizet-s-2378e65dfc5880f59040c19ff18ef236",
+  "language": "hu",
+  "dialogue_lines": [
+    "Tibi? Fizeted légyszi te a bevásárlást?",
+    "Persze. Miért?",
+    "Hónap vége van. Nincs pénzem.",
+    "Már megint? Mire költöd az összes pénzedet?",
+    "Nem tudom… Mindenféle előfizetésre.",
+    "Előfizetésre?",
+    "Igen.",
+    "Például?",
+    "Netflix, HBO, Disney, AppleTV…",
+    "Nem gondolod, hogy egy streaming előfizetés elég?",
+    "Mi? Dehogy!"
+  ],
+  "question_of_the_day": "Milyen előfizetéseid vannak?",
+  "audio_duration_seconds": 35.032,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_előfizetés_DIA-533.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:39:01+00:00",
+    "source_sha256": "447739fd146f0446e5c8ce8deb88daa233184a8d760d703c5513c6a97f52212c",
+    "audio_sha256": "9aa4eca51572111d79d20ab1d65da72ebe528f00899525554da88020eca87f17",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.987,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát,",
+        "start_seconds": 8.001,
+        "end_seconds": 8.847
+      },
+      {
+        "text": "TV.",
+        "start_seconds": 25.68,
+        "end_seconds": 25.76
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "előfizetés",
+      "start_seconds": 0.57,
+      "end_seconds": 1.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tibi? Fizeted légyszi te a bevásárlást?",
+      "start_seconds": 2.32,
+      "end_seconds": 5.85,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: légyszi | Written / recognized: Fizeted / fizeterléci",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 240
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze. Miért?",
+      "start_seconds": 6.28,
+      "end_seconds": 7.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hónap vége van. Nincs pénzem.",
+      "start_seconds": 8.65,
+      "end_seconds": 11.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már megint? Mire költöd az összes pénzedet?",
+      "start_seconds": 11.56,
+      "end_seconds": 15.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: költöd / költed",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom… Mindenféle előfizetésre.",
+      "start_seconds": 15.4,
+      "end_seconds": 18.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Előfizetésre?",
+      "start_seconds": 18.89,
+      "end_seconds": 20.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 20.41,
+      "end_seconds": 21.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Például?",
+      "start_seconds": 21.62,
+      "end_seconds": 22.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "Netflix, HBO, Disney, AppleTV…",
+      "start_seconds": 23.07,
+      "end_seconds": 26.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: AppleTV / Apple",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem gondolod, hogy egy streaming előfizetés elég?",
+      "start_seconds": 26.37,
+      "end_seconds": 29.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 116
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Dehogy!",
+      "start_seconds": 30.08,
+      "end_seconds": 31.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 245
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen előfizetéseid vannak?",
+      "start_seconds": 32.51,
+      "end_seconds": 34.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    }
+  ]
+}

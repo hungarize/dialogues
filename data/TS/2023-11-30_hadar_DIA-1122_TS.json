@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1122",
+  "title": "hadar",
+  "audio_filename": "2023-11-30_hadar_DIA-1122.mp3",
+  "source_page_url": "https://app.notion.com/p/hadar-5a0badbb48bd46129ad3f7e90d5e2594",
+  "language": "hu",
+  "dialogue_lines": [
+    "Szia, Gábor, figyelj csak, meg kell beszélnem veled valami fontosat a jövő évi túráimról…",
+    "Várjál, várjál, lassabban! Egy szót sem értek!",
+    "Bocs, ha izgatott vagyok, mindig hadarok.",
+    "Remélem, a túráidon nem beszélsz ilyen gyorsan. Nem szerencsés, ha az idegenvezető hadar…",
+    "Nem, nyugi, a túráimon mindig figyelek.",
+    "Szóval mit szeretnél mondani?",
+    "Szóval… Azt szeretném kérdezni, hogy a májusi toszkán túrát tudná valaki más vezetni helyettem?",
+    "Miért?",
+    "Akkor lesz a lányom gimnáziumi ballagása.",
+    "Ó, az nagyon fontos. Rendben, mindjárt megnézem, kivel tudsz cserélni.",
+    "Köszönöm."
+  ],
+  "question_of_the_day": "Te szoktál hadarni? Ismersz valakit, aki mindig hadar?",
+  "audio_duration_seconds": 49.935,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-11-30_hadar_DIA-1122.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:11:48+00:00",
+    "source_sha256": "06c2548c3b15471bae9e53184da1b64de81b556eb592ff18e6b82cb548659889",
+    "audio_sha256": "ad1b87422cb783700a873d5852ac85df9ef3a96fe3897a8d43f6451af4139802",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.909
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Jaj,",
+        "start_seconds": 11.122,
+        "end_seconds": 11.303
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "hadar",
+      "start_seconds": 0.51,
+      "end_seconds": 1.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szia, Gábor, figyelj csak, meg kell beszélnem veled valami fontosat a jövő évi túráimról…",
+      "start_seconds": 1.22,
+      "end_seconds": 6.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 211
+    },
+    {
+      "kind": "dialogue",
+      "text": "Várjál, várjál, lassabban! Egy szót sem értek!",
+      "start_seconds": 6.54,
+      "end_seconds": 10.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocs, ha izgatott vagyok, mindig hadarok.",
+      "start_seconds": 11.04,
+      "end_seconds": 14.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Remélem, a túráidon nem beszélsz ilyen gyorsan. Nem szerencsés, ha az idegenvezető hadar…",
+      "start_seconds": 14.53,
+      "end_seconds": 20.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, nyugi, a túráimon mindig figyelek.",
+      "start_seconds": 20.54,
+      "end_seconds": 23.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval mit szeretnél mondani?",
+      "start_seconds": 23.58,
+      "end_seconds": 25.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szóval… Azt szeretném kérdezni, hogy a májusi toszkán túrát tudná valaki más vezetni helyettem?",
+      "start_seconds": 25.9,
+      "end_seconds": 33.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért?",
+      "start_seconds": 33.9,
+      "end_seconds": 34.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 167
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor lesz a lányom gimnáziumi ballagása.",
+      "start_seconds": 35.25,
+      "end_seconds": 37.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, az nagyon fontos. Rendben, mindjárt megnézem, kivel tudsz cserélni.",
+      "start_seconds": 38.32,
+      "end_seconds": 43.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszönöm.",
+      "start_seconds": 43.62,
+      "end_seconds": 44.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szoktál hadarni? Ismersz valakit, aki mindig hadar?",
+      "start_seconds": 45.08,
+      "end_seconds": 49.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

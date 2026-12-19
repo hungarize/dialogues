@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1463",
+  "title": "farkaséhes",
+  "audio_filename": "2024-02-21_farkaséhes_DIA-1463.mp3",
+  "source_page_url": "https://app.notion.com/p/farkas-hes-f8dd55af6f684e388c40e7aad18e07eb",
+  "language": "hu",
+  "dialogue_lines": [
+    "Farkaséhes vagyok. Mit eszünk vacsorára?",
+    "Nem tudom. Nincs itthon semmi. Nincs kedved étteremben enni?",
+    "A héten már ettünk egyszer étteremben.",
+    "Inkább menjünk el bevásárolni?",
+    "Jaj, ne, semmi kedvem nincs bevásárolni. És tényleg éhen halok.",
+    "Akkor rendeljünk valamit?",
+    "Az is ezer év, mire megérkezik.",
+    "Akkor… indulhatunk az étterembe?",
+    "Ah, oké. Együnk egy pizzát a Széna téren, aztán utána vásároljunk be az InterSparban!",
+    "Jó terv."
+  ],
+  "question_of_the_day": "Te mit eszel ma vacsorára?",
+  "audio_duration_seconds": 37.181,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-21_farkaséhes_DIA-1463.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:53:36+00:00",
+    "source_sha256": "b265d55a1c9f2e5fc0cec4eab82fba817231af5ac6822ddabeceeecde1014228",
+    "audio_sha256": "e978e6c2cb56cbf4791f085b10022e67bf39b0efcee571bdb707ebdb12364b22",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 0.9
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.967,
+    "unmatched_recognized_words": [
+      {
+        "text": "éhes.",
+        "start_seconds": 1.057,
+        "end_seconds": 1.28
+      },
+      {
+        "text": "éhes",
+        "start_seconds": 2.486,
+        "end_seconds": 2.788
+      },
+      {
+        "text": "Intás",
+        "start_seconds": 31.578,
+        "end_seconds": 31.939
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "farkaséhes",
+      "start_seconds": 0.45,
+      "end_seconds": 1.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: farkaséhes / Farkas"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Farkaséhes vagyok. Mit eszünk vacsorára?",
+      "start_seconds": 2.0,
+      "end_seconds": 4.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Farkaséhes / Farkas; eszünk / teszünk",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Nincs itthon semmi. Nincs kedved étteremben enni?",
+      "start_seconds": 4.84,
+      "end_seconds": 8.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "A héten már ettünk egyszer étteremben.",
+      "start_seconds": 8.81,
+      "end_seconds": 11.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Inkább menjünk el bevásárolni?",
+      "start_seconds": 11.34,
+      "end_seconds": 12.02,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 3,
+      "review_reason": "Not recognized: el",
+      "recognition_notes": "Written / recognized: menjünk / menjünk-e",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Inkább menjünk ebbe vásárolni.",
+        "score": 0.962,
+        "previous_start": 11.34,
+        "previous_end": 13.24
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, ne, semmi kedvem nincs bevásárolni. És tényleg éhen halok.",
+      "start_seconds": 13.32,
+      "end_seconds": 18.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor rendeljünk valamit?",
+      "start_seconds": 18.51,
+      "end_seconds": 19.99,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 227
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az is ezer év, mire megérkezik.",
+      "start_seconds": 20.75,
+      "end_seconds": 22.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor… indulhatunk az étterembe?",
+      "start_seconds": 23.61,
+      "end_seconds": 26.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ah, oké. Együnk egy pizzát a Széna téren, aztán utána vásároljunk be az InterSparban!",
+      "start_seconds": 26.87,
+      "end_seconds": 32.36,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Ah, téren | Written / recognized: Széna / Szénatíren,; InterSparban / párban.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó terv.",
+      "start_seconds": 32.95,
+      "end_seconds": 33.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit eszel ma vacsorára?",
+      "start_seconds": 35.01,
+      "end_seconds": 36.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 160
+    }
+  ]
+}

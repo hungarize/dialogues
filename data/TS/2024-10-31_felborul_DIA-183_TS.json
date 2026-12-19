@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-183",
+  "title": "felborul",
+  "audio_filename": "2024-10-31_felborul_DIA-183.mp3",
+  "source_page_url": "https://app.notion.com/p/felborul-12f8e65dfc5880e5b0eef42e645ced11",
+  "language": "hu",
+  "dialogue_lines": [
+    "Basszus, várj! Vissza kell mennem egy kicsit.",
+    "Mit hagytál már megint otthon?",
+    "Semmit, semmit.",
+    "Akkor mi a baj?",
+    "Ööö… azt hiszem, elfelejtettem fogat mosni.",
+    "He? Azt hogy lehet elfelejteni?",
+    "Hát…",
+    "Az olyan, mint a pisilés. Azt sem lehet elfelejteni.",
+    "Na, azért nem pont olyan.",
+    "Jó, jó, de a rutin része.",
+    "De ma egy kicsit kaotikus volt a reggel. Felborult a reggeli rutinom.",
+    "Késésben vagyunk, nincs erre idő. Tessék, itt egy mentolos rágó."
+  ],
+  "question_of_the_day": "Te is szoktál elfelejteni fogat mosni?",
+  "audio_duration_seconds": 38.32,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-10-31_felborul_DIA-183.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T20:38:28+00:00",
+    "source_sha256": "f65db3f0d39fa89bfeebb7130c41994a05e2df69221b081c292657adc5e419a4",
+    "audio_sha256": "170ce0be7c3016554e7c4e9f65a89321a780109233aeeef2912bb66e4c0765a3",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 141,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.974,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ú,",
+        "start_seconds": 1.904,
+        "end_seconds": 2.126
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 13.4,
+        "end_seconds": 13.622
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "felborul",
+      "start_seconds": 0.6,
+      "end_seconds": 1.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Basszus, várj! Vissza kell mennem egy kicsit.",
+      "start_seconds": 1.84,
+      "end_seconds": 4.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit hagytál már megint otthon?",
+      "start_seconds": 4.4,
+      "end_seconds": 6.04,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmit, semmit.",
+      "start_seconds": 6.92,
+      "end_seconds": 7.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 259
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor mi a baj?",
+      "start_seconds": 8.11,
+      "end_seconds": 9.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ööö… azt hiszem, elfelejtettem fogat mosni.",
+      "start_seconds": 10.28,
+      "end_seconds": 12.38,
+      "word_match_coverage": 0.833,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ööö",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "He? Azt hogy lehet elfelejteni?",
+      "start_seconds": 14.53,
+      "end_seconds": 16.14,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Not recognized: He",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát…",
+      "start_seconds": 16.24,
+      "end_seconds": 16.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az olyan, mint a pisilés. Azt sem lehet elfelejteni.",
+      "start_seconds": 17.37,
+      "end_seconds": 20.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, azért nem pont olyan.",
+      "start_seconds": 20.85,
+      "end_seconds": 22.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 176
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, de a rutin része.",
+      "start_seconds": 23.04,
+      "end_seconds": 24.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 111
+    },
+    {
+      "kind": "dialogue",
+      "text": "De ma egy kicsit kaotikus volt a reggel. Felborult a reggeli rutinom.",
+      "start_seconds": 25.23,
+      "end_seconds": 29.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Késésben vagyunk, nincs erre idő. Tessék, itt egy mentolos rágó.",
+      "start_seconds": 29.44,
+      "end_seconds": 34.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te is szoktál elfelejteni fogat mosni?",
+      "start_seconds": 35.35,
+      "end_seconds": 37.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 213
+    }
+  ]
+}

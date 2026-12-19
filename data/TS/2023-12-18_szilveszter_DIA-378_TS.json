@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-378",
+  "title": "szilveszter",
+  "audio_filename": "2023-12-18_szilveszter_DIA-378.mp3",
+  "source_page_url": "https://app.notion.com/p/szilveszter-1bd8c3f787484e158d7ed4ccb98af622",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit csináltok idén szilveszterkor? Van már tervetek?",
+    "Nincs tervünk. Valószínűleg otthon maradunk, filmet nézünk és társasozunk.",
+    "Hogyhogy? Minden évben mentek valahova bulizni, nem?",
+    "De, eddig tényleg mindig mentünk valahova bulizni. Viszont Zsófi szerint öregek vagyunk már ehhez.",
+    "Mihez, a bulizáshoz?",
+    "Igen. Hogy elmenjünk egy szórakozóhelyre táncolni és iszogatni. Zsófi szerint mindenki fiatalabb nálunk az ilyen helyeken.",
+    "Aha. Értem. És a házibulikhoz is öregek vagytok?",
+    "Mit tudom én! Kérdezd Zsófit! Én nem érzem magam öregnek semmihez.",
+    "Hát… Nálunk lesz egy kis házibuli… Mindenki 35 év felett lesz… Szóval ha van kedvetek, gyertek át!",
+    "Hú, ez jól hangzik! Megkérdezem Zsófit. Köszi a meghívást!"
+  ],
+  "question_of_the_day": "Te mit csinálsz idén szilveszterkor?",
+  "audio_duration_seconds": 56.144,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-18_szilveszter_DIA-378.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:22:55+00:00",
+    "source_sha256": "3b931efdf97bb787ee2692ed860f1cf89304833838a9413dc294edb869d4fcc4",
+    "audio_sha256": "1fd35181cbb36d795b782b360c220ebf2b4b299a87c217045ccb43d7d13db862",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "évben",
+        "start_seconds": 16.385,
+        "end_seconds": 16.686
+      },
+      {
+        "text": "helyre",
+        "start_seconds": 26.153,
+        "end_seconds": 26.394
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szilveszter",
+      "start_seconds": 0.29,
+      "end_seconds": 1.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 127
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit csináltok idén szilveszterkor? Van már tervetek?",
+      "start_seconds": 1.87,
+      "end_seconds": 4.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs tervünk. Valószínűleg otthon maradunk, filmet nézünk és társasozunk.",
+      "start_seconds": 5.54,
+      "end_seconds": 9.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 120
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy? Minden évben mentek valahova bulizni, nem?",
+      "start_seconds": 10.62,
+      "end_seconds": 14.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 178
+    },
+    {
+      "kind": "dialogue",
+      "text": "De, eddig tényleg mindig mentünk valahova bulizni. Viszont Zsófi szerint öregek vagyunk már ehhez.",
+      "start_seconds": 14.66,
+      "end_seconds": 21.44,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: tényleg | Written / recognized: mindig / minden",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 109
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mihez, a bulizáshoz?",
+      "start_seconds": 21.77,
+      "end_seconds": 23.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Hogy elmenjünk egy szórakozóhelyre táncolni és iszogatni. Zsófi szerint mindenki fiatalabb nálunk az ilyen helyeken.",
+      "start_seconds": 23.34,
+      "end_seconds": 30.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: szórakozóhelyre / szórakozó",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha. Értem. És a házibulikhoz is öregek vagytok?",
+      "start_seconds": 31.52,
+      "end_seconds": 35.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit tudom én! Kérdezd Zsófit! Én nem érzem magam öregnek semmihez.",
+      "start_seconds": 36.33,
+      "end_seconds": 40.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Kérdezd / kérdezz",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… Nálunk lesz egy kis házibuli… Mindenki 35 év felett lesz… Szóval ha van kedvetek, gyertek át!",
+      "start_seconds": 41.48,
+      "end_seconds": 48.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, ez jól hangzik! Megkérdezem Zsófit. Köszi a meghívást!",
+      "start_seconds": 48.43,
+      "end_seconds": 52.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te mit csinálsz idén szilveszterkor?",
+      "start_seconds": 53.66,
+      "end_seconds": 55.39,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 168
+    }
+  ]
+}

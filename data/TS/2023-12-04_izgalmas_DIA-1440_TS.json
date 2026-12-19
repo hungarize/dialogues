@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1440",
+  "title": "izgalmas",
+  "audio_filename": "2023-12-04_izgalmas_DIA-1440.mp3",
+  "source_page_url": "https://app.notion.com/p/izgalmas-f237fb05ae5642738fa3df54c7cc1a57",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nem fogod elhinni, mit csináltam a hétvégén!",
+    "Na, mit csináltál? Kirándultál?",
+    "Nem. Valami olyan dolgot csináltam, amit még soha.",
+    "Vasaltál?",
+    "Ha-ha, nagyon vicces vagy. Nem. Bungee jumpingoztam!",
+    "Mi? Hogy te, bungee jumpingoztál? Hiszen félsz a magasságtól!",
+    "Tudom. Szörnyű volt. De egyben izgalmas is.",
+    "Igazad volt, amikor azt mondtad, hogy nem fogom elhinni, mit csináltál a hétvégén.",
+    "Videóm is van róla! Megnézed?",
+    "Jézusom, nem, köszi.",
+    "Ez volt a legizgalmasabb dolog, amit életemben csináltam.",
+    "Nekem épp elég izgalom, amikor elmegyek a három gyerekkel vásárolni a boltba. Ennél nem vágyom több izgalomra."
+  ],
+  "question_of_the_day": "Mi volt a legizgalmasabb dolog, amit életedben csináltál?",
+  "audio_duration_seconds": 53.664,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-04_izgalmas_DIA-1440.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:15:17+00:00",
+    "source_sha256": "100224e0ddc42ef2176bff68cd88e3572eb87f52411f356a9d38c80773871c72",
+    "audio_sha256": "a33e4969ce4ca702a6a9b4954f302051538a424cc0baf2e600a8b3633f812a3f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 146,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.991,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hm,",
+        "start_seconds": 26.76,
+        "end_seconds": 26.821
+      },
+      {
+        "text": "Hm,",
+        "start_seconds": 40.682,
+        "end_seconds": 40.943
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "izgalmas",
+      "start_seconds": 0.47,
+      "end_seconds": 1.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem fogod elhinni, mit csináltam a hétvégén!",
+      "start_seconds": 2.1,
+      "end_seconds": 4.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mit csináltál? Kirándultál?",
+      "start_seconds": 5.04,
+      "end_seconds": 6.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 335
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem. Valami olyan dolgot csináltam, amit még soha.",
+      "start_seconds": 7.54,
+      "end_seconds": 11.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vasaltál?",
+      "start_seconds": 11.66,
+      "end_seconds": 12.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ha-ha, nagyon vicces vagy. Nem. Bungee jumpingoztam!",
+      "start_seconds": 13.08,
+      "end_seconds": 18.33,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Not recognized: Ha | Written / recognized: ha / Haha,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Hogy te, bungee jumpingoztál? Hiszen félsz a magasságtól!",
+      "start_seconds": 18.44,
+      "end_seconds": 22.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom. Szörnyű volt. De egyben izgalmas is.",
+      "start_seconds": 23.08,
+      "end_seconds": 26.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 144
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igazad volt, amikor azt mondtad, hogy nem fogom elhinni, mit csináltál a hétvégén.",
+      "start_seconds": 27.57,
+      "end_seconds": 31.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 171
+    },
+    {
+      "kind": "dialogue",
+      "text": "Videóm is van róla! Megnézed?",
+      "start_seconds": 32.34,
+      "end_seconds": 34.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jézusom, nem, köszi.",
+      "start_seconds": 34.88,
+      "end_seconds": 36.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 165
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez volt a legizgalmasabb dolog, amit életemben csináltam.",
+      "start_seconds": 36.81,
+      "end_seconds": 40.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: életemben / életedben",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem épp elég izgalom, amikor elmegyek a három gyerekkel vásárolni a boltba. Ennél nem vágyom több izgalomra.",
+      "start_seconds": 41.14,
+      "end_seconds": 48.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "closing_question",
+      "text": "Mi volt a legizgalmasabb dolog, amit életedben csináltál?",
+      "start_seconds": 49.66,
+      "end_seconds": 53.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 94
+    }
+  ]
+}

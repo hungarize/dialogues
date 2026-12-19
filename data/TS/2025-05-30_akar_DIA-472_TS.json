@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-472",
+  "title": "akar",
+  "audio_filename": "2025-05-30_akar_DIA-472.mp3",
+  "source_page_url": "https://app.notion.com/p/akar-2028e65dfc58800fb2b6e36602820959",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hova megyünk idén nyaralni?",
+    "Nem tudom. Te hova akarsz menni? A hegyekbe?",
+    "Meglepő lesz, de én idén tengerpartra akarok menni.",
+    "Komolyan? Te? Tengerpartra?",
+    "Igen, miért ne?",
+    "Talán mert olyan vagy, mint egy vámpír. És nem tudsz úszni sem.",
+    "Tudom, de most van kedvem. Például Floridába.",
+    "Miért Floridába? Várjunk csak! Nem ott van júniusban az a nagy videójáték kiállítás?",
+    "Nem tudom, miről beszélsz…"
+  ],
+  "question_of_the_day": "Te hova akarsz utazni a nyáron?",
+  "audio_duration_seconds": 38.462,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_akar_DIA-472.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:54:37+00:00",
+    "source_sha256": "694124684542015d3a7c19cec92dc8c9709ea19e5c888c398f62202fda069621",
+    "audio_sha256": "82ebda2d163968fd3d7492eb25c1e5fa83b10ac2057dddc18d61f7b3140b821d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 149,
+      "alternating_turns": false,
+      "turn_agreement": 0.778
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hát,",
+        "start_seconds": 15.163,
+        "end_seconds": 15.606
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "akar",
+      "start_seconds": 0.43,
+      "end_seconds": 0.94,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova megyünk idén nyaralni?",
+      "start_seconds": 1.73,
+      "end_seconds": 3.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Te hova akarsz menni? A hegyekbe?",
+      "start_seconds": 3.55,
+      "end_seconds": 6.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 192
+    },
+    {
+      "kind": "dialogue",
+      "text": "Meglepő lesz, de én idén tengerpartra akarok menni.",
+      "start_seconds": 6.68,
+      "end_seconds": 10.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Komolyan? Te? Tengerpartra?",
+      "start_seconds": 10.46,
+      "end_seconds": 11.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 174
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, miért ne?",
+      "start_seconds": 13.47,
+      "end_seconds": 14.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 156
+    },
+    {
+      "kind": "dialogue",
+      "text": "Talán mert olyan vagy, mint egy vámpír. És nem tudsz úszni sem.",
+      "start_seconds": 15.63,
+      "end_seconds": 19.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: úszni / ózni",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 304
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tudom, de most van kedvem. Például Floridába.",
+      "start_seconds": 20.2,
+      "end_seconds": 24.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért Floridába? Várjunk csak! Nem ott van júniusban az a nagy videójáték kiállítás?",
+      "start_seconds": 24.65,
+      "end_seconds": 31.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: kiállítás / kielítés?",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom, miről beszélsz…",
+      "start_seconds": 32.49,
+      "end_seconds": 34.27,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hova akarsz utazni a nyáron?",
+      "start_seconds": 35.64,
+      "end_seconds": 37.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 169
+    }
+  ]
+}

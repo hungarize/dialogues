@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-523",
+  "title": "felkapcsol",
+  "audio_filename": "2025-07-23_felkapcsol_DIA-523.mp3",
+  "source_page_url": "https://app.notion.com/p/felkapcsol-2378e65dfc58804c9438f74d3be31e56",
+  "language": "hu",
+  "dialogue_lines": [
+    "Felkapcsolod légyszi a lámpát?",
+    "Miért? Még csak 5 óra van. Süt a nap.",
+    "Nem látom jól a könyvet.",
+    "Persze, mert a szoba legsötétebb sarkában ülsz.",
+    "Szeretek itt olvasni. Kényelmes ez a fotel.",
+    "A kanapé az ablak mellett nem jó?",
+    "Én inkább felkapcsolom a lámpát.",
+    "Ne már! Akkor odaviszem a fotelt az ablakhoz. Mit szólsz?",
+    "Hm. Ez jó ötlet!"
+  ],
+  "question_of_the_day": "Te hol szeretsz olvasni?",
+  "audio_duration_seconds": 30.949,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_felkapcsol_DIA-523.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:39:21+00:00",
+    "source_sha256": "7d74e9dd2e5e4b0af1af8866d351d6c44d94f37ae27f2a37aa4cd2d25059c054",
+    "audio_sha256": "004ecfd66ce38d5aafbc77325e51efda9b5c0fef0d2901ef516ce8c1ff499460",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.977,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ah,",
+        "start_seconds": 14.803,
+        "end_seconds": 14.925
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "felkapcsol",
+      "start_seconds": 0.42,
+      "end_seconds": 1.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felkapcsolod légyszi a lámpát?",
+      "start_seconds": 2.18,
+      "end_seconds": 3.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: légyszi / Léci,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 271
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért? Még csak 5 óra van. Süt a nap.",
+      "start_seconds": 4.18,
+      "end_seconds": 7.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: 5 / öt",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem látom jól a könyvet.",
+      "start_seconds": 7.56,
+      "end_seconds": 9.07,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, mert a szoba legsötétebb sarkában ülsz.",
+      "start_seconds": 9.48,
+      "end_seconds": 12.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 107
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeretek itt olvasni. Kényelmes ez a fotel.",
+      "start_seconds": 13.22,
+      "end_seconds": 16.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 197
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kanapé az ablak mellett nem jó?",
+      "start_seconds": 16.65,
+      "end_seconds": 18.6,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én inkább felkapcsolom a lámpát.",
+      "start_seconds": 19.7,
+      "end_seconds": 21.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 215
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ne már! Akkor odaviszem a fotelt az ablakhoz. Mit szólsz?",
+      "start_seconds": 21.76,
+      "end_seconds": 25.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hm. Ez jó ötlet!",
+      "start_seconds": 26.73,
+      "end_seconds": 27.65,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "low",
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ez jó ötlet!",
+        "score": 0.9,
+        "previous_start": 26.73,
+        "previous_end": 27.65,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te hol szeretsz olvasni?",
+      "start_seconds": 28.61,
+      "end_seconds": 30.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    }
+  ]
+}

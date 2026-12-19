@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-823",
+  "title": "rendhagyó",
+  "audio_filename": "2026-03-26_rendhagyó_DIA-823.mp3",
+  "source_page_url": "https://app.notion.com/p/rendhagy-32f8e65dfc58805290ecc5affa16061e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Kedves kollégák! Mint azt bizonyára tudjátok a jövő hónap végén lesz a családi nap a cégnél és a vezetőség szeretné hallani a ti ötleteiteket is ezzel kapcsolatban.",
+    "Szerintem csináljunk valami igazán ütőset!",
+    "Ezt kifejtenéd, Judit kérlek?",
+    "Hát, csak arra gondoltam, hogy az embereket már nem mozgatja meg egy sima teadélután, de ha mondjuk valami nagyon rendhagyó dolgot csinálnánk, akkor sokan eljönnének megnézni.",
+    "Béreljünk fel egy láncfűrészes gyilkos bohócot?",
+    "Azért talán ennyire nem kell extrémnek lennie. De mondjuk egy középkori kardvívás vagy egy íjász bemutató az elég látványos lenne.",
+    "Érdekes ötlet. És tudsz is valakit, aki ilyesmivel foglalkozik?",
+    "Hát, van egy ismerősöm, aki solymász. Őt megkérdezhetem, hogy tud-e valakit.",
+    "Szerintem már a solymászat is elég jól hangzik. Ő szerinted eljönne?",
+    "Lehet, attól függ.",
+    "Mitől?",
+    "Mennyi a keret erre a büdzsében?",
+    "Minimális.",
+    "Hmm, azért megkérdezem, hátha."
+  ],
+  "question_of_the_day": "Te részt vettél mostanában valamilyen rendhagyó programon?",
+  "audio_duration_seconds": 80.361,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-26_rendhagyó_DIA-823.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:17:58+00:00",
+    "source_sha256": "765a56b283473c9dec059077f6e161fb4f571dea02dd78472691ec42332df9ad",
+    "audio_sha256": "693d22ba3a0dd5cea4dedd102fafbac3735f68390de20e336820ca981bd6411f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 153,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.979,
+    "unmatched_recognized_words": [
+      {
+        "text": "Hú,",
+        "start_seconds": 13.34,
+        "end_seconds": 13.682
+      },
+      {
+        "text": "te",
+        "start_seconds": 25.417,
+        "end_seconds": 25.638
+      },
+      {
+        "text": "a",
+        "start_seconds": 25.678,
+        "end_seconds": 25.718
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 37.605,
+        "end_seconds": 37.706
+      },
+      {
+        "text": "ha.",
+        "start_seconds": 74.159,
+        "end_seconds": 74.22
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rendhagyó",
+      "start_seconds": 0.61,
+      "end_seconds": 1.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kedves kollégák! Mint azt bizonyára tudjátok a jövő hónap végén lesz a családi nap a cégnél és a vezetőség szeretné hallani a ti ötleteiteket is ezzel kapcsolatban.",
+      "start_seconds": 2.2,
+      "end_seconds": 13.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: azt / az",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem csináljunk valami igazán ütőset!",
+      "start_seconds": 13.87,
+      "end_seconds": 16.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezt kifejtenéd, Judit kérlek?",
+      "start_seconds": 17.96,
+      "end_seconds": 19.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, csak arra gondoltam, hogy az embereket már nem mozgatja meg egy sima teadélután, de ha mondjuk valami nagyon rendhagyó dolgot csinálnánk, akkor sokan eljönnének megnézni.",
+      "start_seconds": 20.07,
+      "end_seconds": 32.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: teadélután / délután,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Béreljünk fel egy láncfűrészes gyilkos bohócot?",
+      "start_seconds": 33.46,
+      "end_seconds": 36.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azért talán ennyire nem kell extrémnek lennie. De mondjuk egy középkori kardvívás vagy egy íjász bemutató az elég látványos lenne.",
+      "start_seconds": 37.33,
+      "end_seconds": 47.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Azért / Az,; íjász / íjjáz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Érdekes ötlet. És tudsz is valakit, aki ilyesmivel foglalkozik?",
+      "start_seconds": 48.74,
+      "end_seconds": 53.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, van egy ismerősöm, aki solymász. Őt megkérdezhetem, hogy tud-e valakit.",
+      "start_seconds": 53.92,
+      "end_seconds": 58.18,
+      "word_match_coverage": 0.917,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: e | Written / recognized: solymász / sojmász.; tud / tud-e",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 226
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem már a solymászat is elég jól hangzik. Ő szerinted eljönne?",
+      "start_seconds": 59.05,
+      "end_seconds": 64.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: solymászat / sojmászat",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Lehet, attól függ.",
+      "start_seconds": 65.33,
+      "end_seconds": 66.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mitől?",
+      "start_seconds": 66.91,
+      "end_seconds": 67.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mennyi a keret erre a büdzsében?",
+      "start_seconds": 68.25,
+      "end_seconds": 70.03,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: büdzsében / bücsében?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 309
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minimális.",
+      "start_seconds": 70.3,
+      "end_seconds": 71.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm, azért megkérdezem, hátha.",
+      "start_seconds": 72.83,
+      "end_seconds": 74.36,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 13,
+      "recognition_notes": "Written / recognized: hátha / hát",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 236,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Azért megkérdezem, hát ha.",
+        "score": 0.933,
+        "previous_start": 72.83,
+        "previous_end": 74.36,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te részt vettél mostanában valamilyen rendhagyó programon?",
+      "start_seconds": 75.88,
+      "end_seconds": 79.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 102
+    }
+  ]
+}

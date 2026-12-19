@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1327",
+  "title": "utazik",
+  "audio_filename": "2024-07-08_utazik_DIA-1327.mp3",
+  "source_page_url": "https://app.notion.com/p/utazik-bb58b08324de4cc59c36ef9cf77d4308",
+  "language": "hu",
+  "dialogue_lines": [
+    "Képzeld, júliusban Új-Zélandra utazunk.",
+    "Új-Zélandra? Wow, ez szuper!",
+    "Igen. Már nagyon régóta szeretnék Új-Zélandra utazni.",
+    "Én is! Gyönyörű ország.",
+    "Szerintem is. Régóta a bakancslistámon van.",
+    "Mi van még a bakancslistádon?",
+    "Izland és a Feröer-szigetek.",
+    "Izlandra én is szeretnék menni. A Feröer-szigeteket nem ismerem."
+  ],
+  "question_of_the_day": "Hova szeretnél utazni?",
+  "audio_duration_seconds": 29.542,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-08_utazik_DIA-1327.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:22:48+00:00",
+    "source_sha256": "95294a06b856e7a1efd70851d2abf45233d61be2297f069be1d2edebe6bb1a13",
+    "audio_sha256": "c83b990a41b053f29500ccace0004df698f40b6e5c25061d2371874e5e599d35",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 138,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.948,
+    "unmatched_recognized_words": [
+      {
+        "text": "bakancs",
+        "start_seconds": 15.633,
+        "end_seconds": 16.036
+      },
+      {
+        "text": "bakancs",
+        "start_seconds": 18.011,
+        "end_seconds": 18.455
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 19.341,
+        "end_seconds": 19.644
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "utazik",
+      "start_seconds": 0.55,
+      "end_seconds": 1.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Képzeld, júliusban Új-Zélandra utazunk.",
+      "start_seconds": 1.29,
+      "end_seconds": 4.35,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Not recognized: Új | Written / recognized: Zélandra / Új-Zélandra",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Új-Zélandra? Wow, ez szuper!",
+      "start_seconds": 4.59,
+      "end_seconds": 7.92,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Not recognized: Új | Written / recognized: Zélandra / Új-Zélandra?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Már nagyon régóta szeretnék Új-Zélandra utazni.",
+      "start_seconds": 8.02,
+      "end_seconds": 11.57,
+      "word_match_coverage": 0.875,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: Új | Written / recognized: Zélandra / Új-Zélandra",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én is! Gyönyörű ország.",
+      "start_seconds": 11.78,
+      "end_seconds": 13.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szerintem is. Régóta a bakancslistámon van.",
+      "start_seconds": 13.72,
+      "end_seconds": 16.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: bakancslistámon / listámon",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 170
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi van még a bakancslistádon?",
+      "start_seconds": 17.26,
+      "end_seconds": 19.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: bakancslistádon / listádon?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Izland és a Feröer-szigetek.",
+      "start_seconds": 19.79,
+      "end_seconds": 21.61,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Feröer / Ferőer",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 214
+    },
+    {
+      "kind": "dialogue",
+      "text": "Izlandra én is szeretnék menni. A Feröer-szigeteket nem ismerem.",
+      "start_seconds": 21.88,
+      "end_seconds": 26.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Feröer / Ferőer",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "closing_question",
+      "text": "Hova szeretnél utazni?",
+      "start_seconds": 27.4,
+      "end_seconds": 28.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 179
+    }
+  ]
+}

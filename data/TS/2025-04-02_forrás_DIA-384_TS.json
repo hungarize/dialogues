@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-384",
+  "title": "forrás",
+  "audio_filename": "2025-04-02_forrás_DIA-384.mp3",
+  "source_page_url": "https://app.notion.com/p/forr-s-1c78e65dfc5880ebb8f6c86fdb591d6a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Te, Laci, láttad ezt az új magyarkönyvet?",
+    "Nem, muti!",
+    "Nekem nagyon tetszik.",
+    "Ú, tényleg nagyon jó.",
+    "Emlékszel, amikor elkezdtünk magyart tanítani, szinte semmi forrást nem találtunk…",
+    "Ja. Volt egy régi tankönyv, és kész.",
+    "És amikor elkezdtük csinálni a Hungarize-t, alig volt online forrás magyartanuláshoz. Most meg…",
+    "Igen. Szerencsére egyre több és több szuper forrásból tudnak tanulni a diákok.",
+    "De a Hungarize lesz a jövőben az egyik legjobb forrás, majd meglátod! :)"
+  ],
+  "question_of_the_day": "Te milyen forrásokat használsz a magyartanuláshoz?",
+  "audio_duration_seconds": 37.207,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-02_forrás_DIA-384.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:14:14+00:00",
+    "source_sha256": "eeeb89a1b61fb13493bff73a36ba98617912e629e2c878fc8c96d200aacabf30",
+    "audio_sha256": "ec5959f54968e7f44b7024003e7fd28da538b2dd8e2893f79cb21d51ac83db99",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.994,
+    "unmatched_recognized_words": [
+      {
+        "text": "magyar",
+        "start_seconds": 3.075,
+        "end_seconds": 3.377
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 9.501,
+        "end_seconds": 9.883
+      },
+      {
+        "text": "magyar",
+        "start_seconds": 21.815,
+        "end_seconds": 22.075
+      },
+      {
+        "text": "magyar",
+        "start_seconds": 35.572,
+        "end_seconds": 35.895
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "forrás",
+      "start_seconds": 0.6,
+      "end_seconds": 1.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te, Laci, láttad ezt az új magyarkönyvet?",
+      "start_seconds": 1.68,
+      "end_seconds": 3.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: magyarkönyvet / könyvet?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, muti!",
+      "start_seconds": 4.03,
+      "end_seconds": 5.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nekem nagyon tetszik.",
+      "start_seconds": 5.68,
+      "end_seconds": 6.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ú, tényleg nagyon jó.",
+      "start_seconds": 7.08,
+      "end_seconds": 9.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Ú / Úúú,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Emlékszel, amikor elkezdtünk magyart tanítani, szinte semmi forrást nem találtunk…",
+      "start_seconds": 10.0,
+      "end_seconds": 14.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: magyart / magyar; forrást / forrás",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja. Volt egy régi tankönyv, és kész.",
+      "start_seconds": 14.63,
+      "end_seconds": 17.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "És amikor elkezdtük csinálni a Hungarize-t, alig volt online forrás magyartanuláshoz. Most meg…",
+      "start_seconds": 17.92,
+      "end_seconds": 23.69,
+      "word_match_coverage": 0.929,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: t | Written / recognized: Hungarize / hangarajt,; magyartanuláshoz / tanuláshoz.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 184
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Szerencsére egyre több és több szuper forrásból tudnak tanulni a diákok.",
+      "start_seconds": 23.89,
+      "end_seconds": 29.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "De a Hungarize lesz a jövőben az egyik legjobb forrás, majd meglátod! :)",
+      "start_seconds": 29.41,
+      "end_seconds": 33.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Hungarize / hangaráz",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te milyen forrásokat használsz a magyartanuláshoz?",
+      "start_seconds": 33.89,
+      "end_seconds": 36.68,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: magyartanuláshoz / tanuláshoz?",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    }
+  ]
+}

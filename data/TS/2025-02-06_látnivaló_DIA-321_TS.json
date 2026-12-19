@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-321",
+  "title": "látnivaló",
+  "audio_filename": "2025-02-06_látnivaló_DIA-321.mp3",
+  "source_page_url": "https://app.notion.com/p/l-tnival-1878e65dfc588059b040eef2cade69d5",
+  "language": "hu",
+  "dialogue_lines": [
+    "Zsófi, tudnál vigyázni Buksira csütörtöktől vasárnapig?",
+    "Jaj, de jó, persze! Elutaztok?",
+    "Igen, Tatára megyünk. Lilinek lesz egy megbeszélése pénteken, és vele megyek.",
+    "Szuper! Tata nagyon szép kis város.",
+    "Voltál már?",
+    "Aha, többször is.",
+    "Milyen látnivalók vannak Tatán?",
+    "Hát, a várat mindenképp nézzétek meg! Ú, és sétáljátok körbe a tavat! Jaj, és az angolkertbe is menjetek el! Gyönyörű az a hely!",
+    "Rendben. Valami éttermet is tudsz ajánlani? Szombaton lesz Lili szülinapja.",
+    "Vacsorázzatok a tó partján! Az annyira romantikus… Én még csak a Kacsa étteremben voltam, az jó volt.",
+    "Szuper, köszi a tippeket. És azt is, hogy vigyázol Buksira.",
+    "Nagyon szívesen, bármikor. Mikor hozzátok át?",
+    "Csütörtök reggel, 7 körül jó neked?",
+    "Aha, persze."
+  ],
+  "question_of_the_day": "Milyen látnivalók vannak a te városodban? Mi a kedvenced?",
+  "audio_duration_seconds": 63.514,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-02-06_látnivaló_DIA-321.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:40:28+00:00",
+    "source_sha256": "cd2655327ed1f5bc389d8b9728d0cb7bbffaecaba4611f4c45b4740afe9deed3",
+    "audio_sha256": "d48094a1af5a2544d81cad52622f4110cd3bb95a5222bba06dde6ca2be4c9efd",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 150,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.953,
+    "unmatched_recognized_words": [
+      {
+        "text": "Buk",
+        "start_seconds": 4.709,
+        "end_seconds": 4.91
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 7.001,
+        "end_seconds": 7.182
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 15.582,
+        "end_seconds": 15.804
+      },
+      {
+        "text": "angol",
+        "start_seconds": 29.309,
+        "end_seconds": 29.611
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 30.962,
+        "end_seconds": 31.267
+      },
+      {
+        "text": "Nem,",
+        "start_seconds": 32.685,
+        "end_seconds": 33.136
+      },
+      {
+        "text": "nem.",
+        "start_seconds": 33.156,
+        "end_seconds": 33.3
+      },
+      {
+        "text": "Hmm,",
+        "start_seconds": 38.202,
+        "end_seconds": 38.646
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 56.883,
+        "end_seconds": 57.028
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "látnivaló",
+      "start_seconds": 0.67,
+      "end_seconds": 1.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Zsófi, tudnál vigyázni Buksira csütörtöktől vasárnapig?",
+      "start_seconds": 2.54,
+      "end_seconds": 6.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Buksira / síra",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, de jó, persze! Elutaztok?",
+      "start_seconds": 7.22,
+      "end_seconds": 9.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Tatára megyünk. Lilinek lesz egy megbeszélése pénteken, és vele megyek.",
+      "start_seconds": 9.87,
+      "end_seconds": 15.32,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: vele | Written / recognized: Lilinek / Lirinek; megyek / velemegyek.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper! Tata nagyon szép kis város.",
+      "start_seconds": 15.5,
+      "end_seconds": 18.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Voltál már?",
+      "start_seconds": 18.45,
+      "end_seconds": 19.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, többször is.",
+      "start_seconds": 19.33,
+      "end_seconds": 20.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen látnivalók vannak Tatán?",
+      "start_seconds": 20.77,
+      "end_seconds": 22.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, a várat mindenképp nézzétek meg! Ú, és sétáljátok körbe a tavat! Jaj, és az angolkertbe is menjetek el! Gyönyörű az a hely!",
+      "start_seconds": 22.89,
+      "end_seconds": 32.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Jaj / Ja,; angolkertbe / kertbe",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Rendben. Valami éttermet is tudsz ajánlani? Szombaton lesz Lili szülinapja.",
+      "start_seconds": 33.81,
+      "end_seconds": 37.86,
+      "word_match_coverage": 0.9,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: Rendben",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Vacsorázzatok a tó partján! Az annyira romantikus… Én még csak a Kacsa étteremben voltam, az jó volt.",
+      "start_seconds": 38.67,
+      "end_seconds": 45.32,
+      "word_match_coverage": 0.941,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Not recognized: tó | Written / recognized: Vacsorázzatok / vacsorázatok; partján / tópartján.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 217
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szuper, köszi a tippeket. És azt is, hogy vigyázol Buksira.",
+      "start_seconds": 45.8,
+      "end_seconds": 50.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon szívesen, bármikor. Mikor hozzátok át?",
+      "start_seconds": 50.71,
+      "end_seconds": 53.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Csütörtök reggel, 7 körül jó neked?",
+      "start_seconds": 54.28,
+      "end_seconds": 56.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "recognition_notes": "Written / recognized: 7 / hét",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 128
+    },
+    {
+      "kind": "dialogue",
+      "text": "Aha, persze.",
+      "start_seconds": 57.11,
+      "end_seconds": 57.52,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 13,
+      "review_reason": "Not recognized: Aha",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ah, persze,",
+        "score": 0.941,
+        "previous_start": 57.11,
+        "previous_end": 57.52
+      }
+    },
+    {
+      "kind": "closing_question",
+      "text": "Milyen látnivalók vannak a te városodban? Mi a kedvenced?",
+      "start_seconds": 58.79,
+      "end_seconds": 62.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 97
+    }
+  ]
+}

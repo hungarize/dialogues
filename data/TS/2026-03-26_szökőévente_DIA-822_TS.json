@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-822",
+  "title": "szökőévente",
+  "audio_filename": "2026-03-26_szökőévente_DIA-822.mp3",
+  "source_page_url": "https://app.notion.com/p/sz-k-vente-32e8e65dfc5880fcb8bddfd8124daa6d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Huh, itt vagyok.",
+    "Hol jártál?",
+    "A Decathlonban. Megfogod légyszi?",
+    "Jesszus, mi van ebben?",
+    "Egy ötkilós súlyzó.",
+    "Szólhattál volna. Majdnem a lábamra ejtettem.",
+    "Bocs.",
+    "Hány súlyzót veszel még?",
+    "Nem tudom. Egyre erősebb vagyok, egyre nagyobb súlyok kellenek.",
+    "És hova tesszük ezt a sok edzős cuccot?",
+    "Na, látod, ez egy jó kérdés. Van egy nagyon jó ötletem.",
+    "Igen?",
+    "A kanapé alá.",
+    "Ott a szerszámaim vannak.",
+    "Amiket szökőévente egyszer használsz. Én pedig mindennap tornázom.",
+    "De hova tegyük a szerszámokat?",
+    "A padlásra?",
+    "Na, azt már nem. Kéznél kell, hogy legyenek.",
+    "Nyilván… Mindenki tudja, hogy a fúrónak, a kalapácsnak, a csavarhúzónak a nappaliban a helye…",
+    "Érzek némi iróniát a hangodban."
+  ],
+  "question_of_the_day": "Vannak szerszámaid? Hol tartod őket?",
+  "audio_duration_seconds": 63.031,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-03-26_szökőévente_DIA-822.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:19:12+00:00",
+    "source_sha256": "c5d44e1a257da9cf2c0a6236f815ac40f2a80256a34346736a2f520b562b9600",
+    "audio_sha256": "dfb086b576bec4f76356d618349f87e734dc2ad1f6d4ff7d9893d3d628775adb",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 0.947
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Szökő",
+        "start_seconds": 0.507,
+        "end_seconds": 0.973
+      },
+      {
+        "text": "Ó,",
+        "start_seconds": 7.946,
+        "end_seconds": 8.087
+      },
+      {
+        "text": "5",
+        "start_seconds": 10.308,
+        "end_seconds": 10.45
+      },
+      {
+        "text": "éven",
+        "start_seconds": 36.206,
+        "end_seconds": 36.467
+      },
+      {
+        "text": "te",
+        "start_seconds": 36.547,
+        "end_seconds": 36.648
+      },
+      {
+        "text": "nap",
+        "start_seconds": 38.737,
+        "end_seconds": 38.858
+      },
+      {
+        "text": "Van.",
+        "start_seconds": 57.0,
+        "end_seconds": 57.16
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "szökőévente",
+      "start_seconds": 1.05,
+      "end_seconds": 1.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: szökőévente / éventen.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Huh, itt vagyok.",
+      "start_seconds": 2.04,
+      "end_seconds": 3.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Huh / Hú,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hol jártál?",
+      "start_seconds": 3.85,
+      "end_seconds": 4.66,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Decathlonban. Megfogod légyszi?",
+      "start_seconds": 5.12,
+      "end_seconds": 7.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Decathlonban / Dekatlonban.; légyszi / léci?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 219
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jesszus, mi van ebben?",
+      "start_seconds": 7.87,
+      "end_seconds": 9.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy ötkilós súlyzó.",
+      "start_seconds": 9.85,
+      "end_seconds": 11.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: ötkilós / kilós",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szólhattál volna. Majdnem a lábamra ejtettem.",
+      "start_seconds": 11.79,
+      "end_seconds": 14.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: lábamra / lábam; ejtettem / rejtettem.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102
+    },
+    {
+      "kind": "dialogue",
+      "text": "Bocs.",
+      "start_seconds": 14.58,
+      "end_seconds": 14.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hány súlyzót veszel még?",
+      "start_seconds": 15.84,
+      "end_seconds": 17.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem tudom. Egyre erősebb vagyok, egyre nagyobb súlyok kellenek.",
+      "start_seconds": 18.28,
+      "end_seconds": 21.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "És hova tesszük ezt a sok edzős cuccot?",
+      "start_seconds": 22.27,
+      "end_seconds": 24.9,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 147
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, látod, ez egy jó kérdés. Van egy nagyon jó ötletem.",
+      "start_seconds": 25.39,
+      "end_seconds": 29.62,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 195
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen?",
+      "start_seconds": 30.19,
+      "end_seconds": 31.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "A kanapé alá.",
+      "start_seconds": 31.43,
+      "end_seconds": 32.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ott a szerszámaim vannak.",
+      "start_seconds": 33.13,
+      "end_seconds": 34.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 87
+    },
+    {
+      "kind": "dialogue",
+      "text": "Amiket szökőévente egyszer használsz. Én pedig mindennap tornázom.",
+      "start_seconds": 35.17,
+      "end_seconds": 39.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: szökőévente / szökő; mindennap / minden",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 220
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hova tegyük a szerszámokat?",
+      "start_seconds": 40.03,
+      "end_seconds": 41.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "recognition_notes": "Written / recognized: tegyük / tudjuk",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "A padlásra?",
+      "start_seconds": 42.67,
+      "end_seconds": 43.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, azt már nem. Kéznél kell, hogy legyenek.",
+      "start_seconds": 44.08,
+      "end_seconds": 47.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 17,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 94
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyilván… Mindenki tudja, hogy a fúrónak, a kalapácsnak, a csavarhúzónak a nappaliban a helye…",
+      "start_seconds": 47.56,
+      "end_seconds": 54.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 18,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 235
+    },
+    {
+      "kind": "dialogue",
+      "text": "Érzek némi iróniát a hangodban.",
+      "start_seconds": 54.9,
+      "end_seconds": 57.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 19,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 87
+    },
+    {
+      "kind": "closing_question",
+      "text": "Vannak szerszámaid? Hol tartod őket?",
+      "start_seconds": 58.97,
+      "end_seconds": 61.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 212
+    }
+  ]
+}

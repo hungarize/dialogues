@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1228",
+  "title": "nyelviskola",
+  "audio_filename": "2024-07-31_nyelviskola_DIA-1228.mp3",
+  "source_page_url": "https://app.notion.com/p/nyelviskola-8a40552efb964a90a62faf127c4fef86",
+  "language": "hu",
+  "dialogue_lines": [
+    "Na, én megyek.",
+    "Hova mész? Még nincs öt óra!",
+    "De szerdán csak négyig dolgozom.",
+    "Hogyhogy?",
+    "Nyelviskolába járok. Ötkor kezdődik a németórám.",
+    "Nyelviskolába? Mióta jársz te nyelviskolába?",
+    "Ma lesz az első órám.",
+    "Ó, nagyon jól hangzik! Jó tanulást!",
+    "Köszi."
+  ],
+  "question_of_the_day": "Te nyelviskolában tanulsz magyarul?",
+  "audio_duration_seconds": 25.641,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-07-31_nyelviskola_DIA-1228.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T19:39:47+00:00",
+    "source_sha256": "f82476a5cbd0a14ac62b754cc9f9b94d61c550cfdd81f80902789dfd13c77b38",
+    "audio_sha256": "cef61a5f866c2e91f8dafcc2f974dc85118c4366b3493fb3ac6346931eb41040",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 143,
+      "alternating_turns": true,
+      "turn_agreement": 0.875
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "órám.",
+        "start_seconds": 12.218,
+        "end_seconds": 12.48
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "nyelviskola",
+      "start_seconds": 0.54,
+      "end_seconds": 1.37,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, én megyek.",
+      "start_seconds": 2.11,
+      "end_seconds": 3.42,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 202
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hova mész? Még nincs öt óra!",
+      "start_seconds": 3.76,
+      "end_seconds": 5.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "De szerdán csak négyig dolgozom.",
+      "start_seconds": 6.06,
+      "end_seconds": 8.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hogyhogy?",
+      "start_seconds": 8.51,
+      "end_seconds": 8.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyelviskolába járok. Ötkor kezdődik a németórám.",
+      "start_seconds": 9.29,
+      "end_seconds": 12.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: németórám / német",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyelviskolába? Mióta jársz te nyelviskolába?",
+      "start_seconds": 12.75,
+      "end_seconds": 16.21,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ma lesz az első órám.",
+      "start_seconds": 16.49,
+      "end_seconds": 18.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, nagyon jól hangzik! Jó tanulást!",
+      "start_seconds": 18.19,
+      "end_seconds": 20.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Köszi.",
+      "start_seconds": 21.15,
+      "end_seconds": 21.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te nyelviskolában tanulsz magyarul?",
+      "start_seconds": 22.82,
+      "end_seconds": 24.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 256
+    }
+  ]
+}

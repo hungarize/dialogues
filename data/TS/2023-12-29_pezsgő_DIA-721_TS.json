@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-721",
+  "title": "pezsgő",
+  "audio_filename": "2023-12-29_pezsgő_DIA-721.mp3",
+  "source_page_url": "https://app.notion.com/p/pezsg-2ce0adc354134bc8a6f1a8b9956d6cf2",
+  "language": "hu",
+  "dialogue_lines": [
+    "Levi, van itthon pezsgő?",
+    "Pezsgő? Ugye tudod, hogy reggel 8 óra van?",
+    "Nem akarok most pezsgőt inni, nyugi. De szilveszterkor iszunk pezsgőt, ugye?",
+    "Persze, ott van tíz üveg pezsgő a garázsban.",
+    "Tíz üveg? Az nagyon sok! Nem vagyunk alkoholisták!",
+    "Mi nem, de a bátyám sajnos igen.",
+    "A bátyád itt szilveszterezik? Nem a családdal?",
+    "Ők is jönnek. Ezért kell a tíz üveg pezsgő.",
+    "Levi!"
+  ],
+  "question_of_the_day": "Te szereted a pezsgőt?",
+  "audio_duration_seconds": 39.526,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-12-29_pezsgő_DIA-721.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T17:25:15+00:00",
+    "source_sha256": "8387d4842bfbdd7b57f225b3990c0404ca6b7ee01877a1e8713799d9df9b80ad",
+    "audio_sha256": "79c9b9fd119c3208cbf5a6530ac622534bceeb7efdf1dbd309bfd1759028cc91",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 148,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 26.884,
+        "end_seconds": 27.025
+      },
+      {
+        "text": "eszik?",
+        "start_seconds": 28.838,
+        "end_seconds": 29.1
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "pezsgő",
+      "start_seconds": 0.61,
+      "end_seconds": 1.22,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: pezsgő / Pesgő.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Levi, van itthon pezsgő?",
+      "start_seconds": 2.13,
+      "end_seconds": 3.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: pezsgő / pesgő?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 309
+    },
+    {
+      "kind": "dialogue",
+      "text": "Pezsgő? Ugye tudod, hogy reggel 8 óra van?",
+      "start_seconds": 4.27,
+      "end_seconds": 7.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Pezsgő / Pesgő.; 8 / nyolc",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 97
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem akarok most pezsgőt inni, nyugi. De szilveszterkor iszunk pezsgőt, ugye?",
+      "start_seconds": 8.78,
+      "end_seconds": 14.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: pezsgőt / pesgőt; pezsgőt / pesgőt,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, ott van tíz üveg pezsgő a garázsban.",
+      "start_seconds": 14.82,
+      "end_seconds": 18.24,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: pezsgő / pesgő",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tíz üveg? Az nagyon sok! Nem vagyunk alkoholisták!",
+      "start_seconds": 18.78,
+      "end_seconds": 23.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 196
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi nem, de a bátyám sajnos igen.",
+      "start_seconds": 23.54,
+      "end_seconds": 26.38,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "A bátyád itt szilveszterezik? Nem a családdal?",
+      "start_seconds": 27.52,
+      "end_seconds": 30.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: szilveszterezik / szilveszter",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ők is jönnek. Ezért kell a tíz üveg pezsgő.",
+      "start_seconds": 31.34,
+      "end_seconds": 34.45,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: üveg / évek; pezsgő / pesgő.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "Levi!",
+      "start_seconds": 34.99,
+      "end_seconds": 35.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 303
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a pezsgőt?",
+      "start_seconds": 37.21,
+      "end_seconds": 38.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: pezsgőt / pesgőt?"
+    }
+  ]
+}

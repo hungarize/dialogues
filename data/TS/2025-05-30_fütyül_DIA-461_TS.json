@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-461",
+  "title": "fütyül",
+  "audio_filename": "2025-05-30_fütyül_DIA-461.mp3",
+  "source_page_url": "https://app.notion.com/p/f-ty-l-2018e65dfc58802582c4ca0c21350f5a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Buksi! Buksi! Gyere ide!",
+    "Nem hall.",
+    "Igen, azt látom. Buksi! Ff-ff! (fütyülés)",
+    "Ez mi volt?",
+    "Fütyülés.",
+    "Ez? Ez nem fütyülés volt.",
+    "Jó, jó, nem tudok fütyülni. Te tudsz?",
+    "Persze! Buksi! Ff-ff! (fütyülés) Na, tessék, már jön is!",
+    "Hmm. Köszi."
+  ],
+  "question_of_the_day": "Te tudsz fütyülni?",
+  "audio_duration_seconds": 27.25,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-05-30_fütyül_DIA-461.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:57:14+00:00",
+    "source_sha256": "47d03c071f95afa34ec9735eeb07471bdd753aa0fb15f1d79ed0792900ecf747",
+    "audio_sha256": "3ee5cfe627e618758c1a0719842ac5d00699c7cdef382fc8f62af790d9739b0d",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 199,
+      "alternating_turns": false,
+      "turn_agreement": 0.5
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.934,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "fütyül",
+      "start_seconds": 0.54,
+      "end_seconds": 1.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Buksi! Buksi! Gyere ide!",
+      "start_seconds": 1.86,
+      "end_seconds": 3.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Buksi / Boksi!; Buksi / Boksi,",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 276
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem hall.",
+      "start_seconds": 4.18,
+      "end_seconds": 5.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 125
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, azt látom. Buksi! Ff-ff! (fütyülés)",
+      "start_seconds": 5.37,
+      "end_seconds": 8.34,
+      "word_match_coverage": 0.571,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: Buksi / Boksi!",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 197,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Igen, azt látom. Búxi!",
+        "score": 0.811,
+        "previous_start": 5.34,
+        "previous_end": 7.37,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez mi volt?",
+      "start_seconds": 9.57,
+      "end_seconds": 10.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 265
+    },
+    {
+      "kind": "dialogue",
+      "text": "Fütyülés.",
+      "start_seconds": 10.99,
+      "end_seconds": 11.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 277
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez? Ez nem fütyülés volt.",
+      "start_seconds": 12.29,
+      "end_seconds": 14.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, jó, nem tudok fütyülni. Te tudsz?",
+      "start_seconds": 14.94,
+      "end_seconds": 17.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze! Buksi! Ff-ff! (fütyülés) Na, tessék, már jön is!",
+      "start_seconds": 17.49,
+      "end_seconds": 22.43,
+      "word_match_coverage": 0.7,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: Buksi / Boksi!",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 209,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Persze! Búcsí! A Tessék, már jön is!",
+        "score": 0.877,
+        "previous_start": 17.49,
+        "previous_end": 22.43,
+        "method": "phrase"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm. Köszi.",
+      "start_seconds": 23.21,
+      "end_seconds": 23.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Hmm / Hm,"
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te tudsz fütyülni?",
+      "start_seconds": 24.89,
+      "end_seconds": 25.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 93
+    }
+  ]
+}

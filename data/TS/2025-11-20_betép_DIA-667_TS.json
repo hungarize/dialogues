@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-667",
+  "title": "betép",
+  "audio_filename": "2025-11-20_betép_DIA-667.mp3",
+  "source_page_url": "https://app.notion.com/p/bet-p-2aa8e65dfc5880d9b991dff6898590f7",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mi a pálya, Ervin?",
+    "Minden szar. Anyám tiszta ideg, mer a Herczeg meg akar buktatni fizikából.",
+    "Az öreg Herczeg prof mindenkit csak rémisztget, de nem fog meghúzni. No para, tesó.",
+    "Nemtom. Nagyon buktatós vibe-ja van. Kicsit cink, szerintem.",
+    "Nincs kedved betépni?",
+    "Tesóóóó! Mér, van füved? Honnan?",
+    "A Sajtostól. A Sajtosnál mindig van egy kis extra cucc.",
+    "És csak úgy adott belőle?",
+    "Már ő is be volt tépve. Szerintem nem is fogta, hogy mi történik.",
+    "Beszarás, gec!",
+    "Na, kérsz?",
+    "Ja, ja. Csapassuk! Csak utána menjünk valami szellősebb helyre! Ha anyámék megszimatolják rajtam a füvet, akkor biztos ki leszek baszva otthonról."
+  ],
+  "question_of_the_day": "Te csináltál valamilyen tiltott dolgot, amikor tinédzser voltál?",
+  "audio_duration_seconds": 50.162,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-11-20_betép_DIA-667.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T00:51:56+00:00",
+    "source_sha256": "d6b47e15f0a4de03c5bdf1ac79241a0545eb7b38036d8956239bce7cc22e8f48",
+    "audio_sha256": "9d51305a6b590c334f1f6667854299fa470cfc6d76cc6ab9f2da7ee69524ba70",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.928,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ó,",
+        "start_seconds": 8.521,
+        "end_seconds": 8.702
+      },
+      {
+        "text": "tudom.",
+        "start_seconds": 14.243,
+        "end_seconds": 14.645
+      },
+      {
+        "text": "Hát,",
+        "start_seconds": 28.26,
+        "end_seconds": 28.441
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "betép",
+      "start_seconds": 0.62,
+      "end_seconds": 1.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi a pálya, Ervin?",
+      "start_seconds": 1.75,
+      "end_seconds": 3.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: pálya / pelye,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "Minden szar. Anyám tiszta ideg, mer a Herczeg meg akar buktatni fizikából.",
+      "start_seconds": 3.5,
+      "end_seconds": 8.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: mer / mert; Herczeg / herceg",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az öreg Herczeg prof mindenkit csak rémisztget, de nem fog meghúzni. No para, tesó.",
+      "start_seconds": 8.46,
+      "end_seconds": 13.51,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Not recognized: prof, No | Written / recognized: Herczeg / hercegprof; rémisztget / rémizget,; para / nópara,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 231
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nemtom. Nagyon buktatós vibe-ja van. Kicsit cink, szerintem.",
+      "start_seconds": 13.81,
+      "end_seconds": 18.0,
+      "word_match_coverage": 0.889,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Not recognized: vibe | Written / recognized: Nemtom / Nem; ja / vájbja",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs kedved betépni?",
+      "start_seconds": 18.25,
+      "end_seconds": 19.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 289
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tesóóóó! Mér, van füved? Honnan?",
+      "start_seconds": 19.74,
+      "end_seconds": 22.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Tesóóóó / Tesó,; Mér / miért?",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 157
+    },
+    {
+      "kind": "dialogue",
+      "text": "A Sajtostól. A Sajtosnál mindig van egy kis extra cucc.",
+      "start_seconds": 23.14,
+      "end_seconds": 26.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Sajtosnál / sajtostnál",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199
+    },
+    {
+      "kind": "dialogue",
+      "text": "És csak úgy adott belőle?",
+      "start_seconds": 26.99,
+      "end_seconds": 28.45,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: úgy | Written / recognized: adott / újadod",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 117
+    },
+    {
+      "kind": "dialogue",
+      "text": "Már ő is be volt tépve. Szerintem nem is fogta, hogy mi történik.",
+      "start_seconds": 29.14,
+      "end_seconds": 32.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: mi / mit",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Beszarás, gec!",
+      "start_seconds": 33.17,
+      "end_seconds": 34.33,
+      "word_match_coverage": 0.5,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Beszarás / Beszarásgátsz.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Beszadás gát!",
+        "score": 0.727,
+        "previous_start": 33.66,
+        "previous_end": 34.35,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, kérsz?",
+      "start_seconds": 34.61,
+      "end_seconds": 35.29,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ja, ja. Csapassuk! Csak utána menjünk valami szellősebb helyre! Ha anyámék megszimatolják rajtam a füvet, akkor biztos ki leszek baszva otthonról.",
+      "start_seconds": 35.55,
+      "end_seconds": 44.14,
+      "word_match_coverage": 0.952,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Not recognized: ki | Written / recognized: Ja / Jaj,; ja / jaj,; leszek / kileszek",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te csináltál valamilyen tiltott dolgot, amikor tinédzser voltál?",
+      "start_seconds": 45.58,
+      "end_seconds": 49.16,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: tinédzser / tínédzsed",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 205
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-780",
+  "title": "melltartó",
+  "audio_filename": "2026-04-22_melltartó_DIA-780.mp3",
+  "source_page_url": "https://app.notion.com/p/melltart-3008e65dfc58806ba95ffe04087b0a31",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nézd! Akciósak a fehérneműk. Úgyis szükségem van néhány új melltartóra.",
+    "Ehhez mit szólsz? Féláron van.",
+    "Megvesztél? Nem veszek ilyen melltartót!",
+    "Miért nem?",
+    "Mert túl kihívó. Ilyet a nők a pornófilmekben hordanak.",
+    "Nem akarlak kiábrándítani életem, de a pornófilmekben a nőkön nincs melltartó.",
+    "Akkor is túl…",
+    "Kurvás?",
+    "Az!",
+    "Hát, egy kicsit, de rajtam kívül ki fogja látni?",
+    "A lányok az edzőterem öltözőjében.",
+    "Felőlem azt csinálsz, amit akarsz.",
+    "Miért, neked tetszik?",
+    "Én nem hordanám, de téged minden további nélkül el tudnálak képzelni benne.",
+    "Jó, akkor veszek egyet, de csak otthon fogom felvenni.",
+    "Nincs ellenvetésem.",
+    "Azt sejtettem."
+  ],
+  "question_of_the_day": "Szoktál akciósan ruhát vásárolni?",
+  "audio_duration_seconds": 61.154,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-04-22_melltartó_DIA-780.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T02:27:25+00:00",
+    "source_sha256": "01b583e7aaeee828e9a3a5d6d3bba6a2d9d44609dfb2c31dec6813745e3a374c",
+    "audio_sha256": "1b0d3ba183af6ac4f7b2879ba60cc82b492035d6546d7205bb59811b4896d504",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 144,
+      "alternating_turns": false,
+      "turn_agreement": 0.786
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "fehér",
+        "start_seconds": 4.074,
+        "end_seconds": 4.437
+      },
+      {
+        "text": "Fél",
+        "start_seconds": 9.614,
+        "end_seconds": 9.816
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 32.121,
+        "end_seconds": 32.403
+      },
+      {
+        "text": "De",
+        "start_seconds": 38.946,
+        "end_seconds": 39.087
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 41.001,
+        "end_seconds": 41.161
+      },
+      {
+        "text": "Köszönöm,",
+        "start_seconds": 59.18,
+        "end_seconds": 60.029
+      },
+      {
+        "text": "hogy",
+        "start_seconds": 60.231,
+        "end_seconds": 60.372
+      },
+      {
+        "text": "megnézted!",
+        "start_seconds": 60.413,
+        "end_seconds": 61.12
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "melltartó",
+      "start_seconds": 0.54,
+      "end_seconds": 1.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: melltartó / Meltartó.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nézd! Akciósak a fehérneműk. Úgyis szükségem van néhány új melltartóra.",
+      "start_seconds": 2.64,
+      "end_seconds": 7.7,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: fehérneműk / neműk.; melltartóra / meltartóra.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ehhez mit szólsz? Féláron van.",
+      "start_seconds": 8.56,
+      "end_seconds": 10.47,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Féláron / áron",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 90
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megvesztél? Nem veszek ilyen melltartót!",
+      "start_seconds": 10.82,
+      "end_seconds": 13.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: melltartót / meltartót.",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem?",
+      "start_seconds": 13.7,
+      "end_seconds": 14.36,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 88
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mert túl kihívó. Ilyet a nők a pornófilmekben hordanak.",
+      "start_seconds": 14.91,
+      "end_seconds": 18.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem akarlak kiábrándítani életem, de a pornófilmekben a nőkön nincs melltartó.",
+      "start_seconds": 19.46,
+      "end_seconds": 24.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: kiábrándítani / kievrendíteni; melltartó / meltartó.",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    },
+    {
+      "kind": "dialogue",
+      "text": "Akkor is túl…",
+      "start_seconds": 24.48,
+      "end_seconds": 25.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 225
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kurvás?",
+      "start_seconds": 25.94,
+      "end_seconds": 26.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az!",
+      "start_seconds": 26.97,
+      "end_seconds": 27.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, egy kicsit, de rajtam kívül ki fogja látni?",
+      "start_seconds": 28.11,
+      "end_seconds": 32.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 148
+    },
+    {
+      "kind": "dialogue",
+      "text": "A lányok az edzőterem öltözőjében.",
+      "start_seconds": 32.35,
+      "end_seconds": 34.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felőlem azt csinálsz, amit akarsz.",
+      "start_seconds": 36.22,
+      "end_seconds": 38.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért, neked tetszik?",
+      "start_seconds": 39.23,
+      "end_seconds": 40.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 204
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én nem hordanám, de téged minden további nélkül el tudnálak képzelni benne.",
+      "start_seconds": 41.62,
+      "end_seconds": 47.0,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jó, akkor veszek egyet, de csak otthon fogom felvenni.",
+      "start_seconds": 48.05,
+      "end_seconds": 51.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 14,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 208
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nincs ellenvetésem.",
+      "start_seconds": 51.94,
+      "end_seconds": 53.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Azt sejtettem.",
+      "start_seconds": 53.74,
+      "end_seconds": 54.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szoktál akciósan ruhát vásárolni?",
+      "start_seconds": 56.01,
+      "end_seconds": 58.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

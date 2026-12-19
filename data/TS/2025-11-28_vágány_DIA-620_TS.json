@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-620",
+  "title": "vágány",
+  "audio_filename": "2025-11-28_vágány_DIA-620.mp3",
+  "source_page_url": "https://app.notion.com/p/v-g-ny-2848e65dfc5880e0a2e1fa48aed4dd02",
+  "language": "hu",
+  "dialogue_lines": [
+    "Miért ilyen lassú ez a busz?",
+    "Nyugi, mindjárt ott vagyunk.",
+    "És mindjárt megy a vonat. Nem fogjuk elérni.",
+    "Nyugi, minden rendben lesz. Hányas vágányról indul?",
+    "Honnan a fenéből tudjam?",
+    "Nyugi, nem kell pánikolni. Megnézem a neten.",
+    "Miért nem tud időben jönni a busz. Mindig késik.",
+    "Na, az egyes vágányról indul. Az jó, mert közel van.",
+    "Legközelebb autóval megyünk."
+  ],
+  "question_of_the_day": "Te gyakran utazol vonattal?",
+  "audio_duration_seconds": 37.498,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-11-28_vágány_DIA-620.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:03:35+00:00",
+    "source_sha256": "3364f4288bea38108f3df77cbe2a8a4b30f104998c22c90130605cc25b331104",
+    "audio_sha256": "f05c1996d3c1328cf41a66ad39eaede7947042d23307c4def64ac313253b2c0e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 0.889
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "Ne,",
+        "start_seconds": 30.843,
+        "end_seconds": 31.105
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "vágány",
+      "start_seconds": 0.54,
+      "end_seconds": 1.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért ilyen lassú ez a busz?",
+      "start_seconds": 2.88,
+      "end_seconds": 4.65,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, mindjárt ott vagyunk.",
+      "start_seconds": 4.9,
+      "end_seconds": 6.8,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 239
+    },
+    {
+      "kind": "dialogue",
+      "text": "És mindjárt megy a vonat. Nem fogjuk elérni.",
+      "start_seconds": 7.0,
+      "end_seconds": 10.84,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 112
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, minden rendben lesz. Hányas vágányról indul?",
+      "start_seconds": 11.17,
+      "end_seconds": 14.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: Hányas / Hányos",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 186
+    },
+    {
+      "kind": "dialogue",
+      "text": "Honnan a fenéből tudjam?",
+      "start_seconds": 15.1,
+      "end_seconds": 16.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 152
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nyugi, nem kell pánikolni. Megnézem a neten.",
+      "start_seconds": 17.31,
+      "end_seconds": 21.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "dialogue",
+      "text": "Miért nem tud időben jönni a busz. Mindig késik.",
+      "start_seconds": 21.63,
+      "end_seconds": 25.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, az egyes vágányról indul. Az jó, mert közel van.",
+      "start_seconds": 26.31,
+      "end_seconds": 30.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 190
+    },
+    {
+      "kind": "dialogue",
+      "text": "Legközelebb autóval megyünk.",
+      "start_seconds": 31.53,
+      "end_seconds": 33.51,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 89
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran utazol vonattal?",
+      "start_seconds": 35.09,
+      "end_seconds": 36.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 230
+    }
+  ]
+}

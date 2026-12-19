@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-999",
+  "title": "rokonszenves",
+  "audio_filename": "2024-02-29_rokonszenves_DIA-999.mp3",
+  "source_page_url": "https://app.notion.com/p/rokonszenves-3e1f89e93c6048ce8635f9c334d3863a",
+  "language": "hu",
+  "dialogue_lines": [
+    "Találkoztál már az új recepciós kollégával?",
+    "Igen, Mártának hívják. Nagyon rokonszenvesnek tűnik.",
+    "Hát, az előzőnél csak szimpatikusabb lehet.",
+    "Kire gondolsz? Tamásra?",
+    "Nem, Tamással nem volt semmi baj. Jázminra gondolok.",
+    "Mi? Jázmin is tök normális volt.",
+    "Hát, velem nem. Az első találkozásunkkor azt mondta, szívesen megadja a fodrásza telefonszámát, mert szörnyű a hajam.",
+    "Ó. Hát, ez tényleg nem túl kedves. Bár… Á, mindegy.",
+    "Mit akartál mondani?",
+    "Hagyjuk!",
+    "Mondd csak!",
+    "Tényleg szörnyű volt a hajad tavaly.",
+    "Jaj, hagyjál már! Depressziós voltam, mert kidobott a barátnőm.",
+    "Neki sem tetszett a frizurád?"
+  ],
+  "question_of_the_day": "Neked rokonszenvesek a kollégáid?",
+  "audio_duration_seconds": 51.118,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-02-29_rokonszenves_DIA-999.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:00:52+00:00",
+    "source_sha256": "6fa1b3b24cca2d5eef1d9d98414959b356b71293c9506a11fd7f5ed6eaab0155",
+    "audio_sha256": "fb34f266924fd76a39f4f814f235800fc2fc9ee0a32639c2523c6185fc80c533",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 168,
+      "alternating_turns": false,
+      "turn_agreement": 0.786
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szembes.",
+        "start_seconds": 0.875,
+        "end_seconds": 1.2
+      },
+      {
+        "text": "rokon",
+        "start_seconds": 7.273,
+        "end_seconds": 7.535
+      },
+      {
+        "text": "rokon",
+        "start_seconds": 49.047,
+        "end_seconds": 49.33
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "rokonszenves",
+      "start_seconds": 0.42,
+      "end_seconds": 1.41,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: rokonszenves / Rokon",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Találkoztál már az új recepciós kollégával?",
+      "start_seconds": 2.42,
+      "end_seconds": 4.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen, Mártának hívják. Nagyon rokonszenvesnek tűnik.",
+      "start_seconds": 5.4,
+      "end_seconds": 8.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: rokonszenvesnek / szembesnek",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 163
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, az előzőnél csak szimpatikusabb lehet.",
+      "start_seconds": 8.7,
+      "end_seconds": 11.35,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kire gondolsz? Tamásra?",
+      "start_seconds": 11.66,
+      "end_seconds": 13.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 164
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem, Tamással nem volt semmi baj. Jázminra gondolok.",
+      "start_seconds": 13.23,
+      "end_seconds": 17.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Tamással / Tamásra; Jázminra / Jászmira",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Jázmin is tök normális volt.",
+      "start_seconds": 17.29,
+      "end_seconds": 19.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "recognition_notes": "Written / recognized: Jázmin / Jászmin",
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát, velem nem. Az első találkozásunkkor azt mondta, szívesen megadja a fodrásza telefonszámát, mert szörnyű a hajam.",
+      "start_seconds": 19.83,
+      "end_seconds": 28.56,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 137
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó. Hát, ez tényleg nem túl kedves. Bár… Á, mindegy.",
+      "start_seconds": 29.03,
+      "end_seconds": 34.13,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit akartál mondani?",
+      "start_seconds": 34.54,
+      "end_seconds": 36.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hagyjuk!",
+      "start_seconds": 36.21,
+      "end_seconds": 36.54,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 342
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mondd csak!",
+      "start_seconds": 36.99,
+      "end_seconds": 37.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 130
+    },
+    {
+      "kind": "dialogue",
+      "text": "Tényleg szörnyű volt a hajad tavaly.",
+      "start_seconds": 38.56,
+      "end_seconds": 40.44,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 299
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, hagyjál már! Depressziós voltam, mert kidobott a barátnőm.",
+      "start_seconds": 40.52,
+      "end_seconds": 45.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 123
+    },
+    {
+      "kind": "dialogue",
+      "text": "Neki sem tetszett a frizurád?",
+      "start_seconds": 45.92,
+      "end_seconds": 47.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 218
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked rokonszenvesek a kollégáid?",
+      "start_seconds": 48.6,
+      "end_seconds": 50.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "recognition_notes": "Written / recognized: rokonszenvesek / szemvesek",
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-529",
+  "title": "Most ugrik a majom a vízbe!",
+  "audio_filename": "2025-07-23_most-ugrik-a-majom-a-vízbe_DIA-529.mp3",
+  "source_page_url": "https://app.notion.com/p/Most-ugrik-a-majom-a-v-zbe-2378e65dfc5880b09dd9c963f151f71d",
+  "language": "hu",
+  "dialogue_lines": [
+    "Hú, nagyon érdekesen néz ki a pizzád!",
+    "Ugye? Egy kicsit félek megkóstolni.",
+    "Mi is van rajta?",
+    "Valami fehérboros szósz, karamellizált hagyma, szőlő, gyöngyhagyma, zöldalma, növényi feta… asszem ennyi.",
+    "Nagyon extrémen hangzik.",
+    "Igen.",
+    "Na, milyen?",
+    "Még csak a tésztáját kóstoltam meg, de az finom. Most ugrik a majom a vízbe…",
+    "Na?",
+    "Mmm, ez mennyei! Úristen!",
+    "Megkóstolhatom?",
+    "Persze!",
+    "Hmm. Tényleg finom. De az enyém jobb. Kérsz?",
+    "Az milyen is?",
+    "Nemtom. Valami kávés BBQ-s.",
+    "Ez mi rajta?",
+    "Narancs. Meg gomba.",
+    "Hú, ez sem mindennapi!"
+  ],
+  "question_of_the_day": "Te szeretsz nem mindennapi ételeket megkóstolni?",
+  "audio_duration_seconds": 62.829,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-07-23_most-ugrik-a-majom-a-vízbe_DIA-529.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T23:44:19+00:00",
+    "source_sha256": "c21c5a53b82d8da35d21a14c27aba8ef411c77edf9c6f682f7166006670cd6a1",
+    "audio_sha256": "892dcee3d643ea943efae920f4a8c76d5858675fb3001ce3f1b04170ad27346e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 158,
+      "alternating_turns": true,
+      "turn_agreement": 0.938
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.968,
+    "unmatched_recognized_words": [
+      {
+        "text": "De",
+        "start_seconds": 29.407,
+        "end_seconds": 29.508
+      },
+      {
+        "text": "nagyjai,",
+        "start_seconds": 35.072,
+        "end_seconds": 35.676
+      },
+      {
+        "text": "Ööö,",
+        "start_seconds": 47.442,
+        "end_seconds": 47.924
+      },
+      {
+        "text": "tudom,",
+        "start_seconds": 48.466,
+        "end_seconds": 48.788
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "Most ugrik a majom a vízbe!",
+      "start_seconds": 0.68,
+      "end_seconds": 2.23,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 189
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, nagyon érdekesen néz ki a pizzád!",
+      "start_seconds": 3.57,
+      "end_seconds": 6.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ugye? Egy kicsit félek megkóstolni.",
+      "start_seconds": 6.51,
+      "end_seconds": 9.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 212
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi is van rajta?",
+      "start_seconds": 9.64,
+      "end_seconds": 10.81,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 110
+    },
+    {
+      "kind": "dialogue",
+      "text": "Valami fehérboros szósz, karamellizált hagyma, szőlő, gyöngyhagyma, zöldalma, növényi feta… asszem ennyi.",
+      "start_seconds": 11.29,
+      "end_seconds": 20.76,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagyon extrémen hangzik.",
+      "start_seconds": 21.0,
+      "end_seconds": 22.48,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: extrémen / extrémben",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen.",
+      "start_seconds": 22.58,
+      "end_seconds": 23.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 224
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, milyen?",
+      "start_seconds": 24.35,
+      "end_seconds": 25.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 121
+    },
+    {
+      "kind": "dialogue",
+      "text": "Még csak a tésztáját kóstoltam meg, de az finom. Most ugrik a majom a vízbe…",
+      "start_seconds": 25.86,
+      "end_seconds": 31.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 183
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na?",
+      "start_seconds": 32.32,
+      "end_seconds": 32.82,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mmm, ez mennyei! Úristen!",
+      "start_seconds": 33.57,
+      "end_seconds": 36.67,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: Mmm / Hmm,; ez / az",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 199,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "M. Ezt mennyi fúrisztam.",
+        "score": 0.737,
+        "previous_start": 33.57,
+        "previous_end": 36.67,
+        "method": "checked by Claude"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Megkóstolhatom?",
+      "start_seconds": 37.15,
+      "end_seconds": 38.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "male",
+      "speaker_confidence": "low",
+      "speaker_note": "Pitch sounds female; labelled by turn order. Worth a listen.",
+      "speaker_pitch_hz": 160
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze!",
+      "start_seconds": 38.44,
+      "end_seconds": 38.96,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hmm. Tényleg finom. De az enyém jobb. Kérsz?",
+      "start_seconds": 40.14,
+      "end_seconds": 45.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 141
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az milyen is?",
+      "start_seconds": 46.13,
+      "end_seconds": 46.95,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 13,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 223
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nemtom. Valami kávés BBQ-s.",
+      "start_seconds": 47.29,
+      "end_seconds": 51.76,
+      "word_match_coverage": 0.6,
+      "needs_review": false,
+      "line_index": 14,
+      "recognition_notes": "Written / recognized: Nemtom / nem; kávés / kávés-barbekius.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 102,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Ööö... nem tudom. Valami... Kávés barbekius.",
+        "score": 0.769,
+        "previous_start": 48.05,
+        "previous_end": 51.78,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez mi rajta?",
+      "start_seconds": 52.38,
+      "end_seconds": 53.31,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 15,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 232
+    },
+    {
+      "kind": "dialogue",
+      "text": "Narancs. Meg gomba.",
+      "start_seconds": 53.89,
+      "end_seconds": 55.67,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 16,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 133
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, ez sem mindennapi!",
+      "start_seconds": 55.81,
+      "end_seconds": 57.77,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 17,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 185
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szeretsz nem mindennapi ételeket megkóstolni?",
+      "start_seconds": 59.13,
+      "end_seconds": 62.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    }
+  ]
+}

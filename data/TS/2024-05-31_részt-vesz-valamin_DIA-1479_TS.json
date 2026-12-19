@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1479",
+  "title": "részt vesz valamin",
+  "audio_filename": "2024-05-31_részt-vesz-valamin_DIA-1479.mp3",
+  "source_page_url": "https://app.notion.com/p/r-szt-vesz-valamin-fecda18b308f4f15837ee37e7ddcffae",
+  "language": "hu",
+  "dialogue_lines": [
+    "Nagy hírem van!",
+    "Na, mesélj!",
+    "Szeptemberben részt veszek egy versenyen.",
+    "Milyen versenyen?",
+    "Egy futóversenyen!",
+    "Ez most komoly?",
+    "Igen. Miért olyan meglepő ez? Már 3 hónapja rendszeresen futok.",
+    "Én azt mondanám, hogy még CSAK három hónapja futsz rendszeresen.",
+    "Nem maratonra készülök, nyugi! A 7 km-es távra jelentkeztem.",
+    "És most hány kilométereket futsz?",
+    "Hát… A rekordom 4 km. De még van 5 hónapom felkészülni!",
+    "Június van. Kevesebb mint 4 hónapod van.",
+    "Mi? Basszus, elszámoltam a hónapokat. Nem baj, az is elég lesz!"
+  ],
+  "question_of_the_day": "Vettél már részt valamilyen sportversenyen?",
+  "audio_duration_seconds": 47.299,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2024-05-31_részt-vesz-valamin_DIA-1479.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T18:58:33+00:00",
+    "source_sha256": "6987a1d8610d00458d2775b4e03602c9d2ca08ad8a9ee54171ef50a4e43957d0",
+    "audio_sha256": "9443621997231e14e8f5fe73bcd6dc27bdb673c47b78b7a174f78b0e00e49cfc",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 140,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.981,
+    "unmatched_recognized_words": [
+      {
+        "text": "kilométeres",
+        "start_seconds": 24.213,
+        "end_seconds": 24.916
+      },
+      {
+        "text": "kilométer,",
+        "start_seconds": 31.087,
+        "end_seconds": 31.81
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "részt vesz valamin",
+      "start_seconds": 0.43,
+      "end_seconds": 1.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nagy hírem van!",
+      "start_seconds": 2.16,
+      "end_seconds": 3.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 153
+    },
+    {
+      "kind": "dialogue",
+      "text": "Na, mesélj!",
+      "start_seconds": 3.39,
+      "end_seconds": 4.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 118
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szeptemberben részt veszek egy versenyen.",
+      "start_seconds": 4.87,
+      "end_seconds": 7.5,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 216
+    },
+    {
+      "kind": "dialogue",
+      "text": "Milyen versenyen?",
+      "start_seconds": 7.77,
+      "end_seconds": 8.97,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 91
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egy futóversenyen!",
+      "start_seconds": 9.11,
+      "end_seconds": 10.43,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 311
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ez most komoly?",
+      "start_seconds": 10.61,
+      "end_seconds": 11.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 92
+    },
+    {
+      "kind": "dialogue",
+      "text": "Igen. Miért olyan meglepő ez? Már 3 hónapja rendszeresen futok.",
+      "start_seconds": 11.85,
+      "end_seconds": 16.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Már / Mert; 3 / három",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 175
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én azt mondanám, hogy még CSAK három hónapja futsz rendszeresen.",
+      "start_seconds": 17.0,
+      "end_seconds": 21.08,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem maratonra készülök, nyugi! A 7 km-es távra jelentkeztem.",
+      "start_seconds": 21.65,
+      "end_seconds": 26.07,
+      "word_match_coverage": 0.8,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Not recognized: km, es",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "És most hány kilométereket futsz?",
+      "start_seconds": 26.82,
+      "end_seconds": 28.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát… A rekordom 4 km. De még van 5 hónapom felkészülni!",
+      "start_seconds": 29.44,
+      "end_seconds": 34.42,
+      "word_match_coverage": 0.909,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Not recognized: km | Written / recognized: 4 / négy; 5 / öt; hónapom / hónapon",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Június van. Kevesebb mint 4 hónapod van.",
+      "start_seconds": 34.71,
+      "end_seconds": 37.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "recognition_notes": "Written / recognized: 4 / négy",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mi? Basszus, elszámoltam a hónapokat. Nem baj, az is elég lesz!",
+      "start_seconds": 38.12,
+      "end_seconds": 43.11,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "closing_question",
+      "text": "Vettél már részt valamilyen sportversenyen?",
+      "start_seconds": 43.97,
+      "end_seconds": 46.55,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-704",
+  "title": "káposzta",
+  "audio_filename": "2025-12-04_káposzta_DIA-704.mp3",
+  "source_page_url": "https://app.notion.com/p/k-poszta-2be8e65dfc58809f969ef2bc2bdedd84",
+  "language": "hu",
+  "dialogue_lines": [
+    "Mit szoktatok enni karácsonykor?",
+    "Halászlét és töltött káposztát.",
+    "Juj… egyiket sem szeretem.",
+    "Nem szereted a töltött káposztát? Hát milyen magyar vagy te?",
+    "Áh, az én gyomrom nem magyar. Inkább olasz.",
+    "Semmilyen káposztás ételt nem szeretsz?",
+    "Nem igazán. Amikor kicsi voltam, a nagymamám sokszor csinált káposztás tésztát és káposztalevest; rájuk sem bírok nézni.",
+    "Juj, a káposztás tészta mondjuk tényleg szörnyű.",
+    "Borzalmas. Tavaly meg a nagynéném káposztás rétest csinált karácsonykor. Nem mertem megkóstolni.",
+    "Úúú, a káposztás rétes mennyei! Imádom.",
+    "Ízlések és pofonok… Én maradok inkább a Penne Arrabiatánál"
+  ],
+  "question_of_the_day": "Te szereted a káposztát? Milyen káposztás magyar ételt ettél már?",
+  "audio_duration_seconds": 50.046,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-12-04_káposzta_DIA-704.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-19T01:10:39+00:00",
+    "source_sha256": "40d551d1d350f3971e7a04857e573f159c29585d99a979faf2db6077f8d5061e",
+    "audio_sha256": "620b9e5bdd9e3b33af2e9d95dac1a999aeef7224f31bd2ffe4cfb13f0953a19b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 139,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 0.965,
+    "unmatched_recognized_words": [
+      {
+        "text": "Őj,",
+        "start_seconds": 6.604,
+        "end_seconds": 7.069
+      },
+      {
+        "text": "Hú,",
+        "start_seconds": 17.22,
+        "end_seconds": 17.502
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "káposzta",
+      "start_seconds": 0.49,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Mit szoktatok enni karácsonykor?",
+      "start_seconds": 1.83,
+      "end_seconds": 3.57,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Halászlét és töltött káposztát.",
+      "start_seconds": 4.36,
+      "end_seconds": 6.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 132
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juj… egyiket sem szeretem.",
+      "start_seconds": 6.1,
+      "end_seconds": 8.22,
+      "word_match_coverage": 0.75,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: sem / se",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187,
+      "auto_review": {
+        "result": "confirmed",
+        "heard": "Öööj, egyiket se szeretem.",
+        "score": 0.857,
+        "previous_start": 7.08,
+        "previous_end": 8.24,
+        "method": "placed between neighbours"
+      }
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted a töltött káposztát? Hát milyen magyar vagy te?",
+      "start_seconds": 8.4,
+      "end_seconds": 11.49,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Áh, az én gyomrom nem magyar. Inkább olasz.",
+      "start_seconds": 11.58,
+      "end_seconds": 14.69,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Áh / Eh,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Semmilyen káposztás ételt nem szeretsz?",
+      "start_seconds": 15.0,
+      "end_seconds": 17.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem igazán. Amikor kicsi voltam, a nagymamám sokszor csinált káposztás tésztát és káposztalevest; rájuk sem bírok nézni.",
+      "start_seconds": 17.54,
+      "end_seconds": 25.72,
+      "word_match_coverage": 0.941,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Not recognized: tésztát | Written / recognized: káposztás / káposztástésztát",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 198
+    },
+    {
+      "kind": "dialogue",
+      "text": "Juj, a káposztás tészta mondjuk tényleg szörnyű.",
+      "start_seconds": 26.24,
+      "end_seconds": 29.0,
+      "word_match_coverage": 0.857,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Not recognized: tészta | Written / recognized: Juj / Júj,; káposztás / káposztástészta",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Borzalmas. Tavaly meg a nagynéném káposztás rétest csinált karácsonykor. Nem mertem megkóstolni.",
+      "start_seconds": 29.26,
+      "end_seconds": 36.06,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 193
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úúú, a káposztás rétes mennyei! Imádom.",
+      "start_seconds": 36.44,
+      "end_seconds": 39.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 99
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ízlések és pofonok… Én maradok inkább a Penne Arrabiatánál",
+      "start_seconds": 39.67,
+      "end_seconds": 44.19,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "recognition_notes": "Written / recognized: Ízlések / Iszlések; Arrabiatánál / arabiátánál.",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 201
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szereted a káposztát? Milyen káposztás magyar ételt ettél már?",
+      "start_seconds": 45.42,
+      "end_seconds": 49.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 98
+    }
+  ]
+}

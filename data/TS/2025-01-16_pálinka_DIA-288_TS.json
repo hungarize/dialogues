@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-288",
+  "title": "pálinka",
+  "audio_filename": "2025-01-16_pálinka_DIA-288.mp3",
+  "source_page_url": "https://app.notion.com/p/p-linka-17b8e65dfc58809580f1dcb23fff0798",
+  "language": "hu",
+  "dialogue_lines": [
+    "Iszunk valamit?",
+    "Oké.",
+    "Van nagyon finom házi barackpálinkám. Az jó lesz?",
+    "Jaj, én nem szeretem a pálinkát.",
+    "Nem szereted a pálinkát? Hogy lehet, hogy nem szereted a pálinkát?",
+    "Túl erős. Csak az alkoholt érzem.",
+    "Hát milyen magyar vagy te?",
+    "Úgy tűnik, nem minden magyar szereti az erős italokat."
+  ],
+  "question_of_the_day": "Szereted a pálinkát?",
+  "audio_duration_seconds": 24.94,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-01-16_pálinka_DIA-288.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T21:28:39+00:00",
+    "source_sha256": "b878481ed23903b652a77f581d9c59e4bac253d34fbe7a7a4893ecf7c2ff72cf",
+    "audio_sha256": "181cc494072278d3bc963888f595efba1a6fe6a9abcb6284e07359e42dc9389b",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "barack",
+        "start_seconds": 6.029,
+        "end_seconds": 6.331
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "pálinka",
+      "start_seconds": 0.68,
+      "end_seconds": 1.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 188
+    },
+    {
+      "kind": "dialogue",
+      "text": "Iszunk valamit?",
+      "start_seconds": 2.47,
+      "end_seconds": 3.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 104
+    },
+    {
+      "kind": "dialogue",
+      "text": "Oké.",
+      "start_seconds": 3.74,
+      "end_seconds": 4.18,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "low"
+    },
+    {
+      "kind": "dialogue",
+      "text": "Van nagyon finom házi barackpálinkám. Az jó lesz?",
+      "start_seconds": 4.75,
+      "end_seconds": 7.88,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "recognition_notes": "Written / recognized: barackpálinkám / pálinkám,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 96
+    },
+    {
+      "kind": "dialogue",
+      "text": "Jaj, én nem szeretem a pálinkát.",
+      "start_seconds": 8.18,
+      "end_seconds": 10.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem szereted a pálinkát? Hogy lehet, hogy nem szereted a pálinkát?",
+      "start_seconds": 10.46,
+      "end_seconds": 14.71,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 106
+    },
+    {
+      "kind": "dialogue",
+      "text": "Túl erős. Csak az alkoholt érzem.",
+      "start_seconds": 14.98,
+      "end_seconds": 17.33,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 237
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát milyen magyar vagy te?",
+      "start_seconds": 17.46,
+      "end_seconds": 19.01,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 136
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy tűnik, nem minden magyar szereti az erős italokat.",
+      "start_seconds": 19.55,
+      "end_seconds": 22.58,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "closing_question",
+      "text": "Szereted a pálinkát?",
+      "start_seconds": 23.31,
+      "end_seconds": 24.73,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 105
+    }
+  ]
+}

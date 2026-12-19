@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-423",
+  "title": "tériszony",
+  "audio_filename": "2025-04-29_tériszony_DIA-423.mp3",
+  "source_page_url": "https://app.notion.com/p/t-riszony-1e38e65dfc58806184bde3a2ee5f73e1",
+  "language": "hu",
+  "dialogue_lines": [
+    "Ezer éve nem sétáltam a Városligetben…",
+    "Én sem. Jó ötlet volt kijönni.",
+    "Hú, nézd!! Ott van a ballon! Nem próbáljuk ki, ha már itt vagyunk?",
+    "Te megőrültél? Tudod, hogy tériszonyom van!",
+    "De olyan szép lehet a kilátás onnan!",
+    "Az Erzsébet kilátóból is szép a kilátás, és oda sem mertem felmenni.",
+    "Naaa, légyszi! Biztos nagyon különleges élmény lenne.",
+    "Te menj csak, én megvárlak idelent.",
+    "Ahh… Nélküled nem megyek. Akkor csináljunk valami mást!",
+    "Például csónakázzunk a tavon?",
+    "Kizárt. Tudod, hogy félek a víztől.",
+    "Felmegyek veled a ballonra, ha először csónakázunk.",
+    "Hagyjuk. Inkább együnk egy fagyit!"
+  ],
+  "question_of_the_day": "Neked van tériszonyod? Kipróbálnád a városligeti ballont?",
+  "audio_duration_seconds": 50.21,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2025-04-29_tériszony_DIA-423.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T22:45:38+00:00",
+    "source_sha256": "1c46dc90a3d110f5067cd277577df6d9623f2e9390d1635417e110ac4a23ab22",
+    "audio_sha256": "992b3b9f024aa9b1fa69443f9764d40ec4317da1980fa9657583c812a12554dc",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 145,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "szív.",
+        "start_seconds": 23.238,
+        "end_seconds": 23.34
+      },
+      {
+        "text": "ide",
+        "start_seconds": 28.718,
+        "end_seconds": 28.899
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "tériszony",
+      "start_seconds": 0.45,
+      "end_seconds": 1.26,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 108
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ezer éve nem sétáltam a Városligetben…",
+      "start_seconds": 1.74,
+      "end_seconds": 4.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 207
+    },
+    {
+      "kind": "dialogue",
+      "text": "Én sem. Jó ötlet volt kijönni.",
+      "start_seconds": 4.4,
+      "end_seconds": 6.46,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 103
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hú, nézd!! Ott van a ballon! Nem próbáljuk ki, ha már itt vagyunk?",
+      "start_seconds": 6.57,
+      "end_seconds": 10.89,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 222
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te megőrültél? Tudod, hogy tériszonyom van!",
+      "start_seconds": 11.16,
+      "end_seconds": 14.79,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 113
+    },
+    {
+      "kind": "dialogue",
+      "text": "De olyan szép lehet a kilátás onnan!",
+      "start_seconds": 14.91,
+      "end_seconds": 17.14,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Az Erzsébet kilátóból is szép a kilátás, és oda sem mertem felmenni.",
+      "start_seconds": 17.52,
+      "end_seconds": 22.17,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 93
+    },
+    {
+      "kind": "dialogue",
+      "text": "Naaa, légyszi! Biztos nagyon különleges élmény lenne.",
+      "start_seconds": 22.27,
+      "end_seconds": 26.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Naaa / Na,; légyszi / légy",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "dialogue",
+      "text": "Te menj csak, én megvárlak idelent.",
+      "start_seconds": 26.95,
+      "end_seconds": 29.32,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: idelent / lent.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ahh… Nélküled nem megyek. Akkor csináljunk valami mást!",
+      "start_seconds": 29.4,
+      "end_seconds": 32.92,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "recognition_notes": "Written / recognized: Ahh / Ah,",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 182
+    },
+    {
+      "kind": "dialogue",
+      "text": "Például csónakázzunk a tavon?",
+      "start_seconds": 33.22,
+      "end_seconds": 35.2,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "recognition_notes": "Written / recognized: csónakázzunk / csónakázunk",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 124
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kizárt. Tudod, hogy félek a víztől.",
+      "start_seconds": 35.37,
+      "end_seconds": 37.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 10,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Felmegyek veled a ballonra, ha először csónakázunk.",
+      "start_seconds": 38.46,
+      "end_seconds": 41.86,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 11,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 119
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hagyjuk. Inkább együnk egy fagyit!",
+      "start_seconds": 42.16,
+      "end_seconds": 44.1,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 12,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 187
+    },
+    {
+      "kind": "closing_question",
+      "text": "Neked van tériszonyod? Kipróbálnád a városligeti ballont?",
+      "start_seconds": 45.52,
+      "end_seconds": 49.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 112
+    }
+  ]
+}

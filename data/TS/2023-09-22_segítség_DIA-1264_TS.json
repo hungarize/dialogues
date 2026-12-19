@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1264",
+  "title": "segítség",
+  "audio_filename": "2023-09-22_segítség_DIA-1264.mp3",
+  "source_page_url": "https://app.notion.com/p/seg-ts-g-9ae9cafc05b347ef90321e577ed84e3e",
+  "language": "hu",
+  "dialogue_lines": [
+    "Elnézést, tud segíteni?",
+    "Persze, mit keres?",
+    "Nem találom a tojást. Hol van?",
+    "A hűtő mellett van.",
+    "Öööö, melyik hűtő mellett? A húsos hűtő vagy a tejes?",
+    "A tejtermékek mellett van, a pénztár mellett.",
+    "Ó, értem. Köszönöm szépen.",
+    "Szívesen."
+  ],
+  "question_of_the_day": "Te gyakran kérsz segítséget a boltban?",
+  "audio_duration_seconds": 28.798,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2023-09-22_segítség_DIA-1264.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-18T16:54:34+00:00",
+    "source_sha256": "ef461fef60b9520ed5db66ca6ab8ac6a634a821d7f2133ddfb25e078b06b8fb1",
+    "audio_sha256": "a162aae48c2fb61504f0b1a117c0872ff5dbcce70efad5b7f3733e233c84028f",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 154,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": []
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "segítség",
+      "start_seconds": 0.98,
+      "end_seconds": 1.74,
+      "word_match_coverage": 1.0,
+      "needs_review": false
+    },
+    {
+      "kind": "dialogue",
+      "text": "Elnézést, tud segíteni?",
+      "start_seconds": 3.62,
+      "end_seconds": 5.64,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 114
+    },
+    {
+      "kind": "dialogue",
+      "text": "Persze, mit keres?",
+      "start_seconds": 5.98,
+      "end_seconds": 7.3,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 179
+    },
+    {
+      "kind": "dialogue",
+      "text": "Nem találom a tojást. Hol van?",
+      "start_seconds": 7.45,
+      "end_seconds": 9.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "A hűtő mellett van.",
+      "start_seconds": 10.15,
+      "end_seconds": 11.28,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 271
+    },
+    {
+      "kind": "dialogue",
+      "text": "Öööö, melyik hűtő mellett? A húsos hűtő vagy a tejes?",
+      "start_seconds": 11.3,
+      "end_seconds": 15.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "recognition_notes": "Written / recognized: Öööö / Őőő,",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 135
+    },
+    {
+      "kind": "dialogue",
+      "text": "A tejtermékek mellett van, a pénztár mellett.",
+      "start_seconds": 16.56,
+      "end_seconds": 19.25,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 248
+    },
+    {
+      "kind": "dialogue",
+      "text": "Ó, értem. Köszönöm szépen.",
+      "start_seconds": 20.2,
+      "end_seconds": 22.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 101
+    },
+    {
+      "kind": "dialogue",
+      "text": "Szívesen.",
+      "start_seconds": 22.79,
+      "end_seconds": 23.52,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 194
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te gyakran kérsz segítséget a boltban?",
+      "start_seconds": 24.46,
+      "end_seconds": 27.05,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 103
+    }
+  ]
+}
