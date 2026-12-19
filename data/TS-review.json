@@ -1,42 +1,37 @@
 [
   {
-    "id": "DIA-1193",
-    "title": "halászlé",
-    "why": "text and recording differ"
+    "id" : "DIA-1193",
+    "title" : "halászlé",
+    "why" : "text and recording differ"
   },
   {
-    "id": "DIA-621",
-    "title": "szívesen",
-    "why": "text and recording differ"
+    "id" : "DIA-621",
+    "title" : "szívesen",
+    "why" : "text and recording differ"
   },
   {
-    "id": "DIA-1129",
-    "title": "bor",
-    "why": "text and recording differ"
+    "id" : "DIA-1129",
+    "title" : "bor",
+    "why" : "text and recording differ"
   },
   {
-    "id": "DIA-1172",
-    "title": "ír",
-    "why": "text and recording differ"
+    "id" : "DIA-1172",
+    "title" : "ír",
+    "why" : "text and recording differ"
   },
   {
-    "id": "DIA-517",
-    "title": "egyedül",
-    "why": "text and recording differ"
+    "id" : "DIA-517",
+    "title" : "egyedül",
+    "why" : "text and recording differ"
   },
   {
-    "id": "DIA-1258",
-    "title": "pörc",
-    "why": "line 13"
+    "id" : "DIA-72",
+    "title" : "alföld",
+    "why" : "line 7"
   },
   {
-    "id": "DIA-72",
-    "title": "alföld",
-    "why": "line 7"
-  },
-  {
-    "id": "DIA-922",
-    "title": "őszül",
-    "why": "line 14"
+    "id" : "DIA-922",
+    "title" : "őszül",
+    "why" : "line 14"
   }
 ]
