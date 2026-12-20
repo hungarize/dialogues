@@ -119,6 +119,48 @@
 			})
 		}
 
+		// An exercise counts as done when the app says so (?done=1 on the
+		// address) or when this browser saw it finished before.
+		function isDone() {
+			try {
+				if (new URLSearchParams(location.search).get("done") === "1") return true
+				return localStorage.getItem("hz-exercise-done:" + slug) === "1"
+			} catch (e) { return false }
+		}
+
+		// Opens the gap-fill gradually: the blur melts away while the area
+		// grows to its full height, then the button fades out.
+		function revealGapfill(wrap, body, btn) {
+			btn.disabled = true
+			body.removeAttribute("inert")
+			body.removeAttribute("aria-hidden")
+			var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+			if (reduce) {
+				wrap.classList.remove("gapfill-hidden")
+				btn.remove()
+				return
+			}
+			var from = body.getBoundingClientRect().height
+			var to = body.scrollHeight
+			body.style.maxHeight = from + "px"
+			body.getBoundingClientRect() // lock in the starting height
+			wrap.classList.add("gapfill-opening")
+			wrap.classList.remove("gapfill-hidden")
+			body.style.maxHeight = to + "px"
+			var finished = false
+			function finish() {
+				if (finished) return
+				finished = true
+				body.style.maxHeight = ""
+				wrap.classList.remove("gapfill-opening")
+				btn.remove()
+			}
+			body.addEventListener("transitionend", function (ev) {
+				if (ev.target === body && ev.propertyName === "max-height") finish()
+			})
+			setTimeout(finish, 1300)
+		}
+
 		function section(title) {
 			var s = h("div", "section")
 			s.appendChild(h("div", "section-title", title))
@@ -158,7 +200,6 @@
 			appendMarked(row, line, null)
 			dlgSection.appendChild(row)
 		})
-		form.appendChild(dlgSection)
 
 		var wlSection = section("Szavak \u00e9s kifejez\u00e9sek \u2756 Words and expressions")
 		;(data.words || []).forEach(function (w) {
@@ -174,7 +215,24 @@
 			}
 			wlSection.appendChild(row)
 		})
-		form.appendChild(wlSection)
+
+		// The gap-fill part (dialogue + word list) stays tucked away, blurred,
+		// until the student asks for it - unless this exercise is already done.
+		var gapBody = h("div", "gapfill-body")
+		gapBody.appendChild(dlgSection)
+		gapBody.appendChild(wlSection)
+		var gapfill = h("div", "gapfill")
+		gapfill.appendChild(gapBody)
+		if (!isDone()) {
+			gapfill.classList.add("gapfill-hidden")
+			gapBody.setAttribute("inert", "")
+			gapBody.setAttribute("aria-hidden", "true")
+			var reveal = h("button", "gapfill-btn", "Show gap-fill exercise")
+			reveal.type = "button"
+			reveal.addEventListener("click", function () { revealGapfill(gapfill, gapBody, reveal) })
+			gapfill.appendChild(reveal)
+		}
+		form.appendChild(gapfill)
 
 		var group = h("div", "button-group")
 		var checkBtn = h("button", "check-btn", "Check Answers")

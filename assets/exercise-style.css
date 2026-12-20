@@ -451,3 +451,74 @@ body {
 	font-weight: bold;
 	color: var(--text-primary);
 }
+
+/* ===== GAP-FILL TUCKED AWAY UNTIL ASKED FOR =====
+   Until the student presses "Show gap-fill exercise" (or the exercise is
+   already done) the dialogue and word list are a blurred, fading preview with
+   a quiet pill button over it. Opening melts the blur and grows the area. */
+.gapfill {
+	position: relative;
+}
+
+/* The bottom fade is a registered property so it can ease away smoothly. */
+@property --gap-fade {
+	syntax: '<percentage>';
+	inherits: false;
+	initial-value: 100%;
+}
+
+.gapfill-body {
+	overflow: hidden;
+	--gap-fade: 100%;
+	-webkit-mask-image: linear-gradient(to bottom, #000 var(--gap-fade), transparent 100%);
+	mask-image: linear-gradient(to bottom, #000 var(--gap-fade), transparent 100%);
+	transition: max-height 0.9s cubic-bezier(0.22, 0.61, 0.36, 1),
+		filter 0.9s ease, opacity 0.9s ease, --gap-fade 0.9s ease;
+}
+
+.gapfill-hidden .gapfill-body {
+	max-height: 170px;
+	filter: blur(9px);
+	opacity: 0.55;
+	pointer-events: none;
+	user-select: none;
+	-webkit-user-select: none;
+	--gap-fade: 40%;
+}
+
+.gapfill-btn {
+	position: absolute;
+	top: 70px;
+	left: 50%;
+	transform: translateX(-50%);
+	padding: 10px 24px;
+	font-family: 'Lexend', sans-serif;
+	font-size: 15px;
+	font-weight: 500;
+	color: var(--text-muted);
+	background: var(--card-bg);
+	border: 1.5px solid var(--input-border);
+	border-radius: 999px;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: opacity 0.5s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gapfill-btn:hover,
+.gapfill-btn:focus-visible {
+	color: var(--text-primary);
+	border-color: var(--text-muted);
+	box-shadow: var(--card-shadow);
+}
+
+.gapfill-opening .gapfill-btn {
+	opacity: 0;
+	pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.gapfill-body,
+	.gapfill-btn {
+		transition: none;
+	}
+}

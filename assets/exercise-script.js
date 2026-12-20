@@ -48,6 +48,12 @@ function clearCelebration() {
 function celebrate() {
 	clearCelebration();
 
+	// Remember this exercise as done, so the gap-fill is not tucked away next time.
+	try {
+		var doneSlug = new URLSearchParams(location.search).get('dialogue');
+		if (doneSlug) localStorage.setItem('hz-exercise-done:' + doneSlug, '1');
+	} catch (err) { /* storage not available: nothing to remember */ }
+
 	var banner = document.createElement('div');
 	banner.id = 'celebrate-banner';
 	banner.textContent = '\u{1F389} Gratulálunk! Minden válasz helyes! \u{1F389}';
