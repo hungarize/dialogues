@@ -216,30 +216,34 @@
 			wlSection.appendChild(row)
 		})
 
-		// The gap-fill part (dialogue + word list) stays tucked away, blurred,
-		// until the student asks for it - unless this exercise is already done.
-		var gapBody = h("div", "gapfill-body")
-		gapBody.appendChild(dlgSection)
-		gapBody.appendChild(wlSection)
-		var gapfill = h("div", "gapfill")
-		gapfill.appendChild(gapBody)
-		if (!isDone()) {
-			gapfill.classList.add("gapfill-hidden")
-			gapBody.setAttribute("inert", "")
-			gapBody.setAttribute("aria-hidden", "true")
-			var reveal = h("button", "gapfill-btn", "Show gap-fill exercise")
-			reveal.type = "button"
-			reveal.addEventListener("click", function () { revealGapfill(gapfill, gapBody, reveal) })
-			gapfill.appendChild(reveal)
-		}
-		form.appendChild(gapfill)
 
 		var group = h("div", "button-group")
 		var checkBtn = h("button", "check-btn", "Check Answers")
 		checkBtn.type = "button"
 		checkBtn.setAttribute("onclick", "checkAnswers()")
 		group.appendChild(checkBtn)
-		form.appendChild(group)
+		// The gap-fill part (dialogue + word list) stays tucked away, blurred,
+		// until the student asks for it - unless this exercise is already done.
+		var gapBody = h("div", "gapfill-body")
+		gapBody.appendChild(dlgSection)
+		gapBody.appendChild(wlSection)
+		gapBody.appendChild(group)
+		var gapfill = h("div", "gapfill")
+		gapfill.appendChild(gapBody)
+		if (!isDone()) {
+			gapfill.classList.add("gapfill-hidden")
+			gapBody.setAttribute("inert", "")
+			gapBody.setAttribute("aria-hidden", "true")
+			var reveal = h("button", "gapfill-btn", "Check and show gap-fill exercise")
+			reveal.type = "button"
+			reveal.addEventListener("click", function () {
+				// Same check as the real button, then the gap-fill opens whatever the result.
+				if (typeof window.checkAnswers === "function") window.checkAnswers()
+				revealGapfill(gapfill, gapBody, reveal)
+			})
+			gapfill.appendChild(reveal)
+		}
+		form.appendChild(gapfill)
 
 		container.appendChild(form)
 
