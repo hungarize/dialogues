@@ -33,6 +33,21 @@
 		return
 	}
 
+	// The Hungarize apps keep track of finished exercises themselves and call this
+	// (also before the exercise has been drawn): the gap-fill then simply stays open.
+	var appSaysDone = false
+	window.__hzMarkDone = function () {
+		appSaysDone = true
+		var wrap = document.querySelector(".gapfill-hidden")
+		if (!wrap) return
+		var body = wrap.querySelector(".gapfill-body")
+		var btn = wrap.querySelector(".gapfill-btn")
+		body.removeAttribute("inert")
+		body.removeAttribute("aria-hidden")
+		wrap.classList.remove("gapfill-hidden")
+		if (btn) btn.remove()
+	}
+
 	fetch("data/" + slug + ".json")
 		.then(function (res) {
 			if (!res.ok) throw new Error("HTTP " + res.status)
@@ -122,6 +137,7 @@
 		// An exercise counts as done when the app says so (?done=1 on the
 		// address) or when this browser saw it finished before.
 		function isDone() {
+			if (appSaysDone) return true
 			try {
 				if (new URLSearchParams(location.search).get("done") === "1") return true
 				return localStorage.getItem("hz-exercise-done:" + slug) === "1"
