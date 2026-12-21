@@ -64,7 +64,7 @@
 
 	function loadRuntime() {
 		var s = document.createElement("script")
-		s.src = "assets/exercise-script.js"
+		s.src = "assets/exercise-script.js?v=20261221"
 		document.body.appendChild(s)
 	}
 
