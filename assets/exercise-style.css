@@ -459,6 +459,7 @@ body {
    grows the area to its full height. */
 .gapfill {
 	position: relative;
+	margin-top: 24px;
 }
 
 .gapfill-body {
@@ -485,8 +486,8 @@ body {
 }
 
 .gapfill-hidden .gapfill-body > * {
-	filter: blur(8px);
-	opacity: 0.6;
+	filter: blur(11px);
+	opacity: 0.5;
 }
 
 .gapfill-btn {
