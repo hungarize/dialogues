@@ -218,20 +218,25 @@
 		})
 
 		var wlSection = section("Szavak \u00e9s kifejez\u00e9sek \u2756 Words and expressions")
+		// One soft card, two aligned columns: the Hungarian (bold, with its gap when blanked)
+		// and the meaning (soft). The class names hz-wordcard / hz-row / hz-t / hz-g are the
+		// ones the Hungarize apps' own look already styles, so the apps keep their look.
+		var wordCard = h("div", "hz-wordcard")
 		;(data.words || []).forEach(function (w) {
-			var row = h("div", "word-item")
+			var row = h("div", "word-item hz-row")
 			var term = String(w.term)
+			var t = h("span", "hz-t")
 			if (w.blank) {
 				var marked = /\[\[.+?\]\]/.test(term) ? term : "[[" + term + "]]"
-				appendMarked(row, marked, "word-term")
-				row.appendChild(text(" = " + w.gloss))
+				appendMarked(t, marked, "word-term")
 			} else {
-				row.appendChild(h("span", "word-term", term.replace(/\[\[|\]\]/g, "")))
-				row.appendChild(text(" = " + w.gloss))
+				t.appendChild(h("span", "word-term", term.replace(/\[\[|\]\]/g, "")))
 			}
-			wlSection.appendChild(row)
+			row.appendChild(t)
+			row.appendChild(h("span", "hz-g", w.gloss))
+			wordCard.appendChild(row)
 		})
-
+		wlSection.appendChild(wordCard)
 
 		var group = h("div", "button-group")
 		var checkBtn = h("button", "check-btn", "Check Answers")

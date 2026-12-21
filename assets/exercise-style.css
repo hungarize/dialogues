@@ -527,3 +527,52 @@ body {
 		transition: none;
 	}
 }
+
+/* ===== WORD LIST: ONE SOFT CARD, TWO COLUMNS (like the apps' Reader, no stars) =====
+   The class names are shared with the Hungarize apps' own look, which restyles them. */
+.hz-wordcard {
+	display: grid;
+	grid-template-columns: fit-content(58%) 1fr;
+	gap: 8px 24px;
+	align-items: center;
+	padding: 14px 18px;
+	border-radius: 14px;
+	background: color-mix(in srgb, var(--text-primary) 6%, transparent);
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.hz-wordcard .word-item.hz-row {
+	display: contents;
+}
+
+.hz-wordcard .hz-t {
+	font-weight: 600;
+	min-width: 0;
+	color: var(--text-primary);
+}
+
+.hz-wordcard .hz-t .answer-wrapper {
+	margin: 1px 2px;
+}
+
+.hz-wordcard .hz-g {
+	color: var(--text-muted);
+	min-width: 0;
+}
+
+/* A narrow screen: the meaning goes under its word. */
+@media (max-width: 460px) {
+	.hz-wordcard {
+		grid-template-columns: 1fr;
+		gap: 2px;
+	}
+	.hz-wordcard .hz-g {
+		margin-bottom: 10px;
+	}
+}
+
+.hz-wordcard .answer-input {
+	width: 9em;
+	min-width: 0;
+}
