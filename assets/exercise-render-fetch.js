@@ -241,9 +241,11 @@
 		// The gap-fill part (dialogue + word list) stays tucked away, blurred,
 		// until the student asks for it - unless this exercise is already done.
 		var gapBody = h("div", "gapfill-body")
-		gapBody.appendChild(dlgSection)
-		gapBody.appendChild(wlSection)
-		gapBody.appendChild(group)
+		var gapInner = h("div", "gapfill-inner")
+		gapInner.appendChild(dlgSection)
+		gapInner.appendChild(wlSection)
+		gapInner.appendChild(group)
+		gapBody.appendChild(gapInner)
 		var gapfill = h("div", "gapfill")
 		gapfill.appendChild(gapBody)
 		if (!isDone()) {
