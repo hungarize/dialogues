@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dia_id": "DIA-1496",
+  "title": "egyedül",
+  "audio_filename": "2026-12-22_egyedül_DIA-1496.mp3",
+  "source_page_url": "https://app.notion.com/p/43e8e65dfc5880d3b849d341edd50082",
+  "language": "hu",
+  "dialogue_lines": [
+    "Úgy döntöttem, megcsinálom az El Caminót.",
+    "Micsoda? Komolyan? Az rohadt hosszú, nem?",
+    "De. 800 kilométer.",
+    "NYOLCSZÁZ?? Jézusom! És kivel mész?",
+    "Egyedül.",
+    "Egyedül? Te megőrültél? Hetekig egyedül sétálnál a semmiben?",
+    "Kábé egy hónapig. És igen. Szerintem nagyon jót tenne nekem.",
+    "Hát ez teljesen őrültségnek hangzik. Miért nem keresel magadnak egy útitársat? Sokkal biztonságosabb lenne.",
+    "De hát épp ez a lényeg, hogy egyedül legyek, és átgondoljam az életemet!",
+    "Hát te tényleg megőrültél."
+  ],
+  "question_of_the_day": "Te szívesen túráznál egyedül?",
+  "audio_duration_seconds": 41.628,
+  "alignment_metadata": {
+    "status": "aligned",
+    "audio_match_method": "dia-id",
+    "audio_filename_on_drive": "2026-12-22_egyedül_DIA-1496.mp3",
+    "engine": "voicestudio-api",
+    "model": "mlx-community/whisper-large-v3-mlx",
+    "model_path": "http://127.0.0.1:3900",
+    "language": "hu",
+    "aligned_at": "2026-12-22T19:32:00+00:00",
+    "source_sha256": "28d446eea2cd18913b11155da6425e58324a750801696f7af90fe2b4903cc40c",
+    "audio_sha256": "3268628a2e397c8f553429e5442c76f622bdbc1d10bdc389af4702f8f9f1223e",
+    "script_version": "1.8",
+    "speaker_detection": {
+      "method": "voice pitch",
+      "boundary_hz": 137,
+      "alternating_turns": true,
+      "turn_agreement": 1.0
+    },
+    "stretches_retried_by_turn": 0,
+    "audio_candidates_tried": 1,
+    "overall_word_match": 1.0,
+    "unmatched_recognized_words": [
+      {
+        "text": "De",
+        "start_seconds": 5.844,
+        "end_seconds": 5.905
+      },
+      {
+        "text": "Hát",
+        "start_seconds": 19.261,
+        "end_seconds": 19.462
+      },
+      {
+        "text": "úti",
+        "start_seconds": 28.109,
+        "end_seconds": 28.29
+      }
+    ]
+  },
+  "segments": [
+    {
+      "kind": "title",
+      "text": "egyedül",
+      "start_seconds": 0.31,
+      "end_seconds": 0.87,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "female",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 206
+    },
+    {
+      "kind": "dialogue",
+      "text": "Úgy döntöttem, megcsinálom az El Caminót.",
+      "start_seconds": 1.48,
+      "end_seconds": 3.93,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 0,
+      "recognition_notes": "Written / recognized: Caminót / Camino-t.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Micsoda? Komolyan? Az rohadt hosszú, nem?",
+      "start_seconds": 4.03,
+      "end_seconds": 7.15,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 1,
+      "recognition_notes": "Written / recognized: Az / ez",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 191
+    },
+    {
+      "kind": "dialogue",
+      "text": "De. 800 kilométer.",
+      "start_seconds": 7.35,
+      "end_seconds": 8.98,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 2,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 95
+    },
+    {
+      "kind": "dialogue",
+      "text": "NYOLCSZÁZ?? Jézusom! És kivel mész?",
+      "start_seconds": 9.44,
+      "end_seconds": 12.59,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 3,
+      "recognition_notes": "Written / recognized: NYOLCSZÁZ / 800?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 203
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyedül.",
+      "start_seconds": 12.76,
+      "end_seconds": 13.4,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 4,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 98
+    },
+    {
+      "kind": "dialogue",
+      "text": "Egyedül? Te megőrültél? Hetekig egyedül sétálnál a semmiben?",
+      "start_seconds": 14.0,
+      "end_seconds": 19.02,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 5,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 213
+    },
+    {
+      "kind": "dialogue",
+      "text": "Kábé egy hónapig. És igen. Szerintem nagyon jót tenne nekem.",
+      "start_seconds": 19.6,
+      "end_seconds": 23.85,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 6,
+      "recognition_notes": "Written / recognized: Kábé / kb.",
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 100
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát ez teljesen őrültségnek hangzik. Miért nem keresel magadnak egy útitársat? Sokkal biztonságosabb lenne.",
+      "start_seconds": 24.38,
+      "end_seconds": 30.63,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 7,
+      "recognition_notes": "Written / recognized: útitársat / társat?",
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 177
+    },
+    {
+      "kind": "dialogue",
+      "text": "De hát épp ez a lényeg, hogy egyedül legyek, és átgondoljam az életemet!",
+      "start_seconds": 30.95,
+      "end_seconds": 35.72,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 8,
+      "speaker": "male",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 122
+    },
+    {
+      "kind": "dialogue",
+      "text": "Hát te tényleg megőrültél.",
+      "start_seconds": 36.22,
+      "end_seconds": 37.78,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "line_index": 9,
+      "speaker": "female",
+      "speaker_confidence": "high",
+      "speaker_pitch_hz": 172
+    },
+    {
+      "kind": "closing_question",
+      "text": "Te szívesen túráznál egyedül?",
+      "start_seconds": 38.69,
+      "end_seconds": 40.53,
+      "word_match_coverage": 1.0,
+      "needs_review": false,
+      "speaker": "male",
+      "speaker_confidence": "medium",
+      "speaker_pitch_hz": 104
+    }
+  ]
+}
